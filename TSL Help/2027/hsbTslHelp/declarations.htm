@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Declaration statements</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="declarations,Point,Vector,String,int,double,declaration,Point3d,Vector3d,const" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-size: 14pt;">Declaration statements</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="iterationstatements.htm">Previous</a>&nbsp;
+     <a href="arraydeclaration.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">A declaration statement introduces one or more new identifiers into a block; it has the form</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">declaration-statement:</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">block-declaration</span></p>
+<p class="p_Normal"><span class="f_Format3">If an identifier introduced by a declaration was previously declared in an outer block, the outer declaration</span></p>
+<p class="p_Normal"><span class="f_Format3">is hidden for the remainder of the block, after which it resumes its force.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">Variables with automatic storage duration are initialized each time their </span><span style="font-style: italic;">declaration-statement </span><span class="f_Format3">is</span></p>
+<p class="p_Normal"><span class="f_Format3">executed. Variables with automatic storage duration declared in the block are destroyed on exit from the</span></p>
+<p class="p_Normal"><span class="f_Format3">block.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">Every type has a default constructor.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> j = -10; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> i, j=4, k(4), l[3]; <span style="font-weight: bold; color: #969696;">// block declaration </span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> &amp;ri = i;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// ri is declared as a reference to i </span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> ll; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// default constructor for int </span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">MetalPart</span> mp1; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// default constructor for MetalPart &nbsp;</span></p>
+<p style="margin: 0 0 0 2.0000in;"><span style="font-weight: bold; color: #969696;">// =&gt; no storage assigned &nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In order to use a variable, the variable must be declared. The type of the variable must be set. To do this, the type name is written before the variable name. Examples are: </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> &nbsp;name1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> &nbsp;name2;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> &nbsp;name3;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> &nbsp;name4;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> name5;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">In this manual, you will find a lot of type definitions see (<a href="pointandvectormanipulation.htm" class="topiclink">Point3d</a>, <a href="pline.htm" class="topiclink">PLine</a>, <a href="beam.htm" class="topiclink">Beam</a>,...). Each type definition contains the declaration of the list of contructors, and the list of member functions that can be called on a variable of that type. Here we see part of the definition of the Point3d type.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Point3d </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">double</span> x, <span style="font-weight: bold; color: #b90000;">double</span> y, <span style="font-weight: bold; color: #b90000;">double</span> z); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">...</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// individual component access</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">X</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setX</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentX</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">...</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The const at the end of a function declaration informs the user that by calling the function, the class instance will not change. In case the variable is a reference,</span></p>
+<p class="p_Normal"><span class="f_Format3">the const expresses that the referenced value will not change.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">For the Point3d type, this means the following. If we have a point pt1 defined: &quot;Point pt1(10,20,30);&quot; and we call the function X() upon this pt1, the point pt1 itself will not change. The function is declared const. But if we call setX(...), the point will indeed change. </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">pt1.setX(11); // change the x-coordinate of the point.</span></p>
+<p class="p_Normal"><span class="f_Format3">double xx = pt1.X(); // just use the x component of the point. The point pt1 does not change.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">Since a beam refers to (or references) a beam-entity in the autocad drawing, const functions will not change the beam-entity in the drawing, while non-const functions do change the entity. So with a beam, bm defined eg.:</span></p>
+<p class="p_Normal"><span class="f_Format3">Beam bm = _Beam0;</span></p>
+<p class="p_Normal"><span class="f_Format3">bm.filterBeamsContactCut(...); // calling this one on bm does not change the beam</span></p>
+<p class="p_Normal"><span class="f_Format3">bm.dbSplit(...); // but calling this one, does change the beam in the drawing.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

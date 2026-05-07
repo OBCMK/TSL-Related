@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElemNail</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ElemNail,getToolsOfTypeNail,plShape,setPlShape,setSpacing,setToolIndex,setZoneIndex,spacing,toolIndex,zoneIndex" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElemNail</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dimrequesthatch.htm">Previous</a>&nbsp;
+     <a href="elemnonail.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The ElemNail tool defines a nailing line on an element. With this ElemNail tool one can either make a <a href="nailline.htm" class="topiclink">NailLine</a> entity, or apply the tool to the element from inside the TSL.</p>
+<p class="p_Normal">&nbsp;</p>
+<p>On <a href="element.htm" class="topiclink">Element</a> also find getToolsOfTypeNail.<span style="color: #0000ff;"> </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ElemNail </span>{</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #b90000;">ElemNail(int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">PLine</span> plNail, <span style="font-weight: bold; color: #b90000;">double</span> dSpacing, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex);</p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #b90000;">ElemNaIl</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">double</span> dSpacing, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex);</p>
+<p style="margin: 0 0 0 0.2292in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setToolIndex(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setZoneIndex(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setSpacing(</span><span style="font-weight: bold; color: #b90000;">double</span> dVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setPlShape(</span><span style="font-weight: bold; color: #b90000;">PLine</span> plShape<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">toolIndex() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">zoneIndex() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">spacing() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine </span><span style="color: #0000ff;">plShape() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p>};</p>
+<p class="p_Normal">&nbsp;</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemNail</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">PLine</span> plNailing, <span style="font-weight: bold; color: #b90000;">double</span> dSpacing, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemNail</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">double</span> dSpacing, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nZoneIndex: </td><td style="border:none;padding:0">zone index into element: -5,-4,-3,-2,-1,0,1,2,3,4,5</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">plNailing: </td><td style="border:none;padding:0">polyline defining the location of the operation</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dSpacing: </td><td style="border:none;padding:0">maximum spacing between the nails</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nToolingIndex: </td><td style="border:none;padding:0">the machine might have multiple aggregates/toolings, the nToolingIndex identifies the correct one to &nbsp;be used</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptFrom: </td><td style="border:none;padding:0">starting point of line</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptTo: </td><td style="border:none;padding:0">ending point of line</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type with insert implemented:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// U(x) in this script means x mm</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nZoneIndex(0,1,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dSpacing(0,<span style="font-weight: bold; color: #b90000;">U</span>(10),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Spacing&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nToolingIndex(1,0,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Tooling index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnDebug</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nZone index:&quot;</span> + nZoneIndex);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nSpacing:&quot;</span> + dSpacing);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nTooling index:&quot;</span> + nToolingIndex);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getPoint</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if the instance was added to another element </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()&gt;1) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=1; i&lt;<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>[i].<span style="color: #0000ff;">bIsValid</span>()) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #006400;">_Element</span>[0] = <span style="font-weight: bold; color: #006400;">_Element</span>[i]; <span style="font-weight: bold; color: #969696;">// take last element as THE reference</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #006400;">_Element0</span> = <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #006400;">_Element</span>[i] = <span style="font-weight: bold; color: #b90000;">Element</span>(); <span style="font-weight: bold; color: #969696;">// set to no reference</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if the _Element0 was added to the instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">bIsValid</span>()) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nZoneInc = (nZoneIndex&gt;=0)?1:-1;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemZone</span> ez = <span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">zone</span>(nZoneIndex+nZoneInc); <span style="font-weight: bold; color: #969696;">// go on top surface of zone: (nZoneIndex+1)</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> cs = ez.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = &nbsp;cs.<span style="color: #0000ff;">ptOrg</span>(); <span style="font-weight: bold; color: #969696;">// move the _Pt0 point to the projected point on the zone</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// also move the grippoint to the surface of the zone</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec = <span style="font-weight: bold; color: #006400;">_PtG</span>[0]-<span style="font-weight: bold; color: #006400;">_Pt0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dxv = vec.<span style="color: #0000ff;">dotProduct</span>(cs.<span style="color: #0000ff;">vecX</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dyv = vec.<span style="color: #0000ff;">dotProduct</span>(cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_PtG</span>[0] = <span style="font-weight: bold; color: #006400;">_Pt0</span> + dxv*cs.<span style="color: #0000ff;">vecX</span>() + dyv*cs.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">PLine</span> nailline(cs.<span style="color: #0000ff;">vecZ</span>()); <span style="font-weight: bold; color: #969696;">// sets the normal of the polyline</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nailline.<span style="color: #0000ff;">addVertex</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nailline.<span style="color: #0000ff;">addVertex</span>(<span style="font-weight: bold; color: #006400;">_PtG</span>[0]);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemNail</span> nailtool(nZoneIndex,nailline,dSpacing,nToolingIndex);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">addTool</span>(nailtool);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// add the script entity to the element group itself</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #006400;">_Element0</span>,<span style="color: #0000ff;">TRUE</span>,0,&#39;E&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span> = cs.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span> = cs.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span> = cs.<span style="color: #0000ff;">vecZ</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">vecX</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">vecY</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">vecZ</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

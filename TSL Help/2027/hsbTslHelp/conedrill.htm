@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ConeDrill</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ConeDrill,cuttingBody,dDiameter,dRadius,openingAngle,ptCenter,setOpeningAngle,setRadius,vecDir" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ConeDrill</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="complexprofile.htm">Previous</a>&nbsp;
+     <a href="convexconcaveprofile.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The cone drill tool (added V25) constructor has one of the following format:</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">ConeDrill</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptCenter, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir, <span style="font-weight: bold; color: #b90000;">double</span> dRadius, <span style="font-weight: bold; color: #b90000;">double</span> dAngleInDegrees)</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.5000in">ptCenter: </td><td style="border:none;padding:0">point where the radius is specified</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.5000in">vecDir: </td><td style="border:none;padding:0">vector pointing to the apex of the cone</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.5000in">dRadius: </td><td style="border:none;padding:0">radius of the cone at ptCenter</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.5000in">dAngleInDegrees: </td><td style="border:none;padding:0">angle of the cone</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The radius and angle specified inside the constructor can be changed.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #b90000;">ConeDrill</span>::<span style="color: #0000ff;">setRadius</span>(<span style="font-weight: bold; color: #b90000;">double</span> dRadius);</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #b90000;">ConeDrill</span>::<span style="color: #0000ff;">setOpeningAngle</span>(<span style="font-weight: bold; color: #b90000;">double</span> dAngleInDegrees);</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The solid body that represents this tool can be used by calling</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #b90000;">Body </span><span style="color: #0000ff;">cuttingBody</span>() const;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Other member methods</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptCenter</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecDir</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dDiameter</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dRadius</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">openingAngle</span>() const;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pDiam(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">100</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Diameter|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pAngle(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">30</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Angle|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">pAngle.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setFormat</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kAngle</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptSurf = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0.5</span><span style="font-family: 'Courier New',Courier,monospace;">*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_H0</span><span style="font-family: 'Courier New',Courier,monospace;">*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">ConeDrill</span><span style="font-family: 'Courier New',Courier,monospace;"> cone(ptSurf, - </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0.5</span><span style="font-family: 'Courier New',Courier,monospace;"> * pDiam, pAngle);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptC = cone.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">ptCenter</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecDr = cone.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">vecDir</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">ptC.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecDr.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(ptC);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(cone);</span><span style="font-size: 12pt; font-family: 'Times New Roman',Times,Georgia,serif;"> </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

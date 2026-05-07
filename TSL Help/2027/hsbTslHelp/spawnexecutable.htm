@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Spawn executable</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="spawn,spawn_detach,kPathCurrentDir,kPathHsbInstall,kPathWindowsInstall,kPathPersonal,kPathRoamableRoot,kPathProgramFiles,_kPathCurrentDir,_kPathHsbInstall,_kPathWindowsInstall,_kPathPersonal,_kPathProgramFiles,_kPathRoamableRoot,writeToXmlFile,readFromXmlFile,kPathHsbCompany,kPathHsbWallDetail,kPathHsbRoofDetail,_kPathHsbCompany,_kPathHsbWallDetail,_kPathHsbRoofDetail,_kPathDwg,kPathDwg,path,findFile,makeFolder,_kPathPersonalTemp,kPathPersonalTemp,_kPathAppData,kPathAppData" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Spawn executable</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="file_management.htm">Previous</a>&nbsp;
+     <a href="lispscriptinsert.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">While a tsl script is run, it is possible to fire the execution of an external program.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">spawn</span>(<span style="font-weight: bold; color: #b90000;">String </span>strLocale, <span style="font-weight: bold; color: #b90000;">String </span>strExe, <span style="font-weight: bold; color: #b90000;">String </span>strArg1, <span style="font-weight: bold; color: #b90000;">String </span>strArg2);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">spawn_detach</span>(<span style="font-weight: bold; color: #b90000;">String </span>strLocale, <span style="font-weight: bold; color: #b90000;">String </span>strExe, <span style="font-weight: bold; color: #b90000;">String </span>strArg1, <span style="font-weight: bold; color: #b90000;">String </span>strArg2);</p>
+<p class="p_Normal">&nbsp;</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strLocale: </td><td style="border:none;padding:0">allowed values are &quot;&quot;, &quot;C&quot;, &quot;English&quot;, &quot;German&quot;,... It specifies the localized settings. Use &quot;C&quot; for ansi C language.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strExe: </td><td style="border:none;padding:0">the name of the executable program</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strArg1: </td><td style="border:none;padding:0">the first argument of the exe program. Can also be an empty string.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strArg2: </td><td style="border:none;padding:0">the second argument of the exe program. Can also be an empty string.</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The spawn_detach will not wait until the executable has finished, while the spawn call, will wait until the executable has finished.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The error code of the operation is returned. However, the actual spawning will only be done, when autocad is in a normal state. For instance during the dwgin, the spawning will not be done. In such a case, -1 is also returned.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If more arguments need to be passed to the executable program, one can use a file, and read/write a Map to it. With the <a href="map.htm" class="topiclink">Map</a> routines writeToXmlFile and readFromXmlFile it is possible to write/read the contents of a Map into/from an Xml file.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The \ symbol in the strExe, but also in other strings, needs to be escaped: \\. So \\ actually counts as one \ after interpretation of the string.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Spaces embedded in strArg1 or strArg2 may cause unexpected behavior; for example, passing spawn the string &quot;hi there&quot; will result in the new process getting two arguments, &quot;hi&quot; and &quot;there&quot;. If the intent was to have the new process open a file named &quot;hi there&quot;, the process would fail. You can avoid this by quoting the string: &quot;\&quot;hi there\&quot;&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="file_management.htm" class="topiclink">file management</a> for other predefined paths which might be helpful when working with files.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathCurrentDir</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;is set to the current directory, the directory with which autocad was started, often set in the shortcut</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathHsbInstall</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;is set to the install location of hsbCad.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathWindowsInstall</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the windows install location.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathHsbCompany</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the active company location for the drawing.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathHsbWallDetail</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the active company wall detail.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathHsbRoofDetail</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the active company roof detail.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathPersonal</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;is set to the personal folder of the current user (only available in Acad2004 and higher).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathProgramFiles</span>: &nbsp; &nbsp; &nbsp; &nbsp;is set to the program files folder (only available in Acad2004 and higher).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathRoamableRoot</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the autocad roamable root folder (only available in Acad2004 and higher).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathDwg</span>: &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;is set to the folder of the current Dwg.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathPersonalTemp</span>:  &nbsp; &nbsp; &nbsp; &nbsp;is set to the temp folder of the current user (added hsbCAD15.1.16).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kPathAppData</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;is set to the users app data folder (added hsbCAD15.1.16).</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Sample of O-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strHsbInstall = <span style="font-weight: bold; color: #006400;">_kPathHsbInstall</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strRoamFldr = <span style="font-weight: bold; color: #006400;">_kPathRoamableRoot</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strWinInstall = <span style="font-weight: bold; color: #006400;">_kPathWindowsInstall</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strCur = <span style="font-weight: bold; color: #006400;">_kPathCurrentDir</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strProgFiles = <span style="font-weight: bold; color: #006400;">_kPathProgramFiles</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strPers = <span style="font-weight: bold; color: #006400;">_kPathPersonal</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nn = 3;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (nn==0) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">String</span> strExe = <span style="color: #ff00ff;">&quot;C:\\temp\\commtest.exe&quot;</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">spawn</span>(<span style="color: #ff00ff;">&quot;&quot;</span>,strExe , <span style="color: #ff00ff;">&quot;&quot;</span>,<span style="color: #ff00ff;">&quot;&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> <span style="color: #0000ff;">if</span> (nn==1) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nRet = <span style="color: #0000ff;">spawn</span>(<span style="color: #ff00ff;">&quot;&quot;</span>,<span style="color: #ff00ff;">&quot;c:\\windows\\regedit.exe&quot;</span>, <span style="color: #ff00ff;">&quot;&quot;</span>,<span style="color: #ff00ff;">&quot;&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> <span style="color: #0000ff;">if</span> (nn==2) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nRet = <span style="color: #0000ff;">spawn</span>(<span style="color: #ff00ff;">&quot;&quot;</span>, strWinInstall + <span style="color: #ff00ff;">&quot;\\system32\\cmd.exe&quot;</span>, <span style="color: #ff00ff;">&quot;/cregedit&quot;</span>,<span style="color: #ff00ff;">&quot;&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> <span style="color: #0000ff;">if</span> (nn==3) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nRet = <span style="color: #0000ff;">spawn_detach</span>(<span style="color: #ff00ff;">&quot;&quot;</span>, strWinInstall + <span style="color: #ff00ff;">&quot;\\regedit&quot;</span>,<span style="color: #ff00ff;">&quot;&quot;</span>,<span style="color: #ff00ff;">&quot;&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

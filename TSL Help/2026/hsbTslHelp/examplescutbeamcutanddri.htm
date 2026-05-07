@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Examples Cut, Beam cut and Drills</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Examples Cut, Beam cut and Drills</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="exampleofslotandmortise.htm">Previous</a>&nbsp;
+     <a href="examplepointsandvectors.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="text-decoration: underline;">Example 1:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Cut</span> firstcut(<span style="font-weight: bold;">_Pt0</span>-30*<span style="font-weight: bold;">_Z1</span>,<span style="font-weight: bold;">_Z1</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(firstcut,1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> a(1,120);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> b(2,80);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptm1, ptm2, ptm3, ptm4;</p>
+<p class="p_Normal">ptm1 = <span style="font-weight: bold;">_Ptc</span> + <span style="font-weight: bold;">_X1</span>*a + <span style="font-weight: bold;">_Y1</span>*b;</p>
+<p class="p_Normal">ptm2 = <span style="font-weight: bold;">_Ptc</span> - <span style="font-weight: bold;">_X1</span>*a + <span style="font-weight: bold;">_Y1</span>*b;</p>
+<p class="p_Normal">ptm3 = <span style="font-weight: bold;">_Ptc</span> - <span style="font-weight: bold;">_X1</span>*a - <span style="font-weight: bold;">_Y1</span>*b;</p>
+<p class="p_Normal">ptm4 = <span style="font-weight: bold;">_Ptc</span> + <span style="font-weight: bold;">_X1</span>*a - <span style="font-weight: bold;">_Y1</span>*b;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptn1, ptn2, ptn3, ptn4;</p>
+<p class="p_Normal">ptn1 = ptm1 + <span style="font-weight: bold;">_Z1</span>*<span style="font-weight: bold;">_W1</span>;</p>
+<p class="p_Normal">ptn2 = ptm2 + <span style="font-weight: bold;">_Z1</span>*<span style="font-weight: bold;">_W1</span>;</p>
+<p class="p_Normal">ptn3 = ptm3 + <span style="font-weight: bold;">_Z1</span>*<span style="font-weight: bold;">_W1</span>;</p>
+<p class="p_Normal">ptn4 = ptm4 + <span style="font-weight: bold;">_Z1</span>*<span style="font-weight: bold;">_W1</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> diam(3,20);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr1(ptm1,ptn1,diam);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr2(ptm2,ptn2,diam);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr3(ptm3,ptn3,diam);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr4(ptm4,ptn4,diam);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr1);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr2);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr3);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr4);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptn5;</p>
+<p class="p_Normal">ptn5=<span style="font-weight: bold;">_Pt0</span>+<span style="font-weight: bold;">_W1</span> /2 *<span style="font-weight: bold;">_Z1</span>;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr5(<span style="font-weight: bold;">_Pt0</span>,ptn5,diam);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr5);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt6,pt7,pt8;</p>
+<p class="p_Normal">pt6=<span style="font-weight: bold;">_Pt0</span>-<span style="font-weight: bold;">_X0</span>*150;</p>
+<p class="p_Normal">pt6.<span style="color: #0000ff;">visualize</span>(5);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Y0</span>.<span style="color: #0000ff;">visualize</span>(pt6,6);</p>
+<p class="p_Normal">pt7=pt6+<span style="font-weight: bold;">_Y0</span>*<span style="font-weight: bold;">_W0</span>*0.5;</p>
+<p class="p_Normal">pt8=pt6-<span style="font-weight: bold;">_Y0</span>*<span style="font-weight: bold;">_W0</span>*0.5;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Drill</span> dr6(pt7,pt8,diam);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(dr6);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> diasink(4,40);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Point3d</span> pt9;</p>
+<p class="p_Normal"> pt9=pt7-<span style="font-weight: bold;">_Y0</span>*25;</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Drill</span> dr7(pt7,pt9,diasink);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(dr7);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Point3d</span> pt10,pt11,pt12,pt13;</p>
+<p class="p_Normal"> pt10=ptm1+<span style="font-weight: bold;">_Z1</span>*25;</p>
+<p class="p_Normal"> pt11=ptm2+<span style="font-weight: bold;">_Z1</span>*25;</p>
+<p class="p_Normal"> pt12=ptm3+<span style="font-weight: bold;">_Z1</span>*25;</p>
+<p class="p_Normal"> pt13=ptm4+<span style="font-weight: bold;">_Z1</span>*25;</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Drill</span> dr8(ptm1,pt10,diasink);</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Drill</span> dr9(ptm2,pt11,diasink);</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Drill</span> dr10(ptm3,pt12,diasink);</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">Drill</span> dr11(ptm4,pt13,diasink);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr8);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr9);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr10);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(dr11);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> <span style="font-weight: bold; color: #b90000;">BeamCut</span> b1(pt6,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>, 500,8,<span style="font-weight: bold;">_H1</span>) ;</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(b1);</p>
+<p class="p_Normal"> pt6.<span style="color: #0000ff;">visualize</span>(3);</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">visualize</span>(pt6,3);</p>
+<p class="p_Normal"><img alt="FIGURE exmple 1" style="margin:0;width:6.8750in;height:5.5208in;border:none" src="hmfile_hash_87256dbb.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="text-decoration: underline;">Example 2:</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Cut</span> firstcut(<span style="font-weight: bold;">_Pt0</span>,<span style="font-weight: bold;">_Z1</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(firstcut,1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> insertion;</p>
+<p class="p_Normal">insertion = <span style="font-weight: bold;">_Pt0</span> - <span style="font-weight: bold;">_X0</span>*550;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Y0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Z0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal">insertion.<span style="color: #0000ff;">visualize</span>(1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bc(insertion,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>,200,30,80,1,1,1);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bc);</p>
+<p class="p_Normal"><img alt="FIGURE exmple 2" style="margin:0;width:6.5208in;height:5.0729in;border:none" src="hmfile_hash_66605cb9.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="text-decoration: underline;">Example 2:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Cut</span> firstcut(<span style="font-weight: bold;">_Pt0</span>,<span style="font-weight: bold;">_Z1</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(firstcut,1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> insertion;</p>
+<p class="p_Normal">insertion = <span style="font-weight: bold;">_Pt0</span> - <span style="font-weight: bold;">_X0</span>*550;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Y0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Z0</span>.<span style="color: #0000ff;">visualize</span>(insertion,7);</p>
+<p class="p_Normal">insertion.<span style="color: #0000ff;">visualize</span>(1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bc(insertion,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>,200,30,80,1,-1,1);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bc);</p>
+<p class="p_Normal"><img alt="FIGURE example 2b" style="margin:0;width:6.3438in;height:5.6354in;border:none" src="hmfile_hash_775baa74.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="text-decoration: underline;">Example 2b:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Cut firstcut(_Pt0,_Z1);</p>
+<p class="p_Normal">_Beam0.addTool(firstcut,1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Point3d insertion;</p>
+<p class="p_Normal">insertion = _Pt0 - _X0*550;</p>
+<p class="p_Normal">_X0.visualize(insertion,7);</p>
+<p class="p_Normal">_Y0.visualize(insertion,7);</p>
+<p class="p_Normal">_Z0.visualize(insertion,7);</p>
+<p class="p_Normal">insertion.visualize(1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">BeamCut bc(insertion,_X0,_Y0,_Z0,200,30,80,1<span style="font-weight: bold;">,-1</span>,1);</p>
+<p class="p_Normal">_Beam0.addTool(bc);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="FIGURE example 2b" style="margin:0;width:6.3438in;height:5.6354in;border:none" src="hmfile_hash_775baa74.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; text-decoration: underline;">Example 3</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> offset(2,200,<span style="color: #ff00ff;">&quot;Cutplane offset&quot;</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> pp1 = <span style="font-weight: bold;">_Pt0</span>-offset*<span style="font-weight: bold;">_Z1</span>;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Cut</span> firstcut(pp1,<span style="font-weight: bold;">_Z1</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(firstcut,1);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Pt0</span>.<span style="color: #0000ff;">visualize</span>(5);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Z1</span>.<span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold;">_Pt0</span>,6);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Line</span> ln(<span style="font-weight: bold;">_Pt0</span>,<span style="font-weight: bold;">_X0</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt;</p>
+<p class="p_Normal">pnt = ln.<span style="color: #0000ff;">intersect</span>(<span style="font-weight: bold;">_Plf</span>, -2*offset);</p>
+<p class="p_Normal">pnt.<span style="color: #0000ff;">visualize</span>(7);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">visualize</span>(pnt,9);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> ppnt;</p>
+<p class="p_Normal">ppnt = pnt.<span style="color: #0000ff;">projectPoint</span>(<span style="font-weight: bold;">_Plf</span>,0);</p>
+<p class="p_Normal">ppnt.<span style="color: #0000ff;">visualize</span>(8);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> pvec;</p>
+<p class="p_Normal">pvec = <span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">projectVector</span>(<span style="font-weight: bold;">_Plf</span>);</p>
+<p class="p_Normal">pvec.<span style="color: #0000ff;">visualize</span>(ppnt,10);</p>
+<p class="p_Normal">pvec.<span style="color: #0000ff;">visualize</span>(pnt,10);</p>
+<p class="p_Normal"><img alt="FIGURE example 3" style="margin:0;width:6.5208in;height:4.9479in;border:none" src="hmfile_hash_15abc528.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

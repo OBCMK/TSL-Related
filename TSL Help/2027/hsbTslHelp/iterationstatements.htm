@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Iteration statements</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="iteration,while,do,for" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Iteration statements</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="selectionstatements.htm">Previous</a>&nbsp;
+     <a href="declarations.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Iteration statements specify looping.</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">iteration-statement:</span></p>
+<p style="margin: 0 0 0 1.0000in;">while ( <span style="font-style: italic;">condition </span>) <span style="font-style: italic;">body-statement</span></p>
+<p style="margin: 0 0 0 1.0000in;">do <span style="font-style: italic;">body-statement </span>while ( <span style="font-style: italic;">expression </span>) ;</p>
+<p style="margin: 0 0 0 1.0000in;">for ( <span style="font-style: italic;">for-init-statement condition opt </span>; <span style="font-style: italic;">post-expression opt </span>) <span style="font-style: italic;">body-statement</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">for-init-statement:</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">expression-statement</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">simple-declaration</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.5000in"><span style="font-style: italic;">post-expression:</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.5000in"></td><td style="border:none;padding:0"><span style="font-style: italic;">expression</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.5000in"><span style="font-style: italic;">body-statement:</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.5000in"></td><td style="border:none;padding:0"><span style="font-style: italic;">statement</span></td></tr></table></div><p style="margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Note: </span>a <span style="font-style: italic;">for-init-statement </span>ends with a semicolon. ]</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The statement in an <span style="font-style: italic;">iteration-statement </span>implicitly defines a local scope which is entered and exited</p>
+<p class="p_Normal">each time through the loop. If the statement in an iteration-statement is a single statement and not a <span style="font-style: italic;">compound-statement, </span>it is as if it was rewritten to be a compound-statement containing the original statement. </p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">while</span><span style="font-family: 'Courier New',Courier,monospace;"> (--x &gt;= 0) </span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i; </span></p>
+<p class="p_Normal">can be equivalently rewritten as</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">while</span><span style="font-family: 'Courier New',Courier,monospace;"> (--x &gt;= 0) { </span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i; </span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace;">} </span></p>
+<p class="p_Normal">Thus after the while statement, i is no longer in scope. ]</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">1 The while statement</span></p>
+<p class="p_Normal">In the while statement the statement is executed repeatedly until the value of the condition becomes false. The test takes place before each execution of the statement.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When the condition of a while statement is a declaration, the scope of the variable that is declared extends</p>
+<p class="p_Normal">from its point of declaration to the end of the while <span style="font-style: italic;">statemen</span>t. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">2 The do statement</span></p>
+<p class="p_Normal">The expression is implicitly converted to bool; if that is not possible, the program is ill-formed.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In the do statement the substatement is executed repeatedly until the value of the expression becomes</p>
+<p class="p_Normal">false. The test takes place after each execution of the statement.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> j = -10; </span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">do</span><span style="font-family: 'Courier New',Courier,monospace;"> { </span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">j --;  &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// will always be executed once</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">while</span><span style="font-family: 'Courier New',Courier,monospace;"> (j&gt;0); </span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> mj = j;  &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// mj will be -11</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">3 The for statement</span></p>
+<p class="p_Normal">The for statement</p>
+<p style="margin: 0 0 0 0.5000in;">for ( <span style="font-style: italic;">for-init-statement condition opt </span>; <span style="font-style: italic;">post-expression opt </span>) <span style="font-style: italic;">body-statement</span></p>
+<p class="p_Normal">is equivalent to</p>
+<p style="margin: 0 0 0 0.5000in;">{</p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">for-init-statement</span></p>
+<p style="margin: 0 0 0 1.0000in;">while ( <span style="font-style: italic;">condition </span>) {</p>
+<p style="margin: 0 0 0 1.5000in;"><span style="font-style: italic;">body-statement</span></p>
+<p style="margin: 0 0 0 1.5000in;"><span style="font-style: italic;">post-expression </span>;</p>
+<p style="margin: 0 0 0 1.0000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p class="p_Normal">except that names declared in the <span style="font-style: italic;">for-init-statement </span>are in the same declarative-region as those declared in</p>
+<p class="p_Normal">the <span style="font-style: italic;">conditio</span>n. <span style="font-style: italic;">[Note: </span>Thus the first statement specifies initialization</p>
+<p class="p_Normal">for the loop; the condition (6.4) specifies a test, made before each iteration, such that the loop is exited</p>
+<p class="p_Normal">when the condition becomes false; the expression often specifies incrementing that is done after each</p>
+<p class="p_Normal">iteration. ]</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Either or both of the condition and the expression can be omitted. A missing <span style="font-style: italic;">condition </span>makes the implied</p>
+<p class="p_Normal">while clause equivalent to while(true).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the <span style="font-style: italic;">for-init-statement </span>is a declaration, the scope of the name(s) declared extends to the end of the <span style="font-style: italic;">for-statemen</span>t. <span style="font-style: italic;">[Example:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i = 42; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> a[10]; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i = 0; i &lt; 10; i++) { </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;a[i] = i; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">} </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> j = i; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// j = 42 </span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end exampl</span>e]</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Conversion to Hsb-units</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Conversion to HSB Units,Units,Units Conversion to HSB Units,int,int Conversion to HSB Units,double,double Conversion to HSB Units,Unit,U" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Conversion to Hsb-units</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="extragripinsertpoints.htm">Previous</a>&nbsp;
+     <a href="declarationofshopdrawing.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">To specify a value of a length, a diameter, a gap distance,... one often want to enter a value with a certain unit. In TSL this can be done using the Unit constructor. The Unit, or abbreviated to U, will convert the argument to the Hsb drawing units (specified in the Hsb_Settings). The following constructors are available.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="color: #0000ff;">1</span></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit, <span style="font-weight: bold; color: #b90000;">int</span> LUNIT);  &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(&quot;1&#39; 6&quot;,&quot;inch&quot;,3);</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit, <span style="font-weight: bold; color: #b90000;">int</span> LUNIT);   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(2.34, &quot;inch&quot;,3);</span></td></tr></table></div><p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="color: #0000ff;">2</span></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit);  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit</span><span style="font-weight: bold; color: #7f7f7f;">(&quot;</span><span style="color: #7f7f7f;">3 1/2</span><span style="font-weight: bold; color: #7f7f7f;">&quot;,&quot;</span><span style="font-weight: bold; color: #969696;">inch</span><span style="font-weight: bold; color: #7f7f7f;">&quot;</span><span style="font-weight: bold; color: #969696;">);</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit);   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(1, &quot;inch&quot;);</span></td></tr></table></div><p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="color: #0000ff;">3</span></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue);  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit</span><span style="font-weight: bold; color: #7f7f7f;">(&quot;</span><span style="color: #7f7f7f;">2</span><span style="font-weight: bold; color: #7f7f7f;">&quot;</span><span style="font-weight: bold; color: #969696;">);</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue);   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(1);</span></td></tr></table></div><p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="color: #0000ff;">4</span></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValueMm, <span style="font-weight: bold; color: #b90000;">double</span> dValueInch);   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(25,1);</span></td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"></td><td style="border:none;padding:0"><span style="color: #0000ff;">Unit</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValueMm, <span style="font-weight: bold; color: #b90000;">String</span> strValueInch);   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// Unit(50,&quot;2&quot;);</span></td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The type name Unit can be abbreviated to U, so the following are also valid contructors:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">1 &nbsp; &nbsp; &nbsp; &nbsp;U</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit, <span style="font-weight: bold; color: #b90000;">int</span> LUNIT); &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(&quot;1&#39; 6&quot;,&quot;inch&quot;,3);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">U</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit, <span style="font-weight: bold; color: #b90000;">int</span> LUNIT); &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(2.34, &quot;inch&quot;,3);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">2 &nbsp; &nbsp; &nbsp; &nbsp;U</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit);  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U</span><span style="font-weight: bold; color: #7f7f7f;">(&quot;</span><span style="color: #7f7f7f;">3 1/2</span><span style="font-weight: bold; color: #7f7f7f;">&quot;,&quot;</span><span style="font-weight: bold; color: #969696;">inch</span><span style="font-weight: bold; color: #7f7f7f;">&quot;</span><span style="font-weight: bold; color: #969696;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">U</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue, <span style="font-weight: bold; color: #b90000;">String</span> strUnit);   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(1, &quot;inch&quot;);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">3 &nbsp; &nbsp; &nbsp; &nbsp;U</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue);  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U</span><span style="font-weight: bold; color: #7f7f7f;">(&quot;</span><span style="color: #7f7f7f;">2</span><span style="font-weight: bold; color: #7f7f7f;">&quot;</span><span style="font-weight: bold; color: #969696;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">U</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue);   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">4 &nbsp; &nbsp; &nbsp; &nbsp;U</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValueMm, <span style="font-weight: bold; color: #b90000;">double</span> dValueInch);   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(25,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">U</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValueMm, <span style="font-weight: bold; color: #b90000;">String</span> strValueInch);   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// U(50,&quot;2&quot;);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">A value can be specified as a double dValue or as a string, strValue. In case the string is used, the string needs to be converted to a value.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The LUNIT value has the function of the AutoCad LUNIT value: how to convert the string into a number (see Autocad help for more information). If LUNIT is not specified in the Unit constructor (2,3,4), the previously used value is used. If LUNIT was not previously used in the script, the Autocad value is used.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the strUnit is not specified in the Unit constructor (3,4), the previously used value is used. So it is important to specify at least once the units that are used in the script. The following values are allowed: &quot;mm&quot;, &quot;cm&quot;, &quot;m&quot;, &quot;inch&quot;, &quot;feet&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The fourth constructor (4) always has a value in &quot;mm&quot;, and a value in &quot;inch&quot;, independent of the current strUnit value. Depending on the current Hsb drawing units, the value in &quot;mm&quot; or the value in &quot;inch&quot; will be used. For scripts that are applicable for drawings in mm and inches, it is convenient to specify a default value of for instance a property in both mm and inch.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example any-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> d1 = <span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>,3); &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot; U(1)=&quot;</span> + d1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> d2 = <span style="font-weight: bold; color: #b90000;">U</span>(500,<span style="color: #ff00ff;">&quot;1 1/2&#39;&quot;</span>); &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot; U(500,1 1/2&#39;)=&quot;</span> + d2);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> d3 = <span style="font-weight: bold; color: #b90000;">U</span>(25,1); &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot; U(25,1)=&quot;</span> + d3);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> pD(0, <span style="font-weight: bold; color: #b90000;">U</span>(25,1), <span style="color: #ff00ff;">&quot;Offset value&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dList[] = { <span style="font-weight: bold; color: #b90000;">U</span>(25,1), <span style="font-weight: bold; color: #b90000;">U</span>(65,<span style="color: #ff00ff;">&quot;2 1/2&quot;</span>), <span style="font-weight: bold; color: #b90000;">U</span>(100,4) };</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> pDL(1, dList, <span style="color: #ff00ff;">&quot;List value&quot;</span>);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">The above example will output in a &quot;mm&quot; drawing:</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(1)=1</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(500,1 1/2&#39;)=500</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(25,1)=25</span></p>
+<p class="p_Normal"><span style="font-style: italic;">while the List value can have 25, 65, 100 as value.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">In a &quot;inch&quot; drawing</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(1)=0.0393701</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(500,1 1/2&#39;)=18</span></p>
+<p class="p_Normal"><span style="font-style: italic;"> U(25,1)=1</span></p>
+<p class="p_Normal"><span style="font-style: italic;">while the List value can have 1, 2.5, 4 as value.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Q&amp;A 1: How do I process the square root of a suface value ?</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When you have a surface area: 2 mm x 2 mm = 4 mm^2, and you want to square-root it, you can either do U(sqrt(4)) or sqrt(U(2)*U(2)). </p>
+<p class="p_Normal">So U(sqrt(4)) == sqrt(U(2)*U(2)) == sqrt(U(4)*U(1)) <span style="color: #ff0000;">!=</span> sqrt(U(4))</p>
+<p class="p_Normal">Because U(1) == U(1,&quot;mm&quot;) could be equal to 0.1 if your drawing unit is cm.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—Q&amp;A]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

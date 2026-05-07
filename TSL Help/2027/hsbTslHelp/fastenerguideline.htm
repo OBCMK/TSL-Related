@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>FastenerGuideline</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="FastenerGuideline,visualize,transformBy,addStep,resetFastenerGuidelines,addFastenerGuideline,fastenerGuidelines,ptStart,ptEnd" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">FastenerGuideline</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="hardwrcomp.htm">Previous</a>&nbsp;
+     <a href="tslinst.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">FastenerGuideline is a class that allows to specify the guiding geometry to which a <a href="fastenerassemblyent.htm" class="topiclink">FastenerAssemblyEnt</a> can be attached.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following methods of ToolEnt access this data:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">resetFastenerGuidelines</span>(); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addFastenerGuideline</span>(<span style="font-weight: bold; color: #b90000;">FastenerGuideline </span>fgl); // see <a href="fastenerguideline.htm" class="topiclink">FastenerGuideline</a></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">FastenerGuideline[]</span> <span style="color: #0000ff;">fastenerGuidelines</span>() const; <span style="font-weight: bold; color: #969696;">// get the list of </span><a href="fastenerguideline.htm" class="topiclink">FastenerGuideline</a></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">FastenerGuideline</span> <span style="font-weight: bold; color: #b90000;"> </span>{ <span style="font-weight: bold; color: #969696;">// added hsbCAD2012 17.0.21</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">FastenerGuideline</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptStart, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptEnd, <span style="font-weight: bold; color: #b90000;">double </span>dRadius); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addStep</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptStart, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptEnd, <span style="font-weight: bold; color: #b90000;">double </span>dRadius); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addStep</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptStart, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptEnd, <span style="font-weight: bold; color: #b90000;">double </span>dRadiusStart, <span style="font-weight: bold; color: #b90000;">double </span>dRadiusEnd); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptStart</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptEnd</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type that shows the use of the FastenerGuideline. The image shows a Fastener assembly attached to the guide line.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="FastenerGuideline" style="margin:0;width:4.2604in;height:4.3750in;border:none" src="fastenerguideline.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pDiameter(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(20),</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Diameter|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pDiameterSink(1,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(40),</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Sink diameter|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pDepthSink(2,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(10),</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Depth sink|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dRad = pDiameter*0.5;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptS = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+0.5*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_W0</span><span style="font-family: 'Courier New',Courier,monospace;">*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptE = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">-0.5*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_W0</span><span style="font-family: 'Courier New',Courier,monospace;">*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Drill</span><span style="font-family: 'Courier New',Courier,monospace;"> dr(ptS, ptE , dRad);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(dr);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dRadS = pDiameterSink*0.5;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;"> = ptE-ptS;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">normalize</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptES = ptS + </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;">*pDepthSink;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Drill</span><span style="font-family: 'Courier New',Courier,monospace;"> drS(ptS, ptES , dRadS);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(drS);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">FastenerGuideline</span><span style="font-family: 'Courier New',Courier,monospace;"> fg(ptS, ptE, dRad);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">fg.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addStep</span><span style="font-family: 'Courier New',Courier,monospace;">(ptS, ptES, dRadS);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_ThisInst</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">resetFastenerGuidelines</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_ThisInst</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addFastenerGuideline</span><span style="font-family: 'Courier New',Courier,monospace;">(fg);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

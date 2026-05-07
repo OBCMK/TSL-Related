@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>General predefined variables</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_Beam,_Beam0,_BeamTypes,_BlockNames,_DimStyles,_Element,_GenBeam,_Grip,_HatchPatterns,_LineTypes,_Map,_Pt0,_PtE,_PtG,_PtU,_PtW,_Sheet,_Sip,_ThisInst,_Viewport,_X0,_XE,_XF0,_XU,_XW,_Y0,_YE,_YU,_YW,_Z0,_ZE,_ZU,_ZW,BeamTypes,BlockNames,DimStyles,HatchPatterns,LineTypes" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">General predefined variables</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="masterslaveinsert.htm">Previous</a>&nbsp;
+     <a href="predefinedstatusvariables.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">To define a script, a list of predefined variables is available for the author. These predefined variables are given values, depending on the type of the script, the orientation of the UCS at time of insertion into the drawing, and depending on the properties of the beams added to the TSL instance.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">For every beam that is appended to the script a number of variables are predefined (_X0, _Y0,...). Even if the beam is not added, these variables can be used without runtime errors, although in that case, the variables will have no meaning.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">Besides the predefined variables for a beam (_X0, _Y0,...) a complete set of member functions of the Beam type is available, &nbsp;see <a href="entity.htm" class="topiclink">Entity</a>, <a href="genbeam.htm" class="topiclink">GenBeam</a> and <a href="beam.htm" class="topiclink">Beam</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">In the following, the ? should be substituted with the index of the beam: _X? for _Beam0 means _X0.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">Each beam has some coordinate systems associated with it. The _X?, _Y? and _Z? vectors define a coordinate system which is set towards the connection. Therefor the T-type might have a different definition of it then the E-type. In general, the following is true.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The orientation of the _X? axis is from the midpoint of the beam towards the insert point of the script instance. The _Z? axis is the _YF? or _ZF? that is most aligned with the UCS Z axis at time of insertion. The _Y? is perpendicular to _X? and _Z?.</span></p>
+<p class="p_Normal"><span class="f_Format3">The _X?, _Y? and _Z? are recalculated every time the script is executed.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The values _X?, _Y? and _Z? can be changed during execution of the script. This can be useful if the initial values do not react as required. As an example, the following explains a few alternatives to set the _X0 or _X1 in a specific initial position.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span class="f_Format3">1.</span></td><td style="border:none;padding:0"><span class="f_Format3">Align the _X0 vector to a calculated vector vecA:</span></td></tr></table></div><p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">dotProduct</span>(vecA)&lt;0) <span style="font-weight: bold;">_X0</span> = -X0;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span class="f_Format3">2.</span></td><td style="border:none;padding:0"><span class="f_Format3">Align the _X0 with the UCS Z:</span></td></tr></table></div><p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold;">_ZU</span>)&lt;0) <span style="font-weight: bold;">_X0</span> = -X0;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span class="f_Format3">3.</span></td><td style="border:none;padding:0"><span class="f_Format3">Choose the _X0 direction with a property value:</span></td></tr></table></div><p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">String</span> strXDirections[]={<span style="color: #ff00ff;">&quot;_XF0&quot;</span>,<span style="color: #ff00ff;">&quot;-_XF0&quot;</span>};</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strXDir(0,strXDirections,<span style="color: #ff00ff;">&quot;Align the X0 direction&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (strXDir==strXDirections[0]) <span style="font-weight: bold;">_X0</span> = <span style="font-weight: bold;">_XF0</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> <span style="font-weight: bold;">_X0</span> = -<span style="font-weight: bold;">_XF0</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span class="f_Format3">4.</span></td><td style="border:none;padding:0"><span class="f_Format3">If the direction needs to be kept as it is initially calculated, the OPM property value can be used to store the initial direction over multiple executions.</span></td></tr></table></div><p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">String</span> strXDirections[0];</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold;">_X0</span>.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold;">_XF0</span>)&lt;0) {</p>
+<p style="margin: 0 0 0 0.5000in;"> &nbsp;strXDirections.<span style="color: #0000ff;">append</span>(<span style="color: #ff00ff;">&quot;-_XF0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"> &nbsp;strXDirections.<span style="color: #0000ff;">append</span>(<span style="color: #ff00ff;">&quot;_XF0&quot;</span>); &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> {</p>
+<p style="margin: 0 0 0 0.5000in;"> &nbsp;strXDirections.<span style="color: #0000ff;">append</span>(<span style="color: #ff00ff;">&quot;_XF0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"> &nbsp;strXDirections.<span style="color: #0000ff;">append</span>(<span style="color: #ff00ff;">&quot;-_XF0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strXDir(0,strXDirections,<span style="color: #ff00ff;">&quot;Align the X0 direction&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (strXDir== <span style="color: #ff00ff;">&quot;_XF0&quot;</span>) <span style="font-weight: bold;">_X0</span> = <span style="font-weight: bold;">_XF0</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> <span style="font-weight: bold;">_X0</span> = -<span style="font-weight: bold;">_XF0</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span class="f_Format3">5. </span></td><td style="border:none;padding:0"><span class="f_Format3">F</span>or a T-type the _X1 axis can be oriented towards the smallest inner angle between the _X1 and _X0 directions. The following line can be included at the beginning of the script</td></tr></table></div><p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold;">_X1</span>.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold;">_X0</span>)&lt;0) <span style="font-weight: bold;">_X1</span> = -<span style="font-weight: bold;">_X1</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-weight: bold;">List of general predefined variables, available for all types</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_Pt0</span>; <span style="font-weight: bold; color: #969696;">// the insertion point of the TSL instance. The value of this predefined is type dependent.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// UCS at the time of insertion</span><span class="f_Format3">. </span><span style="font-weight: bold; color: #9f9f9f;">The vectors are however transformed during mirror, move, rotate.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_XU</span>, <span style="font-weight: bold;">_YU</span>, <span style="font-weight: bold;">_ZU</span> ; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtU</span> ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// WCS (world coordinate system)</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_XW</span>, <span style="font-weight: bold;">_YW</span>, <span style="font-weight: bold;">_ZW</span> ; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtW</span> ; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// ECS (entity coordinate system) It is predefined for every connection but can be altered </span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// by the user. ECS is used by the solid comparison during posnum generation.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// Predefined to _PtE = _Pt0; _XE = _X0; _YE=_Y0; _ZE=_Z0;</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_XE</span>, <span style="font-weight: bold;">_YE</span>, <span style="font-weight: bold;">_ZE</span> ; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtE</span> ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// A number of entity arrays are managed as predefind variables</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Beam</span> <span style="font-weight: bold;">_Beam[]</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">GenBeam</span> <span style="font-weight: bold;">_GenBeam[]</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Sheet</span> <span style="font-weight: bold;">_Sheet[]</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Sip</span> <span style="font-weight: bold;">_Sip[]</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Element</span> <span style="font-weight: bold;">_Element[]</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Viewport</span> <span style="font-weight: bold;">_Viewport[]</span>; </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// The list of grippoints is now kept as an array. This array can be modified (appended, redefined) inside the script.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtG[]</span>; </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// The list of new grippoints. This array can be modified (appended, redefined) inside the script.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Grip</span> <span style="font-weight: bold;">_Grip[]</span>; <span style="font-weight: bold; color: #969696;">// see <a href="grip.htm" class="topiclink">Grip</a></span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// To call the member functions of the TSL instance itself, the reference to itself must be used:</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">TslInst</span> <span style="font-weight: bold;">_ThisInst</span>; <span style="font-weight: bold; color: #969696;">// see <a href="tslinst.htm" class="topiclink">TslInst</a></span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="font-weight: bold;">_Map</span>; <span style="font-weight: bold; color: #969696;">// The persistent key-value <a href="map.htm" class="topiclink">Map</a> stored inside the tsl-instance.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">String</span> <span style="font-weight: bold;">_DimStyles[]</span>; <span style="font-weight: bold; color: #969696;">// The string array of names of dimstyles. </span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDimStyle(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_DimStyles</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Dimension style&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nMy dimstyle selected is:&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pDimStyle);</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">String</span> <span style="font-weight: bold;">_LineTypes[]</span>; <span style="font-weight: bold; color: #969696;">// The string array of names of line types. </span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pLineType(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_LineTypes</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Line type&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nMy line type selected is:&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pLineType);</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">String</span> <span style="font-weight: bold;">_BeamTypes[]</span>; <span style="font-weight: bold; color: #969696;">// The string array of names of <a href="genbeam.htm" class="topiclink">GenBeam</a> types. </span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pTypes(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_BeamTypes</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Beam type&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">type</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_BeamTypes</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">find</span><span style="font-family: 'Courier New',Courier,monospace;">(pTypes);</span> </p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">String</span> <span style="font-weight: bold;">_HatchPatterns[]</span>; <span style="font-weight: bold; color: #969696;">// The string array of names of predefined <a href="hatch.htm" class="topiclink">hatch</a> patterns. </span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pHatchPattern(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_HatchPatterns</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Hatch pattern&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nMy hatch pattern selected is:&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pHatchPattern);</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">String</span> <span style="font-weight: bold;">_BlockNames[]</span>; <span style="font-weight: bold; color: #969696;">// The string array of names of predefined block names</span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pBlockName(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_BlockNames</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Block name&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nMy block name selected is:&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pBlockName);</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">In the following substitute ? with the index of the beam. First index is 0, and maximum index is 9.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Beam</span> <span style="font-weight: bold;">_Beam?</span>; <span style="font-weight: bold; color: #969696;">// so _Beam0, _Beam1,..., _Beam9</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Sheet</span> <span style="font-weight: bold;">_Sheet?</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Sip</span> <span style="font-weight: bold;">_Sip?</span>; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Element</span> <span style="font-weight: bold;">_Element?</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_X?</span>,<span style="font-weight: bold;">_Y?</span>,<span style="font-weight: bold;">_Z?</span> ;  <span style="font-weight: bold; color: #969696;">// axes of _Beam?</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_H?</span>, <span style="font-weight: bold;">_W?</span> ; <span style="font-weight: bold; color: #9f9f9f;">// dimensions of _Beam? in _Z? and _Y? direction respectively &nbsp;(_H? is always is the _Z? direction)</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #9f9f9f;">// Fixed beam coordinate system</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #9f9f9f;">// This coordinate system is defined by the internally used coordinate system of the beam.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #9f9f9f;">// It is unique for a given beam. It is required for use with extrusion profiles and curved timbers.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_XF?</span>, <span style="font-weight: bold;">_YF?</span>, <span style="font-weight: bold;">_ZF?</span> ; <span style="font-weight: bold; color: #9f9f9f;">// internaly fixed coordinate system of _Beam?</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_HF?</span>, <span style="font-weight: bold;">_WF?</span>; <span style="font-weight: bold; color: #969696;">// </span><span style="font-weight: bold; color: #9f9f9f;">dimensions of _Beam? In _ZF? and _YF? direction.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Line</span> <span style="font-weight: bold;">_L?</span>;  <span style="font-weight: bold; color: #969696;">// axis line _Beam? </span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtL?</span> ; <span class="f_Format3"> </span><span style="font-weight: bold; color: #9f9f9f;">// reference point on line _L? So _L? is equivalent to Line _L?(_PtL?,_X?);</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_LMin?, _LMax?</span>;  <span class="f_Format3"> </span><span style="font-weight: bold; color: #9f9f9f;">// minimum and maximum distance from _PtL? of beam ends in the _XF? direction.</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_Len?</span>;  <span class="f_Format3"> </span><span style="font-weight: bold; color: #9f9f9f;">// length of _Beam?, in _X? direction.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-weight: bold;">See also:</span></p>
+<p class="p_Normal"><a href="predefinedvariableseconnection.htm" class="topiclink">Predefined variables E-connection</a></p>
+<p class="p_Normal"><a href="predefinedvariablesgconnection.htm" class="topiclink">Predefined variables G-connection</a></p>
+<p class="p_Normal"><a href="predefinedvariablesoconnection.htm" class="topiclink">Predefined variables O-connection</a></p>
+<p class="p_Normal"><a href="predefinedvariablestconnection.htm" class="topiclink">Predefined variables T-connection</a></p>
+<p class="p_Normal"><a href="predefinedvariablesxconnection.htm" class="topiclink">Predefined variables X-connection</a></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

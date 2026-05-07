@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>OpeningLog</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="getOpening,OpeningLog,dGapLeft,setDGapLeft,dGapRight,setDGapRight,dGapTop,setDGapTop,dGapBottom,setDGapBottom,dThicknessLeft,setDThicknessLeft,dThicknessRight,setDThicknessRight,dWidthLeft,setDWidthLeft,dWidthRight,setDWidthRight,dDepthLeft,setDDepthLeft,dDepthRight,setDDepthRight,dMillHeightTop,setDMillHeightTop,dMillWidthTop,setDMillWidthTop,dMillExtraLengthTop,setDMillExtraLengthTop,dMillHeightBottom,setDMillHeightBottom,dMillWidthBottom,setDMillWidthBottom,dMillExtraLengthBottom,setDMillExtraLengthBottom,dLateralCutOutAngle,setDLateralCutOutAngle,dLateralCutOutWidth,setDLateralCutOutWidth,dOffsetLateralMillings,setDOffsetLateralMillings,dOffsetHorizontalMillings,setDOffsetHorizontalMillings,bApplyNonSplittingTooling,setBApplyNonSplittingTooling,bSymmetrical,setBSymmetrical,bMeasureInLogs,setBMeasureInLogs,openingDescr,setOpeningDescr,dbCreate" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">OpeningLog</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="opening.htm">Previous</a>&nbsp;
+     <a href="openingsf.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The term OpeningLog refers to an instance of an ADT opening to which HSB log opening data is attached.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into an OpeningLog. However when the casting is not allowed, the resulting OpeningLog will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because OpeningLog is derived from <a href="opening.htm" class="topiclink">Opening</a>, it inherits all the member functions of Opening as well. It can also be assigned to an Opening.</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">When you link the TSL instance with an opening, it will be automatically added to the predefined array _Opening. To use the i-th element of this array as a valid OpeningLog, &nbsp;the following can be used.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">OpeningLog </span>openLog = (<span style="font-weight: bold; color: #b90000;">OpeningLog</span>)<span style="font-weight: bold; color: #b90000;"> </span><span style="font-weight: bold; color: #006400;">_Opening</span>[i];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (openLog.<span style="color: #0000ff;">bIsValid</span>()) { </p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// here use openLog as a valid OpeningLog type</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">During _bOnInsert, the getOpening() function can be used to query the user to select an opening instance. With the above code sample, the casting to an OpeningLog can then be done.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Opening </span><span style="color: #0000ff;">getOpening();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Opening </span><span style="color: #0000ff;">getOpening(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">OpeningLog</span> : <span style="font-weight: bold; color: #b90000;">Opening </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="opening.htm" class="topiclink">Opening </a>for base functions</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapLeft</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dThicknessLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDThicknessLeft</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dThicknessRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDThicknessRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dWidthLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDWidthLeft</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dWidthRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDWidthRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dDepthLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDDepthLeft</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dDepthRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDDepthRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillHeightTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillHeightTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillWidthTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillWidthTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillExtraLengthTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillExtraLengthTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillHeightBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillHeightBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillWidthBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillWidthBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dMillExtraLengthBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDMillExtraLengthBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dLateralCutOutAngle</span>() const; // in deg </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDLateralCutOutAngle</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dLateralCutOutWidth</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDLateralCutOutWidth</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dOffsetLateralMillings</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDOffsetLateralMillings</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dOffsetHorizontalMillings</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDOffsetHorizontalMillings</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bApplyNonSplittingTooling</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBApplyNonSplittingTooling</span>(<span style="font-weight: bold; color: #b90000;">int </span>bVal); // TRUE or FALSE</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bSymmetrical</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBSymmetrical</span>(<span style="font-weight: bold; color: #b90000;">int </span>bVal); &nbsp;// TRUE or FALSE</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bMeasureInLogs</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBMeasureInLogs</span>(<span style="font-weight: bold; color: #b90000;">int </span>bVal); &nbsp;// TRUE or FALSE</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">Opening</span> opening); <span style="font-weight: bold; color: #808080;">// (added hsbCAD19.1.101 and hsbCAD20.0.68)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(); <span style="font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Opening</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getOpening</span>()); <span style="font-weight: bold; color: #969696;">// select an opening</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make sure 0 is a valid index in the _Opening array</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Opening</span>.<span style="color: #0000ff;">length</span>()==0) { <span style="font-weight: bold; color: #969696;">// if no openings attached</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// just erase from DB</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make sure we have the right type of opening</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">OpeningLog</span> opLog = &nbsp;(<span style="font-weight: bold; color: #b90000;">OpeningLog</span>)<span style="font-weight: bold; color: #006400;">_Opening</span>[0]; <span style="font-weight: bold; color: #969696;">// explicit cast</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!opLog.<span style="color: #0000ff;">bIsValid</span>()) { <span style="font-weight: bold; color: #969696;">// want to keep only the OpeningLog types</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// just erase from DB</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// all Opening as well as OpeningLog properties are allowed</span></p>
+<p style="margin: 0 0 0 0.2500in;">opLog.<span style="color: #0000ff;">setWidth</span>(<span style="font-weight: bold; color: #b90000;">U</span>(456));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csO = opLog.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">csO.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n\nOpeningLog.width = &quot;</span> +opLog.<span style="color: #0000ff;">width</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.height = &quot;</span> +opLog.<span style="color: #0000ff;">height</span> () );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.rise = &quot;</span> +opLog.<span style="color: #0000ff;">rise</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.sillHeight = &quot;</span> +opLog.<span style="color: #0000ff;">sillHeight</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.headHeight = &quot;</span> +opLog.<span style="color: #0000ff;">headHeight</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.dGapTop = &quot;</span> +opLog.<span style="color: #0000ff;">dGapTop</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningLog.dGapBottom = &quot;</span> +opLog.<span style="color: #0000ff;">dGapBottom</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

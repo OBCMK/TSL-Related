@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>MvBlockRef</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="coordSys,dbCreate,definition,description,dScaleX,dScaleY,dScaleZ,getMvBlockRef,MvBlockDef,MvBlockRef,setCoordSys,setDefinition,setDescription,setScale,vecViewBlockOffset" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">MvBlockRef</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="multipageview.htm">Previous</a>&nbsp;
+     <a href="nailline.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The term MvBlockRef refers to an instance of a multi view block reference. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into a MvBlockRef. However when the casting is not allowed, the resulting MvBlockRef will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because MvBlockRef is derived from <a href="entity.htm" class="topiclink">Entity</a>, it inherits all the member functions of Entity as well. It can also be casted to an Entity. During _bOnInsert, the getMvBlockRef() function can be used to query the user to select an instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">MvBlockRef </span><span style="color: #0000ff;">getMvBlockRef();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">MvBlockRef </span><span style="color: #0000ff;">getMvBlockRef(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">MvBlockRef</span> : <span style="font-weight: bold; color: #b90000;">Entity </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="entity.htm" class="topiclink">Entity</a> for base functions (added hsbCAD2011 build 16.0.21)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csEcs, <span style="font-weight: bold; color: #b90000;">double</span> dScaleX, <span style="font-weight: bold; color: #b90000;">double</span> dScaleY, <span style="font-weight: bold; color: #b90000;">double</span> dScaleZ, <span style="font-weight: bold; color: #b90000;">String </span>strDefinition); <span style="font-weight: bold; color: #969696;"> // (added hsbCAD2011 build 16.0.42)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">coordSys</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setCoordSys</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csNewCoordSys);  <span style="font-weight: bold; color: #969696;">// set the reference point and X, Y and Z vectors of MvBlockRef. &nbsp;(added hsbCAD2011 build 16.0.42).</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dScaleX</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dScaleY</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dScaleZ</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setScale</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScaleX, <span style="font-weight: bold; color: #b90000;">double</span> dScaleY, <span style="font-weight: bold; color: #b90000;">double</span> dScaleZ); <span style="font-weight: bold; color: #969696;"> // (added hsbCAD2011 build 16.0.42)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">description</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDescription</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">definition</span>() const; <span style="font-weight: bold; color: #969696;">// return name of MvBlockDef</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDefinition</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); <span style="font-weight: bold; color: #969696;">// see <a href="mvblockdef.htm" class="topiclink">MvBlockDef</a> for more information</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecViewBlockOffset</span>(<span style="font-weight: bold; color: #b90000;">String </span>strBlock) const; <span style="font-weight: bold; color: #969696;">// vector to be added to ptOrg of coordSys to find world point</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><img alt="MvBlockRef" style="margin:0;width:8.1042in;height:6.4271in;border:none" src="mvblockref.png"/></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">coordSys</span>() const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Build the coordinate system of the MvBlockRef. It corresponds with the ECS (entity coordinate system) of the entity, located at the insertion point of the entity.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecViewBlockOffset</span>(<span style="font-weight: bold; color: #b90000;">String </span>strBlock) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">For each block in the multi view block there can be an offset set. The list of available blocks can be retrieved from the <a href="mvblockdef.htm" class="topiclink">MvBlockDef</a>::getAllBlocksReferenced<span style="color: #0000ff;">. </span>The returned vector can be added to the ptOrg of the coordSys to find the 3d point. To calculate the offset components relative to the coordinate system, one needs to project (dotProduct) the vector on the corresponding vec from the coordSys: dOffsetX = coordSys().vecX().dotProduct(vector).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><img alt="MvBlockRef2" style="margin:0;width:7.2813in;height:7.1875in;border:none" src="mvblockref2.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MvBlockRef</span><span style="font-family: 'Courier New',Courier,monospace;"> mvBlockRef = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getMvBlockRef</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(mvBlockRef);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// check entity link</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MvBlockRef</span><span style="font-family: 'Courier New',Courier,monospace;"> mvBlockRef;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()&gt;0) mvBlockRef = (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MvBlockRef</span><span style="font-family: 'Courier New',Courier,monospace;">)</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (!mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CoordSys</span><span style="font-family: 'Courier New',Courier,monospace;"> csS =mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">coordSys</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">csS.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptO = csS.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptOrg</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;"> = csS.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;"> = csS.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nMvBlockRef definition: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> +mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">definition</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nScale X: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> +mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dScaleX</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nScale Y: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> +mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dScaleY</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nScale Z: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> +mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dScaleZ</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MvBlockDef</span><span style="font-family: 'Courier New',Courier,monospace;"> mvd(mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">definition</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> arBlocks[] = mvd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getAllBlocksReferenced</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// find the Vrez model block, which ends with _M by convention</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strModelBlock;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> v=0; v&lt;arBlocks.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); v++) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strBlock = arBlocks[v];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (strBlock.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">right</span><span style="font-family: 'Courier New',Courier,monospace;">(2)==</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;_M&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">strModelBlock = strBlock;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">break</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// find the offset for the model block</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (strModelBlock.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()&gt;0) { </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// model block was found</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">textHeight</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(40));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecO = mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecViewBlockOffset</span><span style="font-family: 'Courier New',Courier,monospace;">(strModelBlock);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptBlock = ptO + vecO;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">ptBlock.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(strModelBlock,ptBlock,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">,-</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">,1,1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// If there is a solid inside the block that is associated with the model display, it will be collected with the realBody method</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Body</span><span style="font-family: 'Courier New',Courier,monospace;"> bdBlock = mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">realBody</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">bdBlock.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">transformBy</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(500)*</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">bdBlock.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// Since the MvBlockRef is an ACA entity, there could be a classification associated with it.</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> bAddClassificationFromStyle = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mapEnt = mvBlockRef.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getClassificationMap</span><span style="font-family: 'Courier New',Courier,monospace;">(bAddClassificationFromStyle);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n--- &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+mapEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; classifications found&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=0; i&lt;mapEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strKey = mapEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">keyAt</span><span style="font-family: 'Courier New',Courier,monospace;">(i);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (mapEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">hasString</span><span style="font-family: 'Courier New',Courier,monospace;">(i)) </span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+i+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;) &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+strKey+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+mapEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getString</span><span style="font-family: 'Courier New',Courier,monospace;">(i)); &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

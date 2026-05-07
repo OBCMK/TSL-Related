@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>HalfCut</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="HalfCut,setLength" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">HalfCut</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="freetext.htm">Previous</a>&nbsp;
+     <a href="house.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The HalfCut defines a saw cut in a beam. The saw cut can be seen as a infinite half plane, but with a certain thickness. The HalfCut constructor has the following format:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">HalfCut</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecN, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">int</span> bDoSolid);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">HalfCut</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecN, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">int</span> bDoSolid, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecN2);</p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">ptOrg: </td><td style="border:none;padding:0">point on border line of half plane saw line</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">vecN: </td><td style="border:none;padding:0">normal to halfplane</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecY: </td><td style="border:none;padding:0">vector inside the halfplane, perpendicular to border line. When looking from the point ptOrg, in the direction of the saw.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">bDoSolid: </td><td style="border:none;padding:0">flag to indicate if the solid operation needs to be done by this tool</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">vecN2: </td><td style="border:none;padding:0">normal of &quot;the other&quot; halfcut. This normal is used to reposition the ptOrg, such that for sharp angles, the cut side is not damaged (see second example).</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Because it is likely that the solid operation is not done by this tool, the bDoSolid is an argument in the constructor of this tool. It has the same effect as calling the general setDoSolid routine.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The length, with default value 0 (which means infinity) means the length in the direction perpendicular to vecN and perpendicular to vecY direction. The length is measured centered on ptOrg.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">HalfCut</span>::<span style="color: #0000ff;">setLength</span>(<span style="font-weight: bold; color: #b90000;">double</span> dValue); // (added hsbCad2011 build 16.0.47)</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of E-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecN = <span style="font-weight: bold; color: #006400;">_X0+_Y0;</span></p>
+<p style="margin: 0 0 0 0.2500in;">vecN.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY = <span style="font-weight: bold; color: #006400;">_Z0;</span></p>
+<p style="margin: 0 0 0 0.2500in;">vecY.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">HalfCut</span> hc(<span style="font-weight: bold; color: #006400;">_Pt0</span>,vecN,vecY,<span style="font-weight: bold; color: #007f00;">TRUE</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(hc);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="HalfCut" style="margin:0;width:4.5417in;height:3.4375in;border:none" src="halfcut.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of E-type with 2 extra grip points:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// need 2 grippoints</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()&lt;2) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// The grippoints are projected in the _Pt0, _Y0(normal) plane</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Plane</span><span style="font-family: 'Courier New',Courier,monospace;"> plProj(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;"> = plProj.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">projectPoints</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// The first grippoint determines the vecY and vecN</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> - </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">normalize</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[0]);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecN = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">crossProduct</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecN.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">normalize</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecN.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// The second grippoint determines the vecY2 and vecN2</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecY2 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> - </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[1];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecY2.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">normalize</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecY2.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[1]);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecN2 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">crossProduct</span><span style="font-family: 'Courier New',Courier,monospace;">(-vecY2);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecN2.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">normalize</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">vecN2.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">HalfCut</span><span style="font-family: 'Courier New',Courier,monospace;"> hc(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,vecN,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">,vecN2);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(hc);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">HalfCut</span><span style="font-family: 'Courier New',Courier,monospace;"> hc2(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,vecN2,vecY2,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">,vecN);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(hc2);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="HalfCutN" style="margin:0;width:5.3646in;height:4.1875in;border:none" src="halfcutn.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">With the use of the second normal.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="HalfCutN2" style="margin:0;width:3.8958in;height:2.4167in;border:none" src="halfcutn2.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">Without the use of the second normal:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="HalfCutN3" style="margin:0;width:3.9792in;height:2.8229in;border:none" src="halfcutn3.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>General Tool</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kAnyMachine,_kHundegger,_kNaigai,_kRandek,_kTorwegge,_kWeinmannSaege,addMeToGenBeams,addMeToGenBeamsIntersect,allowMachineForCNC,cuttingBody,excludeMachineForCNC,removeSubMapX,setAutoDimInfo,setDoSolid,setFromMap,setJapaneseMarking,setPosnumCompareVertices,setSubMapX,subMapX,subMapXKeys" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">General Tool</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="wall.htm">Previous</a>&nbsp;
+     <a href="arc.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">All tools that are applicable on beam have some member functions in common. These routines are setDoSolid, allowMachineForCNC, excludeMachineForCNC and setJapaneseMarking.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For advanced use only, the setDoSolid function can prevent the tool to act on the solid representation of the beam. Its default value is set to TRUE. If you set the value to FALSE, the tool will not be doing its operation on the solid, but it WILL generate the machine instructions for it. Please use with care, because the posnum generation is done based on the solid.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setDoSolid</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Two other routines for advanced usage only are</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">allowMachineForCNC</span>(<span style="color: #b90000;">int</span> nMachineType);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">excludeMachineForCNC</span>(<span style="color: #b90000;">int</span> nMachineType);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">These routines allow to specify for which machine the CNC generation should be done. Possible values of nMachineType are: <span style="font-weight: bold; color: #006400;">_kAnyMachine, _kHundegger, _kRandek, _kTorwegge, _kMetalT, _kWeinmannSaege. </span>The default value is <span style="font-weight: bold; color: #006400;">_kAnyMachine</span>. If nothing is specified, all machines are allowed, none are excluded.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To set the japanese marking flag to TRUE or FALSE, one must use the setJapaneseMarking routine. Default it is set to FALSE. If the japanese marking flag is set to TRUE, grid location of the tool on the beam, will be marked.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setJapaneseMarking</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The tool can also be added at once to all GenBeams collected in an array. This routine is nothing else then a for loop over all the GenBeams passed in as the argument. For each GenBeam, the addTool routine is called. The number of GenBeams that the tool is added to is returned.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheetsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arSipsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Or even better, only add the tool to the GenBeams in the array that have an intersection with the cuttingBody of the tool. Instead of just adding the tool to each GenBeam of the array, first a check is done if the cuttingBody of this tool has an intersection with the GenBeam element. If it has an intersection, the tool is added. If there is no intersection, the tool is not added. If the cuttingBody routine is not implemented for this tool, then the addMeToGenBeamsIntersect routine is also returning a syntax error. The number of GenBeams that the tool is added to is returned.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheetsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arSipsToAddTo) const;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To set this tool to be dimensioned automatically in the shopdrawings, one needs to set the auto dimensioning to TRUE.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setAutoDimInfo</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For some tools the solid body that represents the tool can be retrieved from</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #b90000;">Body </span><span style="color: #0000ff;">cuttingBody</span>() const</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Tool </span><span style="font-weight: bold; color: #969696;">// base class for all the tools</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">{ </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setDoSolid</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">allowMachineForCNC</span>(<span style="color: #b90000;">int</span> nMachineType);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">excludeMachineForCNC</span>(<span style="color: #b90000;">int</span> nMachineType);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheetsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeams</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arSipsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Body </span><span style="color: #0000ff;">cuttingBody</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeamsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheetsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arSipsToAddTo) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setAutoDimInfo</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setJapaneseMarking</span>(<span style="font-weight: bold; color: #b90000;">int </span>bSet);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #969696;">// The subMapX set of methods added v23.5.22 and v24.0</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">subMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey, <span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">subMapXKeys</span>() const; <span style="font-weight: bold; color: #969696;">// return list of available sub map keys</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">removeSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPosnumCompareVertices</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>pnts); <span style="font-weight: bold; color: #969696;">// added V25.1.58, example see <a href="freeprofile.htm" class="topiclink">FreeProfile</a> tool.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #808080;">// Some tools also support to set values from its corresponding <a href="analysedtool.htm" class="topiclink">AnalysedTool</a> its internal map.</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">setFromMap</span>(<span style="font-weight: bold; color: #b90000;">Map</span> mpInternalFromAnalysedTool);<span style="color: #808080;"> </span><span style="font-weight: bold; color: #808080;">// returns TRUE if successful, else FALSE. (added V25.1.76)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// 0 is a valid index</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs = el.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>); <span style="font-weight: bold; color: #969696;">// locate the coordinate system in _Pt0</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Pt0</span> = &nbsp;cs.<span style="color: #0000ff;">ptOrg</span>(); <span style="font-weight: bold; color: #969696;">// move the _Pt0 point to the projected point on the element</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// add the script entity to the element group itself, so it can be toggled with the element</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(el,<span style="color: #0000ff;">TRUE</span>,0,&#39;C&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//Drill tool(cs.ptOrg()-U(1000)*cs.vecZ(), cs.ptOrg()+U(1000)*cs.vecZ(),U(100));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">BeamCut</span> tool(cs.<span style="color: #0000ff;">ptOrg</span>(),<span style="font-weight: bold; color: #b90000;">U</span>(1000)*cs.<span style="color: #0000ff;">vecZ</span>(),<span style="font-weight: bold; color: #b90000;">U</span>(100)*cs.<span style="color: #0000ff;">vecY</span>(),<span style="font-weight: bold; color: #b90000;">U</span>(200)*cs.<span style="color: #0000ff;">vecX</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">tool.<span style="color: #0000ff;">cuttingBody</span>().<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Beam</span> beams[] = el.<span style="color: #0000ff;">beam</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nBeams = tool.<span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(beams);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Sheet</span> sheets[] = el.<span style="color: #0000ff;">sheet</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nSheets = tool.<span style="color: #0000ff;">addMeToGenBeamsIntersect</span>(sheets);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nThe tool was added to &quot;</span>+nBeams+<span style="color: #ff00ff;">&quot; beams and &quot;</span>+nSheets+<span style="color: #ff00ff;">&quot; sheets.&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

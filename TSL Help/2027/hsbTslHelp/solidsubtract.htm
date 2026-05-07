@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>SolidSubtract</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="SolidSubtract,cuttingBody" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">SolidSubtract</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="slot.htm">Previous</a>&nbsp;
+     <a href="specialmill.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The SolidSubtract tool enables to cut away the shape from a straight cut beam. The constructor has the following format:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">SolidSubtract </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">GenBeam</span> beamToCutAway);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">SolidSubtract </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">GenBeam</span> beamToCutAway, <span style="font-weight: bold; color: #b90000;">int</span> nMode);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">SolidSubtract </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Body</span> solidToCutAway);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">SolidSubtract </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Body</span> solidToCutAway, <span style="font-weight: bold; color: #b90000;">int</span> nMode);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">beamToCutAway: </td><td style="border:none;padding:0">The beam of which the body is taken that will be cut away from the solid on which this tool is applied.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">solidToCutAway: </td><td style="border:none;padding:0">The solid that will be cut away from the solid on which this tool is applied.</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;">nMode: parameter to indicate to add or subtract the body, possible values: <span style="font-weight: bold; color: #006400;">_kAdd, _kSubtract. </span>The default value is subtract.</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The solid body that represents this tool can be used by calling</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Body </span><span style="color: #0000ff;">cuttingBody</span>() const;</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-weight: bold;">Important</span>: This tool will not result in proper Hundegger operations on the beam. Only use if the operations on the beam can only be done manually, and no other machining operations are available. It is advised to use the CncMessage tool, to report during the CNC generation, that this tool cannot be processed on the machine.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Important 2</span>: The use of SolidSubtract is expensive in terms of dwg size, since the solid itself is filed. Watch the dwg size closely.</p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example any-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dSize = <span style="font-weight: bold; color: #b90000;">U</span>(50);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make a polyline</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pline(<span style="font-weight: bold; color: #006400;">_Z0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span> = <span style="font-weight: bold; color: #006400;">_Pt0</span> + 0.5*<span style="font-weight: bold; color: #006400;">_H0</span>*<span style="font-weight: bold; color: #006400;">_Z0</span> + 0.5*dSize*<span style="font-weight: bold; color: #006400;">_Y0</span> ;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">pt1</span>.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span> = <span style="color: #0000ff;">pt1</span> + 0.25*dSize*<span style="font-weight: bold; color: #006400;">_X0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt2</span>,-1); <span style="font-weight: bold; color: #969696;">// bulge 1 means half a circle</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt3 = <span style="color: #0000ff;">pt1</span> - 0.5*dSize*<span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(pt3);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt4 = <span style="color: #0000ff;">pt1</span> - 0.25*dSize*<span style="font-weight: bold; color: #006400;">_X0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(pt4);</p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt1</span>,-1); <span style="font-weight: bold; color: #969696;">// close it with bulge</span></p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nMode = <span style="font-weight: bold; color: #006400;">_kAdd</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//int nMode = _kSubtract;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nSide = (nMode==<span style="font-weight: bold; color: #006400;">_kAdd</span>) ? -1 : 1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make a body from the polyline</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Body</span> bd(pline, -0.25*dSize*<span style="font-weight: bold; color: #006400;">_Z0</span>, nSide);</p>
+<p style="margin: 0 0 0 0.2500in;">bd.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// subtract or add the solid </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">SolidSubtract</span> sosu(bd, nMode);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(sosu);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CncMessage</span> msg(<span style="color: #ff00ff;">&quot;This tool cannot be processed on a CNC machine.&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(msg);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><img alt="hart" style="margin:0;width:3.8438in;height:2.6250in;border:none" src="hart.png"/></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElemSaw</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="angle,depth,ElemSaw,getToolsOfTypeSaw,overShoot,plShape,setAngle,setDepth,setOverShoot,setPlShape,setSideToCenter,setSideToLeft,setSideToRight,setToolIndex,setTurningDirectionWith,setVacuum,setZoneIndex,sideIsCenter,sideIsLeft,sideIsRight,toolIndex,turningDirectionWith,vacuum,zoneIndex" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElemSaw</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elemnonail.htm">Previous</a>&nbsp;
+     <a href="elemmill.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The ElemSaw tool defines a sawing line on an element. With this ElemSaw tool one can either make a <a href="sawline.htm" class="topiclink">SawLine</a> entity, or apply the tool to the element from inside the TSL.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A sawing line, as well as a milling line has a &quot;nSideRight&quot; property. But what is left and right in space! For this the tool uses the PLine coordinate system. Walking from start point to end point, with the normal of the PLine pointing upwards, the nSideRight should be 1 for the right side. Therefore it is essential that the normal is set for the PLine that is being used. A normal for a <a href="pline.htm" class="topiclink">PLine</a> can be set in the constructor or with the method setNormal.</p>
+<p class="p_Normal">&nbsp;</p>
+<p>On <a href="element.htm" class="topiclink">Element</a> also find getToolsOfTypeSaw.<span style="color: #0000ff;"> </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Example also see <a href="elemmill.htm" class="topiclink">ElemMill</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ElemSaw </span>{</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">PLine</span> plSaw, <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot);</p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecNormal,  <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot);</p>
+<p style="margin: 0 0 0 0.2292in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #00007f;">// depricated, old, not to be used anymore: </span></p>
+<p style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot); // constructor without vecNormal</p>
+<p style="margin: 0 0 0 0.2292in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setVacuum(</span><span style="font-weight: bold; color: #b90000;">int</span> nVacuum<span style="color: #0000ff;">); // </span>nVacuum 0: no vacuum, 1: has vacuum on; use predefines <span style="font-weight: bold; color: #006400;">_kNo</span>, <span style="font-weight: bold; color: #006400;">_kYes</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setAngle(</span><span style="font-weight: bold; color: #b90000;">double</span> dAngle<span style="color: #0000ff;">); // </span>The angle in degrees that the saw blade has to turn in the right hand turning direction running along the polyline.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setAngle(</span><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecAngle<span style="color: #0000ff;">); // </span>The angle is calculated from the first segment of the polyline, and the vecAngle vector. This vector lies in the plane of the saw blade.</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setSideToCenter(); // </span>Sets the side not to be left nor right but center. (added 17.0.41).</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setSideToLeft(); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setSideToRight(); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setToolIndex(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setZoneIndex(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setDepth(</span><span style="font-weight: bold; color: #b90000;">double</span> dVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setPlShape(</span><span style="font-weight: bold; color: #b90000;">PLine</span> plShape<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOverShoot(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setTurningDirectionWith(</span><span style="font-weight: bold; color: #b90000;">int</span> nVal<span style="color: #0000ff;">); </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">toolIndex() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">zoneIndex() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">angle() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">depth() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine </span><span style="color: #0000ff;">plShape() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">overShoot() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">vacuum() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">turningDirectionWith() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">sideIsLeft() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">sideIsRight() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">sideIsCenter() </span>const<span style="color: #0000ff;">; </span><span style="color: #808080;">// </span><span style="color: #808080;">added since</span><span style="color: #808080;"> 23.5.9</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p>};</p>
+<p class="p_Normal">&nbsp;</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">PLine</span> plSaw, <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecNormal,  <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #00007f;">depricated, old, not to be used anymore: </span><span style="font-weight: bold; color: #b90000;">ElemSaw</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo,  <span style="font-weight: bold; color: #b90000;">double</span> dDepth, <span style="font-weight: bold; color: #b90000;">int</span> nToolingIndex, <span style="font-weight: bold; color: #b90000;">int</span> nSideRight, <span style="font-weight: bold; color: #b90000;">int</span> nTurningDirectionWith, <span style="font-weight: bold; color: #b90000;">int</span> nOverShoot); // constructor without vecNormal</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nZoneIndex: </td><td style="border:none;padding:0">zone index into element: -5,-4,-3,-2,-1,0,1,2,3,4,5</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">plNailing: </td><td style="border:none;padding:0">polyline defining the location of the operation</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dDepth: </td><td style="border:none;padding:0">depth of the operation</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nToolingIndex: </td><td style="border:none;padding:0">the machine might have multiple aggregates/toolings, the nToolingIndex identifies the correct one to &nbsp;be used</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptFrom: </td><td style="border:none;padding:0">starting point of line</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptTo: </td><td style="border:none;padding:0">ending point of line</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecNormal: </td><td style="border:none;padding:0">normal vector for line, needed for definition of nSideRight</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nSideRight:</td><td style="border:none;padding:0">!=1 left, 1 right; use predefines <span style="font-weight: bold; color: #006400;">_kLeft</span>, <span style="font-weight: bold; color: #006400;">_kRight</span></td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;">nTurningDirectionWith: 0 against course , 1 with course; use predefines <span style="font-weight: bold; color: #006400;">_kTurnAgainstCourse, _kTurnWithCourse</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;">nOverShoot: &nbsp; &nbsp;0: no overshoot, 1: has overshoot; use predefines <span style="font-weight: bold; color: #006400;">_kNo</span>, <span style="font-weight: bold; color: #006400;">_kYes</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type with insert implemented:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElementFromEntity</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getPoint</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getPoint</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nZoneIndex(0,1,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dDepth(0,<span style="font-weight: bold; color: #b90000;">U</span>(10),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Depth&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nToolingIndex(1,0,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Tooling index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> arSSide[]= {<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Left&quot;</span>),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Right&quot;</span>)};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> arNSide[]={<span style="font-weight: bold; color: #006400;">_kLeft</span>, <span style="font-weight: bold; color: #006400;">_kRight</span>};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strSide(0,arSSide,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Side&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nSide = arNSide[arSSide.<span style="color: #0000ff;">find</span>(strSide,0)];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> arSTurn[]= {<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Against course&quot;</span>),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;With course&quot;</span>)};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> arNTurn[]={<span style="font-weight: bold; color: #006400;">_kTurnAgainstCourse</span>, <span style="font-weight: bold; color: #006400;">_kTurnWithCourse</span>};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strTurn(1,arSTurn,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Turning direction&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nTurn = arNTurn[arSTurn.<span style="color: #0000ff;">find</span>(strTurn,0)];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> arSOShoot[]= {<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;No&quot;</span>),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Yes&quot;</span>)};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> arNOShoot[]={<span style="font-weight: bold; color: #006400;">_kNo</span>, <span style="font-weight: bold; color: #006400;">_kYes</span>};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strOShoot(2,arSOShoot,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Overshoot&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nOShoot = arNOShoot[arSOShoot.<span style="color: #0000ff;">find</span>(strOShoot,0)];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dRadius = <span style="font-weight: bold; color: #b90000;">U</span>(1000,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dAngle(1,30,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Angle&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pline(<span style="font-weight: bold; color: #006400;">_ZU</span>); <span style="font-weight: bold; color: #969696;">// define PLine normal</span></p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>); <span style="font-weight: bold; color: #969696;">// add first point</span></p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="font-weight: bold; color: #006400;">_PtG</span>[0],dRadius ,<span style="font-weight: bold; color: #006400;">_kCWise</span>); </p>
+<p style="margin: 0 0 0 0.2500in;">pline.<span style="color: #0000ff;">addVertex</span>(<span style="font-weight: bold; color: #006400;">_PtG</span>[1],dRadius ,<span style="font-weight: bold; color: #006400;">_kCCWise</span>); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//Display dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//dp.draw(pline);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElemSaw</span> tool(nZoneIndex,pline,dDepth,nToolingIndex,nSide,nTurn,nOShoot);</p>
+<p style="margin: 0 0 0 0.2500in;">tool.<span style="color: #0000ff;">setAngle</span>(dAngle);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">addTool</span>(tool);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// add the script entity to the element group itself</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #006400;">_Element0</span>,<span style="color: #0000ff;">TRUE</span>,0,&#39;E&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="elemsaw" style="margin:0;width:7.0417in;height:2.1146in;border:none" src="elemsaw.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

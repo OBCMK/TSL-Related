@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DimRequestLinear</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="DimRequestLinear,DimRequest,setMinimumOffsetFromDimLine" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">DimRequestLinear</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dimrequestpoint.htm">Previous</a>&nbsp;
+     <a href="dimrequesttext.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">The DimRequestLinear type represents a specific DimRequest that expresses a linear dimension. The type is derived from <a href="dimrequest.htm" class="topiclink">DimRequest</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A DimRequest can be casted into a <span class="f_Format3">DimRequestLinear</span>. However when the casting is not allowed, the resulting <span class="f_Format3">DimRequestLinear</span> will become invalid. This can be checked with the bIsValid() function of DimRequest. Because <span class="f_Format3">DimRequestLinear</span> is derived from DimRequest, it inherits all the member functions of DimRequest as well. It can also be casted into an DimRequest.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">DimRequestLinear : DimRequest </span>{ <span style="font-weight: bold; color: #969696;">// derived from <a href="dimrequest.htm" class="topiclink">DimRequest</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">DimRequestLinear</span>(<span style="font-weight: bold; color: #b90000;">String</span> strParentKey, <span style="font-weight: bold; color: #b90000;">Point3d</span> pt1, <span style="font-weight: bold; color: #b90000;">Point3d</span> pt2, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecPerpDimLineDir); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setMinimumOffsetFromDimLine</span>(<span style="font-weight: bold; color: #b90000;">double </span>dOffset); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

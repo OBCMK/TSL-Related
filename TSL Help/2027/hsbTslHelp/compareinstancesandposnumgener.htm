@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Compare instances and posnum generation</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="setCompareKey,setDependencyOnPosnumChanged" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Compare instances and &nbsp;posnum generation</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="declarationofshopdrawing.htm">Previous</a>&nbsp;
+     <a href="dxaoutput.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">With the function called &quot;setCompareKey&quot; a string can be assigned that sets the equality condition during the posnum generation. </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setCompareKey</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToSet); <span style="color: #969696;">// sets a compare key for posnum assignment</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">With the function called &quot;setCompareKey&quot; a string can be assigned that sets the equality condition during the posnum generation. </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="font-weight: bold; color: #b90000;">TslInst::</span><span style="color: #0000ff;">setDependencyOnPosnumChanged</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="color: #969696;">// sets to TRUE to make the <a href="tslinst.htm" class="topiclink">TslInst</a> recalculate on the event of its posnum being changed</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p>The following are important statements:</p>
+<p class="p_Normal" style="text-indent: 0; padding-left: 0.1354in; margin-left: 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>If the compare keys of 2 tsl instances are different they will have different posnum values. </p><p class="p_Normal" style="text-indent: 0; padding-left: 0.1354in; margin-left: 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>If no key is set, the geometry is taken as comparison condition. Only <a href="metalpart.htm" class="topiclink">MetalPart</a> geometry is taken into account.</p><p class="p_Normal" style="text-indent: 0; padding-left: 0.1354in; margin-left: 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>If there is no associated geometry (no metalpart defined) and no compareKey set, the pieces are considered different, and are given a unique posnum.</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">eg.:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>setCompareKey(&quot;123abc&quot;);</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>setCompareKey(_Pt0); // any variable can be used, because it will be automatically converted to a string.</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>setCompareKey(scriptName()); // use the scriptName as compare key</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Since hsbCAD2011 (build 16.0.41) and hsbCAD2010 (build 15.3.22) posnum generation of Tsl&#39;s has been enhanced a bit.</p>
+<p class="p_Normal" style="text-indent: 0; padding-left: 0.1354in; margin-left: 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The <a href="tslinst.htm" class="topiclink">TslInst</a> now has a method to trigger recalculation if the posnum changes: setDependencyOnPosnumChanged.</p><p class="p_Normal" style="text-indent: 0; padding-left: 0.1354in; margin-left: 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>When <a href="genbeam.htm" class="topiclink">GenBeams</a> and Tsl instances are selected to assign posnums, the beams are processed first, then their reactions, and then the Tsl&#39;s.</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If you want the Tsl to be dependent on the posnum of a Beam, you need to:</p>
+<p class="p_Normal">- Add the Beam to the _Entity array. Otherwise the setDependencyOnEntity has no effect.</p>
+<p class="p_Normal">- Call the setDependencyOnEntity on the Beam.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the Tsl is displaying its own posnum, you need to call the setDependencyOnPosnumChanged.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of complex interaction of beam and tsl posnum: The posnum of the TslInst is dependent on the posnum of the beam.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getEntity</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Entity</span><span style="font-family: 'Courier New',Courier,monospace;"> ent = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nBeamPosnum = -2; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// not a beam</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;">)ent;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// it is a beam</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">nBeamPosnum= bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">posnum</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// will be -1 if posnum not set</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">strText</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">scriptName</span><span style="font-family: 'Courier New',Courier,monospace;">() +</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;(&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_ThisInst</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">posnum</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;): &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+ent.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">handle</span><span style="font-family: 'Courier New',Courier,monospace;">() + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; with posnum &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nBeamPosnum;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportNotice</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">strText</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// by setting the dependency on entity, which might be a beam, this tsl is recalculated if the beam&#39;s posnum is modified</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setDependencyOnEntity</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0]);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// because this tsl outputs its own posnum, it should be recalculated if its own posnum changes</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_ThisInst</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setDependencyOnPosnumChanged</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// make the posnum of this tsl dependent on the posnum of the beam</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setCompareKey</span><span style="font-family: 'Courier New',Courier,monospace;">(nBeamPosnum);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// output my text</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">strText</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_XU</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">,-1,0);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

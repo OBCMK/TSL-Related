@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>AnalysedShoulderTenon</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="toolSubType,AnalysedShoulderTenon,AnalysedTool,ptOrg,coordSys,dBraceAngle,dBraceHeight,dGap,dOuterDepth,dInnerDepth,vecSide,filterToolsOfToolType,findClosest,_kASTPerpendicular,_kASTRotated,_kASTTilted,_kAST5Axis,_kASTTenonPerpendicular,_kASTTenonSimpleAngled,_kASTTenonSimpleBeveled,_kASTTenonCompound,kASTPerpendicular,kASTRotated,kASTTilted,kAST5Axis,kASTTenonPerpendicular,kASTTenonSimpleAngled,kASTTenonSimpleBeveled,kASTTenonCompound" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">AnalysedShoulderTenon</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="analysedscarfjoint.htm">Previous</a>&nbsp;
+     <a href="analysedsimplescarf.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">The AnalysedShoulderTenon type represents an evaluated tool of type ShoulderTenon. The type is derived from <a href="analysedtool.htm" class="topiclink">AnalysedTool</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An AnalysedTool can be casted into an <span class="f_Format3">AnalysedShoulderTenon</span>. However when the casting is not allowed, the resulting <span class="f_Format3">AnalysedShoulderTenon</span> will become invalid. This can be checked with the bIsValid() function of AnalysedTool. Because <span class="f_Format3">AnalysedShoulderTenon</span> is derived from AnalysedTool, it inherits all the member functions of AnalysedTool as well. It can also be casted into an AnalysedTool.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The <span style="font-weight: bold; color: #b90000;">AnalysedTool</span>::<span style="color: #0000ff;">toolSubType()</span> returns one of the following predefined variables of type <span style="font-weight: bold; color: #b90000;">String:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kASTPerpendicular, _kASTRotated, _kASTTilted, _kAST5Axis, _kASTTenonPerpendicular, _kASTTenonSimpleAngled, _kASTTenonSimpleBeveled, _kASTTenonCompound</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon : AnalysedTool </span>{ <span style="font-weight: bold; color: #969696;">// derived from <a href="analysedtool.htm" class="topiclink">AnalysedTool</a> (added since 14.0.11)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span>(); <span style="font-weight: bold; color: #969696;">// default constructor</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map); <span style="font-weight: bold; color: #969696;">// constructor with a <a href="map.htm" class="topiclink">Map</a>, check validity is recommended</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; <span style="font-weight: bold; color: #969696;">// return point on surface of female beam, at the widest part of the tool</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">coordSys</span>() const; <span style="font-weight: bold; color: #969696;">// return the <a href="coordsysmatrixandtransform.htm" class="topiclink">CoordSys</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dBraceAngle</span>() const; <span style="font-weight: bold; color: #969696;">// value in degrees</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dBraceHeight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGap</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dOuterDepth</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dInnerDepth</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecSide</span>() const; <span style="font-weight: bold; color: #969696;">// relevant face for anShoulderTenon</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolSubType); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">findClosest(</span><span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[]</span> toolListToSearch, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptRef); <span style="font-weight: bold; color: #969696;">// retuns -1 or index in array.</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">findClosest(</span><span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[]</span> toolListToSearch, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptRef);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The index is returned of the AnalysedShoulderTenon which is considered closest to the given ptRef point. To calculate the closest to a ptRef, the distance to the ptOrg is used.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter)</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedShoulderTenon[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolSubType)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The list returned is a sub list of the toolListToFilter argument, but casted into AnalysedShoulderTenon, if the cast is valid. In case the strToolSubType is specified, and not an empty string, the returned list also matches the strToolSubType. The match is not case sensitive.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">Image for the tsl attached to the male part:</span></p>
+<p class="p_Normal"><img alt="ShoulderTenon" style="margin:0;width:8.4167in;height:3.9688in;border:none" src="shouldertenon.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">Image for the tsl attached to the female beam:</span></p>
+<p class="p_Normal"><img alt="ShoulderTenonFemale" style="margin:0;width:8.4688in;height:4.1250in;border:none" src="shouldertenonfemale.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dEps = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(0.1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDimStyle(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_DimStyles</span><span style="font-family: 'Courier New',Courier,monospace;"> ,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Dim style&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pTextHeight(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(20),</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Text height&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedTool</span><span style="font-family: 'Courier New',Courier,monospace;"> tools[] = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">analysedTools</span><span style="font-family: 'Courier New',Courier,monospace;">(1); </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span><span style="font-family: 'Courier New',Courier,monospace;"> anShoulderTenons[]= </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">filterToolsOfToolType</span><span style="font-family: 'Courier New',Courier,monospace;">(tools);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nIndClosest = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">findClosest</span><span style="font-family: 'Courier New',Courier,monospace;">(anShoulderTenons,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (nIndClosest&lt;0) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">scriptName</span><span style="font-family: 'Courier New',Courier,monospace;">() +</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;: No tool found. Instance erased.&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// calling eraseInstance will notify that the tool is not consumed.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedShoulderTenon</span><span style="font-family: 'Courier New',Courier,monospace;"> anShoulderTenon = anShoulderTenons[nIndClosest];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// retrieve some data from the anShoulderTenon itself</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CoordSys</span><span style="font-family: 'Courier New',Courier,monospace;"> cs = anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">coordSys</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">cs.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptOrg</span><span style="font-family: 'Courier New',Courier,monospace;"> = anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptOrg</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecSide</span><span style="font-family: 'Courier New',Courier,monospace;"> = anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecSide</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecSide</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptOrg</span><span style="font-family: 'Courier New',Courier,monospace;">,4);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strLines[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolType</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolSubType</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dBraceAngle: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dBraceAngle</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dBraceHeight: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dBraceHeight</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dGap: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dGap</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dOuterDepth: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dOuterDepth</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dInnerDepth: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+anShoulderTenon.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dInnerDepth</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// display the lines</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dimStyle</span><span style="font-family: 'Courier New',Courier,monospace;">(pDimStyle);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">textHeight</span><span style="font-family: 'Courier New',Courier,monospace;">(pTextHeight);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> l=0; l&lt;strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); l++) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecO = -l*1.2*pTextHeight*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(strLines[l],</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+vecO ,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_XU</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">, 1,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

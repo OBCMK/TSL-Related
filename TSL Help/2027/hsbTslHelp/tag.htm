@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Tag</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Tag</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="grip.htm">Previous</a>&nbsp;
+     <a href="ondberase.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Entities and Tools can carry MapX data. One special MapX is the &quot;Hsb_Tag&quot; one. All entries in this map with name &quot;Tag&quot; are considered a tag.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> <span style="font-style: italic;">[Sample illustrating how to add some tags and report existing:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) </span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Entity</span><span style="font-family: 'Courier New',Courier,monospace;"> ent = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getEntity</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// read the existing tags</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strApp = </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Hsb_Tag&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mpX = ent.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">subMapX</span><span style="font-family: 'Courier New',Courier,monospace;">(strApp);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> tags[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">];</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; i &lt; mpX.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{ </span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (mpX.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">keyAt</span><span style="font-family: 'Courier New',Courier,monospace;">(i).</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">makeUpper</span><span style="font-family: 'Courier New',Courier,monospace;">() == </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;TAG&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; mpX.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">hasString</span><span style="font-family: 'Courier New',Courier,monospace;">(i))</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(mpX.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getString</span><span style="font-family: 'Courier New',Courier,monospace;">(i));</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// report the tags read</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strTags = </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nTags read: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> t = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; t &lt; tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); t++)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;strTags += (t == </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">) ? tags[t] : </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;, &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + tags[t];;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportNotice</span><span style="font-family: 'Courier New',Courier,monospace;">(strTags);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// add some new tags</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> newTag = </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;abc&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">findNoCase</span><span style="font-family: 'Courier New',Courier,monospace;">(newTag) == -</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(newTag);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> newTag = </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;abcd&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">findNoCase</span><span style="font-family: 'Courier New',Courier,monospace;">(newTag) == -</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(newTag);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// write the tags</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;mpX = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> t = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; t &lt; tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); t++)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp;mpX.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">appendString</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Tag&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, tags[t]);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;ent.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setSubMapX</span><span style="font-family: 'Courier New',Courier,monospace;">(strApp, mpX);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// report the tags written</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strTags = </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nTags written: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> t = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; t &lt; tags.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); t++)</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;strTags += (t == </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">) ? tags[t] : </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;, &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + tags[t];;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportNotice</span><span style="font-family: 'Courier New',Courier,monospace;">(strTags);</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>CncCurveEnt</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="CncCurveEnt,style,setStyle" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">CncCurveEnt</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="collectionentity.htm">Previous</a>&nbsp;
+     <a href="curveddescription.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The term CncCurveEnt refers to an instance of a cnc curve used in the cnc output of <a href="sip.htm" class="topiclink">Sip</a> panels using child panels and master panels. The CncCurveEnt refers to a <a href="cnccurvestyle.htm" class="topiclink">CncCurveStyle</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into a CncCurveEnt. However when the casting is not allowed, the resulting CncCurveEnt will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because CncCurveEnt is derived from <a href="entity.htm" class="topiclink">Entity</a>, it inherits all the member functions of Entity as well. It can also be casted to an Entity. During _bOnInsert, the getCncCurveEnt() function can be used to query the user to select a CncCurveEnt instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CncCurveEnt </span><span style="color: #0000ff;">getCncCurveEnt();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CncCurveEnt </span><span style="color: #0000ff;">getCncCurveEnt(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">To find the CncCurveEnt entities that are attached to one <a href="masterpanel.htm" class="topiclink">MasterPanel</a>, use the method myCncCurveEnts.</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">CncCurveEnt</span> : <span style="font-weight: bold; color: #b90000;">Entity </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="entity.htm" class="topiclink">Entity</a> for base functions (added hsbCAD17.0.44)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">style</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setStyle</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); <span style="font-weight: bold; color: #969696;">// see <a href="cnccurvestyle.htm" class="topiclink">CncCurveStyle</a> for more information</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">PLine</span> pline, <span style="font-weight: bold; color: #b90000;">int </span>nSideRight, <span style="font-weight: bold; color: #b90000;">String</span> strStyle, <span style="font-weight: bold; color: #b90000;">MasterPanel </span>mp);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// get the CncCurveStyle</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strAllStyles[] = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncCurveStyle</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getAllEntryNames</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// list of all available CncCurveStyles</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pStyle(0, strAllStyles, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;CncCurveEnt style&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// make property</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// get the pline</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">EntPLine</span><span style="font-family: 'Courier New',Courier,monospace;"> plineEnt = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getEntPLine</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(plineEnt);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// get the masterpanel</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;"> mp = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getMasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(mp);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">showDialog</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// allow the user to change the style</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()&lt;2) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strCreateEntity = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Create CncCurveEnt&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strCreateEntity );</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;"> || (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strCreateEntity ))</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">EntPLine</span><span style="font-family: 'Courier New',Courier,monospace;"> plineEnt = (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">EntPLine</span><span style="font-family: 'Courier New',Courier,monospace;">)</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;"> mp = (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;"> )</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[1];</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (!plineEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">() || !mp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PLine</span><span style="font-family: 'Courier New',Courier,monospace;"> pline = plineEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPLine</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// create the CncCurveEnt</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncCurveEnt</span><span style="font-family: 'Courier New',Courier,monospace;"> cce;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">cce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dbCreate</span><span style="font-family: 'Courier New',Courier,monospace;">(pline, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kRight</span><span style="font-family: 'Courier New',Courier,monospace;">, pStyle, mp);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (cce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNew created CncCurveEnt is valid.&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">else</span><span style="font-family: 'Courier New',Courier,monospace;"> {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNew created CncCurveEnt is NOT valid.&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script that illustrates the erase of all CncCurveEnt attached to one MasterPanel</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;"> mp = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getMasterPanel</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncCurveEnt</span><span style="font-family: 'Courier New',Courier,monospace;"> ents[] = mp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">myCncCurveEnts</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNumber of initial cnc curves: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+ents.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> c=0; c&lt;ents.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); c++) {</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncCurveEnt</span><span style="font-family: 'Courier New',Courier,monospace;"> cce = ents[c];</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">cce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dbErase</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncCurveEnt</span><span style="font-family: 'Courier New',Courier,monospace;"> entsEmpty[] = mp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">myCncCurveEnts</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNumber of remaining cnc curves: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+entsEmpty.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Using auto declaration</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="auto" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Using auto declaration</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="formatstring.htm">Previous</a>&nbsp;
+     <a href="functions.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Since V23.0.104, and V22.1.108, Tsl supports the use of &quot;auto&quot; as keyword. It can be used to declare a variable with type inference. Tsl is a strongly typed language, meaning that the value that is stored against a variable needs to correspond to the type of the variable. Also methods and functions expect arguments to be of a certain type. The use of the keyword &quot;auto&quot; does not change that concept. The type of the variable is just inferred from the expression in the declaration.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3" style="font-style: italic;">[Example showing var keyword: </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> bb = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">10</span><span style="font-family: 'Courier New',Courier,monospace;">; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// integer</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dd = bb + </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">3</span><span style="font-family: 'Courier New',Courier,monospace;">; </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> cc = dd + </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">10</span><span style="font-family: 'Courier New',Courier,monospace;">; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// double</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> ff = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">12.3</span><span style="font-family: 'Courier New',Courier,monospace;">; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// double</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> gg(ff); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// double</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> ee[] = { </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">10</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">20</span><span style="font-family: 'Courier New',Courier,monospace;">}; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// array of integers</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> sum = ee[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">] + ee[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">]; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// integer</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; i&lt;ee.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + ee[i]);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> anint = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">12</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> ass = anint = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">4</span><span style="font-family: 'Courier New',Courier,monospace;">; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// inferred from assignment as int</span><span style="font-family: 'Courier New',Courier,monospace;"> </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">ass += sum;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> arnd(anint); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// integer</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> arnd2(anint=ass); </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;arnd2=&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + arnd2);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> allnames = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PainterDefinition</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getAllEntryNames</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// array of strings</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; i&lt;allnames.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + allnames[i]);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> stre[] = { </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;str1&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;str2&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">}; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// array of strings</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> stree = stre; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// array of strings</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; i&lt;stree.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + stree[i]);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> pp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> mp2 = pp; </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// Map</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">mp2.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setInt</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;int&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">3</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">auto</span><span style="font-family: 'Courier New',Courier,monospace;"> map3 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">map3.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setDouble</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;dbl&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">4</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kNoUnit</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—</span><span class="f_Format3" style="font-style: italic;">end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

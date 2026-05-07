@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>RevolutionMill</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="RevolutionMill,setToolIndex" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">RevolutionMill</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="rabbet.htm">Previous</a>&nbsp;
+     <a href="roundtypes.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The RevolutionMill tool (added since hsbCAD2009+, build 14.0.36) will cut the timber with a custom shaped mill head. The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">RevolutionMill</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptOrg: </td><td style="border:none;padding:0">origin point, corresponding with the world origin of the polyline definition if the dDepth parameter is zero</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecX: </td><td style="border:none;padding:0">direction normal to the polyline shape, so equal to the direction of the mill path</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecY: </td><td style="border:none;padding:0">corresponds with the y axis of the profile.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecZ: </td><td style="border:none;padding:0">corresponds with the y axis of the profile as well (after rotation around the x axis).</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The index of the mill used is 0 by default, but another index can be set by the setToolIndex method. The index determines what polyline is applied, defined in the Hsb_Settings dialog.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">RevolutionMill</span>::<span style="color: #0000ff;">setToolIndex</span>(<span style="font-weight: bold; color: #b90000;">int</span> nIndex);</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The vecX and vecY correspond with the xy plane of the profile. The profile that will be used, needs to be defined inside the Hundegger2 tab of the Hsb_settings dialog (see figure). There are a number of constraints on the definition of the profile:</p>
+<p class="p_Normal">- needs to be defined in the x y plane, with x the tool direction</p>
+<p class="p_Normal">- the profile needs to be closed</p>
+<p class="p_Normal">- the profile needs to be defined with the world origin as in the image below.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="RevolutionMill" style="margin:0;width:8.0313in;height:4.0104in;border:none" src="revolutionmill.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="RevolutionMillCoordSys" style="margin:0;width:5.4896in;height:3.8854in;border:none" src="revolutionmillcoordsys.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// use mm</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nArIndex[] = {0}; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// currently only index 0 is supported</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropInt</span><span style="font-family: 'Courier New',Courier,monospace;"> nIndex(0,nArIndex,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Mill index&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// define special mill tool</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">RevolutionMill</span><span style="font-family: 'Courier New',Courier,monospace;"> sm(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">sm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setToolIndex</span><span style="font-family: 'Courier New',Courier,monospace;">(nIndex);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(sm);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// define additional cut</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dDistCut = 0;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Cut</span><span style="font-family: 'Courier New',Courier,monospace;"> ct(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X0</span><span style="font-family: 'Courier New',Courier,monospace;">*dDistCut,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(ct,1);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

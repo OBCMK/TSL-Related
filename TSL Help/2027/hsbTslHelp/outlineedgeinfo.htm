@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>OutlineEdgeInfo</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="OutlineEdgeInfo,EdgeName" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">OutlineEdgeInfo</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="parentchildgrouping.htm">Previous</a>&nbsp;
+     <a href="xreflocker.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Bvx export of Sheeting supports EdgeName to be set per segment of the outline profile. Tsl can set this info using a <a href="cncexport.htm" class="topiclink">CncExport</a> tool. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The ptStart and ptEnd, and optionally a ptMid for arc segments, identifies a segment on which the start, end en mid points of the plEnvelope segment must lie, in order for the edge to get assigned the EdgeName value in Bvx. The segment defined by the CncExport tool can be longer then the plEnvelope segment, but not shorter.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If there are multiple EdgeNames for the plEnvelope segment defined, then only one will be taken.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The presence of CncExport data is not taken into account for Posnum generation. So it is important that the Tsl adds additional body manipulations or other Posnum sensitive data in order for the Posnum to be correct.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="SheetOutlineEdgeInfo" style="margin:0;width:5.4479in;height:1.9167in;border:none" src="sheetoutlineedgeinfo.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p><span style="font-style: italic;">[Example O-type TSL: OutlineEdgeInfo</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pEdgeName(0, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Groove&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Edge name|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Select first point|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Select second point|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)));</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getSheet</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strChangeEntity = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Add more sheeting entities|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strChangeEntity );</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strChangeEntity) </span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PrEntity</span><span style="font-family: 'Courier New',Courier,monospace;"> ssE(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Select a set of sheets|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">   &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (ssE.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">go</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Sheet</span><span style="font-family: 'Courier New',Courier,monospace;"> ssSheets[] = ssE.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">sheetSet</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(ssSheets);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;"> }</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">() == 0 || </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">() == 0) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// draw segment</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">color</span><span style="font-family: 'Courier New',Courier,monospace;">(2); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// yellow</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PLine</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[0]));</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// export tool info as CncExport</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> b=0; b&lt;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); b++)</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Sheet</span><span style="font-family: 'Courier New',Courier,monospace;"> sht = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sheet</span><span style="font-family: 'Courier New',Courier,monospace;">[b];</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">map</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">map</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setPoint3d</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ptStart&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">map</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setPoint3d</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ptEnd&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_PtG</span><span style="font-family: 'Courier New',Courier,monospace;">[0]);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">map</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setString</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;EdgeName&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, pEdgeName);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CncExport</span><span style="font-family: 'Courier New',Courier,monospace;"> tl(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;OutlineEdgeInfo&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">map</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">sht.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(tl);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

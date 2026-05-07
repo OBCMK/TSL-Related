@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>SimpleScarf</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="SimpleScarf" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">SimpleScarf</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="scarfjoint.htm">Previous</a>&nbsp;
+     <a href="slot.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The SimpleScarf was added in hsbCAD2011 (build 16.1.15). Its constructor has the following format. The arguments of the constructor match the meaning of the properties of the <a href="analysedsimplescarf.htm" class="topiclink">AnalysedSimpleScarf</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">SimpleScarf</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">double</span> dLength, <span style="font-weight: bold; color: #b90000;">double</span> dHeight);</p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">ptOrg: </td><td style="border:none;padding:0">point on center of tool, at the midpoint of the sloped rectangle</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">vecX: </td><td style="border:none;padding:0">axis along beam axis, pointing from beam center to tool</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecZ: </td><td style="border:none;padding:0">axis along beam height, positive vecZ is cut away</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dLength: </td><td style="border:none;padding:0">length dimension of tool in vecX direction</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dHeight: </td><td style="border:none;padding:0">height dimension of tool in vecZ direction</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><img alt="SimpleScarf" style="margin:0;width:4.7604in;height:4.0521in;border:none" src="simplescarf.png"/></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dOffset = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(100);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptO=</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+dOffset*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Z0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">ptO.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(ptO);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(ptO);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">SimpleScarf</span><span style="font-family: 'Courier New',Courier,monospace;"> ss(ptO,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(500),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(100));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(ss, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kStretchOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

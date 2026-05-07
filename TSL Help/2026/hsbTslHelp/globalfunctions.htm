@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Global functions</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="addDimRequest,addRecalcTrigger,arxVersion,assignToElementFloorGroup,assignToElementGroup,assignToGroups,assignToLayer,bits,bLastExecutionLoop,callDotNetFunction1,colorFromLayer,createNewGuid,dwgFullName,dwgName,dxaout,eraseInstance,exportToDxi,exportWithElementDxa,findFile,getBackgroundTrueColor,getTickCount,getUcs,getViewCenter,getViewDirection,getViewHeight,hsbOEVersion,hsbShareProjectId,material,model,posnumCriteria,projectCity,projectComment,projectName,projectNumber,projectRevision,projectSpecial,projectStreet,projectUser,pushCommandOnCommandStack,removeSubMapXProject,reportError,reportMessage,reportNotice,reportWarning,rgb,rgbB,rgbG,rgbR,scriptName,setCompareKey,setDependencyOnBeamLength,setDependencyOnDictObject,setDependencyOnEntity,setExecutionLoops,setHsbShareProjectId,setMarbleDiameter,setOPMKey,setPosnumCriteria,setProjectCity,setProjectComment,setProjectName,setProjectNumber,setProjectRevision,setProjectSpecial,setProjectStreet,setProjectUser,setSubAssemblyName,setSubMapXProject,spawn,spawn_detach,subAssemblyName,subMapXKeysProject,subMapXProject,T,trueColor,U,Unit" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Global functions</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="propellersurface.htm">Previous</a>&nbsp;
+     <a href="metalpart.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The script language contains a lot of types: int, double, String, Beam, MetalPart,... On each type, a number of functions can be called, e.g. to find the xas of a beam bm: bm.vecX(). So the &quot;.&quot; in the instruction bm.vecX() tells to look for the function of the beam, and execute it upon instances bm. These type of functions are called member functions.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Besides the member functions there exist a number of functions that can be called without any instance of a type, the so called global functions. Each global function can return a value of some type. As an example, the function scriptName() will return the name of the script as a String, so it could be used as &quot;String str = scriptName();&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Here is a list of the global functions:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">scriptName</span>();  <span style="font-weight: bold; color: #969696;">// retruns the name of the script itself</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">dwgName</span>();  <span style="font-weight: bold; color: #969696;">// returns the name of the dwg file, without the file path, and without the extension</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">dwgFullName</span>();  <span style="font-weight: bold; color: #969696;">// returns the full file path</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">arxVersion</span>();  <span style="font-weight: bold; color: #969696;">// returns the autocad arx version as an int: 2004, 2005,...</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bits</span>();  <span style="font-weight: bold; color: #969696;">// returns 32 or 64 depending on how the acad exe is running (added hsbCAD15.0.12)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">hsbOEVersion</span>();  <span style="font-weight: bold; color: #969696;">// returns the hsb version string that appears at the bottom of hsb_Settings, reporting the version.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectName</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectNumber</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectStreet</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectCity</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectComment</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectUser</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectRevision</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">projectSpecial</span>();  <span style="font-weight: bold; color: #969696;">// returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> h<span style="color: #0000ff;">sbShareProjectId</span>();  <span style="font-weight: bold; color: #969696;">// (added V24.0.11) returns the value set in the hsb_settings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">getTickCount</span>(); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// returns the number of milliseconds that have elapsed since the system was started, up to 49.7 days.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Combine individual red, green and blue values in the range of [0,255] to one int rgb value. To be used in trueColor method of <span style="color: #969696;"><a href="display.htm" class="topiclink">Display</a></span><span style="font-weight: bold; color: #969696;"> </span>and <a href="entity.htm" class="topiclink">Entity</a>.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">rgb</span>(<span style="font-weight: bold; color: #b90000;">int</span> r, <span style="font-weight: bold; color: #b90000;">int</span> g, <span style="font-weight: bold; color: #b90000;">int</span> b); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.0.75) &nbsp;r, g and b should be in range [0,255]</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">rgb</span>(<span style="font-weight: bold; color: #b90000;">String</span> strHexRgb); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.3.10) accepts &nbsp;rrggbb, aarrggbb, 0xrrggbb, #rrggbb, 0xaarrggbb, #aarrggbb, all case insensitive eg rgb(&quot;60BB46&quot;)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">rgbR</span>(<span style="font-weight: bold; color: #b90000;">int</span> rgb); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3) &nbsp;returns the red part &nbsp;[0,255] out of an rgb value</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">rgbG</span>(<span style="font-weight: bold; color: #b90000;">int</span> rgb); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3) &nbsp;returns the green part &nbsp;[0,255] out of an rgb value</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">rgbB</span>(<span style="font-weight: bold; color: #b90000;">int</span> rgb); <span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3) &nbsp;returns the blue part &nbsp;[0,255] out of an rgb value</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Get the current background rgb color. Depending on being in model or 2d or 3d view mode, and being in layout tab (see <a href="viewport.htm" class="topiclink">Viewport</a>.inLayoutTab()<span style="color: #0000ff;"> </span>method), this color might be different. </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">getBackgroundTrueColor(); </span><span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3), the color returned is in rgb format.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Get the current view direction. This is not a state of the drawing database, so the return is only valid for the moment of the call.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">getViewDirection(); </span><span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3) view z direction</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">getViewDirection(</span><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">nXYZ); </span><span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.1.3), for X direction, nXZY = 0; for Y, nXYZ = 1; for Z, nXYZ = 2.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">getViewHeight(); </span><span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.4.4) view height dimension in drawing units</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">getViewCenter(); </span><span style="font-weight: bold; color: #969696;"> </span><span style="font-weight: bold; color: #969696;">// (added V23.6.34)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">in3dGraphicsMode</span>();  <span style="font-weight: bold; color: #969696;">// (added V23.8.50 and V24.1.32) return FALSE if in 2dWireframe mode, otherwise return TRUE.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Get the current UCS. This is not a state of the drawing database, so the return is only valid for the moment of the call.</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">getUcs</span>(); <span style="font-weight: bold; color: #969696;">// (added V23.8.50 and V24.1.32) return the current ucs</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">These project values can also be set by the following global functions:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectName</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectNumber</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectStreet</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectCity(</span><span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectComment</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectUser</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectRevision</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setProjectSpecial</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setHsbShareProjectId</span>(<span style="font-weight: bold; color: #b90000;">String</span> strVal); <span style="font-weight: bold; color: #969696;">// (added V24.0.11) </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Since hsbCAD2012 17.1.23 and hsbCAD2013 18.0.13 MapX can also be added to ProjectInfo (also called docdata). This is done through the following global functions:</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">subMapXProject</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubMapXProject</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey, <span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">subMapXKeysProject</span>() const; <span style="font-weight: bold; color: #969696;">// return list of available sub map keys</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">removeSubMapXProject</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The values can also be set with the lisp command Hsb_setDclValue: (Hsb_setDclValue &quot;PROJECTNAME&quot; &quot;My project&quot;)</p>
+<p class="p_Normal">The following case sensitive keys can be used:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;PROJECTNAME&quot; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;PROJECTNUMBER&quot; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;ADDRESS1&quot; or &quot;STREET&quot;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;ADDRESS2&quot; or &quot;CITY&quot;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;COMMENT&quot;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;USER&quot;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;REVISION&quot;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&quot;HSBSPECIAL&quot;</p>
+<p class="p_Normal">Also with the Hsb_getDclValue, these values can be queried (among others): (Hsb_getDclValue &quot;PROJECTNAME&quot;)</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Since V22.1.31 the posnum compare criteria can be retrieved and set by (also see example below):</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">posnumCriteria</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPosnumCriteria</span>(<span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">There is also a number of global goniometrical functions sin, cos, atan,... (see section <a href="anglecalculations.htm" class="topiclink">Angle calculations</a>).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For the global insert functions like getPoint, getElement,... see the section on <a href="globalinsertfunctions.htm" class="topiclink">Global insert functions</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">There are 2 global functions that refer to string manipulation:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">T</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToTranslate); <span style="font-weight: bold; color: #969696;">// translate a string, see <a href="string.htm" class="topiclink">String</a></span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">operator+</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPart1, <span style="font-weight: bold; color: #b90000;">String</span> strPart2); <span style="font-weight: bold; color: #969696;">// concatenate 2 strings, see <a href="string.htm" class="topiclink">String</a></span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">There are 2 global functions that refer to body manipulation:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Body</span> <span style="color: #0000ff;">operator+</span>(<span style="font-weight: bold; color: #b90000;">Body</span> bd1, <span style="font-weight: bold; color: #b90000;">Body</span> bd2); <span style="font-weight: bold; color: #969696;">// see <a href="body.htm" class="topiclink">body</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Body</span> <span style="color: #0000ff;">operator-</span>(<span style="font-weight: bold; color: #b90000;">Body</span> bd1, <span style="font-weight: bold; color: #b90000;">Body</span> bd2); <span style="font-weight: bold; color: #969696;">// see <a href="body.htm" class="topiclink">body</a></span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Also the unit conversion function</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">U</span>(...); <span style="font-weight: bold; color: #969696;">// convert to the current drawing units, see <a href="conversiontohsb-units.htm" class="topiclink">Unit</a></span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">Unit</span>(...); <span style="font-weight: bold; color: #969696;">// convert to the current drawing units, see <a href="conversiontohsb-units.htm" class="topiclink">Unit</a></span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Besides the global functions that query for something, there exist functions that set things for later use.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setCompareKey</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToSet); <span style="font-weight: bold; color: #969696;">// sets a compare key for posnum assignment, see <a href="compareinstancesandposnumgener.htm" class="topiclink">compare</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setOPMKey</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToSet); <span style="font-weight: bold; color: #969696;">// sets a key for use by the <a href="opmfunctions.htm" class="topiclink">OPM</a>. See <a href="tslinst.htm" class="topiclink">TslInst</a> for retrieving it.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">There are three functions to report what is happening inside the toolscript:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">reportError</span>(<span style="font-weight: bold; color: #b90000;">String</span> strError); <span style="color: #9f9f9f;">// pops up a Error dialog box with message strError,</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #9f9f9f;">// and stops the execution of the script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">reportWarning</span>(<span style="font-weight: bold; color: #b90000;">String</span> strWarning); <span style="color: #9f9f9f;">// pops up a dialog box with message strWarning,</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #9f9f9f;">// and continues the execution of the script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">reportMessage</span>(<span style="font-weight: bold; color: #b90000;">String</span> strMessage);<span style="color: #9f9f9f;"> // prints in acad standard output window the strMessage,</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #9f9f9f;">// and continues the execution of the script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">reportNotice</span>(<span style="font-weight: bold; color: #b90000;">String</span> strMessage);<span style="color: #9f9f9f;"> // prints in a modeless popup window the strMessage,</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #9f9f9f;">// and continues the execution of the script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">There are some functions to influence the DXA output of the TSL instance</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">exportWithElementDxa</span>(<span style="font-weight: bold; color: #b90000;">Element</span> el); <span style="font-weight: bold; color: #969696;">// sets the element to export the TSL with, see <a href="dxaoutput.htm" class="topiclink">DXA output</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">exportToDxi</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// sets the element to export to a dxi, see <a href="dxaoutput.htm" class="topiclink">DXA output</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">material</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToSetMaterial); <span style="font-weight: bold; color: #969696;">// sets the material to a specific string, see <a href="dxaoutput.htm" class="topiclink">DXA output</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">model</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToSetMaterial); <span style="font-weight: bold; color: #969696;">// sets the model to a specific string, see <a href="dxaoutput.htm" class="topiclink">DXA output</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dxaout</span>(<span style="font-weight: bold; color: #b90000;">String</span> strKey, <span style="font-weight: bold; color: #b90000;">String</span> strValue); <span style="font-weight: bold; color: #969696;">// sets the key, value couple in the DXA of the entity, see <a href="dxaoutput.htm" class="topiclink">DXA output</a>.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">For a description on the eraseInstance function see section <a href="limiteduseandautomatictoolinse.htm" class="topiclink">Limited use</a>. This function can also be used <a href="differentapproachespossible.htm" class="topiclink">during insert</a>.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">eraseInstance</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;">There are also functions involved in assigning the Tsl instance to the group (see also <a href="changeinstanceproperties.htm" class="topiclink">Change Instance group</a>).</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToLayer</span>(<span style="font-weight: bold; color: #b90000;">String</span> strLayerName);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToGroups</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> ent);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementGroup</span>(...);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementFloorGroup</span>(...);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To find the color index of a layer one can use the routine:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">colorFromLayer</span>(<span style="font-weight: bold; color: #b90000;">String </span><span style="color: #0000ff;">strLayerName</span>);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To influence and query the number of <a href="execution.htm" class="topiclink">execution loops</a>.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">bLastExecutionLoop</span>(); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setExecutionLoops</span>(<span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">nCount</span>);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnBeamLength</span>(<span style="font-weight: bold; color: #b90000;">Beam </span>bm); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnEntity</span>(<span style="font-weight: bold; color: #b90000;">Entity </span>ent); // see Entity</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnDictObject</span>(<span style="font-weight: bold; color: #b90000;">DictObject </span>object); // see <a href="dictobject.htm" class="topiclink">DictObject</a> and <a href="execution.htm" class="topiclink">Execution</a></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To set the diameter of the 3-circle graphic representation</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setMarbleDiameter</span>(<span style="font-weight: bold; color: #b90000;">double </span>dDiam);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To fire/<a href="spawnexecutable.htm" class="topiclink">spawn</a> the execution of another program</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">spawn</span>(<span style="font-weight: bold; color: #b90000;">String </span>strLocale, <span style="font-weight: bold; color: #b90000;">String </span>strExe, <span style="font-weight: bold; color: #b90000;">String </span>strArg1, <span style="font-weight: bold; color: #b90000;">String </span>strArg2);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">spawn_detach</span>(<span style="font-weight: bold; color: #b90000;">String </span>strLocale, <span style="font-weight: bold; color: #b90000;">String </span>strExe, <span style="font-weight: bold; color: #b90000;">String </span>strArg1, <span style="font-weight: bold; color: #b90000;">String </span>strArg2);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Find a file</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String </span><span style="color: #0000ff;">findFile</span>(<span style="font-weight: bold; color: #b90000;">String </span>strFile); // <span style="font-weight: bold; color: #969696;">(added hsbCAD15.0.12)</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><a href="s-type.htm" class="topiclink">S-type</a> specific routines</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setSubAssemblyName</span>(<span style="color: #b90000;">String </span>strName);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #b90000;">String </span><span style="color: #0000ff;">subAssemblyName</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To define custom <a href="contextmenu.htm" class="topiclink">context menu</a> action. The strTriggerKey will appear as _kExecuteKey during execution.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">addRecalcTrigger</span>(<span style="font-weight: bold; color: #b90000;">int </span>nTriggerType, <span style="font-weight: bold; color: #b90000;">String </span>strTriggerKey);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To call a .Net function (see <a href="dotnetcall.htm" class="topiclink">dotNet</a> call):</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #b90000;">String[] </span><span style="color: #0000ff;">callDotNetFunction1</span>(<span style="color: #b90000;">String </span>strDllPath, <span style="color: #b90000;">String </span>strClassName, <span style="color: #b90000;">String </span>strFunction);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #b90000;">String[] </span><span style="color: #0000ff;">callDotNetFunction1</span>(<span style="color: #b90000;">String </span>strDllPath, <span style="color: #b90000;">String </span>strClassName, <span style="color: #b90000;">String </span>strFunction, <span style="color: #b90000;">String[] </span>arArguments);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To add a <a href="dimrequest.htm" class="topiclink">DimRequest</a> to the shop drawing framework:</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="color: #b90000;">void</span><span style="color: #0000ff;">::addDimRequest</span>(<span style="color: #b90000;">DimRequest</span> dimRequest);</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal">To <a href="push_command_on_stack.htm" class="topiclink">push</a> a command on the autocad command stack:</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="color: #b90000;">void </span><span style="color: #0000ff;">pushCommandOnCommandStack</span>(<span style="color: #b90000;">String</span> strCommand); <span style="color: #808080;">// </span><span style="font-weight: bold; color: #969696;">(added hsbCAD16.0.11)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal">To create a new GUID</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #b90000;">String </span><span style="color: #0000ff;">createNewGuid</span>(); <span style="color: #808080;">// </span><span style="color: #808080;">added hsbCAD v20.3.47 and v21.0.64</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3" style="font-style: italic;">[Example showing posnumCriteria: </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mp = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">posnumCriteria</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> keys[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">];</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">keys.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; i &lt; mp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">{ </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;keys.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(mp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">keyAt</span><span style="font-family: 'Courier New',Courier,monospace;">(i));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">TN</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Value of &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + mp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">keyAt</span><span style="font-family: 'Courier New',Courier,monospace;">(i) + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; is &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + mp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getInt</span><span style="font-family: 'Courier New',Courier,monospace;">(i)));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pName(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">, keys, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Variable name|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> arSYesNo[] = {</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Yes|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|No|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)};</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> arNYesNo[] = {</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kYes</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kNo</span><span style="font-family: 'Courier New',Courier,monospace;">};</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pValue(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">, arSYesNo, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Use variable|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nValNew = (pValue == arSYesNo[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">]);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nValCurrent = mp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getInt</span><span style="font-family: 'Courier New',Courier,monospace;">(pName);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (pName != </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (nValNew != nValCurrent)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mpNew;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp; &nbsp;mpNew.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setInt</span><span style="font-family: 'Courier New',Courier,monospace;">(pName, nValNew);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">setPosnumCriteria</span><span style="font-family: 'Courier New',Courier,monospace;">(mpNew);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">TN</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;New value of &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + pName + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; set to &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + nValNew));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">else</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;{</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp; &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">TN</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Value of &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + pName + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; remains &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + nValCurrent));</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—</span><span class="f_Format3" style="font-style: italic;">end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

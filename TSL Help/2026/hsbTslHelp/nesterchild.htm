@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>NesterChild</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="NesterChild,rotationAllowance,transformBy,profShape,setProfShape,setOriginatorId,originatorId,setRotationAllowance,nestInOpenings,setNestInOpenings" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">NesterChild</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="hatch.htm">Previous</a>&nbsp;
+     <a href="nestermaster.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">NesterChild is a class that is part of the Nester Tsl Api. It represents a generic child shape to be placed inside a <a href="nestermaster.htm" class="topiclink">NesterMaster</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">NesterChild</span> <span style="font-weight: bold; color: #b90000;"> </span>{ <span style="font-weight: bold; color: #969696;">// (Do not use in versions before 17.0.21)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">NesterChild</span>(<span style="font-weight: bold; color: #b90000;">String </span>strOriginatorId, <span style="font-weight: bold; color: #b90000;">PlaneProfile</span> ppShape); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">PlaneProfile </span><span style="color: #0000ff;">profShape</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="planeprofile.htm" class="topiclink">PlaneProfile</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setProfShape</span>(<span style="font-weight: bold; color: #b90000;">PlaneProfile </span>prf); <span style="font-weight: bold; color: #969696;">// Important: the vecZ of the profile needs to be codirectional with vecZ of the child panel.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">PlaneProfile </span><span style="color: #0000ff;">profToolShape</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="planeprofile.htm" class="topiclink">PlaneProfile</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setProfToolShape</span>(<span style="font-weight: bold; color: #b90000;">PlaneProfile </span>prf); <span style="font-weight: bold; color: #969696;">// currently only the outer ring is used</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">nestInOpenings</span>() const; // default TRUE</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNestInOpenings</span>(<span style="font-weight: bold; color: #b90000;">int </span>n); // set to TRUE to allow openings for placing smaller pieces</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">originatorId</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setOriginatorId</span>(<span style="font-weight: bold; color: #b90000;">String </span>str); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">rotationAllowance</span>() const; // value in degrees</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setRotationAllowance</span>(<span style="font-weight: bold; color: #b90000;">double </span>n); // set value in degrees: 0 for any angle, 90 for rotations per 90 degrees, 360 for no rotations allowed</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">PlaneProfile </span><span style="color: #0000ff;">profToolShape</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setProfToolShape</span>(<span style="font-weight: bold; color: #b90000;">PlaneProfile </span>prf);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The difference between the profShape and profToolShape is the additional space that is needed to process its tools. The profShape expresses the shape of the solid that needs to be optimized. The profToolShape is typically bigger then the profToolShape, and has for each edge the required offset that needs to be present for the tools (saw, mill,...) to pass.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

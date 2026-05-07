@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Execution</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kExecutionLoopCount,bLastExecutionLoop,setDependencyOnBeamLength,setDependencyOnEntity,setDependencyOnEntityPropSet,setExecutionLoops" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Execution</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="thumbnails.htm">Previous</a>&nbsp;
+     <a href="copyanderasewithbeams.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Whenever something of the TSL instance changes, the TSL instance needs to be updated. This could be because the user changes an OPM value, or because a grippoint is moved, or because beams are added to the TSL instance,... </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To update the TSL instance, the script is executed a number of times. </p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Normally the script is only executed once. </p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>T,E,G,S and X types are executed twice, if certain variables or functions are used inside the script: _LMin?, _LMax?, _Len?, dLMin, dLMax, ptCen, dL, setPtCtrl. The use of these variables suggests that the script is beam-length dependent. Because it is likely that the script adds an end cut to one of the beams, the script becomes dependent on its own execution. Therefor, it is executed twice.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>O type of script is not sensitive to the use of these variables.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The number of executions can be set by calling the global function setExecutionLoops, for all types, O as well as T,E,G,S and X.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>During insert, the script is always executed only once, whatever the value set with setExecutionLoops.</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following routines, and variable can be used, for instance to report messages during a certain run.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kExecutionLoopCount</span>: is set to the internal loop counter. During the first run, the value is 0.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">bLastExecutionLoop</span>(): returns TRUE or FALSE, depending on being during the last execution run.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setExecutionLoops</span>(<span style="font-weight: bold; color: #b90000;">int </span>nCount): sets the number of execution loops that are required to update the TSL instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For T,E,G,S and X types, the TSL instance is assumed to be dependent on the beam length, if one of the above mentioned variables is used. If that is the case, the script will be updated if the length changes of one of its beams. For the O type, there is no such assumption. If this assumption is not satisfactory, or if it is an O type that needs to be dependent on the length of a certain beam, the global function setDependencyOnBeamLength() can be called for all the beams that the script needs to be dependent on.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The routine setDependencyOnBeamLength adds the beam bm to the list of beams that this TSL is dependent on. This dependency triggers the recalculation of the TSL if the length of the beam is changed.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnBeamLength</span>(<span style="font-weight: bold; color: #b90000;">Beam </span>bm);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To fire the execution of the Tsl instance whenever a specific entity in the drawing changes, one can use the routine setDependencyOnEntity. This reactor mechanism is not meant to be used on Beam, GenBeam, Sheet and Sip. It is actually meant to react on all entities but GenBeam derived ones. This is because the interaction between these GenBeam derived type of entities is much more close. E.g.: the tsl instance will typically add some tools to the GenBeam.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnEntity</span>(<span style="font-weight: bold; color: #b90000;">Entity </span>ent);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In order for the setDependencyOnEntity to work, one has to add the Entity ent to the _Entity array as well. Otherwise the reactor will not be added to the entity.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To fire the execution of the Tsl instance whenever a dictionary entry changes, one can use the routine setDependencyOnDictObject.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnDictObject</span>(<span style="font-weight: bold; color: #b90000;">DictObject </span>object); // see <a href="dictobject.htm" class="topiclink">DictObject</a> </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Whenever a TSL is triggered for execution, the TSL will execute. During the first run, the internal value of &quot;executionLoops&quot; is set to 1. During the execution, the value of this &quot;executionLoops&quot; can be changed with the function setExecutionLoops.</p>
+
+</td></tr></table>
+
+</body>
+</html>

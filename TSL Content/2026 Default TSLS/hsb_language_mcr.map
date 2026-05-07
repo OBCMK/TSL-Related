@@ -1,0 +1,2956 @@
+﻿#tslTranslation Version 1.4
+#Date: 5.8.2007 15:09:52
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6035;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6090;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6191;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+6292;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+35350;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40312;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40314;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40390;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40412;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+40414;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+55365;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60280;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+60416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+80416;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+90265;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+99416;
+&read section;
+&read sheeting;
+&section-editor;
+&write section;
+&write sheeting;
+(0 = Auto);(0 = Avtomatsko)
+(0 = Base of Element);(0 = osnovna višina elementa)
+(0 = complete);(0 = vse)
+(0 = free);(0 = prosto)
+(0 = full height);(0 = polna višina)
+(0 = Height of Element;(0 = višina elementa)
+(0 = Height of Element);(0 = višina elementa)
+(0 = no section filter);
+(0 = none);(0 = ne)
+(-1 = invisible);(-1 = nevidno)
+(AutoSize = No);(Automatično = Ne)
+(Default = 2);
+(Defines Direction);(določi smer)
+(empty = perpendicular plane on UCS);
+(GH = Yes);(GH = da)
+(only for Orientation = Angle;
+(only for sheets);(samo za plošče)
+(only L-Bearing);(samo L nastavek)
+(only mode ';samo običajno '
+(optional);
+(Seperate by ';');(loči po ';')
+(seperate Level by '\\');
+\n there is no contact between the \n third wall and the walls of the main corner!;
+\n"+T("|Insertion is not possible|;
+\n|Select sheeting|;
+\nAngle not recommended by manufacturer;
+\nBeams are not in contact or are intersecting each other;
+\nBeams must be perpendicular;
+\nDer Querschnitt von Bauteil;
+\nEinfügepunkt wählen;
+\nElektrobohrung einfügen. ESC um abzubrechen.;
+\nFemale height not enough for hanger;
+\nFemale width not enough for hanger;
+\nHanger cannot be used here;
+\nHanger cannot be used!;
+\nMale beam doesn´t fit in hanger;
+\nMale beam is not in right position over female beam;
+\nMale height not enough for hanger;
+\nNo beams with beamcode A found.;
+\nNumber of chosen elements;
+\nSelect a beam that belongs to a roofplane.;
+\nShoe cannot be used!;
+_r;okroglo
+|(0 = complete)|;(0 = kompletno)
+|(Default = 2)|;
+|(Element coordinate system)|;
+|_Default|;
+|Add beams|;dodaj tram
+|Add entities exclusively|;dodaj objekt izključno
+|Add entities|;dodaj objekt
+|Add opening|;dodaj oodprtino
+|Add plines|;dodaj polilinijo
+|Add Points|;dodaj točko
+|Add roofplanes|;dodaj strešino
+|Add sheets|;dodaj plošče
+|Add sips|;
+|Additional Text information (optional)|;
+|against reading direction|;
+|Alignment of symbols might be incorrect.|;
+|Alignment|;smer
+|All types|;vsi tipi
+|Antenna/Cat|;antena
+|Area brut|;površina bruto
+|Area net|;Površina neto
+|Area|;površina
+|Auto detect|;avtomatsko poišči
+|base angle|;osnovni kot
+|Beams must be perpendicular|;tram mora biti pravokoten
+|beams selected|;izbran tram
+|BMF Type|;BMF tip
+|Both|;oba
+|Bottom|;spodaj
+|brut|;bruto
+|Brut|;bruto
+|Category|;kategorija
+|Centered|;sredinsko
+|Clean female milling|;
+|CNC Tool|;CNC orodje
+|Code|;koda
+|Color Dimlines|;barva kotiranja
+|Color hidden Lines|;barva nevidnih linij
+|Color insulation|;barva izolacije
+|Color Number|;barva številčenja
+|Color of table|;barva tabele
+|Color|;barva
+|Connection type|;tip zveze
+|data successfully appended.|;
+|Decimals Area|;decimalk Površina
+|Decimals|;dicimalka
+|Define Symbol|;določi simbol
+|Delete Points|;izbriši točko
+|Depth Housing on top|;
+|Depth in female beam|;globina 2.trama
+|Depth of base drills|;
+|Depth of house|;globina vreza
+|Depth of installation|;globina instalacije
+|Depth of milling|;globina utorjenja
+|Depth|;globina
+|Describes the additional depth of the beamcut|;
+|Describes the additional height of the slot|;
+|Describes the additional length of the slot|;
+|Describes the additional width of the slot|;
+|Describes the gap around the metalpart of the beamcut|;
+|Describes the location of the slot|;
+|Describes the offset of the  location of the metalpart in|;
+|Describes the range where a valid T-Connection could be found|;
+|Describes the zone of the wirechase milling. If the value is not 0 the milling will be done by a multifunctional bridge. Zone 0 will generate CNC data for a cutting unit.|;
+|Diameter|;
+|Different link already attached. Remove other link first|;
+|Dimension A|;dimenzija A
+|Dimension B|;dimenzija B
+|Dimpoints of entities on|;
+|Dimstyle Shopdrawing|;stil kotiranja kosovnic
+|Dimstyle|;stil kotiranja 
+|Display mode chain|;zbirno
+|Display mode delta|;osnovno
+|Door|;vrata
+|Drill depth|;globina vrtanja
+|Drill in male beam|;
+|Drill offset X|;
+|Drills|;
+|Eave area|;
+|ECS|;element UCS
+|Edit points of entities|;
+|Element|;Element
+|enter name:|;vnesi ime
+|enter name|;dodaj ime
+Name;ime
+|Error:|;
+|Extra house depth|;
+|Extra length|;dodatna dolžina
+|Face|;stran
+|female beam|;moški tram
+|Female beam|;ženski tram
+|Filter dimpoints|;
+|Flip|;zamenjaj
+|Full height|;polna višina
+|Group analysis BOM (seperate Level by '\')|;popis analize grup (ločeno po stopnjah '\')
+|Group Eave Area (seperate Level by '\'|);Skupine površine žlebov (ločeno po stopnjah '\'|)
+|Group Roof area (seperate Level by '\')|;
+|Group Roofline (seperate Level by '\')|;grupa strešnih linij (ločeno po stopnjah '\'|)
+|Group to add entities to|;pripiši objekt grupi
+|has aleady extended data attached. no data appended.|;
+|Hatch pattern|;izberi šrafuro
+|Hatch scale|;merilo šrafure
+|Head width|;
+|Height Offset|;
+|Height|;
+|hip/valley|;robnik/žlota
+|Horizontal|;horizontalno
+|House gap|;
+|House milling|;
+|House open|;
+|Incorrect user input.|;
+|Info|;
+|Insertion is not possible|;
+|Installation index|;
+|Installation|;
+|Installations|;
+|IntelliSelect|;
+|Left/Bottom|;
+|Length bottom|;dolžina spodaj
+|Length of metalpart|;
+|Length of Rooflines|;dolžina strešnih linij
+|Length top|;dolžina zgoraj
+|Length|;dolžina
+|Length|" + ";dolžina"+"
+|Level|;etaža
+|Link installation|;
+|Male beam|;
+|Material|;material
+|Metal plate|;
+|Mitre|;
+|modified|;
+|more to select|;
+|Moves the Drills in negative connection direction to create mounting tension|;
+|Multiple Zones|;serijska cona
+|Nail Description|;opis žeblja
+|Nail Diameter|;premer žeblja
+|Nail Length|;dolžina žeblja
+|Nail|;
+|Name|;Ime
+|net|;
+|Net|;
+|No cuts|;
+|No filtering|;
+|No Valid Roof|;
+|No|;ne
+|None|;ne
+|not found|;
+|Not valid|;
+|Number base drills|;
+|Offset from mid|;
+|Offset in female X axis|;
+|Offset in male X axis|;
+|Offset to main installation|;
+|Offset|;
+|Opening bottom|;odprtina spodaj
+|Opening left sloped|;Odprtina levo nagnjena
+|Opening left|;odprtina levo
+|Opening right sloped|;Odprtina desno nagnjena
+|Opening right|;odprtina desno 
+|Opening top|;odprtina zgoraj
+|Opening|;odprtina
+|Openings|;odprtine
+|Option to define the beam of the beamcut|;
+|Option to define the location of the beamcut|;
+|Order dimpoints|;
+|Parallel|;
+|Path of symbol library|;
+|Peg diameter|;premer
+|Peg Qty.|;
+|Peg spacing|;
+|Peg|;
+|Perpendicular|;paravokotno
+|Pos|;
+|PosNum|;
+|Qty drills X|;št.izvrtin X
+|Qty drills Y|;št.izvrtin Y
+|Range filtering|;
+|reading direction|;
+|Release link|;
+|Reload Symbols|;
+|Remove entities|;
+|Reread Symbols|;
+|Right/Top|;
+|Roof area|;površina strehe
+|Scale factor|;
+|section|;
+|Select 2 plates|;
+|Select a viewport|;izberi pogled
+|Select any element to assign the tsl to the corresponding group (optional)|;
+|Select beam|;
+|Select beams|;
+|Select entities|;
+|Select female beam|;
+|Select hip rafter|;
+|Select male beam|;
+|Select midpoint of symbol|;
+|Select nailing lines|;
+|Select point|;
+|Select saw lines|;
+|Select solid|;
+|Select the installation to be linked|;
+|Select the installation to be released|;
+|Select wall element|;
+|Set reference point|;
+|Shoulder type|;tip zveze
+|Show edge description on/off|;
+|Show flag in plan view|;
+|Show plan view information|;
+|Show PosNum|;
+|Show table|;pokaži tabelo
+|Show/Hide dependency|;
+|Slot gap|;
+|Slot|;
+|Steel, zincated|;
+|Steel|;žebelj
+|Swap description side|;
+|Symbol Aspect|;
+|Symbol not found in:|;
+|T-Connection|;
+|Text Height Number|;
+|Text Height|;
+|Thickness|;debelina
+|Thickness|" + ";debelina"+"
+|This function is locked as the number is controled by another device|;
+|This number indicates the name of the device and may be transferred to other devices by the context menu|;
+|This parameter is only active if|;
+|This property is locked as the number is controled by another device|;
+|Tool will be deleted|;orodje bo zbrisano
+|Toolingindex|;
+|Top|;zgoraj
+|total area|;skupaj površina
+|Tube Milling|;
+|Type|;
+|Unit|;enota mere
+|Vertical|;navpično
+|WCS|;
+|Width|;širina
+|Width|" + " 2;širina"+"2
+|Width|" + " 3;širina"+"3
+|Width|" + " 4;širina"+"4
+|Window assembly|;
+|Window|;
+|Wirechase milling|;
+|Wirechase Milling|;
+|Wirechase operation|;
+|X-Delta|;
+|X-Offset between dimlines|;
+|X-Offset|;
+|Y-Delta|;
+|Y-direction|;
+|Yes|;da
+|Y-Offset between dimlines|;
+|Y-Offset|;
+|Z-direction|;
+|Zone selection|;
+|Zone to add entities to|;coni kateri pripišemo element
+|Zone|;cona
+<empty> = none;
+<ENTER> to continue;
+<ENTER> um fortzufahren;
+<ENTER> um fortzufahrento proceed;
+<ESC> to cancel;
+<ESC> um abzubrechen;
+0 = none;
+0=complete;
+1.2mm pre-galvanised mild steel;
+10 x 220;
+105 mit Rippe;
+105 ohne Rippe;
+16 x 220;16x220
+16 x 260;16x260
+160x50x3,0x40;
+190x50x2,0x40;
+290x50x2,0x40;
+2-teilig;
+3.0 Blatt längs geneigt;
+3.75 x 30mm Nails;
+3.75 x 75mm galvanized round wire Nails;
+3.75x30mm Sherardised Square Twist Nails;
+30er;
+340-M12;
+400-M16;
+40er;
+40x40x2,0x25;
+40x60x2,0x25;
+420-M16;
+420-M20;
+480-M20;
+5.3 Zapfenloch quer;
+5cm tiefer;
+5tiefer;
+60x60x2,0x25;
+70 mit Rippe;
+70 ohne Rippe;
+90 mit Rippe;
+90 ohne Rippe;
+90 R;
+90x35x2,5x40;
+90x48x3,0x116;
+90x48x3,0x48;
+90x48x3,0x76;
+A group with this name may exist, but it may not be an element group.;
+A string representation of the angle (in degrees) of the straight cut at the end of the beam.;
+ABC Spax;
+Above;nad
+Absatz;odmik
+Absatz Länge;dolžina odmika
+Absatz Tiefe;globina odmika
+Absolute base height;
+Abstand;odmik
+Abstand aus Mitte;odmik od sredine
+Abstand Bemassungslinie;odmik kotirnice
+Abstand Dachfläche;odmik od strehe
+Abstand links;odmik levo
+Abstand Mitte;odmik sredina
+Abstand oben;odmik zgoraj
+Abstand rechts;odmik desno
+Abstand Symbol;odmik simbola
+Abstand unten;odmik spodaj
+Abstand vom Referenzpunkt;odmik od točke
+Achsabstand;osni odmik
+Achsmaß Dose;
+Add;dodaj
+Add Beam;
+Add beam;
+Add dimension of hidden objects;dodaj kotiranje skritim objektom
+Add Elementcode to Detailname;dodaj kodo elementa v ime detajla
+Add entity;
+Add Entity;
+Add plines;
+Add Point;dodaj točko
+Add roofplanes;dodaj strešini
+Add sheets;dodaj ploščo
+Add sips;
+Add tool to first beam;dodaj orodje prvemu tramu
+Adding reports to selection;
+Additional  Depth;dodano globini
+Additional Depth;dodano globini
+Additional Length;dodano dolžini
+Additional Text information (optional);
+Additional Width;dodano širini
+ADT-Wandhülle;ADT-stenski ovoj
+Afstand maatlijn tot element;
+After inserting you can change the OPM value to set the direction, and the zone.;
+after insertion the mode can only be changed to;
+Against course;
+against Course;nasproti kurzorju
+Aggregat;
+aligned;
+Alignment;smer
+Alignment column header;poravnava naslovnih kolon
+Alignment content;poravnava vsebinskih kolon
+Alignment delta/chain;smer vzporedno/pravokotno
+All;vse
+all;vse
+All Beams;vsi trami
+all beams;vsem tramom
+All Objects;vsi objekti
+All Other Beams;vsi ostali tramovi
+all sheets;vsem ploščam
+Alle;vse
+Allignment;smer
+Allow number on beam;
+already linked to;
+Alu;alu
+Aluminium;aluminij
+Always visible;zmeraj vidno
+Amount;število
+An instance of this tsl is already attached to this element.;
+anbohren;
+anbohren geg.;
+anbohren v.d.S;
+and element;
+Angle;kot
+Angle Neg;kot nagiba
+Angle Pos;kot Poz.
+Angle1;kot 1
+Angle1C;kot1C
+Angle2;kot 2
+Angle2C;kot 2C
+Anschlussholz zeigen;nariši priključek
+Anschlußplatte;priključna plošča
+Ansicht;
+Ansichtsfenster wählen;
+Ansichtsseite;
+Anzahl;število
+Anzahl Achsen;
+Anzahl Bohrungen;
+Anzahl Leitungen;
+Anzahl Ständer;
+Appended Elements;
+appending of zones failed due to missing sip.;
+Apply housing on top;poglobiti spodaj
+apply to;pripiši
+Arc depth;globina loka
+Arc length;dolžina loka
+Area;površina
+Area Brutto;površina bruto
+Area Netto;površina neto
+Areas of element;površina elementa
+Article;Artikel
+as Drill;
+as mid plate;
+as Mill;
+Sonderhöhe;zarezati
+Ascending;naraščajoče
+assign all sheets to zone (0=separate);pripiši vse plošče coni (0=ločeno)
+aufdoppeln;
+Ausblattung;poglobiti
+Ausführung;izvedba
+ausgerichtet;
+ausklinken;
+Ausnagelung;
+Ausrichtung;smer
+Ausrichtung Bohrung;smer vrtanja
+Ausrichtung oben;smer zgoraj
+außen;zunaj
+Aussteifung;
+Auswahl: Wand wählen, Einfügepunkt(e) wählen;
+Auto detect;
+Auto Detection;
+Auto Select;izberi samostojno
+Autoinfo;
+AutoSize;
+B=;B=
+Back;zadaj
+Back Blocking;
+Background Color;
+Backward;nazaj
+Balcony;balkon
+Balkenschuh;čevelj
+base angle;
+Base Heigh;osnovna višina
+Base Height;osnovna višina
+Base name on beamcode;
+Batterien;
+Bauteile erzeugen;
+BC;
+Beam;tram
+Beam Axis;os trama
+Beam is not assigned to an element.;
+Beam up front;prinesi tram naprej
+Beam with beamcode;tram z kodo trama
+Beamcode;koda trama
+Beamcode is not valid.;
+Beamcode to dimension;kotiraj tram z kodo
+Beamcut;utor
+Beams;konstrukcija
+Beams are not codirectional;
+Beams are not perpendicular!;
+Beams must be perpendicular;Tram mora biti pravokotno na
+beams selected;
+Beamtype;tip trama
+behind Section;za prerezom
+Beide;oba
+beide;oba
+Beide lotrecht;oba pravokotno
+Beide parallel;oba vzporedno
+Below;pod
+Bemassung zeigen;pokaži dimenzije
+Bemassungsart;oblika kotiranja
+Bemassungsstil;stil kotiranja
+Bemassungsobjekt;izberi objekt kotiranja
+Bemassungsseite;smer dimenzioniranja
+Bemassungstext;
+Beschriftung RFB und FFB geändert;
+Bezugspunkt der Bemassung wählen;
+Bindings;
+Bitte überprüfen Sie die Elementnummer;
+BL;
+Blatt;
+Blech;pločevina
+Blocking;meja-na
+Blocking Front/Normal;
+BMF Balkenschuh;BMF čevelj
+BMF Balkenträger;
+BMF Kammnagel 4 x 40mm;BMF žebelj 4 x 40mm
+BMF Material;BMFmaterial
+BMF Nr.;BMF številka
+BMF Nr. 343;
+BMF Topverbinder;
+BMF Topverbinder EL;
+BMF Typ;BMF tip
+BMF Type;
+BMF-Gerberverbinder Typ B;
+BMF-Gerberverbinder Typ W;
+BMF-Lochblech;BMF perforirana pločevina
+BMF-Lochblechstreifen;BMF perforiran trak
+BMF-Nr;BMF številka
+BMF-Pfettenanker;
+BMF-Sparrenpfettenanker;BMF križno sidro
+BMF-Winkel;BMF kotnik
+BMF-Winkelverbinder;BMF kotnik
+BMF-Zuganker;BMF-sidrni kotnik
+Boards;
+Boden;
+Bohrabstand vert.;
+Bohrung 1 Durchmesser;izvrtina 1 premer
+Bohrung 2 Durchmesser;izvrtina 2 premer
+Bohrungen fertigen;
+Bohrungsabstand oben;
+Bohrungsabstand oben, linkes;
+Bohrungsabstand oben, rechts;
+Bolt;vijak
+Bolts;vijaki
+BOM;popis
+BOM of complete Element;popis za elemente
+BOM of current Zone;popis za cono
+BOM of current Zone + Frame;popis za cono in okvir
+BOM of multiple zones;
+BOM of multiple zones (specify 'Multiple Zones');popis za serisko cono(določi serijsko cono)
+BOM of Zone;
+BOM of Zone + Frame;
+Both;oba
+both;oba
+Both parallel;oboje paralelno
+Both perpendicular;oboje pravokotno
+Bottom;spodaj
+bottom;spodaj
+Bottom milling;poglobiti zgoraj
+Bottom offset;
+Bottom Plate;spodnji tram
+bottom to top;od spodaj navzgor
+Brace backcut;odrez zaustavitve nazaj
+Breite;širina
+Breite Ausblattung;širina poglobitve
+Breite Ausfräsung;širina poglobitve
+Breite Blatt;
+Breite in Pfette;
+Breite Schlitz;
+Breite Stirnbrett;
+BRH;parapet
+BRH:;parapet
+Bridging;
+Brüstungshöhe;višina parapeta
+Brüstungsriegel;
+brutto;bruto
+BSH BS11;
+By Color;barva
+Calculate height of blocking;preračunaj višino deske
+Can not nail on identical zone.;
+Category;kategorija
+Ceiling Height;višina stropa
+Center;
+center;
+Centered;sredinsko
+central stud;srednji pokončnik
+Chain;zbirno
+Chain Opening;zbirno kotiranje
+Change;zamenjaj
+Changed width of beam to 80.;
+character size;višina pisave
+Check company path and content of hsbSymbolRecords.xml;
+Check wall number;kontroliraj št.stene
+Chick, you must tok tok inside ring!;
+chosen corner connection:;
+Cill;zgornji menjalnik
+CL;
+Clean female milling;
+CNC;
+Coating;
+Coating Thickness;debelina plošče
+collect dimpoints;način kotiranja
+Collision in Zone;
+Color;barva
+Color Diagonal;barva diagonal
+Color of table;barva tabele
+Column Configuration;
+Column No.;številka kolone
+Column Width;širina kolone
+column width;
+combine inside zones;kombinacija notranjih con
+combine outside zones;kombinacija zunanjih con
+complete midlling;
+complete milling;
+Complete Section;
+concrete;beton
+connection is invalid. Selected beams are not perpendicular.;Zveza ni možna, trama nista pravokotna
+Connection Type;tip zveze
+Connection type will be set to:;
+Connections;zveza
+connections are invalid. Selected beams are not perpendicular.;Zveza ni možna, trama nista pravokotna
+Connector;vezni element
+contact face;stran zveze
+Contract No.;številka zveze
+Convert to beams;pretvori v tram
+Copy;kopiraj
+Copy Object;kopiraj objekt
+COPYDOUBLE;
+COPYINT;
+COPYSTRING;
+Corner Detail;detajl vogala
+Corner Mill;
+could not be nailed;
+Create CNC Operations;
+create construction;
+Create Daddo;
+create NoNail Area;naredi področje brez žebljev
+create Nonail Area;naredi področje brez žebljev
+Create NoNail Areas;naredi področje brez žebljev
+Create Number;
+Create Rabbet;
+Create tool;definiraj orodje
+created;
+Cripple;dodatni pokončnik
+Cripples;
+Cummalative parallel;zbirno vzporedno
+Cummulative perpendicular;zbirno pravokotno
+Cut at;
+Cut back;zadnji odrez
+cut mitre;odrez polovični kot
+cut mitre with CNC;
+cut only outer zone;
+cut sheets;odreži ploščo
+Cutback;zadnji odrez
+CutN;odrez 1
+CutP;odrez 2
+Dachfläche(n) wählen;izberi strešino
+Daddo Depth;globina utora
+Daddo Width;širina utora
+Dämmung;
+Data Selection;
+Debug Master;
+Decimals;po decimalki
+Decimals Area;št.decimalk površina
+Decimals Length;št.decimalk dolžina
+Deckel;
+Deckleiste;
+Defines an additional gap at the side of the blocking groove;
+Defines an additional gap in length of the blocking groove;
+Defines details for;
+defines maximum height of elements. If none is given full height will be evaluated.;
+Defines starting height of evaluation. This property allows you to split the element for different tiles, wallpapers etc.;
+Defines the milling depth on the inner edge of the connection. (0 = None);
+Defines the milling depth on the outer edge of the connection. (0 = None);
+Defines the milling width on the inner edge of the connection. (0 = None);
+Defines the milling width on the outer edge of the connection. (0 = None);
+Defines the property Label of the blocking.;
+Defines the property sublabel of the blocking.;
+Defniert Aggregat oberhalb des gewählten Grenzwertes;
+Defniert Aggregat unterhalb des gewählten Grenzwertes;
+Defniert den Grenzwert der Aggregatzuordnung;
+Delete All;zbriši vse
+Delete Eave Areas;izbriši izmerjene površine
+Delete Instance;
+Delete Main TSL after insertion;izbriši osnovni TSL po vstavitvi
+Delete Origin;izbriši original
+Delete Rooflines;
+delete rooflines and eave areas;izbriši strešne linije in izmerjene površine
+Delete TSL after insertion;zbriši TSL po vstavitvi
+deleted.;izbrisano
+deleting;brišem
+Delta;osnovno
+Delta lotrecht;osnovno navpično
+Delta lotrecht, Kette parallel;osnovno navpično, zbirno paralelno
+Delta parallel;osnovno vzporedno
+Delta parallel, Cummalative perpendicular;osnovno vodoravno zbirno pravokotno
+Delta parallel, Kette lotrecht;osnovno vzporedno, zbirno pravokotno
+Delta perpendicular;osnovno pravokotno
+Delta perpendicular, Cummalative parallel;osnovno pravokotno zbirno pravokotno
+Delta X;
+Delta Y;
+Delta zone A;
+Delta zone B;
+Delta zone C;
+Density;specifična teža
+Density" + " " + "[kg/mł];specifična teža" + " " + "[kg/mł]
+Depth;globina
+Depth Blocking Groove;
+Depth Bottom;globina spodaj
+Depth Bottom Groove;
+Depth bottom mill;
+Depth CNC;globina CNC
+Depth Daddo;globina utora
+Depth Drill Housing;
+Depth Hoffmann;
+Depth House;globina vreza
+Depth Housing on top;
+Depth in female beam;
+Depth Inside;globina znotraj
+Depth Installation;globina instalacije
+Depth Marking Saw;
+Depth Mill at Bottom;globina profrezanja znotraj
+Depth Mill at Side;
+Depth Noggin;debelina dod.elektro trama
+Depth of balcony;
+Depth of base drills;
+Depth of contact;
+Depth of elementdrill;
+Depth of groove;globina utorjenja neto
+Depth of milling;globina utorjenja
+Depth of Milling;globina utorjenja
+Depth off base drills;
+Depth off milling;
+Depth Outside;globina zunaj
+Depth peg holes;
+Depth Rabbet;
+Depth Sheets;
+Depth Sheets:;globina v ploščo
+Depth Sinkhole;
+Depth Top;globina zgoraj
+Depth WUP Drill;
+Depth Zone 0;globina v coni 0
+Depth Zone 0:;globina v coni 0
+Descending;padajoče
+Describes Nailing Offset on Rafter relative to Intersection with Valley;
+Describes Nailing Offset on Valley relative to Edge of Valley;
+Describes Nailing Offset to Edge of Beam in Length;
+Describes Nailing Offset to Edge of Beam in Width;
+Describes the additional depth of the beamcut;
+Describes the additional height of the slot;
+Describes the additional length of the slot;
+Describes the additional width of the slot;
+Describes the gap around the metalpart of the beamcut;
+Describes the location of the slot;
+Describes the offset of the  location of the metalpart in;
+describes the outer zone of two zones where to nailLineon;
+Describes the range where a valid T-Connection could be found;
+Description;opis
+Description Alias;opis-kot
+Description Mounting Hole;
+Detail;Detajl
+Detail Element;
+Detail for female wall:;
+detail for female wall:;
+Detail for male wall:;
+detail for male wall:;
+Detail fourth wall:;
+Detail must be named without element code;
+Detail Number;št. Detajla
+Detect from hsbID;
+Determines the first level group (house level) of the new element.;
+Determines the floor height of the element.;
+Determines the second level group (floor level) of the new element.;
+Determines the third level group (element level) of the new element.;
+DF;
+Diagonal dimension style;stil kotiranja
+Diameter;premer
+Diameter / Width;
+diameter drills;premer izvrtine
+Diameter Installation;premer instalacije
+Diameter Nailhole;premer izvrtine za žebelj
+Diameter Outside Outlet;premer zunanje doze
+Diameter Sheets;premer plošče
+Diameter Sheets:;premer v plošči
+Diameter Sinkhole;
+Diameter Zone 0;premer v coni 0
+Diameter Zone 0:;premer v coni 0
+Die Bearbeitung wird automatisch entfernt;
+Die Bearbeitung wird nicht an die Hundegger-Maschine übertragen!;
+Die Elemente berühren sich nicht.;
+Die Elemente sind nicht parallel.;
+Difference Area;razlika površin
+Digits;decimalnih mest
+Dim all objects or only extreme vertices;
+Dim Orientation;smer dimenzioniranja
+Dim side of beams parallel to dimline;stran kotiranja trama vzporedno z kotiranjem
+Dim style;stil kotiranja
+Dimension;kotiranje
+Dimension beam with beamcode;kotiraj trame z kodo trama
+Dimension center point;kotiranje sredinske točke
+Dimension Chimney to Ridge;kotiraj dimnik od slemena
+Dimension first joist;
+Dimension Gap;
+Dimension layout;stil kotiranja
+Dimension mode;način kotiranja
+dimension object;izberi objekt dimenzioniranja
+Dimension object;kotiranje objekta
+Dimension side vertical beams;
+Dimension Style;Stil kotiranja
+Dimensioning side;smer kotiranja
+Dimensioning Zones;kotiraj cone
+Dimlines;dimenzioniramo
+Dimpoints of entities on;
+Dimstyle;stil kotiranja
+Dimstyle PosNum;stil kotiranja za poz. Št.
+Dimstyle Shopdrawing;
+DIN links;DIN levo
+DIN rechts;DIN desno
+Direction;smer
+Disatnce between drills;razdalja med izvrtinama
+Display BOM;nariši popis
+Display in model space;
+Display mode;kotiranje
+Distance;odmik
+Distance between dimlines;razdalja med kotirnicami
+Distance between nails;odmiki žebljev
+Distance between selected point is smaller than distribution property value;
+Distance dimension line to element;razdalja kotirnic do elementa
+Distance Dimline;
+Distance from edge;
+Distance from endpoint;odmik od KT
+Distance from startpoint;odmik od ZT
+Distance horizontal dims look into the element;
+distance nailing to edge of sheet;
+Distance Saw to Valley Rafter;
+Distance text;razdalja teksta
+Distance to Edge;razdalja do vogala
+Distance to element;razdalja med elementi
+Distance to erase Lath;odmik do 1. letve
+Distance to lower egdge invalid!;
+Distance to Traufpunkt;
+Distance to Valley Zone 1;
+Distance vertical dims look into the element;
+Distribution;
+Distribution Module;
+DKF;
+DKT;
+DN Leerrohre;
+Do not show;ne pokaži
+does not match max. length conventions;
+does not match name conventions;
+Double;dvojni
+double scarf joint;dvojni gerberjev spoj
+Double slot;
+Double Top;dvojnik zgoraj
+Dove Depth;globina lastevičjega repa
+Dove Gap;zračnost lastevičjega repa
+Dove Offset;odmik lastevičjega repa
+Dove Width;širina lastevičjega repa
+Dovetail Angle;kot lastevičjega repa
+Dovetail Depth;globina lastevičjega repa
+Dovetail Width;širina lastevičjega repa
+Dowels;trn
+Draw Body;nariši telo
+draw on group layer;nariši v grupo ravnine
+Drawing Space;risalna površina
+drawing units;enota mere
+Dreischicht;
+Drill;izvrtina
+Drill depth;
+Drill depth in main beam;
+Drill diameter;premer vrtanja
+Drill Diameter;premer vrtanja
+Drill Direction;
+Drill from surface of zone 0;
+Drill in Beam;izvrtaj tram
+Drill in male beam;
+Drill male beam;izvrtati moški del
+Drill Nailhole;izvrtaj za žebelj
+Drill offset;
+Drill offset X;
+Drill:;izvrtina
+Drills;
+Drills along the beamaxis are not supported;
+Drills done on;
+DT;
+Dübel;trn
+Dunstrohr mit Aussparung;
+Dunstrohr mit Einbau;
+Dunstrohr nur Auswechslung;
+Dunstrohr ohne Aussparung;
+durchbohren geg.;
+durchbohren v.d.S;
+Durchmesser anbohren;premer navrtanja
+Durchmesser Installation;premer instalacije
+Durchmesser Rauchabzug;premer tuljave
+Eave Area;površine žlebov
+Eave area;površine žlebov
+Eave Areas;površine žlebov
+Eave Areas;površine žlebov
+Eave Areas"+ " [" + sUnit + "˛];površine žlebov"+ " [" + sEnota + "˛]
+ECS;element UCS
+Edge;kot
+Edit points of entities;
+Eine Elementlänge von;
+Einfügepunkt der Bemassung;
+Einfügepunkt der Installation wählen;
+Einfügepunkt wählen;
+Einzelmaßkette;enkrat zbirno
+Electra;elektriko
+Top;stran risa
+Side of marking;stran risa
+Fontsize;velikost pisave
+Elektro;
+elemdrill added;
+Element;
+Element 0 wählen;
+Element 1 wählen;
+Element group;grupa elementa
+Element info;
+Element name;Ime elementa
+Element no Valid;
+Element offset;
+Element wählen;
+Element(e) wählen;
+Element(e) wurde(n) gewählt.;
+Element(s) selected.;
+elements found;
+Elev info;
+Elevation;višina
+ellipsis;
+elongated drill;izvrtina
+empty = current UCS;
+End;konec
+End at Height;
+End at Height;končna višina
+End at Height (0 = full height);končna višina(0=cela višina)
+End Height;končna višina
+End Offset 0;
+End Offset 2;
+Enter Timber Grade;vnesi razvrstitev trama
+entspricht nicht den vereinbarten Konventionen;
+Erase Source Object;izbriši izhodiščni objekt
+ErrMsg;
+Error caused by selection set.;
+Error!;
+erste Wand wählen oder <ENTER> um zu beenden;
+erzeugt Bemassungen im Layout;
+erzeugt BMF-Balkenträger der Standardgrundformen;
+Erzeugt eine Taschenfräsung zwischen Sparren und Pfette.;
+erzeugt einen Betonstegträger;
+erzeugt Elektrobohrung;
+erzeugt Elementbemassungen im Layout;
+erzeugt innen- und außenliegende BMF-Balkenschuhe der Standardgrundformen inkl. einer optionalen Markierung am Hauptträger;
+erzeugt Öffnungen;
+Es wurde nur ein Element gewählt oder das zweite Element wurde gelöscht.;
+Es wurde nur ein Element gewählt oder das zweite Element wurde gelöscht..\nDie Bearbeitung wird automatisch wieder entfernt.;
+Es wurden keine hsbCAD Dachflächen gewählt;
+exceeds maximal length;
+Exclude Beams;skupaj s tramovi
+Exclude entities with color (-2 = none);
+Exclude from AutoSize;
+Excludes this instance from the automatic resizing.;
+Exclusive Selection;
+Explode;
+Export single items;
+extend tool;
+extension with the linesegment between the selected points.;
+Extra Beam Height;
+Extra CNC Depth;
+Extra Depth;
+Extra Drilling Depth;
+Extra House Depth;
+Extra house depth;
+Extra Text;dodaten tekst
+Extra Tool Width;
+Extra Tool Width of Side Mill;
+Extra Width of Side Mill;
+Extratext;dodaten tekst
+Extremes;skrajne točke
+Factor;
+Female;
+Female beam;
+Female Tolerance;toleranca ženski
+Fenster;
+File;
+File which contains the data of all AEC areas as well as the used elements.;
+Filename;
+Filler;
+Filter;filter
+Filter at Width;
+Filter beams with beamcode;Filter tramov z kodo trama
+Filter beams/sheets with label;Filter tramov/plošče z označbo
+Filter Label;filter oznake
+Filtergrenze;filter
+Farbe;barva
+filter left margin;leva meja filtra
+filter lower margin;spodnja meja filtra
+Filter Material;loči po materialu
+Filter nach Name;loči po imenu
+filter right margin;desna meja filtra
+filter upper margin;zgornja meja filtra
+Filtergrenze;filter
+Fingerfräse;prstni frezer
+First Beam cut depth;globina zaustavitve v 1.tramu
+Firstpfette wählen;
+Firstrahmen;
+Fixing;pritrditev
+FL;debelina tlakov
+Flat cut width;raven rez širine
+Flip;obrni
+Flip X;
+Flipped;
+Floor Finished Height;debelina tlakov
+Floor group;grupa stropov
+Floor height;višina poda
+Floor Height;višina poda
+Floor Level;etaža
+Floor level 1;
+Floor level 2;
+Floor level 3;
+Floorlines;linije poda
+for the Height and the Length;
+Formula;
+Forward;naprej
+Four purlin anchor;štiri križna sidra
+FP;
+frame;okvir
+Frame;
+Frame Rail;okloli okvirja
+Free;
+free drill;
+Free Steel Plate;poljubna oblika pločevine
+frei;
+Freie Auswechslung;
+from Inside;od znotraj
+from Outside;od zunaj
+Front;spredaj
+Fuge;
+Fuge Schlitz;zračnost zareze
+Full height;
+Füllholz;
+Function;
+Für die Einzelteilzeichnungen müssen alle Tsl's nummeriert sein;
+Fußbodenaufbau;
+Fusspfette;
+Fußpunkt 1;
+FV;
+Galvanized Steel;Galvanizirano železo
+Gap;odmik
+Gap at side;toleranca debeline zareze
+Gap Base Plate;
+Gap Blocking;
+Gap Depth;odmik v globino
+Gap in length;odmik v dolžini
+Gap Side;odmik na strani
+Gap Slot;zračnost zareze
+Gap Thickness;
+Gap Width;
+Gegenseite;
+Gegenseite Icon;
+geneigte Bauteile;poševni trami
+General Items;
+generate;
+Generate all;
+Generate Eave Areas;
+generate frame;
+Generate Rooflines;
+Gerät;
+Gewindehülse;
+GH;
+GH einbauen;
+Giebel;
+Giebel steht auf;
+Girder;
+Girder Truss Shoe;
+gothic;
+Grade;kvaliteta
+Grade Type;
+Gratsparren 1 wählen;
+Gratsparren 2 wählen;
+Griffloch;
+Griffloch Abstand;
+Griffloch Breite;
+Griffloch Höhe;
+Grifftasche in;
+groß;
+Größe Bemassungspunkt;velikost točke kotiranja
+Group Eave Area (seperate Level by '\');grupa površine žlebov (ločeno po stopnjah '\')
+Group Roof area (seperate Level by '\');grupa strešne površine (ločeno po stopnjah '\')
+Group Roofline (seperate Level by '\');grupa strešnih linij (ločeno po stopnjah '\')
+GT;
+Gurtdicke;
+H:;
+H=;H=
+h=;
+halb;polovica
+halfround;
+Handabbund;
+HANGER;obešalo
+Hardware;
+Hardware Notes;vezni material Opomba
+Hatch Density;
+Hatch List;
+Hatch pattern;izberi šrafuro
+Hatch scale;merilo šrafure
+Hauseingang;
+Haustürschiene;
+Head h.;višina pod preklado
+Head of Chimney;glava dimnika
+Head width;
+Header;preklada
+Header color;barva glave
+Header Color;barva glave v tabeli
+Header Height;višina preklade
+Headheight;višina preklade
+Hebe/Schiebe;
+Height;višina
+Height BeamCut (0=complete);
+Height Counterbatten;
+Height from WCS;
+Height Grifftasche;
+Height must be bigger then Zero;
+Height Noggin;višina dod.elektro trama
+Height of balcony;
+Height of Blocking;višina deske
+Height of Head;
+Height of header;višina preklade
+Height of Installation;višina instalacije
+Height of Milling;višina utora
+Height of milling;
+Height Offset;
+Height over Roof;višina nad streho
+Height Revision Opening;
+Heizungsverteiler;
+hexagon;
+HH Makro in Pfette;
+Hidden Lines;nevidne linije
+Hidden rafter;slepi špirovec
+Hide;skrij
+Hide All;skrij vse
+Hide Beams;skrij tramove
+Hide Beams & Sheets;skrij tramove in plošče
+Hide Beams & TSLs;skrij tramove in TSL-je
+Hide None;ne skrij
+Hide PosNum Background;skrij poz.št. v ozadje
+Hide Sheets;skrij plošče
+Hide Sheets & TSLs;
+Hide TSLs;skrij TSL
+Highlight collisions;
+Hip;robnik
+Hip Line;linija robnika
+hip/valley;robnik/žlota
+Hoffmann-Schwalbe & Bohrung;
+Höhe;višina
+Höhe <0.00> = roofplane;
+Höhe Dachverschalung;
+Höhe der Installation;višina instalacije
+Höhe Gurtwicklerfräsung;
+Höhe in Pfette;
+Höhe Rauchabzug;višina tuljave
+Höhe Sturz;
+horizontal;vodoravno
+Horizontal;vodoravno
+Horizontal alignment;vodoravna poravnava teksta
+Horizontal Alignment;vodoravna poravnava teksta
+horizontal bottom;vodoravno spodaj
+Horizontal bottom;vodoravno spodaj
+Horizontal Distance Between Naillines;
+Horizontal Gap;
+Horizontal Offset;horizontalni odmik
+Horizontal Offset Blocking;
+Horizontal Offset Cut;
+horizontal top;vodoravno zgoraj
+Horizontal top;vodoravno zgoraj
+horizontale Ausrichtung;horizontalna smer
+horizontalen Riegel streckem;
+House depth;poglobitev čepa
+House gap;
+House group;grupa v projektu
+House level;
+House milling;
+House open;
+Housing depth;globina poglobitve v steber
+Housing Depth 0;
+Housing Depth 2;
+HSB25;
+hsbCAD has set the coordinate system to the current UCS.;
+HSBDESC2;
+hsbIntelliSelect;
+HTT16;
+HTT22;
+Hundegger;
+Hundegger Alignment;poravnava na Hundegger-ju
+HW;vezni material
+I-Beam is not a beam of an element.;
+I-Beam is not in same plane with -Beam.;
+Icon;
+Iconseite;
+Iconside;
+If beam is smallest that expected by manufacturer, a measure of tolerance can be added;
+If no density table has been created yet, use 'hsbDensityDefinition' to create one;
+If the element will be aligned with Z-world the origin of the element will be projected on this floor level.;
+I-Layer;
+In & Outside;
+In positive direction Angle 2(C), and in negative direction Angle 1(C).;
+Include corner beams;
+include sloped beams of frame;skupaj s poševnimi tramovi v okvirju
+Incorrect beam orientation.;
+Incorrect selection.;
+Incorrect user input.;
+Increment;
+Index;
+Info;
+Information;informacija
+Inkjet;tiskalnik
+innen;znotraj
+Insertion Height;
+Insertion Point;vnosna točka
+insertion point;
+Insertion point has been moved;
+Insertion point is out of range;
+Insertion point of table;vnosna točka tabele
+InsertPoint;vnosna točka
+Inside;znotraj
+inside zones with overshoot;znotraj cone prepisati
+Installation;napeljava
+Installation 1;napeljava 1
+Installation 2;napeljava 2
+Installation 3;napeljava 3
+Installation 4;napeljava 4
+Installation 5;napeljava 5
+insulation;
+Insulation;
+Int;
+integrierter Rollo;
+IntelliSelect;
+intersection of chimney;presečišče dimnika
+intersection too small.;
+Invalid Construction, needs to have bottom beams with code 'U' and top beam with code 'A';
+Invalid Selection of Elements;
+invalid selection!;
+invalid, check properties;
+is a satellite tsl;
+is not calculated or does not have valueid beams;
+ISB-"+arSf[0]),T("ISB-"+arSf[1]),T("ISB-Maxi;
+ISB-Maxi;
+ja;da
+Ja;da
+Jack;pokončnik
+Jack Over Ope;pokončnik nad odprtino
+Jack over opening;pokončnik nad odprtino
+Jack under opening;pokončnik pod odprtino
+Jacks over Ope;pokončnik nad odprtino
+Jacks under Ope;pokončnik pod odprtino
+J-Layer;
+Kabelführung versetzen;voditi vodnik zamaknjeno
+Kabelschacht;jašek vodnikov
+Kaminaussparung mit Ausschnitt;
+Kaminaussparung nur Auswechslung;
+Kamintyp;tip dimnika
+Kammnägel;žebelj
+Kant Links-Boven;
+Kant Links-Onder;
+Kant Rechts-Boven;
+Kant Rechts-Onder;
+Keep link;
+Keep link to;
+Keep link to GT;
+Kehl- oder Deckenbalken wählen (optional);
+kein;brez
+Kein;brez
+keine;ne
+Keine;ne
+Kette;
+Kette lotrecht;zbirno pravokotno
+Kette parallel;zbirno vzporedno
+Key;
+KF;
+kg/Hook;
+King Stud;nos.pokončnik ob odprtini
+klein;
+Klotz;
+Klotzbreite;
+Knagge;
+konnte nicht erkannt werden. Bitte wählen Sie den Typ manuell aus.\n;
+KR 135;
+KR 135 L;
+KR 285;
+KR 285 L;
+KR 95;
+KR 95 L;
+KT;
+kurz;
+Label;označba
+label;označba
+Ladder on T-Junction;oznaka na T spoju
+lang;
+Länge;dolžina
+Länge Ortgangtafel;
+Längentoleranz;toleranca dol.
+Langloch;izvrtina
+Lasche;
+Lateral Offset Bottom Groove;
+Lath;letev
+Lattung;letvanje
+Layer;ravnina
+Layout;
+L-bearing;L-nastavek
+Left;levo
+left;levo
+Left & Right;levo in desno
+left And right;levo in desno
+left bottom;levo spodaj
+Left stud;levi pokončnik
+left to right;z leve na desno
+left top;levo zgoraj
+Length;dolžina
+Length bottom;dolžina spodaj
+Length bottom mill;
+Length bottom mill header;
+Length bottom mill plate;
+Length connection;
+Length Connector;dolžina priključka
+Length of free Steel strap;Dolžina poljubne oblike pločevine
+Length of Rooflines;dolžina strešnih linij
+Length top;
+Lifting Device;strešno okno
+Light outlet;
+Limit Sheeting Thickness;
+Line;črta
+Linecolor;barva linij
+Linetype;
+linke Stütze wählen;izberi levi pokončnik
+linked with;
+links;levo
+Links;levo
+Links + Rechts;levo in desno
+Links en Rechts;
+Lintel;
+list of assignments (read only);
+Load;
+Location;pozicija
+Lochblech;perforirana pločevina
+Logs;Bruna
+Longest;najdaljši
+Longitudinal alignment;vzdolžna smer
+Lotrecht;pravokotno
+Lower;spodnji
+Lower left corner;levi spodnji kot
+Lower Saw Margin;
+LTM-Luefter mit Einbau;
+LTM-Luefter nur Auswechslung;
+LTT20Br;
+Luft;zračnost
+Luft Plattenzonen;
+Luft Ständer;
+m2;
+Maatvoerings Style;
+Male;
+Male beam;
+Male Beam cut depth;
+Male depth can not be used!;
+Male Tolerance;toleranca moški
+Markierung;ris
+Marking + Number;ris in št.
+Marking + Text;ris in tekst
+Marking Saw;
+Marking Text;označitveni tekst
+Master;
+Master/Slave Relation;
+Material;material
+Material " + " " + "Zone" + " 1;Materijal " + " " + "Cona" + " 1
+Material " + " " + "Zone" + " -1;Materijal " + " " + "Cona" + "- 1
+Material " + " " + "Zone" + " 2;Materijal " + " " + "Cona" + " 2
+Material " + " " + "Zone" + " -2;Materijal " + " " + "Cona" + " -2
+Material " + " " + "Zone" + " 3;Materijal " + " " + "Cona" + " 3
+Material " + " " + "Zone" + " -3;Materijal " + " " + "Cona" + " -3
+Material " + " " + "Zone" + " 4;Materijal " + " " + "Cona" + " 4
+Material " + " " + "Zone" + " -4;Materijal " + " " + "Cona" + " -4
+Material " + " " + "Zone" + " 5;Materijal " + " " + "Cona" + " 5
+Material " + " " + "Zone" + " -5;Materijal " + " " + "Cona" + " -5
+Max Area;max površina
+max. Height;max višina
+max. Länge;max dolžina
+max. length;max dolžina
+max. Length;max dolžina
+maximal offset from;max odmik
+Maximum;max
+maximum spacing between the nails;
+maxmal offset from;maksimalen odmik od
+Merging Gap;
+Metalpart Notes;vezni material Opomba
+MFB;
+Mid Offset;odmik od sredine
+Midden;
+Middle;sredina
+Mill;poglobiti
+Mill completly;
+Mill zone 0 in zone;
+Milled in female beam;odrezati 2.tram (ženski)
+Milled in male beam;odrezati 1.tram(moški)
+Milling;zarezati
+Milling depth;
+Milling Depth;
+Milling Height;
+Milling Length;
+Milling on opposite side;utorjenje na nasprotni strani
+Milling width;
+Milling Width;
+milling with overshoot;
+min. Distance;
+min. length;min. dolžina
+minimal Beam Section;
+Mirror read direction;zrcali kotirnice
+Mirror Read Direction;
+Mirror X-Axis;zrcali po x
+Mirror Y-Axis;zrcali po y
+mirrored;
+Mirroring;zrcalno
+Missing beam.;
+missing density definition;
+Missing link;
+mit Grifftasche;
+mit Horizontalschnitt;
+Mitre connection;
+Mitre Connection Detail;
+Mittig;sredina
+mittig;sredinsko
+Mode;način
+Model;tip
+Modell;tip
+Modelspace;
+modified;
+Module;vezava
+Module bottom field (0=even distribution);
+Module inbetween fields (0= quantify fields);
+Module inbetween vertical fields (0= quantify fields);
+Module left field (0=even distribution);
+Module right field (0=even distribution);
+Module top field (0=even distribution);
+Montage;
+more to select;
+Moves the Drills in negative connection direction to create mounting tension;
+Multiple Materials;
+Multiple Zones;
+nach;
+Nagel;žebelj
+Nail;žebelj
+Nail Length;dolžina žeblja
+Nailing;
+Nailing distance;
+Nailing distance;
+Nailing Offset;
+Nailing Offset Length;
+Nailing Offset Side;
+Nailing Offset Side Valley  Zone -1;
+Nailing Offset to Valley Zone -1;
+nailingline;
+Nailingline;
+Naillines;
+Nails;žeblji
+nails;žeblji
+Name;ime
+negative;negativno
+nein;ne
+Nein;ne
+netto;neto
+Next point;naslednje mesto
+Next point (Defines Direction);naslednje mesto (označi nazaj)
+NH;
+NH S10;
+NHT Special Screw;
+Niet genoeg punten gevonden.;
+No;ne
+NO;ne
+no;ne
+No bottom mill first log;
+No CNC tools will be appended;
+No connecting beams found.;
+No connection found.;
+No contact between main corner;
+No contact between main corner and element;
+No contact between the fourth wall and main corner found!;
+No element found, TSL will be removed;
+no elements found;
+No hsbData is linked to the opening.;
+no interscting rafters found;
+No intersecting beam found at element;
+No intersection at Insertion point. Tool will be deleted.;
+No objects of type;
+No objects with color;
+No plate found, toolwill be deleted;
+No Roofplane found;
+No top mill last log;
+No valid and numbered metalpart could be found.;
+No valid beam found!;
+No valid elememt found;
+No valid element or opening found.;
+No valid installations found;
+No.;št.
+Nogging;
+NoNail;
+NoNail Extension;
+None;nič
+none;nič
+None of the existing groups has a link to the LiveSection;
+None of the existing groups has a linkt to the LiveSection;
+not defined;ni določeno
+Not enough vertices.;
+not found in definition.;
+Not valid;
+NOTE;
+NOTE:;
+Notes;opomba
+Number;število
+Number base drills;
+Number baseHeight drills;
+Number of beams selected;
+number of boxes;
+Number of Drills;
+Number of drills;
+Number of drills (at least two);
+Number of drills (at least two)?;
+Number of nails;število žebljev
+Number of Nails is the maximum allowed. Minimum is 14;
+Number of Nails per Hardware;
+Number of Pegs;
+Number of Steps;število korakov
+oben;zgoraj
+obere;zgornji
+Object;objekt
+Object Color;barva objekta
+Object to Select;izberi objekt
+Objects;objekt
+objects to dim;izberi objekt dimenzioniranja
+octagon;
+of connecting beam;
+of zone 1;
+Off;
+Öffnungen;OK/VR
+Öffnungen mit Beschriftung;odprtina z opisom
+Öffnungsstiel;
+offset;odmik
+Offset;odmik
+Offset along axis;odmik po osi
+Offset at end;odmik od konca
+Offset at start;odmik od začetka
+Offset baseline;
+Offset Between;
+Offset between drills;
+Offset Bottom Mill;odmik pofrezanja zgoraj
+Offset Bottomm Mill;
+Offset Chimney Head;odmik dimniške glave
+Offset Diameter;
+Offset Diameter / Width;
+Offset Dimline;
+Offset drill;
+Offset drill plate;
+Offset Factor;velikost odmika
+Offset from axis;odmik od osi
+offset from baseline to center of base drill;
+Offset from Beam;odmik trama
+Offset from beam center;
+Offset from Bottom;odmik spodaj
+Offset from center;odmik sredina
+Offset from Center;odmik sredina
+Offset from Mainroof:;
+Offset from mid;odmik od sredine
+Offset from Origin;odmik od začetka
+Offset Gurtwicklerfräsung;
+Offset in Depth;
+Offset in female X axis;
+Offset in Length;
+Offset in male X axis;
+Offset length;toleraca dol.
+Offset Noggin;odmik dod.elektro trama
+Offset of Steel strap;Odmik poljubne oblike pločevine
+Offset purlin anchor back;zadnji odmik križnega sidra
+Offset purlin anchor front;sprednji odmik križnega sidra
+Offset roller blind;
+Offset Sheet;
+Offset Symbol;odmik simbola
+Offset Text Location;odmik teksta
+Offset to birdsmouth;
+Offset to end;
+Offset to start;
+Offset View;
+Offset Zone 1:;
+ohne Rollo;
+OK;
+OK FFB;debelina tlakov
+Omtrek;
+On;
+on beam;
+On One Side;samo ena stran
+on section line;
+One;ena
+One can set multiple zones to generate a bill of material by entering the zone index (-5...+5).;
+One cut;en rez
+Only Mill Intersect;
+Only nailing lines will be stretched which intersect in its;
+Only nailing lines with no more than 2 vertices are supported;
+Opening;odprtina
+Opening has too much overlap with beam. (Max 0.5 * beamheight.);
+Opening weight;teža odprtine
+Openings;odprtine
+opposite contact face;nasprotna stran zveze
+Opposite Icon;
+opposite Iconside;
+Opposite Iconside;
+opposite Side;
+Option 1;opcija 1
+Option 2;opcija 2
+Option to define the beam of the beamcut;
+Option to define the location of the beamcut;
+optional;opcija
+or;ali
+order X-direction;smer x
+order Y-direction;smer y
+Orientation;smer
+Orientation of Height;orientacija po višini
+Orientation of Length;orientacija po dolžini
+Orientierung;orientacija
+Origin of element;začetek od elementa
+Origin of zone;začetek od cone
+Ortgang;čelni napušč
+out of range;nepravilno
+Outlet outside;zunanja vtičnica
+Outside;zunaj
+outside zones with overshoot;zunaj cone z prepisom
+Overall;vse
+Overhang left;
+Overhang right;
+Overrule description;
+Overshoot;prestreliti
+Overshoot Sawlines;
+Overwrite existing details;prepisati obstoječ detajl
+PANLAT;strešno letvanje
+Paperspace;
+Parallel;vzporedno
+Parallel to Section Line;vzporedno z linijo prereza
+Path;
+Path seperators must be given as double backslash '\\' !;
+Pcs;komadi
+Peg;trn
+Peg Bm 0 Start;
+Peg Bm 2 Start;
+Peg diameter;premer
+Peg Diameter;
+Peg Edge Offset;
+Peg Number;število izvrtin
+Peg offset X;odmik izvrtine X
+Peg offset Y;odmik izvrtine Y
+Peg Qty.;
+Peg quantity;število izvrtin
+Peg Spacing;razmak izvrtin
+Peg spacing;
+pentagon;peterokotnik
+Perpendicular;Pravokotno
+Perpendicular Male Cut;
+perpendicular to beam;pravokotno na tram
+Perpendicular to RCS;pravokotno na strešino
+Perpendicular to Section Line;pravokotno na linijo prereza
+Perpendicular to WCS;Pravokotno na W UCS
+perpendicular to WCS;Pravokotno na W UCS
+Pfette auswählen;izberi lego
+Pfettenklotz;
+Pine;
+Place extension lines;dodaj podaljšane linije
+Plan info;
+Plant;
+Planview;
+Plate;lega
+plate(s) selected;
+Please add hsbData to it and try again.;
+Please add Sections to at least one group and recalc this tsl;
+Please check connection between element;
+Please check element number;
+Please check wall intersection between:;
+Please check wall intersection.;
+Please define a valid coordinate system.;
+Please enter a valid group name or make a group current.;
+Please specify location of density table;
+Please update;
+Please update <hsbCompany>\Wall\OLUX-WuP-AggregatZuordung.xml;
+Point;točka
+Polyline;
+Pos;pozicija
+Pos.;pozicija
+Posnum text;pozicija št. Teksta
+PosNums in PS;
+Post;steber
+Pre-Galvanised Mild Steel;
+Primary sortkey;osnovni ključ sortiranja
+Profil;
+Profile;
+Profile not found!;
+Projection of Section;projekcija prereza
+Properties of the linked metalpart(s) have changed.;
+Property;lastnost
+Protrusion;zagozda je širša za
+PTEND;
+PTSTART;
+Punkt auf Gratsparrenseite 1 wählen;
+Punkt auf Gratsparrenseite 2 wählen;
+Purlin anchor;križno sidro
+Qty;kosov.
+Qty;kosov
+Qty Drills;
+Qty fields (0=declare inbetween module);
+Qty Nails;število žebljev
+Qty nails at end;število žebljev na koncu
+Qty nails in between rafters;število žebljev med špirovci
+Qty vertical fields (0=declare inbetween module);
+Quantity;Kosov
+Quantity of 0 calculated, change values.;
+Quantity of Doves;
+quarter;
+Querschnitt;prerez
+RA;
+RA2;
+Rabbet;špirovec
+Rabbit;
+Radius;
+Rafter;
+Rahmenstärke;
+RAL Color;barva po RALU
+Range hsbIntelliSelect;
+Raummaße;vezava
+Raute;okvir
+read &hardware;
+Read Map;
+READONLY;
+rechte Stütze wählen;izberi desni pokončnik
+rechts;desno
+Rechts;desno
+Reference;
+Reference Floor Level;
+Reference height to;referenčna višina do
+Reference zone;
+Reference Zones;referenčna cona
+Reference-zone;referenčna cona
+Referenz;referenca
+Referenz + ADT-Hülle bei Gehrungen;Referenčna točka+ADT-ovojnica "gerunga"
+Referenzpunkt Bemassung;referenčna točka dimenzioniranja
+Referenz-Zone;referenčna cona
+Remove;odstrani
+Remove Beam;
+remove eavearea from local database;
+Remove Point;odstrani točko
+Report;poročilo
+Requires 2 elements!;
+Requires contact between seected studs and the bottom and top plate;skupina
+Revision Opening;
+RFB;
+Richtung;smer
+Ridge;sleme
+Ridge Line;slemenska linija
+Ridge rafter shoulder cannot be processed on machine!;
+Right;desno
+right;desno
+right bottom;desno spodaj
+Right stud;desni pokončnik
+right to left;z desne proti levi
+right top;desno zgoraj
+Rispe;
+Riß;ris
+Riß mit Bezeichnung;ris in tekst
+Riß mit Stabnummer;ris in pozicija
+Rolloausrichtung;
+Rolloholz;
+Rollotyp;
+Roof;streha
+Roof Angle;naklon strehe
+Roof area;površina strehe
+Roof Group;strešna skupina
+Roof Name;
+Roof no Valid;
+Roof Pitch;višina strehe
+Roof Reference Height;referenčna višina strehe
+Roofline;
+Rooflines;
+Roofs don't have a valid intersection;
+Rotation;rotacija
+Rotation angle;kot rotacije
+round;okroglo
+Row # Data;
+Row Height;višina vrste
+Rückschnitt;odmik od stojine profila
+rw. Obh.;
+s. Obh.;
+Sackloch 2 Durchmesser;premer podložke 2
+Sackloch 2 Tiefe;debelina podložke 2
+Sackloch Tiefe;debelina podložke
+Satellite TSL;
+Save Settings;shrani nastavitev
+Saw;zažagati
+Saw & Mill;
+Saw zone 0 in zone;
+Sawline;
+Sawline bottom;
+Sawlines static;
+Scale;merilo
+Scale of Symbol;
+Scale of the selected viewport;
+Scale Symbol;velikost simbola
+Schlitz ganz durch;zareza skozi
+Schlüsselschraube;
+Schlüsselschraube 16 x 220;
+Schlüsselschraube 16 x 260;
+Schornsteinreinigungsöffnung;
+Schraube;vijak
+Schrauben;vijak
+Screen;
+Screw;vijak
+Screws;vijak
+screws;vijaki
+Sechskantholzschraube;
+Second;drugi
+First;prvi
+Secondary sortkey;drugi ključ sortiranja
+section;
+Section Depth;globina prereza
+Section Height;višina prereza
+Section Height below Section Line;višina prereza pred linijo reza
+Section info;
+Section view;
+seilticher Versatz;
+Seite;stran
+Seite 1;stran 1
+Seite 2;stran 2
+Seite Putztüre;stran čistilnih vrat
+Seite Rauchabzug;stran odvod dima
+seitlich;
+seitlicher Versatz;
+Select  female beam;
+Select  male beam;
+Select (optional) roofplane openings, (optional) plines which describe openings;
+Select _ Beam;
+Select | Beam;
+Select 2 beams;
+select 2 elements;
+Select 2 elements;
+Select 2 plates;izberi dve plošči
+Select 2 plates or a set of rafters;
+Select 2 tie beams;izberi dvoje klešče
+Select a 2 sips;
+Select a beam;
+Select a beam or the referencing element;
+Select a beam.;
+Select a Floor/Roofplane or a closed polyline;
+Select a hsbViewport;
+Select a point.\nNOTE: This point becomes the upperleft corner of the bill of material.;
+Select a set of beams;
+Select a set of beams and sheets;
+Select a set of beams to exclude;
+select a set of details;
+Select a set of elements;
+Select a set of entities;izberi objekt
+Select a set of exclusive beams to connect;
+Select a set of Panels;
+Select a set of plates;
+Select a set of polylines;izberi polilinijo
+Select a set of rafters;
+Select a set of sheets;izberi ploščo
+Select a set of walls;izberi steno
+select a set rafters;
+Select a starting point;
+Select a viewport;
+Select a viewport.;
+select additional beam (optional);
+select additional beams (optional for non-perpendicular beams);
+select additional elements (optional);
+Select additional reference points (optional);
+Select ADT Wall;izberi ADT steno
+Select an element;
+Select an end point;
+Select an insert point.;
+Select an insertion point;
+Select an insertion point.;
+Select Base Point;
+select base point;
+select beam;izberi tram
+Select beam 0;izberi tram 0
+Select Beam 1;izberi tram 1
+Select beam 1;izberi tram 1
+Select Beam 2;izberi tram 2
+select beam to stretch to;
+select beam(s);
+Select Beam(s);
+Select Beamcode to be shown:;
+Select beams;
+Select beams and plines;
+Select beams to add;
+Select beams to exclude;
+select blocking;
+Select boards;
+Select brace;
+Select Child Roofelement;
+Select closed pline;
+Select closed pline(s);
+Select closed polyline;
+Select destination origin;
+Select dim point;izberi točko dimenzioniranja
+Select dim point to remove;
+Select Eave Areas;izberi površine žlebov
+Select Eave Areas + Rooflines;izberi površine žlebov+strešne linije
+select Element;izberi element
+Select Element;
+Select element;
+select element;
+Select Element(s);
+Select Elements;
+select elements;
+Select elements;
+select end point;
+Select end point of slot path;
+Select end point.;
+select endpoint;
+Select Endpoint;
+Select Entities;izberi objekt
+Select entities;
+Select Entity;
+Select exclusion beams;
+Select extra point;
+Select Female Beam;
+Select female beam;
+Select first beam;
+Select First Beam;
+Select first distribution point;
+Select first point of section line;
+select first rafter;
+Select first reference point;
+select first reference point of dimension;
+Select Glass-Sheet;
+Select higher element;
+Select hip rafter;izberi robnik
+Select hsbTslDimLine;
+Select insert point;
+Select Insertion Point;izberi vnosno točko
+Select insertion point;vnosno točko
+select insertion point;
+select insertion point at bottom side of first beam;
+select insertion point at top side of first beam;
+Select insertion point of section;
+Select insertion point of table;
+Select left distribution point;
+select left stud;izberi levi pokončnik
+Select lower element;
+Select lower left corner of section in viewport;
+Select Main Element;
+Select Main Panel;
+Select Main roof;
+Select Male Beam;
+Select male beam;
+Select male beam(s);
+Select male beams;
+Select mid plate;
+Select Mode 'By Color' to dim other objects or to filter for certain entities;
+Select nailing lines;
+Select next point;
+select one beam;
+Select one Object of zone to cut;
+Select Openings;izberi odprtino
+Select openings by clicking in the opening;
+select optional a closed polyline;
+Select optional beam;
+Select optional Gable Element;
+Select optional reference point;izberi referenčno točko
+Select optional reference points;izberi referenčno točko
+select optional split point;
+Select origin;
+select plate;izberi lego
+Select plate;izberi lego
+Select Plate;izberi lego
+Select Plates;
+Select plines;
+Select Point;
+Select point;
+Select point for shop drawing;
+Select Point on outer side;
+Select point on outer side;
+Select point on section line;
+Select point on x-axis;
+Select point on y-axis;
+Select point that determines the depth of the slot;
+Select points;izberi polilinijo
+select points;izberi točko
+Select polyline;izberi polilinijo
+select polyline;
+Select post;
+Select rafter;izberi špirovec
+Select rafter at mid plate;
+Select rafter at top plate;
+select rafter(s);izberi špirovec
+Select reference beam;izberi referenčni tram
+Select reference for dimension;
+Select reference point;izbira referenčne točke
+Select Reference Point;izbira referenčnega elementa
+Select reference point of chimney text;
+select reference point of dim;
+Select referenced element.;
+Select right distribution point;
+select right stud;izberi desni pokončnik
+Select Roofelement;
+Select Rooflines;
+Select rooflines and/or eave areas;izberi strešne linije in/ali površine žlebov
+select roofplane;
+Select roofplanes;
+Select roofplanes and (optional) hsbRPxx-Tsl's to delete;
+Select roofplanes and (optional) tsl's to delete;
+Select sawline from detail;
+Select second beam;izberi drugi tram
+Select Second Beam;
+Select second distribution point;
+Select Second Element;izberi drugi element
+select second point;
+Select second point of section line;
+select second rafter;izberi drug špirovec
+select second reference point of dimension;
+Select second reference point. (defines direction);
+Select Section;izberi prerez
+Select Sheet;izberi ploščo
+Select sheets;izberi ploščo
+Select sips;
+Select start point of slot path;
+Select start point.;
+select startpoint;
+Select Startpoint;
+select stretch beam explicitly;
+select target point;
+Select the end point.;
+Select the kneewall plate;
+Select the starting point;
+Select the type of scarf joinery.;izberi tip gerberjevega spoja
+Select the viewport from which the element is taken;
+Select the viewport from which the element, and possibly active zone is taken;
+Select the viewport that holds the element.;
+Select three beams;
+Select top plate;
+Select Traufpunkt;
+Select TSLs;izberi TSL
+Select tsl's;izberi TSL
+select two elements;
+Select two male beams;
+Select two points for direction. Select first point;
+Select upper left point of rectangle;
+Select valley rafter;izberi žloto
+select wall  or polyline;
+Selected Cuts;izberi rez
+selected window / door style and insert TSL again.;
+Selecteer een viewport;
+Selection;
+Selection Mode;
+Set Reference;določi izhodišče
+Sets Alignment of dimlines;
+Sets the color of the detail information;
+Sets the detail used at bottom;
+Sets the detail used at top;
+Sets the distribution of the element;
+Sets the width of the horizontal beams;
+Sets the width of the vertical beams;
+SF Blocking;
+SF Bottom Plate;spodnja pasnica
+SF Top Plate;zgornja pasnica
+Shape;oblika izreza
+Sheet;plošča
+sheet number;št. Plošče
+Sheeting;plošča
+Sheeting Length;dolžina plošče
+Sheeting Width;širina plošče
+sheeting zone (0 = all);cona plošč (0=vse)
+Sheeting zone 1;plošče cone 1
+Sheeting zone 10;plošče cone 10
+Sheeting zone 2;plošče cone 2
+Sheeting zone 3;plošče cone 3
+Sheeting zone 4;plošče cone 4
+Sheeting zone 5;plošče cone 5
+Sheeting zone 6;plošče cone 6
+Sheeting zone 7;plošče cone 7
+Sheeting zone 8;plošče cone 8
+Sheeting zone 9;plošče cone 9
+Sheeting zone to nail;
+Sheets;plošča
+Sherpa;
+Sherpa-Spezialschraube;
+Sherpa-Verbinder Typ;
+Shoe cannot be used!;
+Shorten Drill;
+Shortest;najkrajši
+Should be turned off after setup.;
+Shoulder depth;globina naslona
+Shoulder height;višina naslona
+Show;pokaži
+Show Angle;pokaži kot
+Show angles;pokaži kot
+Show Centroid;
+Show Components;
+Show connecting elements;
+Show construction preview;pokaži vezni element
+Show description;Pokaži opis
+Show Details;pokaži podrobno
+Show Dimension;pokaži dimenzije
+show dimensioning;
+Show Dimlines;
+Show flag always;
+Show Graphics;
+Show Grid;pokaži rastersko mrežo
+Show guidelines;
+show Header Height;pokaži višino preklade
+Show Holes;
+Show Hook;
+Show in hsbBOM;
+Show in Zone;
+Show Info;
+Show Length;pokaži dolžino
+Show Log PosNum;
+Show Nail Qty;pokaži število žebljev
+Show numbering beams;pokaži številke tramov
+Show numbering sheeting;pokaži številke plošč
+Show only in BOM;pokaži samo v popisu
+Show Outline Room;
+Show Perimeter;pokaži obseg
+Show plan view information;
+Show Plate Elevation;pokaži višino plošč
+Show PosNum;pokaži poz.številke
+Show PosNum and Size;pokaži poz.številke in velikosti
+Show PosNum and Text;pokaži poz.številke in tekst
+Show PosNum Beams;pokaži poz.številke za tramove
+Show PosNum Sheets;pokaži poz.številke za plošče
+Show PosNum TSLs;pokaži poz.številke za TSL-je
+Show Profile;
+Show Room Name;pokaži ime prostora
+Show Section Body;pokaži telo prereza
+Show Section Height of Horizontal Beams;pokaži višino prereza za vodoravne tramove
+Show setup graphics;
+Show sheets;pokaži plošče
+show Sill Height;pokaži višino parapeta 
+Show Sill/Header Elevation;pokaži višino parapeta in preklade
+Show Size;pokaži velikosti
+Show Size of Area;pokaži velikost površine
+Show size of openings;pokaži dimenzije odprtine
+Show tilelath;
+Show timber;
+Shows a rectangle of 100 drawing units to setup the tsl.;
+Side;stran
+Side Marking;stran risa
+Side of delta dimensioning;stran osnovnega kotiranja
+Side of description;stran napisa
+Side of dimensioning text;stran kotirnega teksta
+Side of Installation;stran instalacije
+Side of Text Location;lokacija števike
+side of the element.;
+Sill;parapet
+Sill & Header;
+Sill h.;višina parapeta
+Sill Height;višina parapeta
+Sillheight;višina parapeta
+Simpson galvanized round wire nails;
+Simpson nails;
+SIMPSON-Zuganker;SIMPSON-sidrni kotnik
+Single;enojen
+Single edge;
+single scarf joint;enojni gerberjev spoj
+Single slot;
+Sink hole;
+Site;
+Skalierung;merilo
+Skalierung Symbol;merilo simbola
+SKD;
+Slave;
+sloped beams;poševni tram
+Sloped Connection Detail;
+Sloping rafter;poševni špirovec
+Slot blade thickness;
+Slot gap;
+Slot thickness;
+Sockelhöhe;višina podnožja
+Solid wall;
+Sonderhöhe;
+Sort List;
+Sort mode;tip sortiranja
+Spacing;
+Spacing nailingline;
+Spannschloss;
+Sparrennagel;špirovski žebelj
+Special height;specialna višina
+Special Opening Style;
+Splayed Top Plate - Left;poševni zgornji tram levo
+Splayed Top Plate - Right;poševni zgornji tram desno
+Spline Heigth;
+Spline length;dolžina zagozde
+Spline Reveal;
+Spline thickness;debelina zagozde
+Spline Width;
+Spline width;širina zagozde
+split top plate if needed;
+Splits;
+squared;štirikotno
+SSK 10 x 220;
+Stab wählen;
+Stabdübel;
+Stahl, verzinkt;Pocinkano železo
+Stahlträger;
+Standard;
+Ständer;
+Ständer vernageln;
+Start;začetek 
+Start at Height;začni na višini
+Start dimensionsing;začetek kotiranja
+Start Number;
+Start Number Log Course;Začetna številka bruna
+Starting Height;Začetna višina
+Steel;Pocinkano železo
+Steel strap;perforirana pločevina
+Steel, zincated;
+Steel, zinced;
+Stehbolzen kurz;
+Stehbolzen lang;
+Steigende Traufe;poševni kap
+Stellbrett;
+Step;korak
+Steps;korak
+Stickframe;
+Stiel;cona
+Stiele;pokončnik
+Stirnblatt oben offen;poglobitev spodaj odprta
+Strapping;
+stretch header (on/off);
+stretch horizontal beam;
+Stretch male timbers;raztegni horizontale
+stretch offset;
+String;
+String must not contain Elementcode!;
+Stück;
+Stud;pokončnik
+Stud;pokončnik
+Stud - Panel Left;pokončnik stene levo
+Stud - Panel Right;pokončnik stene desno
+Studs;pokončnik
+Studs on Left End of Panel;pokončnik na levi strani stene
+Studs on Right End of Panel;pokončnik na desni strani stene
+Sturz;
+Sturz:;preklada
+Sturzmaterial;material preklade
+Sturzriegel;
+Stützenfuß;čevelj stebra
+Sublabel;karakteristika
+Sublabel 2;karakteristika2
+Sublabel2;karakteristika2
+Sum;Vsota
+Supporting Beam;dodatni pokončnik ob odprtini
+Supporting beam;pomožni tram
+Supporting Breams;pomožni trami
+Swap direction;
+Sweep;krožno
+Switch;obrni
+Switch Connector;obrni zvezo
+Switch Purlin anchor;obrni križno sidro
+Switch side;obrni stran
+Symbol;
+Symmetric Spline Length;
+Table header;glava tabele
+Table Header;glava tabele
+Table headHeightder;višina glave v tabeli
+Tapetentür;
+T-Connection;T zveza
+T-Connection Detail;
+tell me something;
+Template;
+TENGEL;
+Tenon depth;globina čepa
+Tenon lateral offset;stranski odmik čepa
+Tenon offset (lateral);odmik čepa od osi
+Tenon offset 1;odmik čepa 1
+Tenon offset 2;odmik čepa 2
+Tenon offset bottom;odmik čepa spodaj
+Tenon offset top;odmik čepa zgoraj
+Tenon width;odmik čepa zgoraj
+Terrassentür;
+Tertiary sortkey;tretji ključ sortiranja
+Text;tekst
+Text Alignment;poravnava teksta
+Text can be changed in the OPM;
+Text Heigth;višina teksta
+Text Position;pozicija teksta
+Textalignment;poravnava teksta
+Textcolor: Column header;barva pisave za glave stolpcev
+Textcolor: Content;barva pisave za vsebino stolpcev
+Textheight;
+TextHeigth;višina teksta
+Thank you for selecting jig;
+The actual Instance of the TSL will be now deleted;
+The appearance of all written information is dependent from the dimstyle;
+The C and the end indicates the complementary angle.;
+The command will be terminated now;
+The connection could not be determined;
+The Connection Type will be changed to:;
+The Connection Type will be changed to:;
+The Connection Type will be chnaged to:;
+The contact face is too small;
+The cross Section of the beam has not the right size;
+The detail definition will be removed as this tsl will control the properties.;
+The element length of;
+The insertion can only be done by the tsl;
+The plates may not be parallel;
+The selected coordinate system is not valid.;
+The selected destination coordinate system is not valid.;
+The selected opening does not have a rhomb shape!;
+Thickness;debelina
+Thickness Blocking;
+Thickness of free Steel strap;Debelina poljubne oblike pločevine
+This group is already linked to an element.;
+This opening has already the same tsl linked to it!;
+This option allows multiple entries. Seperate entries by ';';
+This parameter is only active if;
+This property allows you to shorten the straps below the maximum value;
+This tsl requires 2 plates and a hip rafter;
+This TSL requires hsbVB to be inserted.;
+Tiefe;
+Tiefe (0 = Plattenstärke);
+Tiefe 1 anbohren;
+Tiefe Ausblattung;globina pofrezanja
+Tiefe Ausfräsung;globina pofrezanja
+Tiefe Blatt;
+Tiefe Dose;
+Tiefe in Pfette;
+Tiefe Installation;globina istalacije
+Tiefe Schlitz;
+Tiefen-Addition;
+Timber;tram
+T-Layer;
+to;
+To use this option you must enable the option:;
+Toggle view direction;
+Tolerance;toleranca širine
+Toleranz oben;toleranca zgoraj
+Fuge Trägerkante;odmik od profila
+Tolerance width;toleranca širine
+Tool;orodje
+Tool at Bottom;
+Tool will be deleted;orodje bo izbrisano
+Tool will be deleted.;
+Toolindex;indeks orodja
+Tooling bottom;
+Tooling index;znak orodja
+Tooling Index;znak orodja
+tooling index corner milling;
+tooling index milling zone 0;
+Tooling zone for zone 0;Orodje cone za cono 0
+Tooling Zones;
+Toolingindex;
+Tools;orodje
+Top;zgoraj
+top;zgoraj
+Top Length;dolžina zgoraj
+Top Milling in Male Beam;zareži zgoraj moški del
+Top offset;
+Top Plate;zgornja pasnica
+Top Rail;
+top to bottom;od zgoraj navzdol
+total area;skupna površina
+Total length;skupna dolžina
+Translate hsbId;prevedi hsb ID
+Transom;menjalnik
+Transon;menjalnik
+trapezoid;
+Traufe;kap
+Traufschalung;napušč
+triangle90;
+Trimmer;
+Tsl;TSL
+TSL;
+Tsl - name;ime TSL-ja
+TSL Name;ime TSL-ja
+TSL PosNum;pozicija št. TSL-ja
+TSL will be deleted.;pozicija št. TSL-ja
+Tsl will be deleted.;
+TSL will be removed;
+tslFilter;TSL filter
+TSL-Name;ime TSL-ja
+Turning direction;smer
+Turning Direction;smer
+Two;dve
+Typ;tip
+Select Beam Type;izberi tip trama
+Type;tip
+Type of area;tip površine
+Type of Fixing;tip pritrditve
+Type of gable;
+Type of object to be dimensioned.;
+Type overwriting;Prepiši samostojno tip
+überschreitet die maximal zulässige Elementlänge;
+UK;
+unchanged;
+Unflipped;
+Ungültige Auswahl, Pfette und Element sind parallel!;
+Ungültige Verbindung.;
+Unit;enota mere
+Universalfräse;
+Unknown;
+Unknown connection.;
+unten;spodaj
+untere;spodnji
+Unterzug wählen;
+Upper;zgoraj
+Upper right corner;
+Upper Saw Margin;
+Ursprung;začetek
+Ursprung Zone;začetek cone
+Use log coordinate system;uporabim koodinatni sistem bruna
+Use optimal shoulder depth;
+UV;
+Vacuum;
+Valid Beams for Tool;
+Valley;žlota
+Valley Line;linija žlote
+Value;vrednost
+Vent;menjalnik nad oknom
+Verankerungsständer;
+Verbinder 07;
+Verbinder 11;
+Verbindertyp;
+Verbindungsmittel;
+Verfallgrat;
+Verfallsgrat;
+Vergrößerung oben;
+Vergrößerung unten;
+Vermassung und Symbole in Wandansicht und Draufsicht;
+Vert. Half Round;
+vertical;navpično
+Vertical;navpično
+Vertical alignment;navpična poravnava teksta
+Vertical Alignment;navpična poravnava teksta
+vertical beams;
+Vertical Gap;
+vertical left;
+Vertical left;navpično levo
+Vertical Offset;navpični odmik
+vertical offset frame;
+vertical right;navpično desno
+Vertical right;pokončno desno
+vertikal;navpično
+vertikale Ausrichtung;vertikalna smer
+vertikale Fingerfräse;navpični prstni frezer
+verzinkt;
+View;
+View Background;pogled ozadja
+View Direction;smer pogleda
+View Number;Oznaka prereza
+virtual sheet;
+visible gap;vidna rega
+voll;
+Volume [m3];volumen (m3)
+von außen;od zunaj
+von oben;od zgoraj
+von unten;od spodaj
+Vorsatzrollo;
+W:;
+W+P Tool;
+W+P ToolEnting;
+Wall or Polyline;stena ali polilinija
+Wand wählen...;izberi steno
+Wandaufbau;
+Wandauflager & Bohrung;
+Wandnummer prüfen;preveri številko stene
+WARNING;opozorilo
+Warning;opozorilo
+WARNUNG;opozorilo
+WBZ;
+WCS;world UCS
+Wechsel generieren;dodam menjalnike
+Wechselholz;menjalnik
+Weight;teža
+Weight [kg];teža [kg]
+weitere;dodatni
+Welt;
+Werkzeug;orodje
+Width;širina
+Width Bottom Groove;
+Width Counterbatten;
+Width Daddo;
+Width Hoffmann;
+Width Inside;širina znotraj
+Width Interior;notranja širina
+Width Milling;
+Width of;širina
+Width of balcony;
+Width of frame;z okvirjem
+Width of Frame;
+Width of free Steel strap;Širina poljubne oblike pločevine
+Width of milling;širina zarezovanja
+Width of Milling;širina zarezovanja
+Width of Step;z korakom
+Width off milling;
+Width Outside;širina zunaj
+Width Rabbet;
+Width Revision Opening;
+Width Side;širina sredine
+will be changed;sedaj bo spremenjeno
+will be deleted now.;sedaj bo izbrisano
+will be deleteted now.;sedaj bo izbrisano
+Windbock;
+window offset;
+Window Rail;okoli okna
+Window Shelf;
+Windrispenband;
+Winkel;
+Winkel Traufnase;
+Winkelverbinder;kotnik
+wird wieder entfernt;
+With;širina
+with;širina
+With course;
+with Course;z kurzorjem
+With Cutback Inthermo;
+with Dimensioning;
+With Mounting Hole;
+with Overshoot;
+with Zone;
+without;brez
+without CNC;brez CNC
+write h&ardware;
+Wrong value for distribution porperty;
+wurde gewählt;
+x GH einbauen IM;
+X offset;x-premik
+X-Axes of Beams must be perpendicular;x os mora biti pravokotna
+X-Axis;x os
+X-Delta;
+X-flag;X-odmik
+XW-Axis;
+Y offset;y odnik
+Y-Axis;os y
+Y-Delta;
+Y-Direction;smer desno y
+Y-direction;smer desno y
+Yes;da
+YES;da
+yes;da
+Y-flag;y-odmik
+Y-Offset;y-odmik
+Y-Offset Number of Logs;y-odmik število brun
+You might want to change the Connection Type to:;
+You must determine the quantity of field or the fixed distribution offset.;
+You must enter a valid name for the symbol;
+You need two different orientations;
+YW-Axis;
+Z" + " " + T("Offset;
+Z1;
+Z2;
+Zapfenabstand außen;odmik čepa zunaj
+Zapfenabstand außen 1;odmik čepa zunaj 1
+Zapfenabstand innen;odmik čepa znotraj
+Zapfenabstand innen 1;odmik čepa znotraj 1
+Zapfenabstand oben;odmik čepa zgoraj
+Zapfenabstand oben 1;odmik čepa zgoraj 1
+Zapfenabstand unten;odmik čepa spodaj
+Zapfenabstand unten 1;odmik čepa spodaj 1
+Zapfentiefe;globina čepa
+Zapfentiefe 1;globina čepa 1
+Z-Axis;
+Z-direction;
+Zimmertür;
+Z-Layer;Z-layer
+Z-Offset;Z-odmik
+Z-Offset Roofplane;Z-odmik od strešine
+Zone;cona
+Zone 6 ausschneiden;
+Zone A;cona A
+Zone B;cona B
+Zone Bemassungsobjekt;cona objekt dimenzioniranja
+Zone C;cona C
+Zone Dimensioning object;cona katero kotiramo
+Zone index;številka cone
+Zone of elementdrill;
+Zone selection;izberi cono
+Zone to nail on;
+Zone:;cona
+Zones;cone
+zones have been successfully appended.;
+Zones to display;
+Zoom Mode;
+Z-Position;pozicija Z
+Z-profil;profil Z
+ZW-Axis;
+zweite Wand wählen;
+Position;pozicija
+generate ;naredim
+zweiten Punkt wählen;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+Dovetail width;širina lastavičjega repa
+Dovetail depth;globina lastavičjega repa
+Offset top;odmik zgoraj
+Offset bottom;odmik spodaj
+Cone;odmik za motažo
+Bottom closed;spodaj zaprto
+Top Closed;zgoraj zaprto
+Select insertion point.;izberi točko vnosa
+Center of intersecting log/wall;sredina presešišča brun
+Double / Single;dvojni/enojni
+Base Heigth;začetna višina
+\n Shoe can not be used;
+steel;železo
+X Dimension;
+Y Dimension;
+Z Dimension;
+Width of bottom/top mill;
+(0 = auto);
+Select the First Element;
+Select the Second Element;
+|Offset side|;
+|Square|;
+|Round|;
+|Rounded|;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+If beam is smaller than defined by manufacturer, a tolerance can be added;
+Male beam doesn´t fit in hanger;
+Hanger cannot be used here;
+Male beam is not in right position over female beam;
+Beams are not in contact or are intersecting each other;
+Angle not recommended by manufacturer;
+Male height not enough for hanger;
+Female width not enough for hanger;
+Female height not enough for hanger;
+6090;
+6191;
+6292;
+6035;
+40390;
+40312;
+40412;
+40314;
+40414;
+90265;
+35350;
+55365;
+60280;
+99416;
+80416;
+60416;
+;

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Display on Element</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="elemZone,assignToElementGroup" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Display on Element</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="displaytext.htm">Previous</a>&nbsp;
+     <a href="displayinlayout.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">All entities that belong to a certain Element (eg. a particular wall element), have a certain key in their primary layername. In other words, they belong to a certain Hsb_Group. In addition to that, each element has a number of zones, with zone indices (-5,-4,...4,5). With each zone there is a particular character in the layername. A zone has different sets of entities: tools, dimensions,... Also for each set there is a character in the layername. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A TSL instance can display some graphics on an element, on a zone, with a particular entity character. In other words, the TSL can display some graphics on an Autocad Layer that contains all the required Hsb_Group information. To do that the elemZone needs to be specified for the display. As with color, once specified, there is always one active element, with optionally a zone.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">elemZone</span>(<span style="font-weight: bold; color: #b90000;">Element</span> el); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">elemZone</span>(<span style="font-weight: bold; color: #b90000;">Element</span> el, <span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex,<span style="font-weight: bold; color: #b90000;"> char</span> cZoneCharacter); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">el &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: the element that the following graphics will be drawn to</p>
+<p style="margin: 0 0 0 0.2500in;">nZoneIndex &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: if specified, the zone index: (-5,-4,...4,5)</p>
+<p style="margin: 0 0 0 0.2500in;">cZoneCharacter &nbsp; &nbsp; &nbsp; &nbsp;: specifies the entity set; should be equal to &#39;Z&#39; for general items, &#39;T&#39; for tools</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">But,... if the script is displaying on different zones and/or with different cZoneCharacters, or if the script adds different element tools to different zones, there is a difficulty, because the entity can only belong to one zone. Also, the entity must be put on a layer which is on, in order to be able to toggle the sublayers on which the element tools are visualized. Therefor it is needed that the tool is put on a layer that can be put on, but that essentially does not carry any visible items. The HSB-CAD software is designed that the E0 layer (cZoneCharacter &#39;E&#39; with nZoneIndex 0) should be used for that. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">So if the script adds different element tools to different zones, or if the script displays on different zone and/or with different cZoneCharacters, the assignToElementGroup (see also <a href="changeinstanceproperties.htm" class="topiclink">Change Instance group</a>) should be called with &#39;E&#39; and 0. So please assign the TSL instance to zone E0 with the call:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #006400;">el</span>,<span style="color: #0000ff;">TRUE</span>,0,&#39;<span style="color: #0000ff;">E</span>&#39;);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example:</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>){</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span> ();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if TSL is attached to element, if not, do nothing</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// 0 is a valid index now</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// use the elToUse element reference further on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> elToUse = <span style="font-weight: bold; color: #006400;">_Element</span>[0]; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csEl &nbsp;= elToUse.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>); <span style="font-weight: bold; color: #969696;">// coordSys of the element, but in point _Pt0 projected</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// move the location point of the instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Pt0</span> = csEl.<span style="color: #0000ff;">ptOrg</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Define some points in element plane</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt1 = <span style="font-weight: bold; color: #006400;">_Pt0</span> - <span style="font-weight: bold; color: #b90000;">U</span>(200)*csEl.<span style="color: #0000ff;">vecX</span>() - <span style="font-weight: bold; color: #b90000;">U</span>(200)*csEl.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt2 = <span style="font-weight: bold; color: #006400;">_Pt0</span> + <span style="font-weight: bold; color: #b90000;">U</span>(200)*csEl.<span style="color: #0000ff;">vecX</span>() + <span style="font-weight: bold; color: #b90000;">U</span>(200)*csEl.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt3 = pnt2 + <span style="font-weight: bold; color: #b90000;">U</span>(200)*csEl.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl1(pnt1, pnt2); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl2(pnt2, pnt3); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Display</span> dp(1); <span style="font-weight: bold; color: #969696;">// choose color red</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">textHeight</span>(<span style="font-weight: bold; color: #b90000;">U</span>(40)); <span style="font-weight: bold; color: #969696;">// specify textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,0,&#39;<span style="color: #0000ff;">Z</span>&#39;); <span style="font-weight: bold; color: #969696;">// on zone 0 with charater &#39;Z&#39;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl1); <span style="font-weight: bold; color: #969696;">// &nbsp;draw the PLine</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,0,&#39;<span style="color: #0000ff;">T</span>&#39;); <span style="font-weight: bold; color: #969696;">// on zone 0 with charater &#39;T&#39;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(<span style="color: #ff00ff;">&quot;Zone 0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>,csEl.<span style="color: #0000ff;">vecX</span>(),csEl.<span style="color: #0000ff;">vecY</span>(),1,1); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">color</span>(3); <span style="font-weight: bold; color: #969696;">// change color to green</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,1,&#39;<span style="color: #0000ff;">Z</span>&#39;); <span style="font-weight: bold; color: #969696;">// on zone 1 with character &#39;Z&#39;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl2); <span style="font-weight: bold; color: #969696;">// &nbsp;draw the PLine</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,1,&#39;<span style="color: #0000ff;">T</span>&#39;); <span style="font-weight: bold; color: #969696;">// on zone 1 with character &#39;T&#39;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(<span style="color: #ff00ff;">&quot;Zone 1&quot;</span>,pnt2,csEl.<span style="color: #0000ff;">vecY</span>(),-csEl.<span style="color: #0000ff;">vecX</span>(),1,1); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="elemZone" style="margin:0;width:5.6875in;height:5.6563in;border:none" src="elemzone.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example display element name:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nZoneIndex(0,1,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strZoneChar(0,<span style="color: #ff00ff;">&quot;Z&quot;</span>,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone chararacter&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>){</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span> ();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if TSL is attached to element, if not, do nothing</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// 0 is a valid index now</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// use the elToUse element reference further on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> elToUse = <span style="font-weight: bold; color: #006400;">_Element</span>[0]; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csEl &nbsp;= elToUse.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>); <span style="font-weight: bold; color: #969696;">// coordSys of the element, but in point _Pt0 projected</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// move the location point of the instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Pt0</span> = csEl.<span style="color: #0000ff;">ptOrg</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Display</span> dp(1); <span style="font-weight: bold; color: #969696;">// choose color red</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">textHeight</span>(<span style="font-weight: bold; color: #b90000;">U</span>(40)); <span style="font-weight: bold; color: #969696;">// specify textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// add the script entity to the element group itself</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #006400;">_Element0</span>,<span style="color: #0000ff;">TRUE</span>,0,&#39;<span style="color: #0000ff;">E</span>&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// dp.elemZone(elToUse,1,&#39;Z&#39;); // on zone 1 with charater &#39;Z&#39;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">char</span> cZone = strZoneChar.<span style="color: #0000ff;">getAt</span>(0); <span style="font-weight: bold; color: #969696;">// take first character of string</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,nZoneIndex,cZone); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strToPrint = <span style="color: #ff00ff;">&quot;Zone &quot;</span> + nZoneIndex + cZone + <span style="color: #ff00ff;">&quot; - Element &quot;</span> + elToUse.<span style="color: #0000ff;">number</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(strToPrint ,<span style="font-weight: bold; color: #006400;">_Pt0</span>,csEl.<span style="color: #0000ff;">vecX</span>(),csEl.<span style="color: #0000ff;">vecY</span>(),1,1); </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DictObject</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="attachedPropSetNames,bIsA,bIsKindOf,bIsSpecial,bIsValid,database,dbErase,DictObject,entryName,getAllEntries,getAttachedPropSetMap,getClassificationMap,getReferencesToMe,handle,hostId,setDependencyOnDictObject,setStyleDescription,styleDescription,typeName" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">DictObject</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="layout.htm">Previous</a>&nbsp;
+     <a href="cnccurvestyle.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">A DictObject is an Autocad database resident object that is stored in some kind of named object dictionary. It servers as a base class to a number of objects, each of which are identified in the dictionary with a name, called the entryName. Some entries have a special status, they are phantom entries that are always accessible, but do not necesarily real database resident. An example of &nbsp;such a special entry is the &quot;Rectangle&quot; extrusion profile. It will appear in the list of entries, but is not a real object.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Tsl&#39;s can become dependent on the existence of such a DictObject, in which case they should call the global function:</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setDependencyOnDictObject</span>(<span style="font-weight: bold; color: #b90000;">DictObject </span>object); // see <a href="globalfunctions.htm" class="topiclink">Global functions</a> and <a href="execution.htm" class="topiclink">Execution</a></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">DictObject </span>{</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">entryName</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsValid</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsSpecial</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsA</span>(<span style="font-weight: bold; color: #b90000;">DictObject </span>ent) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsKindOf</span>(<span style="font-weight: bold; color: #b90000;">DictObject </span>ent) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">handle</span>() const; <span style="font-weight: bold; color: #969696;">// return the handle (=text representation of objectId) of the object</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">hostId</span>() const; <span style="font-weight: bold; color: #969696;">// equivalent to handle (=text representation of objectId) of the object (added 25.1.57 and 24.1.88).</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">typeName</span>() const; <span style="font-weight: bold; color: #969696;">// return the name of the object type eg: Hsb_DbProfile</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">AcadDatabase </span><span style="color: #0000ff;">database</span>() const; <span style="font-weight: bold; color: #969696;">// (added V23.4.12 and V22.1.130) returns the <a href="acaddatabase.htm" class="topiclink">AcadDatabase</a> that this object belongs to</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">styleDescription</span>() const; <span style="font-weight: bold; color: #969696;">// (added hsbCAD18.2.6) return the description of the DictObject</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setStyleDescription</span>(<span style="font-weight: bold; color: #b90000;">String</span> strDesc); <span style="font-weight: bold; color: #969696;">// (added hsbCAD18.2.6) &nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity[]</span> <span style="color: #0000ff;">getReferencesToMe</span>(); <span style="font-weight: bold; color: #969696;">// return the entities that are dependent on this DictObject. It is essential that they have called setDependencyOnDictObject.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">dbErase</span>();  <span style="font-weight: bold; color: #969696;">// should only be called if you are sure that getReferencesToMe returns a zero length array.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getClassificationMap</span>() const; <span style="font-weight: bold; color: #969696;">// (added hsbCAD16.0.21).</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">attachedPropSetNames</span>() const; <span style="font-weight: bold; color: #969696;">// return list of attached property set names (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getAttachedPropSetMap</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPropSetName) const; <span style="font-weight: bold; color: #969696;">// all properties found in the attached property set with the given name are added to the <a href="map.htm" class="topiclink">Map</a> which is returned. (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getAttachedPropSetMap</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPropSetName, <span style="font-weight: bold; color: #b90000;">String[]</span> arPropertyNames) const; <span style="font-weight: bold; color: #969696;">// only the properties specified (case insensitive match) are added to the map which is returned. (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #969696;">// The subMapX set of methods are available for all DictObjects. </span> <span style="font-weight: bold; color: #969696;">(added hsbCad17.0.45).</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">subMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a>. Since V23.6.35 the strKey can also be a path into the map, returning the submap directly eg &quot;subMapXKey\\subMapA\\subsubMapB&quot;.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey, <span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">subMapXKeys</span>() const; <span style="font-weight: bold; color: #969696;">// return list of available sub map keys</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">removeSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getClassificationMap</span>() const; //<span style="font-weight: bold; color: #969696;"> (added hsbCAD16.0.21).</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">If the DictObject is an ACA style, it can have a classification (see example at <a href="mvblockdef.htm" class="topiclink">MvBlockDef</a>). To get the classification values, one can use this method. The <a href="entity.htm" class="topiclink">Entity</a> also has a getClassificationMap method.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">attachedPropSetNames</span>() const; <span style="font-weight: bold; color: #969696;">// return list of attached property set names (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getAttachedPropSetMap</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPropSetName) const; <span style="font-weight: bold; color: #969696;">// all properties found in the attached property set with the given name are added to the <a href="map.htm" class="topiclink">Map</a> which is returned. (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">getAttachedPropSetMap</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPropSetName, <span style="font-weight: bold; color: #b90000;">String[]</span> arPropertyNames) const; <span style="font-weight: bold; color: #969696;">// only the properties specified (case insensitive match) are added to the map which is returned. (added hsbCAD16.0.57)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">If the DictObject is an ACA style, it can have property sets attached (see example at <a href="mvblockdef.htm" class="topiclink">MvBlockDef</a>). </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

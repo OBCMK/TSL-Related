@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>SingleElementRef</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="coordSys,entitiesFromMultiElementBuild,number,segmentMinMax,SingleElementRef,singleElementRefs" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">SingleElementRef</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elementmulti.htm">Previous</a>&nbsp;
+     <a href="blockref.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">Each multi element has an array of single element references. Such a object is of type SingleElementRef. Such a reference contains some data extracted from the elements when the multi element was made.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The complete list of SingleElementRef can be retrieved from a <a href="elementmulti.htm" class="topiclink">ElementMulti</a>. </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">SingleElementRef </span>elRefs[] = <span style="font-weight: bold; color: #006400;">multiElement.</span><span style="color: #0000ff;">singleElementRefs</span>();</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span class="f_Format3">For an example on how to use it, see <a href="elementmulti.htm" class="topiclink">ElementMulti</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">SingleElementRef </span>{</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">number</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">LineSeg</span> <span style="color: #0000ff;">segmentMinMax</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">coordSys</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity[]</span> <span style="color: #0000ff;">entitiesFromMultiElementBuild</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #969696;">// The subMapX set of methods added v22.1.71 and v23.0.45</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">subMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey, <span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">subMapXKeys</span>() const; <span style="font-weight: bold; color: #969696;">// return list of available sub map keys</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">removeSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity[] </span><span style="color: #0000ff;">entitiesFromMultiElementBuild</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Return the list of entities that still exist from the action Hsb_MultiElementBuild. Of course after the multi element has been build, other entities could have been added, other entities could have been erased. Also entities could be modified, eg top plates of different single elements could be have been joined. So the list of entities that is returned by the function entitiesFromMultiElementBuild is most likely not an accurate list, but it is a list of entities that are probably somehow related to the SingleElementRef.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

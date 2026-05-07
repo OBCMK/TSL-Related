@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ParHouse</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ParHouse,setRoundType,cuttingBody" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ParHouse</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="panelwirechase.htm">Previous</a>&nbsp;
+     <a href="propellersurfacetool.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The Parhouse tool will add a parallel housing, also called plumb housing, into the mortise beam. The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ParHouse</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ParHouse</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">double</span> dXWidth, <span style="font-weight: bold; color: #b90000;">double</span> dYHeight, <span style="font-weight: bold; color: #b90000;">double</span> dZDepth);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ParHouse</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">double</span> dXWidth, <span style="font-weight: bold; color: #b90000;">double</span> dYHeight, <span style="font-weight: bold; color: #b90000;">double</span> dZDepth, <span style="font-weight: bold; color: #b90000;">double</span> dXFlag, <span style="font-weight: bold; color: #b90000;">double</span> dYFlag, <span style="font-weight: bold; color: #b90000;">double</span> dZFlag);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptOrg: </td><td style="border:none;padding:0">origin point of the box defining the housing operation</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecX: </td><td style="border:none;padding:0">axis in width direction</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecY: </td><td style="border:none;padding:0">height direction</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecZ: </td><td style="border:none;padding:0">depth direction</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dXWidth: </td><td style="border:none;padding:0">width scale factor</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dYHeight: </td><td style="border:none;padding:0">height scale factor</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">dZDepth: </td><td style="border:none;padding:0">depth scale factor</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The vectors vecX and vecY determine the direction of the parallel lines that define the cutout of the ParHouse.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To specify the dimensions of the housing, the length of the vector is multiplied with the scale factor in that direction. Eg.: the height of the housing is the the same as <span style="font-weight: bold;">vecX.length()*dXWidth</span>. If <span style="font-weight: bold;">vecX</span> is a unit-length vector, then the <span style="font-style: italic; font-weight: bold;">dXWidth</span> corresponds with the width. If <span style="font-weight: bold;">dXWidth</span> equals 1, then the length of the vector expresses the height of the housing.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The flags dXFlag, dYFlag and dZFlag, specify the position of the ptOrg inside the box defined by the vectors and their lengths. If the flags are all equal to 0, the point ptOrg is located in the middle of the box. If all flags are equal to 1, the point is located at the corner point, in the -vecX, -vecY and -vecZ direction. So the flags are actually the relative coordinates of the centerpoint of the box, in the vecX, vecY and vecZ coordinate system with origin ptOrg.</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The housing has a round type. It can be set seperately by the function <span style="font-weight: bold;"><a href="roundtypes.htm" class="topiclink">setRoundType</a></span>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">ParHouse</span>::<span style="color: #0000ff;">setRoundType</span>(<span style="font-weight: bold; color: #b90000;">int</span> nRoundType);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Values of nRoundType:</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kNotRound</span>: </td><td style="border:none;padding:0">not rounded</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kRound</span>: </td><td style="border:none;padding:0">rounded</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kRelief</span>: </td><td style="border:none;padding:0">relief</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kRoundSmall</span>: </td><td style="border:none;padding:0">rounded with small diameter</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kReliefSmall</span>: </td><td style="border:none;padding:0">relief with small diameter</td></tr></table></div><p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The solid body that represents this tool can be used by calling</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Body </span><span style="color: #0000ff;">cuttingBody</span>() const;</p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example T-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// use mm as unit in U() function from now on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDepth = <span style="font-weight: bold; color: #b90000;">U</span>(40);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Calculate the vectors of the ParHouse tool</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vX = <span style="font-weight: bold; color: #006400;">_Pt2</span>-<span style="font-weight: bold; color: #006400;">_Pt1</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dX = vX.<span style="color: #0000ff;">length</span>(); vX.<span style="color: #0000ff;">normalize</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vY = <span style="font-weight: bold; color: #006400;">_Pt3</span>-<span style="font-weight: bold; color: #006400;">_Pt2</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dY = vY.<span style="color: #0000ff;">length</span>(); vY.<span style="color: #0000ff;">normalize</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vZ = <span style="font-weight: bold; color: #006400;">_Z1</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">vX.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">vY.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">vZ.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ParHouse</span> ph(<span style="font-weight: bold; color: #006400;">_Pt0</span>,vX,vY,vZ,dX,dY,dDepth,0,0,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam1</span>.<span style="color: #0000ff;">addTool</span>(ph);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Calculate the cut tools for _Beam0</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// endcut</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Cut</span> ct(<span style="font-weight: bold; color: #006400;">_Pt0</span>+dDepth*<span style="font-weight: bold; color: #006400;">_Z1</span>, <span style="font-weight: bold; color: #006400;">_Z1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// cut, parallel with vX (and _Z1), at a distance dY/2 of the _Pt0 </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vCut2 = <span style="font-weight: bold; color: #006400;">_Z1</span>.<span style="color: #0000ff;">crossProduct</span>(vX);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!(vCut2.<span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #006400;">_X0</span>))) { <span style="font-weight: bold; color: #969696;">// only cut if it makes sense</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (vCut2 .<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_X0</span>)&lt;0) vCut2 = -vCut2 ; <span style="font-weight: bold; color: #969696;">// make sure the vCut2 is pointing in the _X0 direction</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (vY.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_X0</span>)&lt;0) vY = -vY; <span style="font-weight: bold; color: #969696;">// make sure the vY is pointing in the _X0 direction</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vCut2.<span style="color: #0000ff;">normalize</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Cut</span> ct2(<span style="font-weight: bold; color: #006400;">_Pt0</span>+0.5*dY*vY, vCut2);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct2,0);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// cut, parallel with vY (and _Z1), at a distance dX/2 of the _Pt0 </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vCut3 = <span style="font-weight: bold; color: #006400;">_Z1</span>.<span style="color: #0000ff;">crossProduct</span>(vY);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!(vCut3.<span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #006400;">_X0</span>))) { <span style="font-weight: bold; color: #969696;">// only cut if it makes sense</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (vCut3.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_X0</span>)&lt;0) vCut3= -vCut3; <span style="font-weight: bold; color: #969696;">// make sure the vCut3 is pointing in the _X0 direction</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (vX.<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_X0</span>)&lt;0) vX = -vX; <span style="font-weight: bold; color: #969696;">// make sure the vX is pointing in the _X0 direction</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vCut3.<span style="color: #0000ff;">normalize</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Cut</span> ct3(<span style="font-weight: bold; color: #006400;">_Pt0</span>+0.5*dX*vX, vCut3);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct3,0);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="parhouse" style="margin:0;width:10.0833in;height:5.0104in;border:none" src="parhouse.png"/></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -1.6250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ModelXInterpretSettings</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="allowXrefContentToBeModified,dbInterpretMap,importProjectInfo,ModelX,ModelXInterpretSettings,resolveElementsByNumber,resolveEntitiesByHandle,resolveHandlesAsUniqueIds,setBeamTypeNameAndColorFromHsbId,storeUniqueIdsOfCreatedEntities" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ModelXInterpretSettings</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="modelxcomposesettings.htm">Previous</a>&nbsp;
+     <a href="performance_profiling.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The ModelXInterpretSettings type represents a set of options that can be used during the import of a <a href="modelx.htm" class="topiclink">ModelX</a> into the drawing.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The ModelXInterpretSettings is typically used in the dbInterpretMap method of <a href="modelx.htm" class="topiclink">ModelX</a>: </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ModelX::</span><span style="color: #0000ff;">dbInterpretMap</span>(<span style="font-weight: bold; color: #b90000;">ModelXInterpretSettings </span>flags);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ModelXInterpretSettings </span>{ <span style="font-weight: bold; color: #969696;">// (added hsbCAD14.0.75 and renamed in V25.1.120 and V26.2.10)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">resolveEntitiesByHandle</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">resolveElementsByNumber</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBeamTypeNameAndColorFromHsbId</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">importProjectInfo</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE (added v21.0.125)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">allowXrefContentToBeModified</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE. (added v22.0.106)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #808080;">// The following 2 methods are obsolete and effectively do-nothing-methods since V24.0.11.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #808080;">// They now get automatically set with resolveEntitiesByHandle.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #808080;">// void</span><span style="color: #808080;"> </span><span style="color: #808080;">resolveHandlesAsUniqueIds</span><span style="color: #808080;">(</span><span style="font-weight: bold; color: #808080;">int</span><span style="color: #808080;"> bSet);</span> <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE. (added v22.0.106)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #808080;">// void</span><span style="color: #808080;"> </span><span style="color: #808080;">storeUniqueIdsOfCreatedEntities</span><span style="color: #808080;">(</span><span style="font-weight: bold; color: #808080;">int</span><span style="color: #808080;"> bSet);</span> <span style="font-weight: bold; color: #969696;">// set to TRUE or FALSE. The default value is FALSE. (added v22.0.106)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p><span style="font-style: italic;">[Sample.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">ModelXInterpretSettings</span><span style="font-family: 'Courier New',Courier,monospace;"> mmFlags;</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">mmFlags.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">resolveEntitiesByHandle</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// default FALSE</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">mmFlags.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">resolveElementsByNumber</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// default FALSE</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">mmFlags.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setBeamTypeNameAndColorFromHsbId</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// default FALSE</span></p>
+<p><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">mmFlags.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">importProjectInfo</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// default FALSE</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-style: italic;">—end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElemItem</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kNo,_kYes,ElemItem,setShow" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElemItem</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elemmarker.htm">Previous</a>&nbsp;
+     <a href="elemnailcluster.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The ElemItem tool defines an item on an element. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemItem </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">String</span> strName, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptLocation);</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemItem </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex, <span style="font-weight: bold; color: #b90000;">String</span> strName, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptLocation, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDirection,  <span style="font-weight: bold; color: #b90000;">Map</span> map);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">nZoneIndex: </td><td style="border:none;padding:0">zone index into element: -5,-4,-3,-2,-1,0,1,2,3,4,5</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strName: </td><td style="border:none;padding:0">the name of the item</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptLocation: </td><td style="border:none;padding:0">location</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecDirection:</td><td style="border:none;padding:0">optional direction (meaning of this depends on item purpose), default set to (0,0,0)</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">map: </td><td style="border:none;padding:0">an optional list of key-value couples, default empty list</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setShow(</span><span style="font-weight: bold; color: #b90000;">int</span> nShow<span style="color: #0000ff;">);</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;">nShow: &nbsp; &nbsp;0: no show, 1: do show; use predefines <span style="font-weight: bold; color: #006400;">_kNo</span>, <span style="font-weight: bold; color: #006400;">_kYes.</span> If the item is shown, it means that the item name is displayed with the posnum style, at the location ptLocation. The default is value is <span style="font-weight: bold; color: #006400;">_kYes</span>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nZoneIndex(0,1,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> strName(0,&quot;MyName&quot;,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Item name&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if the _Element0 was added to the TSL</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">bIsValid</span>()) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemZone</span> ez = <span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">zone</span>(nZoneIndex); </p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> cs = ez.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = &nbsp;cs.<span style="color: #0000ff;">ptOrg</span>(); <span style="font-weight: bold; color: #969696;">// move the _Pt0 point to the projected point on the zone</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnZoneSurface = <span style="font-weight: bold; color: #006400;">_Pt0</span>+ez.<span style="color: #0000ff;">dH</span>()*cs.<span style="color: #0000ff;">vecZ</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Map</span> map;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemItem</span> item(nZoneIndex, strName, ptOnZoneSurface ,cs.<span style="color: #0000ff;">vecX</span>(), map);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;item.<span style="color: #0000ff;">setShow(</span><span style="font-weight: bold; color: #006400;">_kYes</span><span style="color: #0000ff;">);</span><span style="font-family: System; font-weight: bold; color: #969696;"> // _kYes is default anyway, so actually not needed here</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element0</span>.<span style="color: #0000ff;">addTool</span>(item);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Formal language specifications</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Formal language specifications</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="tslart3.htm">Previous</a>&nbsp;
+     <a href="hungariannotation.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Version 7 Oct 2003</p>
+<p class="p_Normal">================</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">/******************* LEXER **************************/</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">S &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[+-]</p>
+<p class="p_Normal">D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[0-9]</p>
+<p class="p_Normal">E &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;([DdEe][+-]?{D}+)</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">// white space</p>
+<p class="p_Normal">[ \t] &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ }</p>
+<p class="p_Normal">\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;/*&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN CM1; }</p>
+<p class="p_Normal">&lt;CM1&gt;. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ }</p>
+<p class="p_Normal">&lt;CM1&gt;\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ }</p>
+<p class="p_Normal">&lt;CM1&gt;&quot;*/&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN 0; }</p>
+<p class="p_Normal">\/\/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN CM2; }</p>
+<p class="p_Normal">&lt;CM2&gt;. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ }</p>
+<p class="p_Normal">&lt;CM2&gt;\n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN 0; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">\&quot;\&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return STR_LIT; }</p>
+<p class="p_Normal">\&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN STR; }</p>
+<p class="p_Normal">&lt;STR&gt;([^\&quot;]|(\\\&quot;))* &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return STR_LIT; }</p>
+<p class="p_Normal">&lt;STR&gt;\&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ BEGIN 0; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">// number</p>
+<p class="p_Normal">{D}+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">{D}+&quot;.&quot;{D}*({E})? | </p>
+<p class="p_Normal">{D}*&quot;.&quot;{D}+({E})? | </p>
+<p class="p_Normal">{D}+{E} &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DBL_LIT; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&#39;(\\.|[^\\&#39;])+&#39; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CHAR_LIT; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">// keywords</p>
+<p class="p_Normal">&quot;true&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&quot;false&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&quot;TRUE&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&quot;FALSE&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&quot;NULL&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT_LIT; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;break&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BREAK; }</p>
+<p class="p_Normal">&quot;continue&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CONTINUE; }</p>
+<p class="p_Normal">&quot;return&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return RETURN; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;int&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INT; }</p>
+<p class="p_Normal">&quot;double&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DOUBLE; }</p>
+<p class="p_Normal">&quot;char&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CHAR; }</p>
+<p class="p_Normal">&quot;String&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return STRING; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;Point3d&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return POINT3D; }</p>
+<p class="p_Normal">&quot;Vector3d&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return VECTOR3D; }</p>
+<p class="p_Normal">&quot;Line&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return LINE; }</p>
+<p class="p_Normal">&quot;Plane&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PLANE; }</p>
+<p class="p_Normal">&quot;PLine&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PLINE; }</p>
+<p class="p_Normal">&quot;LineBeamIntersect&quot;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return LBINTERSECT; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;MetalPart&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return METALPART; }</p>
+<p class="p_Normal">&quot;Body&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BODY; }</p>
+<p class="p_Normal">&quot;Unit&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;U&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return UNIT; }</p>
+<p class="p_Normal">&quot;Beam&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BEAM; }</p>
+<p class="p_Normal">&quot;Sip&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SIP; }</p>
+<p class="p_Normal">&quot;Sheet&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SHEET; }</p>
+<p class="p_Normal">&quot;GenBeam&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return GENBEAM; }</p>
+<p class="p_Normal">&quot;Hardware&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return HARDWARE; }</p>
+<p class="p_Normal">&quot;Bolt&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BOLT; }</p>
+<p class="p_Normal">&quot;View&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return VIEW; }</p>
+<p class="p_Normal">&quot;Block&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BLOCK; }</p>
+<p class="p_Normal">&quot;DimLine&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DIMLINE; }</p>
+<p class="p_Normal">&quot;Dim&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DIM; }</p>
+<p class="p_Normal">&quot;Entity&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ENTITY; }</p>
+<p class="p_Normal">&quot;Element&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMENT; }</p>
+<p class="p_Normal">&quot;TslInst&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return TSLINST; }</p>
+<p class="p_Normal">&quot;CoordSys&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return COORDSYS; }</p>
+<p class="p_Normal">&quot;ElemZone&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMZONE; }</p>
+<p class="p_Normal">&quot;Display&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DISPLAY; }</p>
+<p class="p_Normal">&quot;Viewport&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return VIEWPORT; }</p>
+<p class="p_Normal">&quot;Opening&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return OPENING; }</p>
+<p class="p_Normal">&quot;OpeningSF&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return OPENINGSF; }</p>
+<p class="p_Normal">&quot;ElementLog&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMENTLOG; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;Cut&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CUT; }</p>
+<p class="p_Normal">&quot;Drill&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DRILL; }</p>
+<p class="p_Normal">&quot;BeamCut&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return BEAMCUT; }</p>
+<p class="p_Normal">&quot;Slot&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SLOT; }</p>
+<p class="p_Normal">&quot;Arc&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ARC; }</p>
+<p class="p_Normal">&quot;Mortise&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return MORTISE; }</p>
+<p class="p_Normal">&quot;House&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return HOUSE; }</p>
+<p class="p_Normal">&quot;ParHouse&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PARHOUSE; }</p>
+<p class="p_Normal">&quot;Mark&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return MARK; }</p>
+<p class="p_Normal">&quot;Dove&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DOVE; }</p>
+<p class="p_Normal">&quot;HousedDove&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return HOUSEDDOVE; }</p>
+<p class="p_Normal">&quot;DoubleCut&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DOUBLECUT; }</p>
+<p class="p_Normal">&quot;Rabbet&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return RABBET; }</p>
+<p class="p_Normal">&quot;Daddo&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DADDO; }</p>
+<p class="p_Normal">&quot;FreeProfile&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return FREEPROFILE; }</p>
+<p class="p_Normal">&quot;SolidSubtract&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SOLIDSUBTRACT; }</p>
+<p class="p_Normal">&quot;ChamferedLap&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CHAMFEREDLAP; }</p>
+<p class="p_Normal">&quot;SpecialMill&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SPECIALMILL; }</p>
+<p class="p_Normal">&quot;CncMessage&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CNCMESSAGE; }</p>
+<p class="p_Normal">&quot;DimTool&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DIMTOOL; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;ElemNail&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMNAIL; }</p>
+<p class="p_Normal">&quot;ElemNoNail&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMNONAIL; }</p>
+<p class="p_Normal">&quot;ElemMill&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMMILL; }</p>
+<p class="p_Normal">&quot;ElemDrill&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMDRILL; }</p>
+<p class="p_Normal">&quot;ElemSaw&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMSAW; }</p>
+<p class="p_Normal">&quot;ElemMarker&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELEMMARKER; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;PropInt&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PROPINT; }</p>
+<p class="p_Normal">&quot;PropDouble&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PROPDOUBLE; }</p>
+<p class="p_Normal">&quot;PropString&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PROPSTRING; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;PrBase&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PRBASE; }</p>
+<p class="p_Normal">&quot;PrPoint&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PRPOINT; }</p>
+<p class="p_Normal">&quot;PrEntity&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return PRENTITY; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&quot;if&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return IF; }</p>
+<p class="p_Normal">&quot;else&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ELSE; }</p>
+<p class="p_Normal">&quot;while&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return WHILE; }</p>
+<p class="p_Normal">&quot;for&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return FOR; }</p>
+<p class="p_Normal">&quot;do&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DO; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">// id</p>
+<p class="p_Normal">[a-zA-Z_][a-zA-Z0-9_]* &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ID; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">// operators</p>
+<p class="p_Normal">&quot;+=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return ADD_ASSIGN; }</p>
+<p class="p_Normal">&quot;-=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return SUB_ASSIGN; }</p>
+<p class="p_Normal">&quot;*=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return MUL_ASSIGN; }</p>
+<p class="p_Normal">&quot;/=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DIV_ASSIGN; }</p>
+<p class="p_Normal">&quot;&amp;&amp;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return AND_OP; }</p>
+<p class="p_Normal">&quot;||&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return OR_OP; }</p>
+<p class="p_Normal">&quot;&gt;&gt;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return RIGHT_OP; }</p>
+<p class="p_Normal">&quot;&lt;&lt;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return LEFT_OP; }</p>
+<p class="p_Normal">&quot;&lt;=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return LE_OP; }</p>
+<p class="p_Normal">&quot;&gt;=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return GE_OP; }</p>
+<p class="p_Normal">&quot;==&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return EQ_OP; }</p>
+<p class="p_Normal">&quot;!=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return NE_OP; }</p>
+<p class="p_Normal">&quot;++&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return INC_OP; }</p>
+<p class="p_Normal">&quot;--&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return DEC_OP; }</p>
+<p class="p_Normal">&quot;=&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;+&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;-&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;*&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;/&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;%&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;|&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;^&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;?&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;:&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;,&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;.&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;&amp;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;!&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;~&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;&lt;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;&gt;&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;{&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;}&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;[&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;]&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;(&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|</p>
+<p class="p_Normal">&quot;)&quot; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{ return CHAR; }</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">/******************* PARSER * Statements *************************/</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">input</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: /* null input */ &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| Statements &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Statements</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: Statement &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"> &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; | Statement Statements</p>
+<p class="p_Normal"> &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp;; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Statement</p>
+<p class="p_Normal"> &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; : Declaration &#39;;&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| expr &#39;;&#39; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;;&#39;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;/* null statement */</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| BlockStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| IterationStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| SelectionStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| JumpStatement</p>
+<p class="p_Normal"> &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp;;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">BlockStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;{&#39; &#39;}&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;{&#39; Statements &#39;}&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">IterationStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: WHILE bracketexpr Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| FOR &#39;(&#39; Statement &#39;;&#39; &#39;)&#39; Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| FOR &#39;(&#39; Statement &#39;;&#39; expr &#39;)&#39; Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| FOR &#39;(&#39; Statement expr &#39;;&#39; &#39;)&#39; Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| FOR &#39;(&#39; Statement expr &#39;;&#39; expr &#39;)&#39; Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| DO Statement WHILE bracketexpr &#39;;&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">SelectionStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: IF bracketexpr Statement %prec ELSE</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| IF bracketexpr Statement ELSE Statement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">JumpStatement</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: BREAK </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| CONTINUE</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| RETURN</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">/************************* PARSER * Declarations *************************/</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Declaration</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: type_specifier newidlist</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">type_specifier</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: INT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| DOUBLE &nbsp; &nbsp; &nbsp; &nbsp;| CHAR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| STRING &nbsp; &nbsp; &nbsp; &nbsp;| POINT3D &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;">| VECTOR3D &nbsp; &nbsp; &nbsp; &nbsp;| LINE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| PLANE &nbsp; &nbsp; &nbsp; &nbsp;| METALPART &nbsp; &nbsp; &nbsp; &nbsp;| PLINE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;">| UNIT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| BEAM &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| HARDWARE &nbsp; &nbsp; &nbsp; &nbsp;| VIEW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| PROPSTRING</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| CUT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| DRILL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| BEAMCUT &nbsp; &nbsp; &nbsp; &nbsp;| SLOT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| MORTISE</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| HOUSE &nbsp; &nbsp; &nbsp; &nbsp;| MARK &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| PROPINT &nbsp; &nbsp; &nbsp; &nbsp;| PROPDOUBLE</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| BODY &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| SIP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| SHEET &nbsp; &nbsp; &nbsp; &nbsp;| ENTITY &nbsp; &nbsp; &nbsp; &nbsp;| ELEMENT</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ELEMENTLOG &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| TSLINST &nbsp; &nbsp; &nbsp; &nbsp;| COORDSYS &nbsp; &nbsp; &nbsp; &nbsp;| DISPLAY</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| VIEWPORT &nbsp; &nbsp; &nbsp; &nbsp;| OPENING &nbsp; &nbsp; &nbsp; &nbsp;| OPENINGSF &nbsp; &nbsp; &nbsp; &nbsp;| GENBEAM &nbsp; &nbsp; &nbsp; &nbsp;| BLOCK</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ARC &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| PARHOUSE &nbsp; &nbsp; &nbsp; &nbsp;| CHAMFEREDLAP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| SPECIALMILL</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| CNCMESSAGE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| DIMTOOL &nbsp; &nbsp; &nbsp; &nbsp;| DOVE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| HOUSEDDOVE</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| DOUBLECUT &nbsp; &nbsp; &nbsp; &nbsp;| RABBET &nbsp; &nbsp; &nbsp; &nbsp;| DADDO &nbsp; &nbsp; &nbsp; &nbsp;| DIMLINE &nbsp; &nbsp; &nbsp; &nbsp;| DIM</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| LBINTERSECT  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| PRPOINT &nbsp; &nbsp; &nbsp; &nbsp;| PRENTITE &nbsp; &nbsp; &nbsp; &nbsp;| ELEMNAIL</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ELEMDRILL &nbsp; &nbsp; &nbsp; &nbsp;| ELEMMILL &nbsp; &nbsp; &nbsp; &nbsp;| ELEMNONAIL &nbsp; &nbsp; &nbsp; &nbsp;| ELEMSAW &nbsp; &nbsp; &nbsp; &nbsp;| ELEMMARKER</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ELEMZONE &nbsp; &nbsp; &nbsp; &nbsp;| FREEPROFILE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| SOLIDSUBTRACT</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">newidlist</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: newid</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| newidlist &#39;,&#39; newid</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">pointreflist</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: pointref</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist pointref</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">pointref</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;*&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;&amp;&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">newid &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: ID</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID &#39;=&#39; assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID &#39;[&#39; conditional_expr &#39;]&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID bracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID &#39;[&#39; &#39;]&#39; &#39;=&#39; acolbracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID &#39;[&#39; &#39;]&#39; &#39;=&#39; assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID &#39;=&#39; conditional_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID &#39;[&#39; conditional_expr &#39;]&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID bracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID &#39;[&#39; &#39;]&#39; &#39;=&#39; acolbracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| pointreflist ID &#39;[&#39; &#39;]&#39; &#39;=&#39; assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> /************************* PARSER * Expressions *************************/</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">bracketexpr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;(&#39; expr &#39;)&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">expr &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">assignment_expr &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: conditional_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| unary_expr assignment_operator assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">assignment_operator</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;=&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| MUL_ASSIGN</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| DIV_ASSIGN</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ADD_ASSIGN</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| SUB_ASSIGN</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">conditional_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: logical_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| logical_or_expr &#39;?&#39; expr &#39;:&#39; conditional_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">logical_or_expr &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: logical_and_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| logical_or_expr OR_OP logical_and_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">logical_and_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: inclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| logical_and_expr AND_OP inclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">inclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: exclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| inclusive_or_expr &#39;|&#39; exclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">exclusive_or_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: and_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| exclusive_or_expr &#39;^&#39; and_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">and_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: equality_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| and_expr &#39;&amp;&#39; equality_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">equality_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: relational_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| equality_expr EQ_OP relational_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| equality_expr NE_OP relational_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">relational_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: shift_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| relational_expr &#39;&lt;&#39; shift_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| relational_expr &#39;&gt;&#39; shift_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| relational_expr LE_OP shift_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| relational_expr GE_OP shift_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">shift_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: additive_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| shift_expr LEFT_OP additive_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| shift_expr RIGHT_OP additive_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">additive_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: multiplicative_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| additive_expr &#39;+&#39; multiplicative_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| additive_expr &#39;-&#39; multiplicative_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">multiplicative_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: cast_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| multiplicative_expr &#39;*&#39; cast_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| multiplicative_expr &#39;/&#39; cast_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| multiplicative_expr &#39;%&#39; cast_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">cast_expr &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: unary_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">unary_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: postfix_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| unary_operator cast_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">unary_operator</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: INC_OP</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| DEC_OP</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;&amp;&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;*&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;-&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;+&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;~&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;!&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">postfix_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: primary_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| postfix_expr &#39;[&#39; expr &#39;]&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| postfix_expr INC_OP</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| postfix_expr DEC_OP</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID bracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| postfix_expr &#39;.&#39; ID bracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">primary_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: bracketexpr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| type_specifier bracket_expr_list &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;/* eg.: int(2) or Point3d(1,2,3) */</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| ID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| INT_LIT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| DBL_LIT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| CHAR_LIT</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| STR_LIT</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">bracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;(&#39; &#39;)&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;(&#39; argument_expr_list &#39;)&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">acolbracket_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: &#39;{&#39; &#39;}&#39;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| &#39;{&#39; argument_expr_list &#39;}&#39;</p>
+<p style="margin: 0 0 0 0.5000in;">;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">argument_expr_list</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>: assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>| argument_expr_list &#39;,&#39; assignment_expr</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Predefined variables E-connection</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Predefined variables E-connection,Variable,Variable Predefined variables E-connection,E,E Predefined variables E-connection,Connection,Connection Predefined variable E-connection" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Predefined variables E-connection</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="predefinedvariablesxconnection.htm">Previous</a>&nbsp;
+     <a href="predefinedvariablesoconnection.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">For an E macro, there is at least 1 beam: the first beam that is selected, and corresponds with <span style="font-weight: bold;">_Beam0</span>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The beam, <span style="font-weight: bold;">_Beam0</span>, has a coordinate system associated with it: an X, Y and Z-axis. <span style="font-weight: bold;">_X0</span>, <span style="font-weight: bold;">_Y0</span> and <span style="font-weight: bold;">_Z0</span> belong to beam <span style="font-weight: bold;">_Beam0</span>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The X-axis is in the length direction of the beam. The initial orientation of the _X0 axis is from the midpoint of the beam towards the insert point of the script instance. Once inserted, the _X0 orientation is kept, even if the script entity is moved to the other side of the midpoint of the beam. The _Z0 axis is the _YF0 or _ZF0 that is most aligned with the UCS Z axis at time of insertion. The _Y0 is perpendicular to _X0 and _Z0. The _Z0 direction, is from then on depending on the OPM value.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The Z and Y-axis are perpendicular to the X-axis. The <span style="font-weight: bold;">_Z0</span> direction is determined by the OPM value: &quot;Align Z-axis&quot;. It can either be aligned with the internal Z-axis, the internal Y-axis, or their negative directions. Having defined the <span style="font-weight: bold;">_Z0</span> axis, and knowing that the <span style="font-weight: bold;">_Y0</span> axis must be perpendicular to <span style="font-weight: bold;">_Z0</span> and <span style="font-weight: bold;">_X0</span>, we can only choose the side of the <span style="font-weight: bold;">_Y0</span> axis, resulting in a positive or a negative axis system.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In the Z direction, the dimension of the beam is always the H (height), in the Y direction the dimension is always the W (width). So also <span style="font-weight: bold;">_W0</span> and <span style="font-weight: bold;">_H0</span> are changed when you select another &quot;Align Z-axis&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="E connection basic" style="margin:0;width:4.5104in;height:4.1563in;border:none" src="hmfile_hash_1b6f7495.png"/></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-weight: bold;">List of special predefined variables for E-type</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Beam</span> <span style="font-weight: bold;">_Beam0</span>; </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span> ;  <span style="font-weight: bold; color: #969696;">// axes of _Beam0</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_H0</span>, <span style="font-weight: bold;">_W0</span> ; <span style="font-weight: bold; color: #969696;">// dimensions of _Beam0</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_Pt0</span>; <span style="font-weight: bold; color: #969696;">// closest point to insertion point along the axis of _Beam0</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The type of the TSL is important for the behaviour with respect to one or more beams. The E-type TSL is meant for a set of tools or metalpart to be attached to one beam. Typical use could be a set of end operations on a timber to shape it in a custom way. Another typical use is a surface tool, like a surface drill with some custom properties, or any other set of surface tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The specific behaviour of an E-type, is that it always stays attached to the _Beam0, the primary beam. This behaviour is noticed when you select the primary beam, and move it with the autocad move command. Also copy, mirror, rotate, clip-copy,... of a beam with an attached E-type will trigger copy,mirror,... of these TSL&#39;s.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following variables are influenced by these actions:</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">1.</td><td style="border:none;padding:0">_Pt0</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">2.</td><td style="border:none;padding:0">_X0, _Y0, _Z0</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">3.</td><td style="border:none;padding:0">_PtG[0], _PtG[1],...</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">4.</td><td style="border:none;padding:0">_XU, _YU, _ZU</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">5.</td><td style="border:none;padding:0">_Map, with all relative points and vectors inside</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following actions can modify the above persistent variables:</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>move the _Pt0 grip point of the TSL itself ==&gt; keep _Pt0 on axis of beam, then move all (1 to 5).</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>move/rotate the TSL entity itself ==&gt; first move/rotate all (1-5), then correct the _Pt0 only</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>copy/mirror the TSL entity itself ==&gt; first copy/mirror all (1-5), then correct the _Pt0 only</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>move/rotate the beam it is attached to (with or without the TSL in the selection set) ==&gt; move/rotate all (1-5), no correction needed</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>copy/mirror the beam it is attached to (with or without the TSL in the selection set) ==&gt; copy/mirror all (1-5), no correction needed</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>change the OPM properties &quot;Align Z0&quot;, and OPM &quot;Flip Y0&quot; =&gt; only the _X0, _Y0, _Z0 are adapted</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>change the _Pt0 from within the TSL itself, or from another TSL =&gt; only the _Pt0 is modified, and corrected</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">As general rules, the following should be kept in mind:</p>
+<p class="p_Normal">- The points inside the _Map and the _PtG array react in the same way. The same transfomation is applied to them.</p>
+<p class="p_Normal">- The vectors _X0, _Y0, _Z0 are the only values that are controlled by the OPM align properties.</p>
+<p class="p_Normal">- Move/rotate/copy/mirror has 2 phases: the first one is to do the complete move/... to all the variables: _Map, _PtG,... The second phase is to correct only the _Pt0 to move it to the axis line of the _Beam0.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">This last rule can be overwritten by the TSL author. You might want to keep the relative distance to the _Pt0 of the _PtG points fixed. To do that, you can use the _Map to store a temporary copy of the _Pt0, to figure out the additional correction that was applied to the _Pt0. The correction can then be applied to the variables that the TLS is using. There are 2 examples below.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type </span><span style="font-style: italic;">to keep the relative distance to the _Pt0 of the _PtG points fixed.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Correct the position of the grippoints, _PtG[?], during move/rotate/_Pt0-grip-move </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// such that the relative distance to _Pt0 stays the same.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">hasPoint3d</span>(<span style="color: #ff00ff;">&quot;Pt0&quot;</span>)) { <span style="font-weight: bold; color: #969696;">// check if this value was stored in the map</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOld = <span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">getPoint3d</span>(<span style="color: #ff00ff;">&quot;Pt0&quot;</span>); <span style="font-weight: bold; color: #969696;">// get value from map</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecMove = <span style="font-weight: bold; color: #006400;">_Pt0</span>-ptOld; <span style="font-weight: bold; color: #969696;">// compose translation vector</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> p=0; p&lt;<span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">length</span>(); p++) { <span style="font-weight: bold; color: #969696;">// move all grippoints</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #006400;">_PtG</span>[p].<span style="color: #0000ff;">transformBy</span>(vecMove);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">setPoint3d</span>(<span style="color: #ff00ff;">&quot;Pt0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type </span><span style="font-style: italic;">to keep the relative distance to the _Pt0 of the _PtG points fixed, and to react on the OPM properties.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Correct the position of the grippoints, _PtG[?], during move/rotate/_Pt0-grip-move </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// such that they react and follow to the OPM align property values.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">hasVector3d</span>(<span style="color: #ff00ff;">&quot;X0&quot;</span>)) { <span style="font-weight: bold; color: #969696;">// check if this value was stored in the map</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOld = <span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">getPoint3d</span>(<span style="color: #ff00ff;">&quot;Pt0&quot;</span>); <span style="font-weight: bold; color: #969696;">// get values from map</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> X0 = <span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">getVector3d</span>(<span style="color: #ff00ff;">&quot;X0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> Y0 = <span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">getVector3d</span>(<span style="color: #ff00ff;">&quot;Y0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> Z0 = <span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">getVector3d</span>(<span style="color: #ff00ff;">&quot;Z0&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// compose coordinate transformation from stored (and auto transformed) coordsystem</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// </span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> trans; trans.<span style="color: #0000ff;">setToAlignCoordSys</span>(ptOld,X0,Y0,Z0,<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_X0</span>,<span style="font-weight: bold; color: #006400;">_Y0</span>,<span style="font-weight: bold; color: #006400;">_Z0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> p=0; p&lt;<span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">length</span>(); p++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #006400;">_PtG</span>[p].<span style="color: #0000ff;">transformBy</span>(trans);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">setPoint3d</span>(<span style="color: #ff00ff;">&quot;Pt0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">setVector3d</span>(<span style="color: #ff00ff;">&quot;X0&quot;</span>,<span style="font-weight: bold; color: #006400;">_X0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">setVector3d</span>(<span style="color: #ff00ff;">&quot;Y0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Y0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Map</span>.<span style="color: #0000ff;">setVector3d</span>(<span style="color: #ff00ff;">&quot;Z0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Z0</span>);</p>
+<p class="p_Normal">&nbsp;</p>
+<p><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

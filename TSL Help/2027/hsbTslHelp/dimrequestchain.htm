@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DimRequestChain</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="DimRequestChain,DimRequest,setDeltaOnTop,setDimStyle,setMinimumOffsetFromDimLine,addNode" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">DimRequestChain</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dimrequestpline.htm">Previous</a>&nbsp;
+     <a href="dimrequesthatch.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">The DimRequestChain type represents a specific DimRequest that expresses chain dimension. Similar to the other DimRequests, the chain dimension is specified in 3d, on the entity being dimensioned. The type is derived from <a href="dimrequest.htm" class="topiclink">DimRequest</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A DimRequest can be casted into a <span class="f_Format3">DimRequestChain</span>. However when the casting is not allowed, the resulting <span class="f_Format3">DimRequestChain</span> will become invalid. This can be checked with the bIsValid() function of DimRequest. Because <span class="f_Format3">DimRequestChain</span> is derived from DimRequest, it inherits all the member functions of DimRequest as well. It can also be casted into an DimRequest.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The chain dimension typically consists of multiple point. For each of the points, there is a dimension from the previous node (also called dellta, middle, in between dimension), and a dimension from the reference point of the chain (also called end dimension or cumulative dimension).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The first point added is the reference point of the chain.</p>
+<p class="p_Normal">&nbsp;</p>
+<p>If the dimension text needs to be placed perpendicular to the dimension line, the nDisplayModusMiddle and nDisplayModusEnd need to be used:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kDimNone </span>the value is not displayed</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kDimPar </span>the value is displayed parallel to the dim line</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kDimPerp </span>the value is displayed perpendicular to the dim line</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">DimRequestChain : DimRequest </span>{ <span style="font-weight: bold; color: #969696;">// derived from <a href="dimrequest.htm" class="topiclink">DimRequest</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">DimRequestChain</span>(<span style="font-weight: bold; color: #b90000;">String</span> strParentKey, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDimLineDir, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecPerpDimLineDir, <span style="font-weight: bold; color: #b90000;">int</span> nDisplayModusMiddle, <span style="font-weight: bold; color: #b90000;">int</span> nDisplayModusEnd); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addNode</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addNode</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt, <span style="font-weight: bold; color: #b90000;">String</span> txtMiddle, <span style="font-weight: bold; color: #b90000;"> String</span> txtEnd); <span style="font-weight: bold; color: #969696;">// sets the text to appear in this dimension node. Use &quot;&lt;&gt;&quot; as placeholder for the actual dimension value.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setDeltaOnTop</span>(<span style="font-weight: bold; color: #b90000;">int</span> bOnTop); <span style="font-weight: bold; color: #969696;">// set location of delta dimension, default is on top, TRUE</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setDimStyle</span>(<span style="font-weight: bold; color: #b90000;">String</span> strDimStyle); <span style="font-weight: bold; color: #969696;">// sets the dim style</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setMinimumOffsetFromDimLine</span>(<span style="font-weight: bold; color: #b90000;">double </span>dOffset); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">}</p>
+
+</td></tr></table>
+
+</body>
+</html>

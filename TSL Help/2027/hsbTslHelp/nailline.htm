@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>NailLine</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="calculateAllowedNailLineSegments,dbCreate,filterGenBeamsBeingNailed,filterNailLinesCloseToSheetingEdge,getNailLine,NailLine,plPath,setPlPath,setSpacing,setToolIndex,setZoneIndex,spacing,toolIndex,zoneIndex" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">NailLine</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="mvblockref.htm">Previous</a>&nbsp;
+     <a href="plotviewport.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The type NailLine refers to an instance of the hsbCad Nailing line entity type. The NailLine is derived from Entity, so it is an entity in the autocad database/drawing. This is in contrast with the ElemNail, which is a tool that can be applied on an element. By the way, the NailLine entity internally also contains an ElemNail tool. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into an NailLine. However when the casting is not allowed, the resulting NailLine will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p>Because NailLine is derived from <a href="entity.htm" class="topiclink">Entity</a>, it inherits all the member functions of Entity as well. It can also be casted to an Entity.</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">During _bOnInsert, the getNailLine() function can be used to query the user to select a NailLine instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">NailLine </span><span style="color: #0000ff;">getNailLine();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">NailLine </span><span style="color: #0000ff;">getNailLine(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt<span style="color: #0000ff;">);</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The nailing lines that belong to an element can be collected by calling the following routine:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">NailLine[] <a href="element.htm" class="topiclink">Element</a>::</span><span style="color: #0000ff;">nailLine();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">NailLine[] <a href="element.htm" class="topiclink">Element</a>::</span><span style="color: #0000ff;">nailLine(</span><span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex<span style="color: #0000ff;">);</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">NailLine</span> : <span style="font-weight: bold; color: #b90000;">ToolEnt </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="toolent.htm" class="topiclink">ToolEnt</a> for base functions</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">toolIndex</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setToolIndex</span>(<span style="font-weight: bold; color: #b90000;">int </span>nIndexNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">zoneIndex</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setZoneIndex</span>(<span style="font-weight: bold; color: #b90000;">int </span>nIndexNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">spacing</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSpacing</span>(<span style="font-weight: bold; color: #b90000;">double </span>dSpacingNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">PLine</span> <span style="color: #0000ff;">plPath</span>() const; // added hsbCAD build 14.0. line and setLine are depricated</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPlPath</span>(<span style="font-weight: bold; color: #b90000;">PLine </span>plLineNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">Element </span>elToNail, <span style="font-weight: bold; color: #b90000;">ElemNail </span>elemNailToCopy);  <span style="color: #808080;">// see <a href="elemnail.htm" class="topiclink">ElemNail</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">Element </span>elToNail, <span style="font-weight: bold; color: #b90000;">ElemNail </span>elemNailToCopy, <span style="font-weight: bold; color: #b90000;">int </span>bForceModelSpace); <span style="color: #808080;">// added V23.7.12, with default bForceModelSpace TRUE</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static NailLine[]</span> <span style="color: #0000ff;">filterNailLinesCloseToSheetingEdge</span>(<span style="font-weight: bold; color: #b90000;">NailLine[] </span>arNail, <span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">double </span>dDist);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static LineSeg[]</span> <span style="color: #0000ff;">calculateAllowedNailLineSegments</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>planeBeam, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneBeam, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistBeam, <span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">Plane </span>planeSheet, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneSheet, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistSheet, <span style="font-weight: bold; color: #b90000;">int </span>bAllowSheetsToMerge, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistNailLine); // bUseBeamCenterAsFirstGuess is FALSE</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static LineSeg[]</span> <span style="color: #0000ff;">calculateAllowedNailLineSegments</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>planeBeam, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneBeam, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistBeam, <span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">Plane </span>planeSheet, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneSheet, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistSheet, <span style="font-weight: bold; color: #b90000;">int </span>bAllowSheetsToMerge, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistNailLine, <span style="font-weight: bold; color: #b90000;">int </span>bUseBeamCenterAsFirstGuess); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">GenBeam[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sip[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static Beam[]</span> <span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeam);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static Sheet[]</span> <span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arBeam);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static Sip[]</span> <span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arBeam);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static GenBeam[]</span> <span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arBeam);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">zoneIndex</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setZoneIndex</span>(<span style="font-weight: bold; color: #b90000;">int </span>nIndexNew); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The zoneIndex is the zone that the nailing is applied to. If you compare the value with the myZoneIndex of the Entity, you will see that they are different. The reason is that the entity itself is added to the autocad layer of zone 0, while the nailing is applied to zone zoneIndex. So always use the zoneIndex. The value is in the range -5,..., 5. The element can be queried from the base class Entity.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">toolIndex</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setToolIndex</span>(<span style="font-weight: bold; color: #b90000;">int </span>nIndexNew); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">spacing</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSpacing</span>(<span style="font-weight: bold; color: #b90000;">double </span>dSpacingNew); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">PLine</span> <span style="color: #0000ff;">plPath</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPlPath</span>(<span style="font-weight: bold; color: #b90000;">PLine </span>plLineNew); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set and get the properties of the NailLine entity.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">Element </span>elToNail, <span style="font-weight: bold; color: #b90000;">ElemNail </span>elemNailToCopy); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Create a new database resident instance, insert a new NailLine into the Autocad drawing. To construct the NailLine, an ElemNail tool is used, and an element that the tool will be active on.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static NailLine[]</span> <span style="color: #0000ff;">filterNailLinesCloseToSheetingEdge</span>(<span style="font-weight: bold; color: #b90000;">NailLine[] </span>arNail, <span style="font-weight: bold; color: #b90000;">Sheet[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">double </span>dDist);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This routine will return a subset of the NailLines passed in as the first argument. It will return these NailLines of which the midpoint is closer then the distance dDist to a sheeting edge. The midpoint of the NailLine is taken as the ptMid() of the <a href="pline.htm" class="topiclink">PLine</a> returned by line(). To calculate the distance to a sheeting edge, the closest point to the profShape of the <a href="sheet.htm" class="topiclink">Sheet</a> is taken. From this point the distance is calculated to the midpoint, but projected in the plane of the sheeting.</p>
+<p style="margin: 0 0 0 0.2500in;">The routine is declared static. This means that you do not need a valid instance in order to call the routine. In the example below, the routine is called on a NailLine() instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">static LineSeg[]</span> <span style="color: #0000ff;">calculateAllowedNailLineSegments</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>planeBeam, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneBeam, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistBeam, <span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">Plane </span>planeSheet, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneSheet, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistSheet, <span style="font-weight: bold; color: #b90000;">int </span>bAllowSheetsToMerge, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistNailLine); // bUseBeamCenterAsFirstGuess is FALSE</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">static LineSeg[]</span> <span style="color: #0000ff;">calculateAllowedNailLineSegments</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>planeBeam, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneBeam, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistBeam, <span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arSheet, <span style="font-weight: bold; color: #b90000;">Plane </span>planeSheet, <span style="font-weight: bold; color: #b90000;">double </span>dTolDistPlaneSheet, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistSheet, <span style="font-weight: bold; color: #b90000;">int </span>bAllowSheetsToMerge, <span style="font-weight: bold; color: #b90000;">double </span>dShrinkDistNailLine, <span style="font-weight: bold; color: #b90000;">int </span>bUseBeamCenterAsFirstGuess); </p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This routine returns an array of LineSeg. With each line segment a NailLine can be made. The set of line segments is composed by performing the following steps.</p>
+<p style="margin: 0 0 0 0.2500in;">- First the PlaneProfile is extracted from each GenBeam from the array arBeam. For doing this, the planeBeam and dTolDistPlaneBeam are used in the same way as the arguments of the routine <span style="font-weight: bold; color: #b90000;"><a href="body.htm" class="topiclink">Body</a>::</span><span style="color: #0000ff;">extractContactFaceInPlane. </span>The surface of the body is choosen as the surface closest to the given plane. Also the distance of the surface to the plane must be smaller than dTolDistPlaneBeam.</p>
+<p style="margin: 0 0 0 0.2500in;">- Each PlaneProfile of the beam is shrunk by dShrinkDistBeam.</p>
+<p style="margin: 0 0 0 0.2500in;">- The same is done with the GenBeams of the arSheet array. First extract the contact PlaneProfile using the planeSheet, and the dTolDistPlaneSheet, then shrink the PlaneProfile with dShrinkDistSheet.</p>
+<p style="margin: 0 0 0 0.2500in;">- If the bAllowSheetsToMerge, the PlaneProfiles coming from the arSheet are merged together.</p>
+<p style="margin: 0 0 0 0.2500in;">- In the main axis direction of each of the GenBeams of arBeam, and somewhere inside the PlaneProfile of each arBeam a set of LineSeg is drawn that are also inside the PlaneProfile of the arSheet. Somewhere inside the PlaneProfile means first try the center point of the PlaneProfile in case the bUseBeamCenterAsFirstGuess is set to FALSE. If the bUseBeamCenterAsFirstGuess is set to TRUE, the centerline on the beam is tried as first guess. If not successful because the line segment or parts of it, lie outside the PlaneProfile, then try at the beam edge but offsetted with the dShringDistBeam. </p>
+<p style="margin: 0 0 0 0.2500in;">- The LineSeg that are returned are finally shortened on each side by the dShrinkDistNailLine.</p>
+<p style="margin: 0 0 0 0.2500in;">The routine is declared static. This means that you do not need a valid instance in order to call the routine. In the example below, the routine is called on a NailLine() instance.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">GenBeam[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">GenBeam[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Sheet[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Sip[]</span> <span style="color: #0000ff;">filterGenBeamsBeingNailed</span>(<span style="font-weight: bold; color: #b90000;">Sip[] </span>arGenBeam, <span style="font-weight: bold; color: #b90000;">Plane </span>plane,  <span style="font-weight: bold; color: #b90000;">double </span>dToleranceDistance) const;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This routine returns a subset of the array of GenBeams, Beams, Sheets or Sips, depending on the first argument. The GenBeams that are being nailed by this nailing line will be returned. To determine if a GenBeam is nailed by this nailing line, the position of the start, mid and end point of the nailing lines is checked against the PlaneProfile coming from the GenBeam. If at least one of the three points lies inside the PlaneProfile, the nailing line is nailing the GenBeam. To calculate the PlaneProfile of the GenBeam, the routine <a href="body.htm" class="topiclink">Body</a>::<span style="color: #0000ff;">extractContactFaceInPlane</span> of the <a href="genbeam.htm" class="topiclink">GenBeam</a>::<span style="color: #0000ff;">realBody</span> is called. To call this extractContactFaceInPlane, the plane and dToleranceDistance is used. To determine if one of the points lies inside the PlaneProfile, the <a href="planeprofile.htm" class="topiclink">PlaneProfile</a>::<span style="color: #0000ff;">pointInProfile</span> is checked for _kPointInProfile.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">static Beam[]</span> <span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode</span>(<span style="font-weight: bold; color: #b90000;">Beam[] </span>arBeam);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This routine returns a subset of the array of Beams. The Beams that do not contain &quot;NO&quot; as fifth/ninth argument in their beamcode are kept. The routine is declared static. This means that you do not need a valid instance in order to call the routine. </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type TSL that creates a new NailLine and changes some properties of it:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="color: #0000ff;">getElement</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(<span style="color: #ff00ff;">&quot;Get first point&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_PtG</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getPoint</span>(<span style="color: #ff00ff;">&quot;Get second point&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemNail</span> nail(1,<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_PtG</span>[0],<span style="font-weight: bold; color: #b90000;">U</span>(50),0);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">NailLine</span> nLine;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nLine.<span style="color: #0000ff;">dbCreate</span>(el,nail);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nLine.<span style="color: #0000ff;">setSpacing</span>( 2*nLine.<span style="color: #0000ff;">spacing</span>() ); <span style="font-weight: bold; color: #969696;">// double spacing distance</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nLine.<span style="color: #0000ff;">setToolIndex</span>( nLine.<span style="color: #0000ff;">toolIndex</span>() + 1 ); <span style="font-weight: bold; color: #969696;">// increase tooling index by 1</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">PLine</span> plLine = nLine.<span style="color: #0000ff;">plPath</span>(); <span style="font-weight: bold; color: #969696;">// get the line of the NailLine</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;plLine.<span style="color: #0000ff;">vis</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;plLine.<span style="color: #0000ff;">transformBy</span>( <span style="font-weight: bold; color: #b90000;">Vector3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(100),0,0) ); <span style="font-weight: bold; color: #969696;">// move the line 100 mm</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;plLine.<span style="color: #0000ff;">vis</span>(2);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;nLine.<span style="color: #0000ff;">setPlPath</span>(plLine); <span style="font-weight: bold; color: #969696;">// set a modified line</span></p>
+<p style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type TSL that finds the NailLines of zone 1 and changes the spacing of them if their distance to a sheeting edge is closer then...:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="color: #0000ff;">getElement</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Sheet</span> arSh[] = el.<span style="color: #0000ff;">sheet</span>(1); <span style="font-weight: bold; color: #969696;">// sheet of zone 1</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">NailLine</span> arNl[] = el.<span style="color: #0000ff;">nailLine</span>(1); <span style="font-weight: bold; color: #969696;">// all nailing lines nailing on zone 1</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// filter all nailing lines closer then 100mm to a sheeting edge</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">NailLine</span> arNlClose[] = <span style="font-weight: bold; color: #b90000;">NailLine</span>().<span style="color: #0000ff;">filterNailLinesCloseToSheetingEdge</span>(arNl,arSh,<span style="font-weight: bold; color: #b90000;">U</span>(100));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// change the spacing of these filtered NailLines</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;arNlClose.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;arNlClose[i].<span style="color: #0000ff;">setSpacing</span>(<span style="font-weight: bold; color: #b90000;">U</span>(200));</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// this TSL instance will not stay in the drawing</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type TSL that will automatic nail sheeting of zone 1]</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nColorIndex = 4; <span style="font-weight: bold; color: #969696;">// cyan</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nArZone[]={-5,-4,-3,-2,-1,1,2,3,4,5};</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">PropInt</span> nZone(0,nArZone,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Sheeting zone to nail&quot;</span>),5); <span style="font-weight: bold; color: #969696;">// default is zone 1</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">PropDouble</span> dDist(0,<span style="font-weight: bold; color: #b90000;">U</span>(100,4),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Distance between nails&quot;</span>)); <span style="font-weight: bold; color: #969696;">// default to 100 mm or 4 inch</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// request the user for input properties</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">showDialog</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="color: #0000ff;">getElement</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Beam</span> beams[] = <span style="font-weight: bold; color: #b90000;">NailLine</span>().<span style="color: #0000ff;">removeGenBeamsWithNoNailingBeamCode(</span>el.<span style="color: #0000ff;">beam</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Sheet</span> sheets[] = el.<span style="color: #0000ff;">sheet</span>(nZone);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// remove all nailing lines of nZone with color nColorIndex</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">NailLine</span> nlOld[] = el.<span style="color: #0000ff;">nailLine</span>(nZone);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> n=0; n&lt;nlOld.<span style="color: #0000ff;">length</span>(); n++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">NailLine</span> nl = nlOld[n];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="color: #0000ff;">if</span> (nl.<span style="color: #0000ff;">color</span>()==nColorIndex) nl.<span style="color: #0000ff;">dbErase</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> nSide = 1;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (nZone&lt;0) nSide = -1;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// get coordSys of the back of zone 1 or -1, the surface of the beams</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> csBeam = el.<span style="color: #0000ff;">zone</span>(nSide).<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// get the coordSys of the back of the zone to nail</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> csSheet = el.<span style="color: #0000ff;">zone</span>(nZone).<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Plane</span> planeBeam(csBeam.<span style="color: #0000ff;">ptOrg</span>(),csBeam.<span style="color: #0000ff;">vecZ</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dTolDistPlaneBeam = <span style="font-weight: bold; color: #b90000;">U</span>(3);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dShrinkDistBeam = <span style="font-weight: bold; color: #b90000;">U</span>(10);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Plane</span> planeSheet(csSheet.<span style="color: #0000ff;">ptOrg</span>(),csSheet.<span style="color: #0000ff;">vecZ</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dTolDistPlaneSheet = <span style="font-weight: bold; color: #b90000;">U</span>(3);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dShrinkDistSheet = <span style="font-weight: bold; color: #b90000;">U</span>(10);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">int</span> bAllowSheetsToMerge = <span style="color: #0000ff;">FALSE</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">double</span> dShrinkDistNailLine = <span style="font-weight: bold; color: #b90000;">U</span>(5);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// calculate the nailing lines</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">LineSeg</span> arSeg[] = <span style="font-weight: bold; color: #b90000;">NailLine</span>().<span style="color: #0000ff;">calculateAllowedNailLineSegments</span>(</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;beams, planeBeam, dTolDistPlaneBeam, dShrinkDistBeam,</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;sheets, planeSheet, dTolDistPlaneSheet, dShrinkDistSheet,</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;bAllowSheetsToMerge, dShrinkDistNailLine );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// now add nailing lines</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> n=0; n&lt;arSeg.<span style="color: #0000ff;">length</span>(); n++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptStart</span> = arSeg[n].<span style="color: #0000ff;">ptStart</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptEnd</span> = arSeg[n].<span style="color: #0000ff;">ptEnd</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// make ElemNail tool to be used in the construction of a nailing line</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">int</span> nToolIndex = 0;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">ElemNail</span> enl(nZone, <span style="color: #0000ff;">ptStart</span>, <span style="color: #0000ff;">ptEnd</span>, dDist, nToolIndex);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// add the nailing line to the database</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">NailLine</span> nl; nl.<span style="color: #0000ff;">dbCreate</span>(el, enl);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;nl.<span style="color: #0000ff;">setColor</span>(nColorIndex ); <span style="font-weight: bold; color: #969696;">// set color of Nailing line</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// this TSL will not be added to the Acad database</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

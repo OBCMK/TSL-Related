@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>TrussEntity</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="alignment,CollectionEntity,definition,definitionObject,setDefinition,setDefinitionObject,TrussEntity,trussEnvelope,width" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">TrussEntity</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="slab.htm">Previous</a>&nbsp;
+     <a href="trussenvelope.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p>The term TrussEntity refers to an instance of a entity that refers to a <a href="trussdefinition.htm" class="topiclink">TrussDefinition</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into a TrussEntity. However when the casting is not allowed, the resulting TrussEntity will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because TrussEntity is derived from <a href="collectionentity.htm" class="topiclink">CollectionEntity</a>. It inherits all the member functions of CollectionEntity as well. It can also be casted to an CollectionEntity. During _bOnInsert, the getTrussEntity() function can be used to query the user to select a TrussEntity instance.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">TrussEntity </span><span style="color: #0000ff;">getTrussEntity();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">TrussEntity </span><span style="color: #0000ff;">getTrussEntity(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">TrussEntity</span> : <span style="font-weight: bold; color: #b90000;">CollectionEntity </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="collectionentity.htm" class="topiclink">CollectionEntity</a> base functions (added hsbCAD14.0.73)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">definition</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDefinition</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); <span style="font-weight: bold; color: #969696;">// see <a href="trussdefinition.htm" class="topiclink">TrussDefinition</a> for more information</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">TrussDefinition</span> <span style="color: #0000ff;">definitionObject</span>() const;<span style="font-weight: bold; color: #969696;"> // (added hsbCAD18.1.24)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDefinitionObject</span>(<span style="font-weight: bold; color: #b90000;">TrussDefinition </span>val); <span style="font-weight: bold; color: #969696;">// (added hsbCAD18.1.24)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csEcs, <span style="font-weight: bold; color: #b90000;">String </span>strDefinition); <span style="font-weight: bold; color: #969696;"> // (added hsbCAD2014 build 19.1.1)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">width</span>() const;<span style="font-weight: bold; color: #969696;"> // (added V26)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">alignment</span>() const;<span style="font-weight: bold; color: #969696;"> // (added V26)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">TrussEnvelope</span> <span style="color: #0000ff;">trussEnvelope</span>() const;<span style="font-weight: bold; color: #969696;"> // (added V25.1.15) see <a href="trussenvelope.htm" class="topiclink">TrussEnvelope</a></span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><img alt="TrussEntity" style="margin:0;width:6.0104in;height:6.9688in;border:none" src="trussentity.png"/></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TrussEntity</span><span style="font-family: 'Courier New',Courier,monospace;"> ce = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getTrussEntity</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(ce);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDimStyle(1,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_DimStyles</span><span style="font-family: 'Courier New',Courier,monospace;"> ,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Dim style&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pTextHeight(0,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(20),</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Text height&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TrussEntity</span><span style="font-family: 'Courier New',Courier,monospace;"> ce = (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TrussEntity</span><span style="font-family: 'Courier New',Courier,monospace;">)</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (!ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">bIsValid</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// just erase from DB</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strCreateNewTrussEntity = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Create new TrussEntity|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strCreateNewTrussEntity );</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strCreateNewTrussEntity ) {</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CoordSys</span><span style="font-family: 'Courier New',Courier,monospace;"> csEnt =ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">coordSys</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">csEnt .</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">transformBy</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1000)*csEnt.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">()); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// additional move out</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strDef = ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">definition</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TrussEntity</span><span style="font-family: 'Courier New',Courier,monospace;"> ceNew;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">ceNew.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dbCreate</span><span style="font-family: 'Courier New',Courier,monospace;">(csEnt, strDef);</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0] = ceNew;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">ce = ceNew;</span></p>
+<p style="margin: 0 0 0 0.2708in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CoordSys</span><span style="font-family: 'Courier New',Courier,monospace;"> cs =ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">coordSys</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">cs.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TrussDefinition</span><span style="font-family: 'Courier New',Courier,monospace;"> cd = ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">definition</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> arBm[] = cd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">beam</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// find beams of truss definition</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> e=0; e&lt;arBm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); e++) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = arBm[e];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Body</span><span style="font-family: 'Courier New',Courier,monospace;"> bd = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">realBody</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">bd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">transformBy</span><span style="font-family: 'Courier New',Courier,monospace;">(cs); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// transform to entity coordsys</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">bd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">transformBy</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(500)*cs.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">()); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// additional move out</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">// bd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strLines[0];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;TrussEntity&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;definition: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+ce.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">definition</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// display the lines</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dimStyle</span><span style="font-family: 'Courier New',Courier,monospace;">(pDimStyle);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">textHeight</span><span style="font-family: 'Courier New',Courier,monospace;">(pTextHeight);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> l=0; l&lt;strLines.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); l++) {</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecO = -l*1.2*pTextHeight*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(strLines[l],</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+vecO ,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_XU</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">, 1,1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

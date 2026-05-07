@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Introduction</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="TSL,type" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Introduction</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="releasenotes.htm">Previous</a>&nbsp;
+     <a href="procedure.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p style="text-align: center;"><span style="font-size: 12pt; font-family: 'Times New Roman',Times,Georgia,serif;">`Where shall I begin, please your Majesty?&#39; he asked. </span></p>
+<p style="text-align: center;"><span style="font-size: 12pt; font-family: 'Times New Roman',Times,Georgia,serif;">`Begin at the beginning,&#39; the King said gravely, `and go on till you come to the end: then stop.&#39; </span></p>
+<p style="text-align: center;"><span style="font-size: 12pt; font-family: 'Times New Roman',Times,Georgia,serif;">From Alice in wonderland.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The &quot;Tool Script Language&quot; (TSL), sometimes called &quot;tools and metal part description language&quot; is an advanced feature of hsbCad. It allows the creation of a customized drawing entity through the writing and execution of a simple script. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">As you might know, the AutoCad drawing is an object oriented database that hosts entities. Each entity has a graphical representation, a set of properties, a set of grip and snap points,... hsbCAD provides a lot of such entities including an hsbBeam, an hsbPanel, but also all sorts of tooling&#39;s such as hsbTenon, hsbNailingLine,… Tooling&#39;s have the ability to change/manipulate other entities, eg an hsbTenon will shape the solid representation and cnc-definition of an hsbBeam.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">TSL brings the power to describe these tooling&#39;s to the customer of hsbCad by means of writing a simple script. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Because a TSL entity can query the drawing database and the hsb building information model as well, it allows on top of that for the ultimate customization of automated wall elevation drawings.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following is an non-exclusive list of functionality that can be expressed by the TSL script:</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define an 3d solid shape that represents a metal part. The shape can be of arbitrary complexity, composed through logical solid operations on basic shapes (unite, intersect, subtract), and additional solid manipulation operations (drill, cut,...).</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define how metal parts are compared for numbering, and define the contents of its representation in the bill of material (BOM). </p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define the set of tools (drill, cut, marking, mill, slot,...) that are done on each of the timbers that the TSL is involved with.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Automatically update the shape, tools,... when timber properties are changed.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define the parameters by which the TSL entitiy is to be influenced.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define the set of tools that are grouped logically together and act on a wall/floor/roof element. E.g. the millings, nailings, solid representation, BOM,... of an electrical outlet in a stick frame wall.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Give directives to the hsbWall generation module on how to define the construction around an opening.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define the BOM as graphical entity in the wall/floor/roof element elevation drawing.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Define the way the wall/floor/roof element elevation drawing is dimensioned.</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>...</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">This TSL functionality is being developed to provide absolute freedom on the definition and application to timbers of customized toolings and metal parts.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The language aims to maintain and expand the principle of dynamic timber-tool relations used on all HSB tools and joint types. The dynamic property of tools and metal parts is based on the predefinition of relations between entities. It allows automatic reaction of the tools or metal parts to the most common routines applied to the timbers that contain them and vice versa. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Tools and Metal parts are also created as autonomic drawing entities that can be independently selected, modified, erased or applied. Such an entity in the Autocad drawing is called a TSL instance, or TSL entity. The TSL entity has OPM available properties, which are defined inside the script. Also the TSL entity can have references to any number of beams, and can have any number of grip points. How the TSL entity looks like, or what actual tooling the TSL entity does on the beams is defined in a script. The result of the execution of the script, is the TSL instance. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The feature that makes the Tsl concept unique to its kind is that it allows the definition of custom entities. This power is brought to the Tsl programmer. Except for the C++ API of Autodesk, there is no other API that allows to do this. The level of customization that can be implemented using custom entities is not even comparable with the customization possibilities exposed through API&#39;s like VBA, or even .NET. The main power in this type of customization lies in the fact that the entities that live in the Autocad database are tailored to the needs of the customer. We are talking about </p>
+<p class="p_Normal">- Complete freedom in parameterized graphical representation including solid shape, grips and snap points,...</p>
+<p class="p_Normal">- Complete freedom in defining properties appearing in the Autocad property manager</p>
+<p class="p_Normal">- Custom reaction mechanism, reacting on other entities inside the Autocad database</p>
+<p class="p_Normal">- Manipulate the hsbCad entities directly (timbers, wall elements,...)</p>
+<p class="p_Normal">- Custom output of these entities in the BOM,...</p>
+<p class="p_Normal">Example:</p>
+<p class="p_Normal">i. When a customer specific fixture for eg a sink needs to be defined, a procedural API would allow to insert some existing lines or predefined entities or even blocks, but the Tsl API allows to define the custom entity ..... together with all the tooling on the timbers, cutting on the wall element, appearance in BOM, correct custom properties. Again, this level of customization is not possible with other API&#39;s.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The syntax of the TSL language is similar to that of the C language. An extensive help document containing tons of examples is provided to assist in the writing of TSL scripts. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">As any other modern computer language, the script uses variables. Each variable has a name, and a specific type. The variable can hold any value of that type. During the execution of the script, expressions are evaluated. Each time the variable is found inside an expression, the variable is substituted by its value. Values can also be assigned to a variable through the use of an assignment. When a variable is defined, it can also be given a value. This is called initialization or construction.</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of variable definition :</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> j = -10;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// define variable with name j, type integer and initial value -10 </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> i = j;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// define variable with name i, type integer and initial value the value of variable j</span></p>
+<p style="margin: 0 0 0 0.2500in;">j = i - 10;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// assign to the variable with name j, the value of i, with 10 subtracted from it</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt1( 10, 2, 5 );   &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// define variable with name pt1, of type Point3d, and initial coordinates (10,2,5)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dGap(0, 10, <span style="color: #ff00ff;">&quot;Gap size&quot;</span>);  &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// define a variable with name dGap, type PropDouble. A variable of this type can be initialized by the use of 3 parameters: an index, a value, and a description string. In this case, the index is 0, the value is 10, and the string is &quot;Gap size&quot;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end exampl</span>e]</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The script itself has also a type. The different types are T,G,C,O and E. The type will determine the behaviour, the location, and the set of predefined variables. For instance a T type is typically used for a connection of 2 beams, where one beam, called the male beam, touches the female beam at the side. Very much like the 2 lines of the letter T itself. The vertical line corresponds with the male beam, while the horizontal line corresponds with the female beam. Ofcourse the beams do not have to be perpendicular. The behaviour of this type is the same as an Hsb tenon connection: </p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>the tool will be erased automatically if one of the two defining beams is erased;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>the tool will be copied automatically if both beams are in the selection set;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>the tool will be triggered for recalculation if the location or properties of one of the beams changes;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>the location of the T-type is determined by the location where the male beam axis hits the surface of the female beam.</p><p class="p_Normal">For a T-type a large set of predefined variables exist. For instance the location where the male beam hits the surface of the female beam is a variable of type Point3d and name _Pt0. The value is set to the correct location before the script is executed. Therefor it is called predefined. The axis of the male beam is a Vector3d with name _X0. The normal to the female face is _Z1.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Below you find an example of a T connection between 2 beams. The TSL, called simpleCut cuts the male beam at a certain distance from the surface of the female beam. In the image some OPM properties of the script are shown, including the one that is defined inside the script.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of a T-type, with script name &quot;simpleCut&quot;:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// whenever U() is used in this script, &quot;mm&quot; &nbsp;values are meant.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define an OPM property, index0, initial value 10mm, called &quot;Gap size&quot;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dGap(0,<span style="font-weight: bold; color: #b90000;">U</span>(10),<span style="color: #ff00ff;">&quot;Gap size&quot;</span>); <span style="font-weight: bold; color: #969696;">// dGap can be used as floating point variable</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// display the location and direction of points and vectors for debugging purposes only</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Pt0</span>.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>); <span style="font-weight: bold; color: #969696;">// visualze the vector, starting in point _Pt0</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Z1</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Line</span> ln( <span style="font-weight: bold; color: #006400;">_Pt0</span>, <span style="font-weight: bold; color: #006400;">_X0</span> ); <span style="font-weight: bold; color: #969696;">// define a line with name ln, through point _Pt0, and along vector _X0</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Plane</span> pl( <span style="font-weight: bold; color: #006400;">_Pt0</span>, <span style="font-weight: bold; color: #006400;">_Z1</span> ); <span style="font-weight: bold; color: #969696;">// define a plane with name pl through _Pt0, with normal _Z1</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// find the intersection point of the line and the plane, but at a distance of dGap from the plane</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// in the oposite direction of the plane normal</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptCut = ln.<span style="color: #0000ff;">intersect</span>(pl, -dGap);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define a Cut tool with a point and a normal, the variable name is ct</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Cut</span> ct(ptCut, <span style="font-weight: bold; color: #006400;">_Z1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Add the tool to the beam. When added for the first time, the tool will remove all other</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// endtools in that direction on the beam. 1 means that the endtool is active during insert.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><img alt="simpleCut" style="margin:0;width:7.5208in;height:5.8542in;border:none" src="simplecut.png"/></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

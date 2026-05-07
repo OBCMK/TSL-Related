@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Shopdraw recalc triggers</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="addRecalcTrigger,_kShopDrawChildPageArea,_kShopDrawChildPageCreate,kShopDrawChildPageArea,kShopDrawChildPageCreate,_kShopDrawEvent,kShopDrawEvent" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Shopdraw recalc triggers</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="display_for_shopdraw_multipage.htm">Previous</a>&nbsp;
+     <a href="shopdrawchildpagearea.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">All Tsl&#39;s that are part of the block that defines the shopdraw layout are fired to collect graphics. In this case the status variable <span class="f_Format3" style="font-weight: bold; color: #008000;">_bOnGenerateShopDrawing</span> is set to TRUE (see also <a href="display_for_shopdraw_multipage.htm" class="topiclink">Display for shopdraw multipage</a>).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">But the Tsl can also register itself to be fired at other events during the shopdraw creation. The event trigger must be set as:</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kShopDrawEvent</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Similar to registering a context action the Tsl instance can register itself by calling the addRecalcTrigger: </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-weight: bold; color: #008000;">_kShopDrawEvent</span><span style="font-family: 'Courier New',Courier,monospace;">, strKey );</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The strKey needs to be one of the following keys:</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kShopDrawChildPageArea, _kShopDrawChildPageCreate</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The purpose of such an event execution is to pass information to the shopdraw engine. This is done through the _Map of the Tsl instance. A special submap with the name <span style="font-weight: bold; color: #008000;">_kShopDrawChildPageArea, _kShopDrawChildPageCreate </span>is used to pass information from the shopdraw engine to the Tsl, and back.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Please see the topics <a href="shopdrawchildpagearea.htm" class="topiclink">ShopDrawChildPageArea</a> and <a href="shopdrawchildpagecreate.htm" class="topiclink">ShopDrawChildPageCreate</a> for examples.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

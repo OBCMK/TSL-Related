@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Compound statements or blocks</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="compound" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Compound statements or blocks</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="expressionstatements.htm">Previous</a>&nbsp;
+     <a href="selectionstatements.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">So that several statements can be used where one is expected, the compound statement (also, and equiva-lently, called &quot;block&quot;) is provided.</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">compound-statement:</span></p>
+<p style="margin: 0 0 0 1.0000in;">{ <span style="font-style: italic;">statement-seq opt </span>}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">statement-seq:</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">statement</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="font-style: italic;">statement-seq statement</span></p>
+<p style="margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">A compound statement defines a local scope. <span style="font-style: italic;">[Note: </span>a declaration is a <span style="font-style: italic;">statement </span>. ]</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> i = 2;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> j = 2;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>{</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #b90000;">int</span> i = 4; &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// ok, i will have value 4 inside {}</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;j = 4; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span style="font-weight: bold; color: #969696;">// no redeclaration</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>}</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> k = i + j; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// k = 2 + 4;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Different approaches possible</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_bOnInsert" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Different approaches possible</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elemdrill_masterpanel.htm">Previous</a>&nbsp;
+     <a href="prentity.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When a TSL entity is inserted into the drawing, the required beam, points, element,... need to be selected. Different scripts might require different input to be made.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the script does not contain any directives on how to do the insert, beams and points will be selected based on the type of the script. E.g. an G-type requires 2 beams, an E-type requires 1 beam and a point, an O-type requests at least 1 point. In this case, also a number of grip-points might be required, given by the value of &quot;Number of extra grip/insert points&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the flag &quot;Insert done in script&quot; is on, the script contains the actions on what to do during insertion into the drawing. No default actions are taken in this case. The value of &quot;Number of extra grip/insert points&quot; is not important. Also the type of the script does not influence the insert (only the set of predefines). What is done during insert, is completely determined inside the script.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">During insert, the value of the predefined _bOnInsert will be TRUE. During normal execution, the value will be FALSE.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The insert can be implemented using Prompt types: <a href="prpoint.htm" class="topiclink">PrPoint</a>, <a href="prentity.htm" class="topiclink">PrEntity</a>,... or using <a href="globalinsertfunctions.htm" class="topiclink">global function calls: getPoint(), getElement()</a>,...</p>
+<p class="p_Normal">The prompt types are more difficult to use, but give more flexibility, while the global functions are more easy to use, and straight forward to understand.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The state of the TSL entity is special during the insert process. Indeed, during the actual insertion, the entity is not added to the autocad database yet. But once the entity is appended, the script will be executed again. So during the insert process, each TSL will be executed twice, once with the status _bOnInsert equal to TRUE (and not appended yet), and once with the _bOnInsert being FALSE (already appended to the autocad database).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The insert process will be repeated automatically. So the command of the user to start inserting Tsl&#39;s, is always seen as a request of inserting multiple instances. Each time a new Tsl is inserted, the insert process (the 2 execution runs) is repeated. This is done, until the user hits escape on one of the input functions, or if the Tsl fires the command eraseInstance. Since the entity is not yet added to the database, the eraseInstance is not erasing the instance from the database, but rather erasing it from the input sequence. So firing</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">eraseInstance</span>()</p>
+<p class="p_Normal">during _bOnInsert, will stop the input sequence, and will not append that particular instance to the database.</p>
+
+</td></tr></table>
+
+</body>
+</html>

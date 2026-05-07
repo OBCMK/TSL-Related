@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>AnalysedTool</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kAnalysedTools,AnalysedTool,analysedTools,bIsValid,convertFromSubMap,convertToMap,filterToolsOfEToolType,filterToolsOfToolType,genBeam,genBeamQuader,genericQuestion,hsbAnalysedToolsOut,kAnalysedTools,mapInternal,toolEnt,toolEntTypeName,toolSubType,toolType" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">AnalysedTool</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="tirolerschloss.htm">Previous</a>&nbsp;
+     <a href="analysedarc.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">The AnalysedTool type represents an evaluated tool received from a <a href="genbeam.htm" class="topiclink">GenBeam</a>. When a tool is added to a GenBeam, it is stored inside an internal list of tools. Dimensions of the tool might be too big. The tool might be outside the actual geometry of the GenBeam. An analysed tool is constructed from the added tool, but adjusted to the actual geometry of the GenBeam. From a GenBeam the analysed tools can be received. Each AnalysedTool represents a relevant tool eg a Cut, BeamCut, ... but analysed and modified such that it represents the tool that is relevant for the beam. For instance, the BeamCut dimensions are reduced to the minimal dimensions of the required BeamCut, that still would have the same solid result. </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The AnalysedTool also has a set of pertinent questions implemented. The answers to those questions should allow a straightforward evaluation of the tools output.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The analysed tools from a GenBeam are found by calling the</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">AnalysedTool[] GenBeam</span><span style="color: #0000ff;">::analysedTools</span>() const; <span style="font-weight: bold; color: #969696;">// return the list of AnalysedTool that belong to this <a href="genbeam.htm" class="topiclink">GenBeam</a></span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">AnalysedTool[] GenBeam</span><span style="color: #0000ff;">::analysedTools</span>(<span style="font-weight: bold; color: #b90000;">int</span> nVerboseMode) const;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.5000in;">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The convertToMap returns a collection of tools. This collection of tools has the mapkey </span><span class="f_Format3" style="font-weight: bold; color: #008000;">_kAnalysedTools</span><span class="f_Format3"> (which is of type String, with value &quot;AnalysedTools&quot;).</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">AnalysedTool </span>{ <span style="font-weight: bold; color: #969696;">//</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">AnalysedTool</span>(); <span style="font-weight: bold; color: #969696;">// default constructor</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">AnalysedTool</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map); <span style="font-weight: bold; color: #969696;">// constructor with a <a href="map.htm" class="topiclink">Map</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsValid</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">toolType</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">toolSubType</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">toolEntTypeName</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ToolEnt</span> <span style="color: #0000ff;">toolEnt</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="toolent.htm" class="topiclink">ToolEnt</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">GenBeam</span> <span style="color: #0000ff;">genBeam</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="genbeam.htm" class="topiclink">GenBeam</a></span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">mapInternal</span>() const; <span style="font-weight: bold; color: #969696;">// returns the internal map.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Quader</span> <span style="color: #0000ff;">genBeamQuader</span>() const; <span style="font-weight: bold; color: #969696;">// return the <a href="quader.htm" class="topiclink">Quader</a> from the GenBeam which was used in composing the analysed tool. For this quader the ptCenSolid and solidLength of the GenBeam are used.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">genericQuestion</span>(<span style="font-weight: bold; color: #b90000;">String</span> strQuestion) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">genericQuestion</span>(<span style="font-weight: bold; color: #b90000;">String</span> strQuestion, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecSide) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">genericQuestion</span>(<span style="font-weight: bold; color: #b90000;">String</span> strQuestion, <span style="font-weight: bold; color: #b90000;">Vector3d[]</span> arSides) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">convertFromSubMap</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map, <span style="font-weight: bold; color: #b90000;">String</span> strSubMapKey); <span style="font-weight: bold; color: #969696;">// convert the submap to an array of AnalysedTool</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">convertFromSubMap</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map, <span style="font-weight: bold; color: #b90000;">String</span> strSubMapKey, <span style="font-weight: bold; color: #b90000;">int</span> nVerboseMode); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">Map </span><span style="color: #0000ff;">convertToMap</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolList); <span style="font-weight: bold; color: #969696;">// convert to a map which can be added as a submap that could be read with convertFromSubMap</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">Map </span><span style="color: #0000ff;">convertToMap</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool</span> tool); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolType); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolType, <span style="font-weight: bold; color: #b90000;">String</span> strToolSubType); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfEToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strEToolType); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">convertFromSubMap</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map, <span style="font-weight: bold; color: #b90000;">String</span> strSubMapKey); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">convertFromSubMap</span>(<span style="font-weight: bold; color: #b90000;">Map</span> map, <span style="font-weight: bold; color: #b90000;">String</span> strSubMapKey, <span style="font-weight: bold; color: #b90000;">int</span> nVerboseMode); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The sub map with name strSubMapKey is converted into a list of AnalysedTool. If the strSubMapKey name is empty, the map itself is converted. Each AnalysedTool can indeed be represented by a Map. If nVerboseMode is not 0 (which is the default value), error reporting is done. If nVerboseMode is 1, the reportMessage is used, while the reportNotice is used for nVerboseMode equal to 2.</p>
+<p style="margin: 0 0 0 0.2500in;">The method is a static method, which means that the contents of the instance itself is not used.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">Map </span><span style="color: #0000ff;">convertToMap</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolList); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The map representation of each tool from the toolList is collected into a new map which is returned.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">Map </span><span style="color: #0000ff;">convertToMap</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool</span> tool);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">mapInternal</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Both methods return the map representation of one tool. The mapInternal returns the map directly. The convertToMap has the map returned as a submap of another map, similar to the convertToMap of an array of tools.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolType)</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strToolType, <span style="font-weight: bold; color: #b90000;">String</span> strToolSubType)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The list returned is a sub list of the toolListToFilter argument. Each of the returned AnalysedTool has its toolType set equal to strToolType. In case the strToolSubType is specified, and not an empty string, the returned list also matches the strToolSubType. The match is not case sensitive.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">AnalysedTool[] </span><span style="color: #0000ff;">filterToolsOfEToolType</span>(<span style="font-weight: bold; color: #b90000;">AnalysedTool[]</span> toolListToFilter, <span style="font-weight: bold; color: #b90000;">String</span> strEToolType)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The list returned is a sub list of the toolListToFilter argument. Each of the returned AnalysedTool has its eToolType set equal to strEToolType. The match is not case sensitive.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type that retrieves the analysed tools from _Beam0, and will give output similar to:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">/*</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">analysedTools reports:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">analysedTools recognized tools:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">Tool: 0 AnalysedBeamCut[2130641936] of subtype _kABCSeatCut at (3234.19,-3949.02,100.013)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolType: AnalysedBeamCut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolSubType: _kABCSeatCut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEntTypeName: Hsb_Ebeamcut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEnt: ToolEnt(2130641936)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">genBeam: GenBeam(2130641480)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">mpTool: Map(AnalysedBeamCut){MAV,MIV,AnalysedTool,ptOrg,vecX,vecY,vecZ,dX,dY,dZ,bIsFreeXP,bIsFreeXN,bIsFreeYP,bIsFreeYN,bIsFreeZP,bIsFreeZN,bForCncReplaceWithSawcut,bModifySectionForCnC}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">Tool: 1 AnalysedDrill[2130641488] of subtype _kADPerpendicular at (1512.7,-4004.68,200.028)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolType: AnalysedDrill</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolSubType: _kADPerpendicular</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEntTypeName: Hsb_Esurface_drill</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEnt: ToolEnt(2130641488)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">genBeam: GenBeam(2130641480)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">mpTool: Map(AnalysedDrill){MAV,MIV,AnalysedTool,ptStart,ptEnd,dDiameter,bUseThisDirection,bDrillBit,bZNFree,bZPFree}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">Tool: 2 AnalysedCut[0] of subtype _kACPerpendicular at (3877.33,-3999.03,100.013)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolType: AnalysedCut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolSubType: _kACPerpendicular</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEntTypeName:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEnt: ToolEnt(0)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">genBeam: GenBeam(2130641480)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">mpTool: Map(AnalysedCut){MAV,MIV,AnalysedTool,ptOrg,normal,mustCut,touchesBody,bodyPointsInPlane}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">Tool: 3 AnalysedCut[0] of subtype _kACPerpendicular at (1165.15,-3999.03,100.013)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolType: AnalysedCut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolSubType: _kACPerpendicular</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEntTypeName:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">toolEnt: ToolEnt(0)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">genBeam: GenBeam(2130641480)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">mpTool: Map(AnalysedCut){MAV,MIV,AnalysedTool,ptOrg,normal,mustCut,touchesBody,bodyPointsInPlane}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">_kAnalysedTools</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">converToMap: Map(AnalysedTools){AnalysedBeamCut,AnalysedDrill,AnalysedCut,AnalysedCut}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">*/</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n\nanalysedTools reports: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nReportMessage = 1;</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedTool</span><span style="font-family: 'Courier New',Courier,monospace;"> tls[] = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">analysedTools</span><span style="font-family: 'Courier New',Courier,monospace;">(nReportMessage);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n\nanalysedTools recognized tools: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=0; i&lt;tls.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++) {</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedTool</span><span style="font-family: 'Courier New',Courier,monospace;"> at = tls[i];</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nTool: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+i+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;toolType: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolType</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;toolSubType: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolSubType</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;toolEntTypeName: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolEntTypeName</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;toolEnt: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">toolEnt</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;genBeam: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">genBeam</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mpTool = at.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">mapInternal</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mpTool: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+mpTool);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mpContents = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">AnalysedTool</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">convertToMap</span><span style="font-family: 'Courier New',Courier,monospace;">(tls);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strMapKey = mpContents.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getMapKey</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (strMapKey==</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kAnalysedTools</span><span style="font-family: 'Courier New',Courier,monospace;">) &nbsp; &nbsp; &nbsp; &nbsp; {</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;_kAnalysedTools&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;converToMap: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+mpContents);</span></p>
+<p style="margin: 0 0 0 0.2813in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

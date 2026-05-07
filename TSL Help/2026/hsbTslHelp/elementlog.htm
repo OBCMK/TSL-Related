@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElementLog</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="arLogYValues,bCutHalfLogBottom,bCutHalfLogTop,dFirstLog,dGap,dGroove,dHeightFromCourseNr,dTongue,dVisibleHeight,ElementLog,ElementWall,extrProfile,LogCourse,logCourses,setBCutHalfLogBottom,setBCutHalfLogTop,setContourPtsLeft,setContourPtsRight,setDFirstLog,setDGap,setDGroove,setDTongue,setExtrProfile,setOpeningOverwrite" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElementLog</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elementwall.htm">Previous</a>&nbsp;
+     <a href="logcourse.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The term ElementLog refers to an instance of an ADT wall to which HSB log wall element data is attached.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into an ElementLog. However when the casting is not allowed, the resulting ElementLog will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because ElementLog is derived from <a href="elementwall.htm" class="topiclink">ElementWall</a>, so also from <a href="element.htm" class="topiclink">Element</a>, it inherits all the member functions of ElementWall and Element as well. It can also be assigned to an Element.</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">When you link the TSL instance with an element, it will be automatically added to the predefined array _Element. To use the i-th element of this array as a valid ElementLog, &nbsp;the following can be used.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElementLog </span>elLog = (<span style="font-weight: bold; color: #b90000;">ElementLog</span>)<span style="font-weight: bold; color: #b90000;"> </span><span style="font-weight: bold; color: #006400;">_Element</span>[i];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (elLog.<span style="color: #0000ff;">bIsValid</span>()) { </p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// here use elLog as a valid ElementLog type</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">During _bOnInsert, the getElement() function can be used to query the user to select an element instance. With the above code sample, the casting to an ElementLog can then be done.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element </span><span style="color: #0000ff;">getElement();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element </span><span style="color: #0000ff;">getElement(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ElementLog</span> : <span style="font-weight: bold; color: #b90000;">ElementWall </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="elementwall.htm" class="topiclink">ElementWall</a> and <a href="element.htm" class="topiclink">Element</a> for base functions</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dFirstLog</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDFirstLog</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dTongue</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDTongue</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGroove</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGroove</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGap</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGap</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">extrProfile</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setExtrProfile</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bCutHalfLogTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBCutHalfLogTop</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bCutHalfLogBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBCutHalfLogBottom</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dVisibleHeight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double[]</span> <span style="color: #0000ff;">arLogYValues</span>(<span style="font-weight: bold; color: #b90000;">double </span>dWallHeight) const;  <span style="font-weight: bold; color: #969696;">// log axis Y location, assuming the first log dimension as any other log would be dVisibleHeight.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dHeightFromCourseNr</span>(<span style="font-weight: bold; color: #b90000;">int </span>nCourseNr) const;  <span style="font-weight: bold; color: #969696;">// assuming the first log dimension as any other log would be dVisibleHeight.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setContourPtsLeft</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>pnts, <span style="font-weight: bold; color: #b90000;">double </span>dHeight);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setContourPtsRight</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>pnts, <span style="font-weight: bold; color: #b90000;">double </span>dHeight);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">LogCourse[] </span><span style="color: #0000ff;">logCourses</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="logcourse.htm" class="topiclink">LogCourse</a> </span> <span style="font-weight: bold; color: #969696;">// DOES NOT SUPPORT XREFS</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening); <span style="font-weight: bold; color: #969696;">// added 23.8.19 and 24.1.11. If overwrite set, log generation will ignore opening.</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setContourPtsLeft</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>pnts, <span style="font-weight: bold; color: #b90000;">double </span>dHeight); </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setContourPtsRight</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>pnts, <span style="font-weight: bold; color: #b90000;">double </span>dHeight);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Both of the above routines can be considered as log element modifiers. When called upon the log element, the routine will store inside the element a list of points to be used as part of the wall envelope, or contour. Doing so, allows the user to specify the contour by which the logs are cut, at log generated time. The points will influence the log generation process. The contour points do not have any effect after the logs are generated.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><img alt="logcontour" style="margin:0;width:4.4167in;height:4.6042in;border:none" src="logcontour.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example O-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> iStartHgt(0, 7, <span style="color: #ff00ff;">&quot;Start course&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(<span style="color: #ff00ff;">&quot;Select the point which determines the side&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// check execute conditions</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">ElementLog</span> elLog = (<span style="font-weight: bold; color: #b90000;">ElementLog</span>) <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (!elLog.<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// coordsys of the element, determination of side, and repositioning of point</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csEl= elLog.<span style="color: #0000ff;">coordSys</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_Pt0</span> = csEl.<span style="color: #0000ff;">ptOrg</span>();</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptMid; ptMid.<span style="color: #0000ff;">setToAverage</span>(elLog.<span style="color: #0000ff;">plOutlineWall</span>().<span style="color: #0000ff;">vertexPoints</span>(<span style="color: #0000ff;">TRUE</span>));</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir = <span style="font-weight: bold; color: #006400;">_Pt0</span> - ptMid;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">char</span> cSide = &#39;L&#39;;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (vecDir.<span style="color: #0000ff;">dotProduct</span>(csEl.<span style="color: #0000ff;">vecX</span>())&gt;0) cSide = &#39;R&#39;;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// calculate a new set of points to serve as right contour</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> dStep = elLog.<span style="color: #0000ff;">dVisibleHeight</span>() + elLog.<span style="color: #0000ff;">dGap</span>();</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnts[0]; <span style="font-weight: bold; color: #969696;">// initial array lengthth 0</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>(<span style="font-weight: bold; color: #006400;">_PtW</span>); <span style="font-weight: bold; color: #969696;">// reference point is 0,0,0</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>( <span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(150),0,0)); <span style="font-weight: bold; color: #969696;">// go to the right</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>( <span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(150),2*dStep ,0) ); <span style="font-weight: bold; color: #969696;">// go up 2 logs</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>( <span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(200),2*dStep ,0) ); <span style="font-weight: bold; color: #969696;">// go to the right</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>( <span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(200),4*dStep ,0) ); <span style="font-weight: bold; color: #969696;">// go up another 1 logs</span></p>
+<p style="margin: 0 0 0 0.5000in;">pnts.<span style="color: #0000ff;">append</span>( <span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">U</span>(300),4*dStep ,0) ); <span style="font-weight: bold; color: #969696;">// go to the right</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (cSide==&#39;L&#39;)</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span>elLog.<span style="color: #0000ff;">setContourPtsLeft</span>(pnts, elLog.<span style="color: #0000ff;">dHeightFromCourseNr</span>(iStartHgt));</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> {</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span>elLog.<span style="color: #0000ff;">setContourPtsRight</span>(pnts, elLog.<span style="color: #0000ff;">dHeightFromCourseNr</span>(iStartHgt));</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToGroups</span>(elLog);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check execute conditions</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElementLog</span> elLog = (<span style="font-weight: bold; color: #b90000;">ElementLog</span>) <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!elLog.<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n\nElement code &quot;</span> +elLog.<span style="color: #0000ff;">code</span>() ); <span style="font-weight: bold; color: #969696;">// access Element functions</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElement number &quot;</span> + elLog.<span style="color: #0000ff;">number</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElement dBeamWidth &quot;</span> + elLog.<span style="color: #0000ff;">dBeamWidth</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElement dBeamHeight &quot;</span> + elLog.<span style="color: #0000ff;">dBeamHeight</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog dFirstLog &quot;</span> + elLog.<span style="color: #0000ff;">dFirstLog</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog dTongue &quot;</span> + elLog.<span style="color: #0000ff;">dTongue</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog dGroove &quot;</span> + elLog.<span style="color: #0000ff;">dGroove</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog dGap &quot;</span> + elLog.<span style="color: #0000ff;">dGap</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog extrProfile &quot;</span> + elLog.<span style="color: #0000ff;">extrProfile</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog bCutHalfLogTop &quot;</span> + elLog.<span style="color: #0000ff;">bCutHalfLogTop</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog bCutHalfLogBottom &quot;</span> + elLog.<span style="color: #0000ff;">bCutHalfLogBottom</span>()); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nElementLog dVisibleHeight &quot;</span> + elLog.<span style="color: #0000ff;">dVisibleHeight</span>()); &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// calculate the height of the wall</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dWallHeight = 0;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> elCs = elLog.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl = elLog.<span style="color: #0000ff;">plEnvelope</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnts[] = pl.<span style="color: #0000ff;">intersectPoints</span>(elCs.<span style="color: #0000ff;">ptOrg</span>(), elCs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (pnts.<span style="color: #0000ff;">length</span>()==2) dWallHeight = <span style="font-weight: bold; color: #b90000;">Vector3d</span>(pnts[0]-pnts[1]).<span style="color: #0000ff;">length</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// calculate the center points of the logs</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> arLogY[] = elLog.<span style="color: #0000ff;">arLogYValues</span>(dWallHeight);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;arLogY.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nLog center &quot;</span> + i + <span style="color: #ff00ff;">&quot; Y value &quot;</span> + arLogY[i]); </p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> &nbsp; &nbsp; &nbsp;/* This script could output</p>
+<p style="margin: 0 0 0 0.2500in;">Element code k</p>
+<p style="margin: 0 0 0 0.2500in;">Element number 14</p>
+<p style="margin: 0 0 0 0.2500in;">Element dBeamWidth 100</p>
+<p style="margin: 0 0 0 0.2500in;">Element dBeamHeight 200</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog dFirstLog 0</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog dTongue 22</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog dGroove 33</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog dGap 10</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog extrProfile Test</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog bCutHalfLogTop 0</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog bCutHalfLogBottom 1</p>
+<p style="margin: 0 0 0 0.2500in;">ElementLog dVisibleHeight 178</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 0 Y value 100</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 1 Y value 310</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 2 Y value 520</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 3 Y value 730</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 4 Y value 940</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 5 Y value 1150</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 6 Y value 1360</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 7 Y value 1570</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 8 Y value 1780</p>
+<p style="margin: 0 0 0 0.2500in;">Log center 9 Y value 1990</p>
+<p class="p_Normal"> &nbsp; &nbsp; &nbsp;*/</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

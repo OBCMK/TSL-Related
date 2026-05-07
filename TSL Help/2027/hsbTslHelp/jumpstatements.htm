@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Jump statements</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="jump,break,continue,return" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Jump statements</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="arraydeclaration.htm">Previous</a>&nbsp;
+     <a href="mathsondoubleandint.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">There are tree jump statements available</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-style: italic;">jump-statement:</span></p>
+<p style="margin: 0 0 0 1.0000in;">break ;</p>
+<p style="margin: 0 0 0 1.0000in;">continue ;</p>
+<p style="margin: 0 0 0 1.0000in;">return ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The break and continue statement can only be used inside an iteration statement. The return statement can be used anywhere in the code.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When inside an iteration statement the break is called, the iteration statement is stopped imediately, and control is passed to the next statement after the iteration statement. The <span style="font-style: italic;">condition</span> of the iteration statement is not executed. For a for loop, the <span style="font-style: italic;">post-expression</span> is not executed anymore.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When inside an iteration statement the continue is called, then the control is passed to the end of the iteration <span style="font-style: italic;">body-statement</span>. The <span style="font-style: italic;">condition</span> and <span style="font-style: italic;">post-expression </span>are executed, and depending on that result, the <span style="font-style: italic;">body-statement </span>is re-executed.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The return statement immediately ends the execution of the script.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> s=0; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;4; i++) &nbsp;{ </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;s++; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">if</span> (i==1) <span style="color: #0000ff;">continue</span>; <span style="font-weight: bold; color: #969696;">// jump to the end of the for-loop body </span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;s+=10; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">if</span> (i==2) <span style="color: #0000ff;">break</span>; <span style="font-weight: bold; color: #969696;">// end the for-loop execution </span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;s+=100; </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>}</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;Sum=&quot;</span>+s); <span style="font-weight: bold; color: #969696;">// report the value of s </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example] </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In the above example, the loop is initially set to be executed 4 times, for values of i: 0,1,2,3. After the first execution, the value of s is 111. The second execution is terminated by the continue statement, which results in an s value of 112. The third execution is terminated by the break, with an s value of 123. Because the break statement was executed, the for-loop is terminated, and the fourth sweep is not done. The value of s is 123 at the end.</p>
+
+</td></tr></table>
+
+</body>
+</html>

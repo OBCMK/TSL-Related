@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Performance profiling</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="HSB_TIMETRACKSTART,HSB_TIMETRACKSTARTPROFILING,HSB_TIMETRACKEND,Performance,profiling" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Performance profiling</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="modelxinterpretsettings.htm">Previous</a>&nbsp;
+     <a href="push_command_on_stack.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When tsl&#39;s become more and more complex, performance might degrade. To investigate this, hsbCAD (since hsbCAD2011 build 16.0.9) has now a set of commands to start and end collection of performance data. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The commands are:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>HSB_TIMETRACKSTART</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>HSB_TIMETRACKSTARTPROFILING</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>HSB_TIMETRACKEND</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>HSB_TIMETRACKENDANDFILE</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Some commands, like the new generate construction and the refresh of a multipage, allow to turn on time tracking by pressing the left shift key on the keyboard while firing the command. Profiling can be started by pressing the right shift key. Time tracking is automatically turned off at the end of the command in case you pressed shift. You should not mix the commands to start time tracking with pressing the shift during the command start. This will give you invalid readings.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">There is a small performance cost when running with time tracking, but the overhead is minimal. When profiling, the overhead is considerable bigger.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When time tracking stops (eg during command HSB_TIMETRACKEND and HSB_TIMETRACKENDANDFILE), the tracking results are output either on the report dialog or into a file. For each tsl the time spend in executing it is reported in milliseconds. Also the amount of calls is also reported. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When profiling is done, timers are added for each function call. When 2 counters run simultaneous, both timers will accumulate. So when one parent tsl calls a scriptInsert on a child tsl, the timetracker of the parent one also takes the time executed in the child tsl into account.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When the output is imported in excel, it is easier to analyse. The result looks like the following.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="TimeTrackerResultInExcel" style="margin:0;width:7.8021in;height:5.9375in;border:none" src="timetrackerresultinexcel.png"/></p>
+
+</td></tr></table>
+
+</body>
+</html>

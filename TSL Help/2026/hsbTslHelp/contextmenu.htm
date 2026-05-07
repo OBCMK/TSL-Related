@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Context menu</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kContext,_kContextRoot,_kCtrlKeyPressed,_kExecuteKey,_kShiftKeyPressed,addRecalcTrigger,context menu,Custom,Edit script,hsb_recalcTslWithKey,HSB_RESETOPM,HSB_SCRIPTDEF,kContext,kCtrlKeyPressed,kExecuteKey,kShiftKeyPressed,Reset OPM,setPropValuesFromCatalog" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Context menu</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="autoinsertwithbeamelement.htm">Previous</a>&nbsp;
+     <a href="theeditorwindow.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When a script entity is selected in the drawing, and the context menu is opened (often right click on mouse), some TSL specific menu commands are found.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Properties dialog</span></p>
+<p class="p_Normal">When multiple tsl entities are selected, it is possible to modify only some parameters of certain tsl. Also the property values can be stored in a catalog. The command is called &quot;Hsb_PropertiesDialog&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Reset OPM</span></p>
+<p class="p_Normal">The OPM (Object property manager) of autocad, caches the set of properties of an entity. The amount, and type of properties of an entity is not supposed to change. But using the TSL script, this is possible. </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>One could have definitions of properties depending on the value of some other properties or conditions;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Also after an entity has been created, and appended to the drawing, one can change the script, adding some more properties.</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the amount or type of some properties is changed, the OPM gets confused. To reset the OPM for a particular entity, on can use the command &quot;Hsb_ResetOpm&quot;, which can also be fired from the context menu.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Edit script</span></p>
+<p class="p_Normal">To go directly to the editor window of the script definition, the command &quot;Hsb_ScriptDef&quot; can be used, which is also available from the context menu.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">TSL Viewer</span></p>
+<p class="p_Normal">Besides the script editor, there is also a TSL script viewer available. The command is called &quot;Hsb_TslViewer&quot;.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Custom</span></p>
+<p class="p_Normal">The TSL script can define its own list of custom context menu actions. They appear under the sub menu called &quot;Custom&quot;. For each of these custom actions, the command &quot;Hsb_RecalcTslWithKey&quot; is fired. In fact this command can also be used in eg the toolpallete to activate special executions of tsl instances.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The custom actions are defined inside the script using the global function:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">addRecalcTrigger</span>(<span style="font-weight: bold; color: #b90000;">int </span>nTriggerType, <span style="font-weight: bold; color: #b90000;">String </span>strTriggerKey);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When the tls is executed, the predefined variable _kExecuteKey is set to the strTriggerKey. The triggertype must be equal to _kContext. As you can see in the example below, the varable _bOnRecalc is also TRUE during such an execution.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">All input routines are made available during this special execution mode. This means getEntity, getPoint,... but also the setPropValuesFromCatalog,...</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If multiple tsl entities are selected, only the common context actions are made available in the context menu. The recalculation of all of these tsl&#39;s will be triggered. Please keep this in mind when you add user input calls to the custom action.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The maximum number of context triggers that will be made visible is 100.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following is obsolete since 21.4.98 and 22.1.103 and 23.0.75</p>
+<p class="p_Normal"><span style="color: #808080;">It the trigger string is </span><span style="font-weight: bold; color: #808080;">prefixed with ../ ()</span><span style="color: #808080;">, then the entry will appear in the main context menu, as opposed to the normal &quot;Custom&quot; flyout (available from </span><span style="color: #808080;">hsbCAD2017 build 21.4.37 and build hsbDesign22 build 22.0.74). </span><span style="color: #808080;">Eg:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #808080;">String</span><span style="font-family: 'Courier New',Courier,monospace; color: #808080;"> strChangeEntity = T(&quot;../|Change entity|&quot;);</span></p>
+<p class="p_Normal"><span style="color: #808080;">It is good practice to keep the ../ outside the translation part.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Added since 21.4.98 and 22.1.103 and 23.0.75:</p>
+<p class="p_Normal">To put a command in the main context menu use<span style="font-weight: bold;"> </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContextRoot </span><span style="font-weight: bold;">instead of </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext. </span>No need to use the ../ in front of the trigger key.<span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;"> </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Since hsbCAD v19.1.47, the lisp command Hsb_RecalcTslWithKey also excepts a second argument, which is the overwrite of the prompt.</p>
+<p class="p_Normal">Fire </p>
+<p class="p_Normal"><span style="font-weight: bold;">(hsb_recalcTslWithKey &quot;myrecalc&quot; &quot;Select the ones to recalculate&quot;)</span> </p>
+<p class="p_Normal">to have &quot;myrecalc&quot; be set as <span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span> and &quot;Select the ones to recalculate&quot; to prompt the user to select the tsl instances.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Since hsbCAD v19.1.103, and v20.0.75, the key and prompt can contain a | character, in which case they string will presented to the translation engine.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When the left or right shift key is pressed or ctrl key is pressed during launching of the command, the following variables are assigned a value (present from hsbcad v21.0.103);</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kShiftKeyPressed</span>: 1 if left shift key is pressed, 2 if right shift key is pressed, 0 otherwise</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kCtrlKeyPressed</span>: 1 if left ctrl key is pressed, 2 if right ctrl key is pressed, 0 otherwise</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal"><span class="f_Format3" style="font-style: italic;">[Lisp code illustrating the custom context menu. Also the use of _kExecuteKey, and the <a href="globalinsertfunctions.htm" class="topiclink">setPropValuesFromCatalog</a> are illustrated.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="customcontext" style="margin:0;width:4.9375in;height:1.3542in;border:none" src="customcontext.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> arColorInd[]={1,2,3};</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> arColorName[] = {</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|red|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">),</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|yellow|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">),</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|green|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)};</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pColor(0,arColorName,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Color&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// the _kExecuteKey is set by the (Hsb_ScriptInsert &quot;tslname&quot; &quot;ExecuteKey&quot;)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n_kExecuteKey is &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// During insert, an execute key or any other string can be used to load the properties saved in the catalog.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setPropValuesFromCatalog</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// might change the value of pColor</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getEntity</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// do not return here, but continue the script performing the action later on.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">eraseInstance</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">scriptName</span><span style="font-family: 'Courier New',Courier,monospace;">() + </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;, execute key: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;"> </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="width:0.2396in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">+ </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;, shift pressed: &quot; </span><span style="font-family: 'Courier New',Courier,monospace;">+ </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kShiftKeyPressed</span><span style="font-family: 'Courier New',Courier,monospace;"> </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="width:0.2396in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">+ </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;, ctrl pressed: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;"> + </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kCtrlKeyPressed</span><span style="font-family: 'Courier New',Courier,monospace;"> );</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strChangeEntity = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Change entity|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strChangeEntity );</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strChangeEntity) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0] = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getEntity</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strLoadCatalogGreen = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Load catalog entry called \&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">green\</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strLoadCatalogGreen );</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strLoadCatalogGreen) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\ncolor was &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setPropValuesFromCatalog</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;green&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// might change the value of pColor</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; and is changed into &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+pColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// Do the actual action</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Entity</span><span style="font-family: 'Courier New',Courier,monospace;"> ent = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nEntColor = &nbsp;ent.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">color</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nPropColor = arColorInd[arColorName.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">find</span><span style="font-family: 'Courier New',Courier,monospace;">(pColor,0)];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (nEntColor!=nPropColor) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">  &nbsp; &nbsp; &nbsp; &nbsp;ent.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setColor</span><span style="font-family: 'Courier New',Courier,monospace;">(nPropColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—</span><span class="f_Format3" style="font-style: italic;">end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

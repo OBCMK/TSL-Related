@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Tips using elements</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_bOnElementRead,bOnElementRead,_bOnElementConstructed,_bOnElementRecalc,bOnElementConstructed,_bOnElementDeleted,bOnElementDeleted,bOnElementRecalc,pushCommandOnCommandStack,-Hsb_Store3d,-Hsb_GenerateConstruction,Hsb_Store3d,Hsb_GenerateConstruction" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Tips using elements</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="copyanderasewithbeams.htm">Previous</a>&nbsp;
+     <a href="map.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When a TSL is attached to an element, the TSL often wants to do something with the beams or sheetings of the element. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Prior to hsbCAD2011, to get the beams or sheetings of an element, is was a rather expensive operation. Internally it involved the collection of all the layers that have element information, and a loop over all the entities in the Autocad database to find the entities that belong to one of these layers. The expensive functions were member functions of <a href="element.htm" class="topiclink">Element</a>, &nbsp;and are called beam, genBeam, sheet,... The performance of these methods has been drastically improved in hsbCAD2011, build 16.0.11.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">GenBeam[]</span> <span style="color: #0000ff;">genBeam</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">GenBeam[]</span> <span style="color: #0000ff;">genBeam</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">beam</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">sheet</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">sheet</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sip[]</span> <span style="color: #0000ff;">sip</span>() const; </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Knowing that a TSL gets recalculated whenever one of its beams/sheets gets modified or erased, these functions should be used with care. Also each TSL might executed at dwg open time, to restore its proper state (if the file state flag is not set).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">So how to write the script to avoid, or at least limit the use, of these expensive function calls. The best practice is to cache/store the list of beams or sheets that the TSL uses in its own private arrays _Beam, _Sheet,... Of course whenever required, these arrays need to be updated to contain the correct list of beams and sheets. On particular <a href="predefinedstatusvariables.htm" class="topiclink">events</a>, the arrays should be rebuild. The following gives an example of how to do this for the list of beams that the element contains.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Sample of O-type and insert done in script:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>){</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// assign the array of beams of the elment to _Beam</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Beam</span> = <span style="font-weight: bold; color: #006400;">_Element</span>[0].<span style="color: #0000ff;">beam</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if TSL is attached to element, if not, do nothing</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// 0 is a valid index now</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// use the elToUse element reference further on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> elToUse = <span style="font-weight: bold; color: #006400;">_Element</span>[0]; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnElementConstructed</span> || <span style="font-weight: bold; color: #006400;">_bOnElementRead</span> || <span style="font-weight: bold; color: #006400;">_bOnElementRecalc</span> || <span style="font-weight: bold; color: #006400;">_bOnRecalc</span> ) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// assign the array of beams of the element to _Beam</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam</span> = elToUse.<span style="color: #0000ff;">beam</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnElementDeleted</span>){</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam</span>.<span style="color: #0000ff;">setLength</span>(0);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Use the stored array of beams instead of requery the element</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Beam</span> arBeam[0];</p>
+<p style="margin: 0 0 0 0.2500in;">arBeam = <span style="font-weight: bold; color: #006400;">_Beam</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">It is faster to query the CoordSys of the element once, and then use this to query the vectors of the element then to query the element each time again. If certain vectors are used often, eg. the vecX vector of an Element, it is better to assign it to a variable seperately.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Sample code:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csel &nbsp;= elToUse.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecLX = csel.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">If the script adds different element tools to different zones, there is a difficulty, because the entity can only belong to one zone. Also, the entity must be put on a layer which is on, in order to be able to toggle the sublayers on which the element tools are visualized. Therefor it is needed that the tool is put on a layer that can be put on, but that essentially does not carry any visible items. The HSB-CAD software is designed that the E0 layer (cZoneCharacter &#39;E&#39; with nZoneIndex 0) should be used for that. So if the script adds different element tools to different zones, the assignToElementGroup (see also <a href="changeinstanceproperties.htm" class="topiclink">Change Instance group</a>) should be called with &#39;E&#39; and 0.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For such a TSL it is also important, that the displays set the element zone with the Display::elemZone routine (see <a href="displayonelement.htm" class="topiclink">Display on Element</a>).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Sample code:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(elToUse,<span style="color: #0000ff;">TRUE</span>,0,&#39;E&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Display</span> dp(6);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// specify the elemzone to draw on</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">elemZone</span>(elToUse,0,&#39;<span style="color: #0000ff;">T</span>&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">A number of commands can be called on the element. If these commands are used with the pushCommandOnCommandStack (added hsbCAD2011 build 16.0.11) method, the command line variations of these commands has to be used. These command line commands start with as &#39;-&#39; character. Examples are:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>-Hsb_Store3d (added hsbCAD2011 build 16.0.11)</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>-Hsb_GenerateConstruction (added hsbCAD2011 build 16.0.11)</p>
+<p class="p_Normal">Both these commands accept a floor name or an element name. The following example illustrates their use.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">IMPORTANT: Since 17.0.46 there is a more efficient way to trigger generate construction, see <a href="element.htm" class="topiclink">Element</a>::<span style="color: #0000ff;">triggerGenerateConstruction.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Sample Tsl that illustrates the pushCommandOnCommandStack, and Hsb_GenerateConstruction and Hsb_Store3d:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">){</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Element</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getElement</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// check if TSL is attached to element, if not, return</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Element</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// 0 is a valid index now</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// use the elToUse element reference further on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Element</span><span style="font-family: 'Courier New',Courier,monospace;"> elToUse = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Element</span><span style="font-family: 'Courier New',Courier,monospace;">[0]; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strContext1 = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;GenerateConstruction&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strContext1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strContext1) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Group</span><span style="font-family: 'Courier New',Courier,monospace;"> grp = elToUse.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">elementGroup</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strName = grp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">name</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">pushCommandOnCommandStack</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;-Hsb_GenerateConstruction &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+strName);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strContext2 = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Store3d&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strContext2);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strContext2) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Group</span><span style="font-family: 'Courier New',Courier,monospace;"> grp = elToUse.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">elementGroup</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strName = grp.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">name</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">pushCommandOnCommandStack</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;-Hsb_Store3d &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+strName);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DXA output</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="material,model,dxaout,exportWithElementDxa,exportToDxi,dxaExportObject" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">DXA output</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="compareinstancesandposnumgener.htm">Previous</a>&nbsp;
+     <a href="changingvariablesfrominsidethe.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">DXA or DXA !</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The term DXA is often used as hsb export format. It can refer to the hsb export for Access, Excel or independent element export format (through hsb_store3d command). Some of these files have &quot;dxa&quot; as extension, others have &quot;dxx&quot;, &nbsp;&quot;dxi&quot;, &quot;axe&quot;, or &quot;dat&quot; as extension, but all have internally a DXA-structure as format. A DXA-structure is a key-value list. Each key and value is outputted on one line in the file (so &#39;\n&#39; is the separator).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Element-dxa refers to the file that is generated for a floor, wall or roof element, through the command hsb_store3d.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A TSL instance has different data sets that can be exported: instance-data (metalpart or subassembly data), additional objects, graphics, hardware, and element tools including the construction directives. Each of these data sets is treated separately, with its own toggles and routines to allow or prevent appearance inside the export file.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Here we focus on the instance data and the additional objects. The instance data appears in the export file as object EMETAL, object METALPART or object SUBASSEMBLY. The object keys EMETAL and METALPART are used for E,T,G,X and O types, while the object key SUBASSEMBLY is used for the TSL S type.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The TSL script definition has a special toggle to allow/prevent TSL instances to appear in any export file (see <a href="theeditorwindow.htm" class="topiclink">the editor window</a>, field G). This toggle is only used for the instance data. The toggle is active for Excel, Access as well as element export. It is a global toggle for all instances of a particular script. For Excel and Access export, this is the only toggle that is checked before output is generated. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For element-dxa output, this is not the only toggle that needs to be set to allow export. The instance data is only exported to an element-dxa if the element is flagged with the routine </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">exportWithElementDxa</span>(<span style="font-weight: bold; color: #b90000;">Element</span> el); <span style="font-weight: bold; color: #969696;">// sets the element to export the TSL with</span></p>
+<p class="p_Normal">This is also the default behaviour for the E,T,G,X and O types. The S type if exported with the element of the primary beam by default.</p>
+<p class="p_Normal">A tsl instance can only be exported with one element. Otherwise it would appear in the bill of material multiple times. So only the last call of exportWithElementDxa will set the element with which the instance data of the tsl is exported to the element-dxa. If the element is an invalid element, the reference is reset, and the tsl will not be exported with any of the elements. Also the tsl instance should be attached to the element. For a tsl to be attached to the element, the element should appear in the array _Element of the tsl.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For dxi output, also the global script toggle needs to allow export. In addition, the instance data is only exported to a dxi if the tsl is flagged with the routine </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">exportToDxi</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); <span style="font-weight: bold; color: #969696;">// if bSet == TRUE, then output with dxi</span></p>
+<p class="p_Normal">Setting the value to TRUE, means that the tsl instance will be exported with the dxi of the floor that it belongs to. So this is the third condition in order for the TSL to appear in the DXI: the tsl instance must belong to the floor group of which the dxi is made.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The script can add key-value couples to the dxa-out of the metalpart. This can be done in 3 ways:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">material</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue); <span style="font-weight: bold; color: #969696;">// sets the material to a specific string</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">model</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue); <span style="font-weight: bold; color: #969696;">// sets the model to a specific string</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dxaout</span>(<span style="font-weight: bold; color: #b90000;">String</span> strKey, <span style="font-weight: bold; color: #b90000;">String</span> strValue); <span style="font-weight: bold; color: #969696;">// sets the key, value couple in the DXA of the entity</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">  <span style="color: #0000ff;">material</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue)</p>
+<p class="p_Normal"> &nbsp;will appear as </p>
+<p class="p_Normal"> &nbsp; &nbsp;MATERIAL</p>
+<p class="p_Normal"> &nbsp; &nbsp;strValue</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal">  <span style="color: #0000ff;">model</span>(<span style="font-weight: bold; color: #b90000;">String</span> strValue)</p>
+<p class="p_Normal"> &nbsp;will appear as </p>
+<p class="p_Normal"> &nbsp; &nbsp;MODEL</p>
+<p class="p_Normal"> &nbsp; &nbsp;strValue</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">  <span style="color: #0000ff;">dxaout</span>(<span style="font-weight: bold; color: #b90000;">String</span> strKey, <span style="font-weight: bold; color: #b90000;">String</span> strValue)</p>
+<p class="p_Normal"> &nbsp;will appear as </p>
+<p class="p_Normal"> &nbsp; &nbsp;U_STRKEY</p>
+<p class="p_Normal"> &nbsp; &nbsp;strValue</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Both MATERIAL and MODEL keys will appear only once in the dxa-structure. The last strValue set will be used. There is no uniqueness condition on the user keys U_STRKEY.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Together with the instance data, a list of additional objects can be exported to the file. This is meant for hsb-internal usage only. Objects can be collected by calling the routine </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dxaExportObject</span>(<span style="font-weight: bold; color: #b90000;">String</span> strObject, <span style="font-weight: bold; color: #b90000;">Map</span> map); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">dxaExportObject</span>(<span style="font-weight: bold; color: #b90000;">String</span> strObject, <span style="font-weight: bold; color: #b90000;">Map</span> map, <span style="font-weight: bold; color: #b90000;">Element</span> elToExportWith, <span style="font-weight: bold; color: #b90000;">int</span> bExportToDxi); </p>
+<p class="p_Normal">The map needs to contain the complete and correct object description that is needed in the file. Be careful with the coordinate system that the object is specified in. By default the elToExportWith is not referring to any element, and the bExportToDxi is set to FALSE. One can do multiple calls to the dxaExportObject, resulting in multiple objects in the file. The objects will appear in the file if the element matches, or if the bExportToDxi is set, and exporting to dxi is active. The same conditions need to be fulfilled as with the <span style="color: #0000ff;">exportWithElementDxa </span>as <span style="color: #0000ff;">exportToDxi</span>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">-------------</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Other related issues are:</p>
+<p class="p_Normal">- Graphics is exported independent of the tsl instance to the element-dxa file, and not to the other export files.</p>
+<p class="p_Normal">- Elem tools (ElemDrill, ElemNail,...) are exported independent of the tsl instance to the element-dxa file, and not to the other export files.</p>
+<p class="p_Normal">- Construction directives and the ElemItems are exported to the floor-dxa file (dxi file), and not to the other export files.</p>
+<p class="p_Normal">- Hardware is exported independent of the tsl instance, but only to Access and Excel export.</p>
+<p class="p_Normal">- Excel output if numbered</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

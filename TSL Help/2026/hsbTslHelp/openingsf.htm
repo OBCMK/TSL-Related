@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>OpeningSF</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="bExtraBeamsBottom,bExtraBeamsTop,bHeaderBelowPlate,constrDetail,constrDetailBottom,constrDetailLeft,constrDetailRight,constrDetailShimBottom,constrDetailShimLeft,constrDetailShimRight,constrDetailShimTop,constrDetailTop,constrSheetingBottom,constrSheetingLeft,constrSheetingRight,constrSheetingTop,continueSheeting,cutBottomBeam,dbCreate,dBeam,dBeamRight,descrPacking,descrPlate,descrSF,dExtraPlateBottom,dExtraPlateTop,dGapBottom,dGapSide,dGapTop,dNonSuppBeamLeft,dNonSuppBeamRight,dPackingMaxHeight,dPlate,dShiftHeaderInTopPlate,dSideBeamBottom,dSideBeamTop,dSillPlateTop,dSillPlateTopDown,dSillPlateTopUp,getOpening,nFloorsToCarry,numBeamsNoSupport,numBeamsNoSupportRight,numBeamsSupport,numBeamsSupportRight,Opening,openingDescr,OpeningSF,seConstrDetailRight,seConstrDetailShimRight,seConstrSheetingRight,setBExtraBeamsBottom,setBExtraBeamsTop,setBHeaderBelowPlate,setConstrDetail,setConstrDetailBottom,setConstrDetailLeft,setConstrDetailShimBottom,setConstrDetailShimLeft,setConstrDetailShimTop,setConstrDetailTop,setConstrSheetingBottom,setConstrSheetingLeft,setConstrSheetingTop,setContinueSheeting,setCutBottomBeam,setDBeam,setDBeamRight,setDescrPacking,setDescrPlate,setDescSF,setDExtraPlateBottom,setDExtraPlateTop,setDGapBottom,setDGapSide,setDGapTop,setDNonSuppBeamLeft,setDNonSuppBeamRight,setDPackingMaxHeight,setDPlate,setDShiftHeaderInTopPlate,setDSideBeamBottom,setDSideBeamTop,setDSillPlateTop,setDSillPlateTopDown,setDSillPlateTopUp,setNFloorsToCarry,setNumBeamsNoSupport,setNumBeamsNoSupportRight,setNumBeamsSupport,setNumBeamsSupportRight,setOpeningDescr,setStyleNameSF,setType,styleNameSF,type" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">OpeningSF</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="openinglog.htm">Previous</a>&nbsp;
+     <a href="openingroof.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The term OpeningSF refers to an instance of an ADT opening to which HSB stick frame data is attached.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">An entity can be casted into an OpeningSF. However when the casting is not allowed, the resulting OpeningSF will become invalid. This can be checked with the bIsValid() function of Entity. </p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Because OpeningSF is derived from <a href="opening.htm" class="topiclink">Opening</a>, it inherits all the member functions of Opening as well. It can also be assigned to an Opening.</p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">When you link the TSL instance with an opening, it will be automatically added to the predefined array _Opening. To use the i-th element of this array as a valid OpeningSF, &nbsp;the following can be used.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">OpeningSF </span>openSF = (<span style="font-weight: bold; color: #b90000;">OpeningSF</span>)<span style="font-weight: bold; color: #b90000;"> </span><span style="font-weight: bold; color: #006400;">_Opening</span>[i];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (openSF.<span style="color: #0000ff;">bIsValid</span>()) { </p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// here use openSF as a valid OpeningSF type</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">During _bOnInsert, the getOpening() function can be used to query the user to select an opening instance. With the above code sample, the casting to an OpeningSF can then be done.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Opening </span><span style="color: #0000ff;">getOpening();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Opening </span><span style="color: #0000ff;">getOpening(</span><span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">OpeningSF</span> : <span style="font-weight: bold; color: #b90000;">Opening </span>{ <span style="font-weight: bold; color: #969696;">// see <a href="opening.htm" class="topiclink">Opening </a>for base functions</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dBeam</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDBeam</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dBeamRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDBeamRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bHeaderBelowPlate</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBHeaderBelowPlate</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bExtraBeamsTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBExtraBeamsTop</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dSideBeamTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDSideBeamTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bExtraBeamsBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBExtraBeamsBottom</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dSideBeamBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDSideBeamBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapSide</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapSide</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dGapBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGapBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dPlate</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDPlate</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dExtraPlateTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDExtraPlateTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dExtraPlateBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDExtraPlateBottom</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetail</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetail</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailTop</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailBottom</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailLeft</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">seConstrDetailRight</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #808080;">// added hsbCAD2011, build 16.0.40</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailShimTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailShimBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailShimLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetailShimRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailShimTop</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailShimBottom</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetailShimLeft</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">seConstrDetailShimRight</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrSheetingTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrSheetingBottom</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrSheetingLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrSheetingRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrSheetingTop</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrSheetingBottom</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrSheetingLeft</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">seConstrSheetingRight</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">continueSheeting</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setContinueSheeting</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">descrPlate</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDescrPlate</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dPackingMaxHeight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDPackingMaxHeight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">descrPacking</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDescrPacking</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">cutBottomBeam</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setCutBottomBeam(</span><span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">numBeamsSupport</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNumBeamsSupport</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">numBeamsNoSupport</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNumBeamsNoSupport</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">numBeamsSupportRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNumBeamsSupportRight</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">numBeamsNoSupportRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNumBeamsNoSupportRight</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dSillPlateTop</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDSillPlateTop</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dSillPlateTopUp</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDSillPlateTopUp</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dSillPlateTopDown</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDSillPlateTopDown</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #808080;">// properties added hsbCAD2009+, build 14.0.63</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dNonSuppBeamLeft</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDNonSuppBeamLeft</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dNonSuppBeamRight</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDNonSuppBeamRight</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dShiftHeaderInTopPlate</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDShiftHeaderInTopPlate</span>(<span style="font-weight: bold; color: #b90000;">double </span>dValue); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dShiftHeaderInTopPlate</span>(); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #808080;">// added hsbCAD2011, build 16.0.23</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">styleNameSF</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setStyleNameSF</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">nFloorsToCarry</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNFloorsToCarry</span>(<span style="font-weight: bold; color: #b90000;">int </span>nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">dbCreate</span>(<span style="font-weight: bold; color: #b90000;">Opening</span> opening); <span style="font-weight: bold; color: #808080;">// (added hsbCAD19.1.101 and hsbCAD20.0.68)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">styleNameSF</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setStyleNameSF</span>(<span style="font-weight: bold; color: #b90000;">String </span>strVal); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">When the styleNameSF is set to an empty string, the style is not in use. Whenever the styleNameSF is changed by the setStyleNameSF, the instance values are also set by reading in the catalog and setting the values. If the styleNameSF is set to empty, the previous styleNameSF is used to update the instance values. This way we are trying to assure that the instance values are always corresponding to the style values whenever the user decides to go to instance values.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type, with insert done inside script:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(); <span style="font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Opening</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getOpening</span>()); <span style="font-weight: bold; color: #969696;">// select an opening</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make sure 0 is a valid index in the _Opening array</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Opening</span>.<span style="color: #0000ff;">length</span>()==0) { <span style="font-weight: bold; color: #969696;">// if no openings attached</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// just erase from DB</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make sure we have the right type of opening</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">OpeningSF</span> opSf = &nbsp;(<span style="font-weight: bold; color: #b90000;">OpeningSF</span>)<span style="font-weight: bold; color: #006400;">_Opening</span>[0]; <span style="font-weight: bold; color: #969696;">// explicit cast</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!opSf.<span style="color: #0000ff;">bIsValid</span>()) { <span style="font-weight: bold; color: #969696;">// want to keep only the OpeningSF types</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// just erase from DB</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// all Opening as well as OpeningSF properties are allowed</span></p>
+<p style="margin: 0 0 0 0.2500in;">opSf.<span style="color: #0000ff;">setWidth</span>(<span style="font-weight: bold; color: #b90000;">U</span>(456));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csO = opSf.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">csO.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n\nOpeningSF.width = &quot;</span> +opSf.<span style="color: #0000ff;">width</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.height = &quot;</span> +opSf.<span style="color: #0000ff;">height</span> () );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.rise = &quot;</span> +opSf.<span style="color: #0000ff;">rise</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.sillHeight = &quot;</span> +opSf.<span style="color: #0000ff;">sillHeight</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.headHeight = &quot;</span> +opSf.<span style="color: #0000ff;">headHeight</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.dGapTop = &quot;</span> +opSf.<span style="color: #0000ff;">dGapTop</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.dGapSide = &quot;</span> +opSf.<span style="color: #0000ff;">dGapSide</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\nOpeningSF.descrSF = &quot;</span> +opSf.<span style="color: #0000ff;">descrSF</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

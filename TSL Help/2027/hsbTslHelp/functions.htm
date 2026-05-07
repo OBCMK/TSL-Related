@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Functions</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Functions</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="auto-declaration.htm">Previous</a>&nbsp;
+     <a href="pointandvectormanipulation.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">Since V26.0.8 Tsl supports functions. It is possible to define a function in the tsl, and call it later on.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Functions have a name, similar to variables. The name should be different from any other function name within the same scope. If not a compile error appears. But inside an embedded scope a function can be redefined.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A function has a return value. The return values can be of type void indicating there is no return value. Pointers and references cannot be returned. But arrays can be returned, although not efficient. The return value is always copied back to the caller, so array cloning would be involved.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A function can have 0, 1 or multiple arguments. An argument can be passed by reference or by value. For arrays the efficient way is to pass by reference. Arguments cannot be functions. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">From within the body of the function, global variables are visible. Global here means variables defined at the root level of the script, and not inside another function. So closure is possible, but limited to global variables.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3" style="font-style: italic;">[Example showing functions: </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—</span><span class="f_Format3" style="font-style: italic;">end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

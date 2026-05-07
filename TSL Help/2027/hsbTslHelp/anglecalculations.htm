@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Angle calculations</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="sin,cos,tan,asin,acos,atan" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Angle calculations</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="logicaloperations.htm">Previous</a>&nbsp;
+     <a href="string.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">A number of functions are available to calculate and use angles. Remember, angles are always expressed in degrees (0,360).</p>
+<p class="p_Normal">For rotateBy and angleTo function see <a href="pointandvectormanipulation.htm" class="topiclink">Point and Vector manipulation</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">-------------------------------------------------------------------------------------</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">sin</span>(<span style="font-weight: bold; color: #b90000;">double </span>dAngle); // returns a value in the range [-1.1]</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">cos</span>(<span style="font-weight: bold; color: #b90000;">double </span>dAngle); // returns a value in the range [-1.1]</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">tan</span>(<span style="font-weight: bold; color: #b90000;">double </span>dAngle);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The sin, and cos functions return a value in the range [-1,1]. The tan is an unlimited function. The acos and asin functions must have an argument which is in the range [-1,1]. If not, an error will be thrown. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The sin of an angle between two unit vectors is also given by the value of the crossProduct of the two vectors. The dotProduct of two unit vector is giving the cos value.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">-------------------------------------------------------------------------------------</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">asin</span>(<span style="font-weight: bold; color: #b90000;">double </span>x); // inverse of sin, returns an angle [-90,90]</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">acos</span>(<span style="font-weight: bold; color: #b90000;">double </span>x); // inverse of cos, returns an angle [0,180]</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">atan</span>(<span style="font-weight: bold; color: #b90000;">double </span>x); // arctangent, returns an angle [-90,90]</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">atan</span>(<span style="font-weight: bold; color: #b90000;">double </span>x, <span style="font-weight: bold; color: #b90000;">double </span>y); // returns the atan of x/y in the range [-180,180[</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The atan returns the arctangent of <span style="font-style: italic;">x.</span> or of <span style="font-style: italic;">y/x.</span> If <span style="font-style: italic;">x</span> is 0, atan returns 0. If both parameters of atan are 0, the function returns 0. atan returns a value in the range –90 to 90 degrees; atan with two arguments returns a value in the range -180 to 180 radians, using the signs of both parameters to determine the quadrant of the return value.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Remember:</p>
+<p class="p_Normal">The following functions can be used as long as we have a right-angled-triangle (has one angle of 90&deg;) see figure below. </p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><img src="embim1.gif" style="width:0.6979in; height: 0.4583in; margin:0.0104in; border:none" alt="">  &nbsp; &nbsp; &nbsp; &nbsp;<img src="embim2.gif" style="width:0.6771in; height: 0.4271in; margin:0.0104in; border:none" alt=""> &nbsp; &nbsp; &nbsp; &nbsp;<img src="embim3.gif" style="width:0.6563in; height: 0.4271in; margin:0.0104in; border:none" alt=""></h1>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><img src="embim4.gif" style="width:0.8333in; height: 0.1979in; margin:0.0104in; border:none" alt=""></h1>
+<h1 class="p_Heading1"><img src="embim5.gif" style="width:0.8750in; height: 0.1979in; margin:0.0104in; border:none" alt=""></h1>
+<h1 class="p_Heading1"><img src="embim6.gif" style="width:0.8750in; height: 0.1979in; margin:0.0104in; border:none" alt=""></h1>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><img src="embim7.gif" style="width:0.6771in; height: 0.4271in; margin:0.0104in; border:none" alt=""></h1>
+<h1 class="p_Heading1"><img src="embim8.gif" style="width:0.7813in; height: 0.2188in; margin:0.0104in; border:none" alt=""></h1>
+<h1 class="p_Heading1"><img src="embim9.gif" style="width:0.9271in; height: 0.2813in; margin:0.0104in; border:none" alt=""></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="triangle1" style="margin:0;width:3.2813in;height:2.6563in;border:none" src="triangle1.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following rules lets you find sides and angles in non right-angled triangles (see figure below).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Sine rule:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span> <img src="embim10.gif" style="width:1.4896in; height: 0.4583in; margin:0.0104in; border:none" alt=""></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><img src="embim11.gif" style="width:0.8854in; height: 0.4583in; margin:0.0104in; border:none" alt=""> &nbsp; &nbsp; &nbsp; &nbsp;<img src="embim12.gif" style="width:0.9063in; height: 0.4271in; margin:0.0104in; border:none" alt=""> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img src="embim13.gif" style="width:0.8854in; height: 0.4271in; margin:0.0104in; border:none" alt=""></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Cosine rule:  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">b<span style="font-size: 6pt;">2</span> = c<span style="font-size: 6pt;">2</span> + a<span style="font-size: 6pt;">2</span> – 2ca*cos&#946;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">cos &#946; = (c<span style="font-size: 6pt;">2 </span>+ a<span style="font-size: 6pt;">2 </span>– b<span style="font-size: 6pt;">2</span> )/ (2ca)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><img alt="triangle2" style="margin:0;width:6.0208in;height:2.8229in;border:none" src="triangle2.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">-------------------------------------------------------------------------------------</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example X-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strReport;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n Angle between the beams is: &quot;</span> + <span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">angleTo</span>(<span style="font-weight: bold; color: #006400;">_X1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecR = <span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">rotateBy</span>(-120,<span style="font-weight: bold; color: #006400;">_X1</span>); <span style="font-weight: bold; color: #969696;">// rotate _X0 around _X1</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_X1</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>,1);</p>
+<p style="margin: 0 0 0 0.2500in;">vecR.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dAng = <span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">angleTo</span>(vecR); <span style="font-weight: bold; color: #969696;">// value [0,180[</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dAng2 = <span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">angleTo</span>(vecR,<span style="font-weight: bold; color: #006400;">_X1</span>); <span style="font-weight: bold; color: #969696;">// value [0,360[</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n dAng is: &quot;</span> + dAng ; <span style="font-weight: bold; color: #969696;">// results in 30</span></p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n dAng2 is: &quot;</span> + dAng2 ; <span style="font-weight: bold; color: #969696;">// results in 330</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dCos = <span style="color: #0000ff;">cos</span>(dAng2);</p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n cos(dAng2): &quot;</span> + dCos ; </p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n acos(cos(dAng2)): &quot;</span> + <span style="color: #0000ff;">acos</span>(dCos) ; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dSin = <span style="color: #0000ff;">sin</span>(dAng2);</p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n sin(dAng2): &quot;</span> + dSin ; </p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n asin(sin(dAng2)): &quot;</span> + <span style="color: #0000ff;">asin</span>(dSin) ; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dTan = <span style="color: #0000ff;">tan</span>(dAng2);</p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n tan(dAng2): &quot;</span> + dTan ; </p>
+<p style="margin: 0 0 0 0.2500in;">strReport += <span style="color: #ff00ff;">&quot;\n atan(tan(dAng2)): &quot;</span> + <span style="color: #0000ff;">atan</span>(dTan) ; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">reportMessage</span>(strReport);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

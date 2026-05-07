@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElemRoofEdge</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="elemRoofEdges,setElemRoofEdges,ElemRoofEdge,ptNode,setPtNode,ptNodeOther,setPtNodeOther,vecDir,setVecDir,bIsDefault,setBIsDefault,constrDetail,setConstrDetail,vecBevelNormal,setVecBevelNormal,dGap,setDGap" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElemRoofEdge</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elementroof.htm">Previous</a>&nbsp;
+     <a href="elementmulti.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">Each roof / floor element consists of a closed ring of edges. Each edge has a starting point, and a holds the data for the construction generation of that edge. That edge data is stored in an array of ElemRoofEdges. An ElemRoofEdge has a node, the second/other node, which is actually the next edge node, a string containing the construction detail, and a flag if the construction info is the default for the roof element, or if it is overwritten for the edge. In addition to this, the ElemRoofEdge has also a direction, which is the vector along the edge, in the counter clockwise direction, either starting from the node, or starting from the other node.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">This is not a tool. Every roof/ floor element has a number of ElemRoofEdge as member variables. A list of ElemRoofEdge can be constructed through querying the roof element. The complete list of ElemRoofEdge can be overwritten by calling the setElemRoofEdges. However, when doing that, only a subset of the information will be used: ptNode, bIsDefault, and if not default, constrDetail. All the other data is determined through the collection of ElemRoofEdges, by the <a href="elementroof.htm" class="topiclink">ElementRoof</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemRoofEdge </span>edges[] = <span style="font-weight: bold; color: #006400;">roofElement.</span><span style="color: #0000ff;">elemRoofEdges</span>();</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #006400;">roofElement.</span><span style="color: #0000ff;">setElemRoofEdges</span>(<span style="font-weight: bold; color: #b90000;">ElemRoofEdge </span>edges[]);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The ElemRoofEdge is also used in the <a href="element.htm" class="topiclink">Element</a>::setRoofEdgeDirective.</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ElemRoofEdge </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemRoofEdge</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptNode, <span style="font-weight: bold; color: #b90000;">int </span>bIsDefault, <span style="font-weight: bold; color: #b90000;">String </span>strConstrDetail);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptNode</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPtNode</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptNodeOther</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPtNodeOther</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecDir</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setVecDir</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vec); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsDefault</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setBIsDefault</span>(<span style="font-weight: bold; color: #b90000;">int</span> bSet); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">constrDetail</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setConstrDetail</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecBevelNormal</span>() const; // in use in the <a href="element.htm" class="topiclink">Element</a>::setRoofEdgeDirective. </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setVecBevelNormal</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vec); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">dGap</span>() const; &nbsp;// in use in the <a href="element.htm" class="topiclink">Element</a>::setRoofEdgeDirective. </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDGap</span>(<span style="font-weight: bold; color: #b90000;">double</span> dd); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type with insert implemented:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElementRoof</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElementRoof</span> elRoof = (<span style="font-weight: bold; color: #b90000;">ElementRoof</span>) <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!elRoof.<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElemRoofEdge</span> edges[] = elRoof.<span style="color: #0000ff;">elemRoofEdges</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> t=0; t&lt;edges.<span style="color: #0000ff;">length</span>(); t++) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemRoofEdge</span> edge = edges[t];</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n\n ptNode: &quot;</span> + edge.<span style="color: #0000ff;">ptNode</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n ptNodeOther: &quot;</span> + edge.<span style="color: #0000ff;">ptNodeOther</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n vecDir: &quot;</span> + edge.<span style="color: #0000ff;">vecDir</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n bIsDefault: &quot;</span> + edge.<span style="color: #0000ff;">bIsDefault</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n constrDetail: &quot;</span> + edge.<span style="color: #0000ff;">constrDetail</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;edges[t].<span style="color: #0000ff;">setPtNode</span>(edge.<span style="color: #0000ff;">ptNode</span>()+U(100)*_XU);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;edges[t].<span style="color: #0000ff;">setPtNodeOther</span>(edge.<span style="color: #0000ff;">ptNodeOther</span>()+U(100)*_XU);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;edges[t].<span style="color: #0000ff;">setVecDir</span>(edge.<span style="color: #0000ff;">vecDir</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;edges[t].<span style="color: #0000ff;">setBIsDefault</span>(!edge.<span style="color: #0000ff;">bIsDefault</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;edges[t].<span style="color: #0000ff;">setConstrDetail</span>(&quot;blabla;joehoe&quot;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">elRoof.<span style="color: #0000ff;">setElemRoofEdges</span>(edges);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ElemText</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ElemText,zoneIndex,vecDir,dH,text,code,elemTexts,setElemTexts,autoErase,indexRef,idRef,ptOrg,subCode,setPtOrg,setVecDir,setText,setCode,setSubCode,setDH,setZoneIndex,setAutoErase,setIndexRef,setIdRef,pt1,setPt1,pt2,setPt2" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ElemText</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elemzone.htm">Previous</a>&nbsp;
+     <a href="constructiondirectives.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">Each <a href="element.htm" class="topiclink">element</a> (can) contain a list of text. Actually a list of ElemText. An ElemText is a text located somewhere around the element, to be displayed in the wall elevation layout. It is normally generated automatically during the element generation process.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">This is not a tool. Every element has a number of ElemTexts as member variables. A list of ElemText can be constructed through querying the element. The complete list of ElemText can be overwritten by calling the setElemTexts.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemText </span>eltext[] = <span style="font-weight: bold; color: #006400;">_Element0.</span><span style="color: #0000ff;">elemTexts</span>();</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #006400;">_Element0.</span><span style="color: #0000ff;">setElemTexts</span>(<span style="font-weight: bold; color: #b90000;">ElemText </span>eltext[]);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3">The following codes and subcodes are used by the generation process:</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0000in"><span class="f_Format3">code &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;subcode</span></td><td style="border:none;padding:0"><span class="f_Format3">meaning</span></td></tr></table></div><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3">DETAIL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;bottom</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;left</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;left-angled</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;top</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;right-angled</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;right</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;bottom-angled</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WINDOWTOP</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WINDOWBOTTOM</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WINDOWLEFT</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WINDOWRIGHT</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3">WINDOW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; HEADER</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; TOP &nbsp;(height top)</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; DESCRIPTION</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; BOTTOM</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span class="f_Format3">DIM &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">ElemText </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">ElemText</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecDir, <span style="font-weight: bold; color: #b90000;">String </span>strTxt);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPtOrg</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPt1</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPt2</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecDir</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setVecDir</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">text</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">code</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">subCode</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setText</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setCode</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubCode</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dH</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">zoneIndex</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDH</span>(<span style="font-weight: bold; color: #b90000;">double</span> dH); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setZoneIndex</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">autoErase</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">indexRef</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity</span> <span style="color: #0000ff;">idRef</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setAutoErase</span>(<span style="font-weight: bold; color: #b90000;">int</span> nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setIndexRef</span>(<span style="font-weight: bold; color: #b90000;">int</span> nVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setIdRef</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> ent); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dH</span>() const;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setDH</span>(<span style="font-weight: bold; color: #b90000;">double</span> dH);</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">Get and set the proposed height of the text.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPtOrg</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecDir</span>() const; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setVecDir</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Get and set the origin point and the offset direction of the text.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span>() const; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPt1</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span>() const; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setPt2</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The points pt1 and pt2 define a line segment that is relevant for this elemtext, at least if it is relevant.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">text</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">code</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">subCode</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setText</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setCode</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubCode</span>(<span style="font-weight: bold; color: #b90000;">String</span> str); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Get and set the actual text, a code and a subcode.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">zoneIndex</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setZoneIndex</span>(<span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Get and set the zone index of the zone in the element.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">autoErase</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setAutoErase</span>(<span style="font-weight: bold; color: #b90000;">int</span> nVal);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">If true if the text will be erased when the element is regenerated.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">indexRef</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity</span> <span style="color: #0000ff;">idRef</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setIndexRef</span>(<span style="font-weight: bold; color: #b90000;">int</span> nVal); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setIdRef</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> ent); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">These two routines identify where this information is coming from. If this text needs to be maintained by another entity, the idRef can be set to reference that entity. The indexRef is an additional value of which the meaning is completely determined by the entity that is maintaining this text. If a particular TSL would set more then one text of an element, that TSL needs to be able to distinguish the different texts. The indexRef can be used for that.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type with insert implemented:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csEl = el.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElemText</span> elTexts[] = el.<span style="color: #0000ff;">elemTexts</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> t=0; t&lt;elTexts.<span style="color: #0000ff;">length</span>(); t++) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">ElemText</span> txt = elTexts[t];</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n\n zone index: &quot;</span> + txt.<span style="color: #0000ff;">zoneIndex</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n text height: &quot;</span> + txt.<span style="color: #0000ff;">dH</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n ptOrg: &quot;</span> + txt.<span style="color: #0000ff;">ptOrg</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n vecDir: &quot;</span> + txt.<span style="color: #0000ff;">vecDir</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n text: &quot;</span> + txt.<span style="color: #0000ff;">text</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n code: &quot;</span> + txt.<span style="color: #0000ff;">code</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n subCode: &quot;</span> + txt.<span style="color: #0000ff;">subCode</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n autoErase: &quot;</span> + txt.<span style="color: #0000ff;">autoErase</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n indexRef: &quot;</span> + txt.<span style="color: #0000ff;">indexRef</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">reportNotice</span>(<span style="color: #ff00ff;">&quot;\n idRef: &quot;</span> + txt.<span style="color: #0000ff;">idRef</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElemText</span> txt;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//ElemText txt2(csEl.ptOrg(),csEl.vecZ(),&quot;This is me&quot;);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">//txt = txt2;</span></p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setDH</span>(<span style="font-weight: bold; color: #b90000;">U</span>(100));</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setPtOrg</span>(csEl.<span style="color: #0000ff;">ptOrg</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setVecDir</span>(csEl.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setZoneIndex</span>(3);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setText</span>(<span style="color: #ff00ff;">&quot;Who is who&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setCode</span>(<span style="color: #ff00ff;">&quot;what is my code&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setSubCode</span>(<span style="color: #ff00ff;">&quot;subsubsub&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setAutoErase</span>(<span style="color: #0000ff;">TRUE</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setIndexRef</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;">txt.<span style="color: #0000ff;">setIdRef</span>(<span style="font-weight: bold; color: #006400;">_ThisInst</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">elTexts.<span style="color: #0000ff;">append</span>(txt);</p>
+<p style="margin: 0 0 0 0.2500in;">el.<span style="color: #0000ff;">setElemTexts</span>(elTexts);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

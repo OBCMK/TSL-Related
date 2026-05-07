@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Array declaration</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="[] operator,append,array,const,filterValid,find,findNoCase,first,insertAt,last,length,removeAt,reverse,setLength,sorted,swap" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Array declaration</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="declarations.htm">Previous</a>&nbsp;
+     <a href="jumpstatements.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">An array is a 0-based indexed one dimensional list of items of the same type. Each item can be addressed with its index. The first valid index is 0, the last index is (length()-1). In TSL, arrays are not limited in size, only by the available memory. Also the size of arrays can change at any time. When using an index to access an array the index is always checked agains the allowed index range of that array instance at run time. An error will be reported whenever an attempt is made with an invalid index.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Arrays can be declared of all types. This is done by providing an array size in the declaration, or an initialization list. The array size, if specified, can be an expression. The syntax is:</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;type&gt; name[<span style="font-weight: bold; color: #b90000;">int</span> nSize];</p>
+<p style="margin: 0 0 0 0.5000in;">eg.: <span style="font-weight: bold; color: #b90000;">int</span>  nBB[4];</p>
+<p class="p_Normal">An array can be initialized at time of declaration. In this case, the size is determined by the initialization list. No size must be specified. The values in the initialization list can be expressions:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&lt;type&gt; name[] = { &lt;value1&gt;, &lt;value2&gt;, … , &lt;valueN&gt; };</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>eg.: <span style="font-weight: bold; color: #b90000;">int</span>  nCC[] = { 10, 20, 22, 30 };</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The size of an array is not fixed. Arrays can change length dynamically. For that the following functions are available. </p>
+<p class="p_Normal">To append one new item to the array:</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">append</span>(&lt;item&gt;);</p>
+<p class="p_Normal">To append an existing array of items to the array:</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">append</span>(&lt;array of items&gt;);</p>
+<p class="p_Normal">To set the length of the array to a specific value, either bigger, equal or smaller than the existing length:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&lt;array&gt;.<span style="color: #0000ff;">setLength</span>(<span style="font-weight: bold; color: #b90000;">int</span> &nbsp;nNewLength);</p>
+<p class="p_Normal">The length can be queried by the function:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span>  &lt;array&gt;.<span style="color: #0000ff;">length</span>() const;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To remove or insert an item in the array one can use the following functions:</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">insertAt</span>(<span style="font-weight: bold; color: #b90000;">int</span> nIndex, &lt;item&gt;);</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">removeAt</span>(<span style="font-weight: bold; color: #b90000;">int</span> nIndex);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To access the values of the items of an array the [] operator is used. The index of an element is 0-based: the first element has index 0, and the last element has index (length()-1). But there are 2 special methods</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">last</span>(); // added v21.4.14</p>
+<p style="margin: 0 0 0 0.5000in;">&lt;array&gt;.<span style="color: #0000ff;">first</span>(); // added v21.4.14</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The following function returns the index of the argument value:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> nIndex = &lt;array&gt;.<span style="color: #0000ff;">find</span>(&lt;value&gt;[,<span style="font-weight: bold; color: #b90000;">int</span> nDefaultIndex]);</p>
+<p class="p_Normal">If the value is not found the default index is returned. If the default index is not specified, the value -1 is returned.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following function inter changes the contents of the items with the indices nIndex1 and nIndex2:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span>&lt;array&gt;.<span style="color: #0000ff;">swap</span>(<span style="font-weight: bold; color: #b90000;">int</span> nIndex1, <span style="font-weight: bold; color: #b90000;">int</span> nIndex2);</p>
+<p class="p_Normal">If one of the indices is out of the index range, nothing is done.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The method reverse flips the sequence in the array itself. It is a void method, meaning it changes the array itself, and does not return the result. </p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">void </span>&lt;array&gt;.<span style="color: #0000ff;">reverse</span>(); <span style="color: #808080;">// added since 22.1.132 and 23.5.9</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The method filterValid returns a new array with only entities which pass the test bIsValid(). The method only works on arrays of any type of entity. It returns the same type. The method does not change the array itself.</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Entty</span>[] &lt;entity array&gt;.<span style="color: #0000ff;">filterValid</span>() const; <span style="color: #808080;">// added since 22.1.132 and 23.5.9</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">There is a special function on an array of String, double and int: sorted</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">String</span>[] arSorted = arNotSorted.<span style="color: #0000ff;">sorted</span>();<span style="color: #808080;"> // added hsbcad v21.0.115</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">double</span>[] arSorted = arNotSorted.<span style="color: #0000ff;">sorted</span>();<span style="color: #808080;"> // added </span><span style="color: #808080;">24.1.90, 25.1.62</span></p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span>[] arSorted = arNotSorted.<span style="color: #0000ff;">sorted</span>();<span style="color: #808080;"> // added </span><span style="color: #808080;">24.1.90, 25.1.62</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For an array of strings, there is a special find as well:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">int</span> nIndex = <span style="font-weight: bold; color: #b90000;">String[]</span>.<span style="color: #0000ff;">findNoCase</span>(&lt;value&gt;[,<span style="font-weight: bold; color: #b90000;">int</span> nDefaultIndex]);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The use of arrays is illustrated in the following example.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> aiList[] = { 10, 20, 30 };</p>
+<p style="margin: 0 0 0 0.2500in;">aiList.<span style="color: #0000ff;">append</span>(40);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nSum = 0;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;aiList.<span style="color: #0000ff;">length</span>(); i++) { <span style="font-weight: bold; color: #969696;">// loop over all elements: 4</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>nSum += aiList[i]; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #969696;">// sum every element</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> adList[5];<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// initialization in for loop</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;adList.<span style="color: #0000ff;">length</span>(); i++) adList[i] = 1; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> strList[] = { <span style="color: #ff00ff;">&quot;message&quot;</span>, <span style="color: #ff00ff;">&quot;warning&quot;</span>}; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (nSum&gt;20) strList.<span style="color: #0000ff;">append</span>(<span style="color: #ff00ff;">&quot;error&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// use array as default value, will turn property into enumerated one.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> errType(2,strList,<span style="color: #ff00ff;">&quot;Type of error&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">// find the index position of the chosen property</p>
+<p style="margin: 0 0 0 0.2500in;">// If it is not in the list, return index 0.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nIndex = strList.<span style="color: #0000ff;">find</span>(errType,0);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

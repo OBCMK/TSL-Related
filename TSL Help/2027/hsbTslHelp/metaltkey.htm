@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>MetalTKey</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="MetalTKey" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">MetalTKey</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="markerline.htm">Previous</a>&nbsp;
+     <a href="mortise.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The MetalTKey tool (added since hsbCAD2017 build 21.0.68) its constructor has the following format:</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="text-indent: -0.2188in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">MetalTKey</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">int</span> nMtTool, <span style="font-weight: bold; color: #b90000;">double</span> dLength1, <span style="font-weight: bold; color: #b90000;">double</span> dLength2, <span style="font-weight: bold; color: #b90000;">double</span> dLength3, <span style="font-weight: bold; color: #b90000;">double</span> dLength4, <span style="font-weight: bold; color: #b90000;">double</span> dWidth1, <span style="font-weight: bold; color: #b90000;">double</span> dWidth2, <span style="font-weight: bold; color: #b90000;">double</span> dWidth4, <span style="font-weight: bold; color: #b90000;">double</span> dDepth1, <span style="font-weight: bold; color: #b90000;">double</span> dDepth2, <span style="font-weight: bold; color: #b90000;">double</span> dDepth3);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">ptOrg:  &nbsp; &nbsp; &nbsp; &nbsp;origin point of the box defining the operation</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">vecX:  &nbsp; &nbsp; &nbsp; &nbsp;axis in length direction</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">vecY:  &nbsp; &nbsp; &nbsp; &nbsp;width direction</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">vecZ:  &nbsp; &nbsp; &nbsp; &nbsp;depth direction</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">nMtTool: &nbsp; &nbsp; &nbsp; &nbsp;Tool index for sub Mortise 4 (Normally 4 for Hundegger machine)</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dLength1:  &nbsp; &nbsp; &nbsp; &nbsp;Length of sub Mortise 1</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dLength2:  &nbsp; &nbsp; &nbsp; &nbsp;Length of sub Mortise 2</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dLength3:  &nbsp; &nbsp; &nbsp; &nbsp;Length of sub Mortise 3</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dLength4:  &nbsp; &nbsp; &nbsp; &nbsp;Length of sub Mortise 4</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dWidth1:  &nbsp; &nbsp; &nbsp; &nbsp;Width of sub Mortise 1</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dWidth2:  &nbsp; &nbsp; &nbsp; &nbsp;Width of sub Mortise 2</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dWidth4:  &nbsp; &nbsp; &nbsp; &nbsp;Width of sub Mortise 4</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dDepth1: &nbsp; &nbsp; &nbsp; &nbsp;Depth of sub Mortise 1</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dDepth2: &nbsp; &nbsp; &nbsp; &nbsp;Depth of sub Mortise 2</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2708in;">dDepth3: &nbsp; &nbsp; &nbsp; &nbsp;Depth of sub Mortise 3</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal">Make certain that the dimension of dLength2 is long enough to allow tool for sub Mortise 4 to complete full length.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example T-type:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> MtTool = </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">4</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dLength1 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">60</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dLength2 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">90</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dLength3 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">140</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dLength4 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">110</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dWidth1= </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">40</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dWidth2 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">20</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dWidth4 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">41</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dDepth1 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">35</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dDepth2 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">30</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dDepth3 = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">5</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecMtX = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_X1</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecMtY = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Y1</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecMtZ = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Z1</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptMt = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> - </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0.5</span><span style="font-family: 'Courier New',Courier,monospace;">*dLength3*vecMtX;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">MetalTKey</span><span style="font-family: 'Courier New',Courier,monospace;"> MfK1 (ptMt, vecMtX, vecMtY, vecMtZ, MtTool, </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dLength1, dLength2, dLength3, dLength4,</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dWidth1, dWidth2, dWidth4,</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dDepth1, dDepth2, dDepth3);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam1</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(MfK1);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;"><img alt="MetalTKey1" style="margin:0;width:4.1250in;height:4.8333in;border:none" src="metaltkey1.png"/><img alt="MetalTKey2" style="margin:0;width:3.8229in;height:4.5417in;border:none" src="metaltkey2.png"/><img alt="MetalTKey3" style="margin:0;width:3.8958in;height:4.6458in;border:none" src="metaltkey3.png"/><img alt="MetalTKey4" style="margin:0;width:3.5625in;height:4.4375in;border:none" src="metaltkey4.png"/><img alt="MetalTKey5" style="margin:0;width:3.4896in;height:4.4167in;border:none" src="metaltkey5.png"/></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

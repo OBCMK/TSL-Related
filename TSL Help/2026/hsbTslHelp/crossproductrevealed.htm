@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>CrossProduct revealed</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="cross product" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">CrossProduct revealed</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="quader.htm">Previous</a>&nbsp;
+     <a href="dotproductrevealed.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The cross product (also called the vector product) of two vectors is another vector. It has many useful properties, but the one we use most often is that it is perpendicular to both of the given vectors. The cross product is defined only for three-dimensional vectors. The cross product of two vectors a and b is often denoted by a x b. It has the following useful properties:</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">1.</td><td style="border:none;padding:0">a x b is perpendicular (orthogonal) to both a and b.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">2.</td><td style="border:none;padding:0">The length of a x b equals the area of the parallelogram determined by a and b. This area is equal to |a x b| = |a||b|sin(t) where t is the angle between a and b, measured from a to b or b to a, whichever produces an angle less than 180 degrees.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">3.</td><td style="border:none;padding:0">The sense of a x b is given by the right-hand rule. For example, twist the fingers of your right hand from a to b; then a x b will point in the direction of your thumb.</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">From these properties, we can also conclude:</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">1.</td><td style="border:none;padding:0">a x b is equal to 0 if, and only if, a and b have the same or opposite directions or if either has zero length.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">2.</td><td style="border:none;padding:0">For perpendicular a and b vectors, the length of the cross product a x b is given by |a x b| = |a||b|.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">3.</td><td style="border:none;padding:0">If both vectors a and b are perpendicular and have a unit length, the cross product also has a unit length.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2813in">4.</td><td style="border:none;padding:0">a x b = -b x a</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Sometimes you need to calculate the normal vector n to a plane. If the plane is known to pass through three specific points, the cross product provides the operation to accomplish this task. Any three points p1, p2 and p3 determine a unique plane, as long as the points do not lie in a straight line. To find the normal vector, build 2 vectors: a = p2 - p1 and b = p3 - p1, and apply the cross product n = a x b. (If the points do lie on a straight line, the cross product will be zero).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="crossproductIll1" style="margin:0;width:3.5833in;height:2.0104in;border:none" src="crossproductill1.png"/></p>
+<p style="text-indent: -0.2813in; margin: 0 0 0 0.2813in;">In TSL the cross product can be calculated by calling the function <a href="pointandvectormanipulation.htm" class="topiclink">crossProduct on a vector</a>. So a x b becomes a.crossProduct(b).</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Predefined variables G-connection</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Predefined variables G-connection,G,G Predefined variables G-connection,Variables,Variables Predefined variables G-connection,Connection,Connection Predefined variables G-connection" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Predefined variables G-connection</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="predefinedvariablestconnection.htm">Previous</a>&nbsp;
+     <a href="predefinedvariablesxconnection.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">For a G-type, which is suitible for mittre or &quot;gehrung&quot; type of connection, &nbsp;there are always 2 beams.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The G-type has a special coordinate system _X, _Y and _Z. The initial value of _X, is most aligned with the UCS X at time of insertion. The _Z vector is in the plane of the 2 beam axes, pointing from the bottom point to the top point. The _Y vector is forming a positive axis system with the _X and _Z vectors.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The _X0 and _X1 vectors of the beams are pointing towards the tool. The _Y0 and _Y1 are most aligned with the _Y vector. The _Z0 and _Z1 vectors are most aligned with the _Z vector.</p>
+<p class="p_Normal"><img alt="PredefG" style="margin:0;width:5.6042in;height:8.4688in;border:none" src="predefg.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-weight: bold;">List of special predefined variables for G-type</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// Predefines on intersection surface</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_X,_Y,_Z</span> ; <span style="font-weight: bold; color: #969696;">// Local coordinate system on surface, respond to OPM</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_Xf</span>; <span style="font-weight: bold; color: #969696;">// fixed, equal to _X or -_X, and most aligned with _X0, always</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double</span> <span style="font-weight: bold;">_W, _H</span>;  <span style="font-weight: bold; color: #969696;">// dimension of contact surface</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Plane</span> <span style="font-weight: bold;">_Plf</span>;  <span style="font-weight: bold; color: #969696;">// intersection plane, _X is normal</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_Pt0</span>; <span style="font-weight: bold; color: #969696;">// intersection of _X0 with _Plf</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_Pt0T</span>, <span style="font-weight: bold;">_Pt0B</span>; <span style="font-weight: bold; color: #969696;">// top and bottom points on intersection</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// ECS (entity coordinate system) </span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// Predefined to _PtE = _Pt0; _XE = _X; _YE=_Y; _ZE=_Z;</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="font-weight: bold;">_XE</span>, <span style="font-weight: bold;">_YE</span>, <span style="font-weight: bold;">_ZE</span> ; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="font-weight: bold;">_PtE</span> ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example G-type used to make the image above:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(1,</span><span style="font-size: 7pt; font-family: System; color: #ff00ff;">&quot;mm&quot;</span><span style="font-size: 7pt; font-family: System;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">int</span><span style="font-size: 7pt; font-family: System;"> nColor = 1;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(nColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Xf</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">, nColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Y</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">, nColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Z</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">, nColor);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">int</span><span style="font-size: 7pt; font-family: System;"> nColorM = 3;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0T</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(nColorM);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0B</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(nColorM);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">int</span><span style="font-size: 7pt; font-family: System;"> nColor0 = 6;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Point3d</span><span style="font-size: 7pt; font-family: System;"> pt0 = </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;"> - </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(100)*</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X0</span><span style="font-size: 7pt; font-family: System;">; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X0</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(pt0, nColor0);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Y0</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(pt0, nColor0);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Z0</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(pt0, nColor0);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">int</span><span style="font-size: 7pt; font-family: System;"> nColor1 = 5;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Point3d</span><span style="font-size: 7pt; font-family: System;"> </span><span style="font-size: 7pt; font-family: System; color: #0000ff;">pt1</span><span style="font-size: 7pt; font-family: System;"> = </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;"> - </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(100)*</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X1</span><span style="font-size: 7pt; font-family: System;">; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X1</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">pt1</span><span style="font-size: 7pt; font-family: System;">, nColor1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Y1</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">pt1</span><span style="font-size: 7pt; font-family: System;">, nColor1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Z1</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">vis</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">pt1</span><span style="font-size: 7pt; font-family: System;">, nColor1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Cut</span><span style="font-size: 7pt; font-family: System;"> ct0(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">,</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Xf</span><span style="font-size: 7pt; font-family: System;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Beam0</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">addTool</span><span style="font-size: 7pt; font-family: System;">(ct0,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Cut</span><span style="font-size: 7pt; font-family: System;"> ct1(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Pt0</span><span style="font-size: 7pt; font-family: System;">,-</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Xf</span><span style="font-size: 7pt; font-family: System;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Beam1</span><span style="font-size: 7pt; font-family: System;">.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">addTool</span><span style="font-size: 7pt; font-family: System;">(ct1,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Display</span><span style="font-size: 7pt; font-family: System;"> dp0(nColor0);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Point3d</span><span style="font-size: 7pt; font-family: System;"> pt0T = pt0 - </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(100)*</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X0</span><span style="font-size: 7pt; font-family: System;">; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System;">dp0.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">textHeight</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(9));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System;">dp0.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">draw</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; color: #ff00ff;">&quot;_Beam0&quot;</span><span style="font-size: 7pt; font-family: System;">,pt0T,</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X0</span><span style="font-size: 7pt; font-family: System;">,</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Z0</span><span style="font-size: 7pt; font-family: System;">,1,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Display</span><span style="font-size: 7pt; font-family: System;"> dp1(nColor1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">Point3d</span><span style="font-size: 7pt; font-family: System;"> pt1T = </span><span style="font-size: 7pt; font-family: System; color: #0000ff;">pt1</span><span style="font-size: 7pt; font-family: System;"> - </span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(100)*</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X1</span><span style="font-size: 7pt; font-family: System;">; </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System;">dp1.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">textHeight</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #b90000;">U</span><span style="font-size: 7pt; font-family: System;">(9));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-size: 7pt; font-family: System;">dp1.</span><span style="font-size: 7pt; font-family: System; color: #0000ff;">draw</span><span style="font-size: 7pt; font-family: System;">(</span><span style="font-size: 7pt; font-family: System; color: #ff00ff;">&quot;_Beam1&quot;</span><span style="font-size: 7pt; font-family: System;">,pt1T,-</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_X1</span><span style="font-size: 7pt; font-family: System;">,</span><span style="font-size: 7pt; font-family: System; font-weight: bold; color: #006400;">_Z1</span><span style="font-size: 7pt; font-family: System;">,-1,1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

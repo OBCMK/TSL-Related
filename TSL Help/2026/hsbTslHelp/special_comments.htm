@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Special comments</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Special comments</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="hungariannotation.htm">Previous</a>&nbsp;
+     <a href="tsl_editor_shortcuts.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The Tsl author is not the person to be responsible for the actual help information, but …. The tsl author should provide enough information to allow somebody else to compose this information.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To assist in composing that information, the tsl author should answer the following questions. The current suggestion is to use tags to format the answers. Any of the tags can have a Lang attribute specifying the language.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">- What is the purpose of this tsl? (please add answer to description of tsl)</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">&lt;insert&gt;&lt;/insert&gt;</span></p>
+<p class="p_Normal">- Does this tls insert other tsls, or is it inserted by other tsl. </p>
+<p class="p_Normal">- How does the insert work (what entities need to be selected, what is procedure). </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">&lt;property name=&quot;xx&quot;&gt;&lt;/ property &gt;</span></p>
+<p class="p_Normal">- What are the important properties.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">&lt;command name=&quot;xx&quot;&gt;&lt;/command&gt;</span></p>
+<p class="p_Normal">- What are the custom commands.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">&lt;remark&gt;&lt;/remark&gt;</span></p>
+<p class="p_Normal">- What could make the tsl fail. </p>
+<p class="p_Normal">- Is this an Element tsl that can be added to the list of auto attach tsls.</p>
+<p class="p_Normal">- What is the (internal) result of the tls: adds element/beam tools, changes properties of other entities,…</p>
+<p class="p_Normal">- Requirements and scope of applying this tsl (display configuration, styles, hatch, )</p>
+<p class="p_Normal">- Dependency on other entities (maps, properties, property sets, auto properties,…)</p>
+<p class="p_Normal">- Dependency on other software components (dlls, xml, catalogs, …)</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">&lt;version value=&quot;M.m&quot; date=&quot;DDmonthYY&quot; author=&quot;XX&quot;&gt;&lt;/version&gt;</span></p>
+<p class="p_Normal">- What is the history of versions</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">These questions should be seen as triggers to the tsl author to help him/her to provide enough information for the help composer.&nbsp; Not necessarily all questions need to be answered. There might be other questions relevant.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Please add these answers at the start of the tsl, in the tsl code.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example O-type with insert done in script. TSL should be added in Layout.</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;summary Lang=en&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// Appended to an element, this tsl marks the none vertical beams of the </span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// element with the vertical beams that have a contact cut.</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;/summary&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;insert Lang=en&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// This tsl can be appended to an element. It can also be added to the list</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// of tsls to be added at generate construction time.</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;/insert&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;remark Lang=en&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// * Because all none vertical beams are marked, also the beams of the modules are marked.</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// * This tsl is added to the elements zone 5 as tool, to easily toggle it on and off.</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;/remark&gt;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: System; font-weight: bold; color: #969696;">/// &lt;version &nbsp;value=&quot;1.2&quot; date=&quot;06march09&quot;&gt;&lt;/version&gt;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

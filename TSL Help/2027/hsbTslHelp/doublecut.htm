@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Double cut</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="DoubleCut" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Double cut</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dimtool.htm">Previous</a>&nbsp;
+     <a href="dovetailconnection.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The double cut consists of 2 normal cuts of which the result is the unite of the bodies of the single cuts. The constructor has the following formats:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">DoubleCut</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt1, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1, <span style="font-weight: bold; color: #b90000;">Point3d</span> pt2, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">DoubleCut</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Cut</span> ct1, <span style="font-weight: bold; color: #b90000;">Cut </span>ct2);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">pt1: </td><td style="border:none;padding:0">point on cut plane 1</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vec1: </td><td style="border:none;padding:0">normal of cut plane 1</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">pt2: </td><td style="border:none;padding:0">point on cut plane 2</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vec2: </td><td style="border:none;padding:0">normal of cut plane 2</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ct1: </td><td style="border:none;padding:0">cut plane 1</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ct2: </td><td style="border:none;padding:0">cut plane 2</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">Important</span>: For the DoubleCut to generate proper Hundegger machine code, there are a number of limitations:</p>
+<p class="p_Normal">- Both cuts need to be at the same side of the beam.</p>
+<p class="p_Normal">- In case the cuts are parallel to the axes of the beam, the angles to the reference face need to be in the range -89,89</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// use mm as unit in U() function from now on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1 = <span style="font-weight: bold; color: #006400;">_X0</span>+<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2 = <span style="font-weight: bold; color: #006400;">_X0</span>-<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">vec1.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>+<span style="font-weight: bold; color: #b90000;">U</span>(20)*(<span style="font-weight: bold; color: #006400;">_Y0</span>.<span style="color: #0000ff;">crossProduct</span>(vec1)-<span style="font-weight: bold; color: #006400;">_Y0</span>));</p>
+<p style="margin: 0 0 0 0.2500in;">vec2.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>+<span style="font-weight: bold; color: #b90000;">U</span>(20)*(-<span style="font-weight: bold; color: #006400;">_Y0</span>.<span style="color: #0000ff;">crossProduct</span>(vec2)-<span style="font-weight: bold; color: #006400;">_Y0</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">DoubleCut</span> dc( <span style="font-weight: bold; color: #006400;">_Pt0</span>, vec1 , <span style="font-weight: bold; color: #006400;">_Pt0</span>, vec2 ); <span style="font-weight: bold; color: #969696;">// constructor with 2 points and 2 vectors</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>( dc, 1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1b = vec1 +<span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2b = vec2 +<span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Cut</span> c1( <span style="font-weight: bold; color: #006400;">_Pt0</span>, vec1b );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Cut</span> c2( <span style="font-weight: bold; color: #006400;">_Pt0</span>, vec2b );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">DoubleCut</span> dc2( c1, c2); <span style="font-weight: bold; color: #969696;">// constructor with 2 cuts</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>( dc2, 0); <span style="font-weight: bold; color: #969696;">// add with parameter 0, do not remove other end tools</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><img alt="doublecut_examp" style="margin:0;width:6.0417in;height:3.1146in;border:none" src="doublecut_examp.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// use mm as unit in U() function from now on</span></p>
+<p style="margin: 0 0 0 0.2500in;">{</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1 = <span style="font-weight: bold; color: #006400;">_Y0</span>+<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2 = <span style="font-weight: bold; color: #006400;">_Y0</span>-<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> pt = <span style="font-weight: bold; color: #006400;">_Pt0</span>+<span style="font-weight: bold; color: #b90000;">U</span>(20)*<span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec1.<span style="color: #0000ff;">vis</span>(pt);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec2.<span style="color: #0000ff;">vis</span>(pt);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">DoubleCut</span> dc( pt, vec1 , pt, vec2 ); <span style="font-weight: bold; color: #969696;">// constructor with 2 points and 2 vectors</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>( dc, 0);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;">{</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1 = -<span style="font-weight: bold; color: #006400;">_Y0</span>+0.1*<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2 = -<span style="font-weight: bold; color: #006400;">_Z0</span>-0.1*<span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> pt = <span style="font-weight: bold; color: #006400;">_Pt0</span>-<span style="font-weight: bold; color: #b90000;">U</span>(20)*<span style="font-weight: bold; color: #006400;">_Y0</span>-<span style="font-weight: bold; color: #b90000;">U</span>(20)*<span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec1.<span style="color: #0000ff;">vis</span>(pt);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec2.<span style="color: #0000ff;">vis</span>(pt);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">DoubleCut</span> dc( pt, vec1 , pt, vec2 ); <span style="font-weight: bold; color: #969696;">// constructor with 2 points and 2 vectors</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>( dc, 0);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="doublecut2" style="margin:0;width:5.0000in;height:2.3854in;border:none" src="doublecut2.png"/></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -1.6250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

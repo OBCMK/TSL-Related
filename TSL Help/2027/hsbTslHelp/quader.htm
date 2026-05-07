@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Quader</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kXN,_kXP,_kYN,_kYP,_kZN,_kZP,coordSys,dD,dX,dY,dZ,kXN,kXP,kYN,kYP,kZN,kZP,lnEdgeD,modifyBoxUntilFaceCompletelyOut,normalizeVectors,plFaceD,Quader,transformBy,vecD,vis,visualize" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Quader</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="coordsysmatrixandtransform.htm">Previous</a>&nbsp;
+     <a href="crossproductrevealed.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The Tsl language contains a type to describe a box defined by one point and 3 vectors with their lengths. The Quader contains an origin point, an X vector, an Y vector and a Z vector. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The Quader has the following predefined sides. These are <span style="font-weight: bold; color: #b90000;">int</span> values, and range from 0 to 5. (added since 24.1.87 and 25.1.55).</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kXP = 0, _kXN, _kYP, _kYN, _kZP, _kZN = 5</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Quader </span>{</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Quader</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Quader</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">double</span> dLenX, <span style="font-weight: bold; color: #b90000;">double</span> dLenY, <span style="font-weight: bold; color: #b90000;">double</span> dLenZ); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Quader</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ, <span style="font-weight: bold; color: #b90000;">double</span> dLenX, <span style="font-weight: bold; color: #b90000;">double</span> dLenY, <span style="font-weight: bold; color: #b90000;">double</span> dLenZ, <span style="font-weight: bold; color: #b90000;">double</span> dXFlag, <span style="font-weight: bold; color: #b90000;">double</span> dYFlag, <span style="font-weight: bold; color: #b90000;">double</span> dZFlag); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecD</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir) const;  <span style="font-weight: bold; color: #969696;">// returns the vector vecX,Y,Z,-X,-Y,-Z most aligned with vecDir</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dD</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir) const; <span style="font-weight: bold; color: #969696;">// returns the dimension of the Quader in vecD(vecDir) direction</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> <span style="color: #0000ff;">coordSys</span>() const;  <span style="font-weight: bold; color: #969696;">// see <a href="coordsysmatrixandtransform.htm" class="topiclink">CoordSys</a></span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; <span style="font-weight: bold; color: #969696;">// returns ptOrg of coordSys</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const;  <span style="font-weight: bold; color: #969696;">// returns the normalized vecX of coordSys</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span>() const; <span style="font-weight: bold; color: #969696;">// returns the normalized vecY of coordSys</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span>() const; <span style="font-weight: bold; color: #969696;">// returns the normalized vecZ of coordSys</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dX</span>() const; <span style="color: #808080;"> //</span><span style="color: #808080;"> (</span><span style="color: #808080;">added since </span><span style="color: #808080;">24.1.87 and 25.1.55</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dY</span>() const; <span style="color: #808080;"> //</span><span style="color: #808080;"> (</span><span style="color: #808080;">added since </span><span style="color: #808080;">24.1.87 and 25.1.55</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dZ</span>() const; <span style="color: #808080;"> //</span><span style="color: #808080;"> (</span><span style="color: #808080;">added since </span><span style="color: #808080;">24.1.87 and 25.1.55</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">normalizeVectors</span>() const; <span style="color: #808080;"> //</span><span style="color: #808080;"> Adjust dX and vecX such that vecX()*dX() does not change, but vecX is normalized. Do the same for the other vectors. (added</span><span style="color: #808080;"> </span><span style="color: #808080;">24.1.92 and 25.1.76</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pointAt</span>(<span style="font-weight: bold; color: #b90000;">double</span> dXFlag, <span style="font-weight: bold; color: #b90000;">double</span> dYFlag, <span style="font-weight: bold; color: #b90000;">double</span> dZFlag) const; <span style="font-weight: bold; color: #969696;">// returns a point with coordinates dXFlag,dYFlag, dZFlag, in a system where the directions are determined by the Quader, and the scaling is also determined by the Quader. The point (1,1,1) retuns the corner point of the Quader in the vecX, vecY, vecZ direction.</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Plane</span> <span style="color: #0000ff;">plFaceD</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecFace) const; <span style="font-weight: bold; color: #969696;">// calculate the plane along the face of the quader which has a normal which is most aligned &nbsp;with the given vecFace direction. </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Line</span> <span style="color: #0000ff;">lnEdgeD</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecFace, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDirection) const; <span style="font-weight: bold; color: #969696;">// calculate the line along the edge of the quader which is lying in the plane plFaceD(vecFace) and is found looking from the center point of the quader into the vecDirection.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csTransformationMatrix);  <span style="font-weight: bold; color: #969696;">// see <a href="coordsysmatrixandtransform.htm" class="topiclink">CoordSys</a></span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">modifyBoxUntilFaceCompletelyOut</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecFace, <span style="font-weight: bold; color: #b90000;">Body </span>bd, <span style="font-weight: bold; color: #b90000;">int </span>bExtremeVerticesFromIntersection); <span style="color: #808080;">// return success of operation. The result is an extended vecX, vecY or vecZ, and a moved origin, with one face completely outside the body bd. The face identified by vecFace is moved. If bExtremeVerticesFromIntersection is TRUE, then the new face will just touch the extreme vertex of the intersection with the beam. In case it is FALSE, the extreme vertex is taken from the beam, without intersecting it with the extended box.</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Quader</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrg, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Constructing a new coordinate system with given origin, and set of vectors. It also represents the transformation from _PtW(0,0,0), _XW(1,0,0), _YW(0,1,0), _ZW(0,0,1) to the coordinate system ptOrig, vecX, vecY, vecZ.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; <span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">In debug mode, the quader can be visualized. If no color is given, the color of the instance is used, indicated by value -1.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam0</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;"> = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;"> = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;"> = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;"> = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dLen = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dL</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dWidth = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dW</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dHeight = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dH</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Quader</span><span style="font-family: 'Courier New',Courier,monospace;"> qdr(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">, dLen*</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">, dWidth*</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">, dHeight*</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dX</span><span style="font-family: 'Courier New',Courier,monospace;"> = qdr.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dD</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// get the dimension in a particular direction</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dY</span><span style="font-family: 'Courier New',Courier,monospace;"> = qdr.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dD</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">double</span><span style="font-family: 'Courier New',Courier,monospace;"> dZ = qdr.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dD</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">CoordSys</span><span style="font-family: 'Courier New',Courier,monospace;"> csQ = qdr.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">coordSys</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;"> = qdr.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// get the vector most aligned with a particular vector</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// define a quader from</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Quader</span><span style="font-family: 'Courier New',Courier,monospace;"> qdr2(csQ.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptOrg</span><span style="font-family: 'Courier New',Courier,monospace;">(), csQ.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">(), csQ.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">(), csQ.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">(), </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dX</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dY</span><span style="font-family: 'Courier New',Courier,monospace;">, dZ);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Body</span><span style="font-family: 'Courier New',Courier,monospace;"> bd(qdr2); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// make a body from a quader</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">bd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vis</span><span style="font-family: 'Courier New',Courier,monospace;">(3);</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

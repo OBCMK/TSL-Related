@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>CoordSys, Matrix and transformation</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="CoordSys,setToRotation,setToTranslation,setToAlignCoordSys,invert,det,ptOrg,vecX,vecY,vecZ,transformLineSegs,transformPoints,setToProjection,getEulerAngles,setToAlignWorldToPlane,setToAlignPlaneToWorld" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">CoordSys, Matrix and transformation</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="linebeamintersect.htm">Previous</a>&nbsp;
+     <a href="quader.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The language contains a type to describe and hold a complete coordinate system: CoordSys. The coordinate system contians an origin point, an X vector, an Y vector and a Z vector. The CoordSys can be contructed with these arguments. There is also a set of functions available to get these values from an existing CoordSys.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrig, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ); </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Alternatively, the CoordSys type can be seen as representing the coordinate transformation from the world coordinate system to the give coordinate system. It represents the transformation from _PtW(0,0,0), _XW(1,0,0), _YW(0,1,0), _ZW(0,0,1) to the coordinate system ptOrig, vecX, vecY, vecZ. Ofcourse, a transformation matrix might be composed in a number of different ways, eg.: specifying the setToRotation, setToTranslation,...</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">CoordSys </span>{</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span>(); // default constructor sets the coordsys to world </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrig, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToRotation</span>(<span style="font-weight: bold; color: #b90000;">double</span> dAngle, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecAxis, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptCenter); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToTranslation</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecTranslation); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToProjection</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plProject, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecDirProject); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToAlignWorldToPlane</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plane); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToAlignPlaneToWorld</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plane); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToAlignCoordSys</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrigFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecXFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecYFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrigTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecXTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecYTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZTo); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptMirror); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plMirror); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Line </span>lnMirror); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">invert</span>(); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">det</span>() const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">scale</span>() const; // return the scaling if the transformation is a orthogonal transformation.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csTransformationMatrix); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span>() const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span>() const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">transformPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[]</span> arPnts) const; // just a loop over all the point, with a transformBy on each on them</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">LineSeg[]</span> <span style="color: #0000ff;">transformLineSegs</span>(<span style="font-weight: bold; color: #b90000;">LineSeg[]</span> arSegs) const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;">// routines for internal use only</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">getEulerAngles</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csOther) const; // the 3 euler angles are returned as X,Y and Z component of a point</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">getEulerAngles</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csOther, <span style="font-weight: bold; color: #b90000;">int</span> nType) const; // default nType is 3, nType=1 Hgg, nType=2 Alfa12, nType=3 Twist14.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrig, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZ);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Constructing a new coordinate system with given origin, and set of vectors. It also represents the transformation from _PtW(0,0,0), _XW(1,0,0), _YW(0,1,0), _ZW(0,0,1) to the coordinate system ptOrig, vecX, vecY, vecZ.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToRotation</span>(<span style="font-weight: bold; color: #b90000;">double</span> dAngle, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecAxis, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptCenter);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set the contents of the ptOrig, vecX, vecY, vecZ to the transformation representing a rotation over the angle dAngle, around the axis vecAxis, in the point ptCenter. The angle is given in degrees.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToTranslation</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set the contents of the ptOrig, vecX, vecY, vecZ to the transformation representing a translation with the vector vecTranslation.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToAlignCoordSys</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrigFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecXFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecYFrom, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZFrom, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOrigTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecXTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecYTo, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecZTo);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set the contents of the ptOrig, vecX, vecY, vecZ to the transformation from the coordinate system ptOrigFrom, vecXFrom, ... to the coordinate system ptOrigTo, vecXTo,...</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptMirror); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plMirror); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Line </span>lnMirror); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set the contents of the ptOrig, vecX, vecY, vecZ to the transformation representing a mirroring. It can either be a mirroring with respect to a point, or a plane or a line.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example E-type:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bc(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_Y0</span>,<span style="font-weight: bold; color: #006400;">_X0</span>,<span style="font-weight: bold; color: #006400;">_Z0</span>,<span style="font-weight: bold; color: #006400;">_W0</span>,<span style="font-weight: bold; color: #b90000;">U</span>(40),<span style="font-weight: bold; color: #006400;">_H0</span>,0,0,1);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bc);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> mirror; </p>
+<p style="margin: 0 0 0 0.5000in;">mirror.<span style="color: #0000ff;">setToMirroring</span>(<span style="font-weight: bold; color: #b90000;">Plane</span>(<span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">ptCen</span>(),<span style="font-weight: bold; color: #006400;">_X0</span>));</p>
+<p style="margin: 0 0 0 0.5000in;">bc.<span style="color: #0000ff;">transformBy</span>(mirror);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bc);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">invert</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Set the contents of the ptOrig, vecX, vecY, vecZ to the inverted transformation matrix.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">det</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Calculate the determinant of the transformation matrix.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Retrieve the individual components of the transformation matrix.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys </span>csTransformationMatrix);</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Calculate the new coordinate system as the transformation of the origin and vectors by the csTransformationMatrix. If the coordinate system, ptOrig, vecX, vecY, vecZ is equal to the world coordinate system, then after the transformBy call, it will be transformed into the coordinate system of csTransformationMatrix. A transformBy of a transformation matrix, can also be seen as a matrix premultiplication by csTransformationMatrix. The result is a transformation that consists of the sequence &quot;current transformation&quot; before &quot;csTransformationMatrix&quot;. So the call translation.transformBy(rotation) results in a transformation of a translation followed by a rotation.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; <span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">In debug mode, the coordinate system can be visualized. If no color is given, the color of the instance is used, indicated by value -1.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example any-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1 = <span style="font-weight: bold; color: #006400;">_XU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span> = <span style="font-weight: bold; color: #006400;">_Pt0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_ZU</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">pt1</span>.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">vec1.<span style="color: #0000ff;">vis</span>(<span style="color: #0000ff;">pt1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs1(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>, <span style="font-weight: bold; color: #006400;">_ZU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs2, cs3; </p>
+<p style="margin: 0 0 0 0.2500in;">cs3.<span style="color: #0000ff;">setToRotation</span>(45,<span style="font-weight: bold; color: #006400;">_ZU</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">cs2.<span style="color: #0000ff;">setToTranslation</span>(100*<span style="font-weight: bold; color: #006400;">_XU</span> + 100*<span style="font-weight: bold; color: #006400;">_YU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span> = <span style="color: #0000ff;">pt1</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2 = vec1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">pt2</span>.transformBy(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;">vec2.transformBy(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">pt2</span>.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">vec2.<span style="color: #0000ff;">vis</span>(<span style="color: #0000ff;">pt2</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt3 = <span style="color: #0000ff;">pt2</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec3 = vec2;</p>
+<p style="margin: 0 0 0 0.2500in;">pt3.transformBy(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">vec3.transformBy(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">pt3.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">vec3.<span style="color: #0000ff;">vis</span>(pt3);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

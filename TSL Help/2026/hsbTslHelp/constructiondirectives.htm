@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Construction directives</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Construction directives,setAreaNoSheet,setAreaStud,setBlockingRun,setCutLocation,setDistributionReferences,setDistributionStudLocation,setOpeningOverwrite,setRangeNoDistributionStud,setRangeSheetGap,setRoofEdgeDirective,setSheetCutLocation" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Construction directives</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="elemtext.htm">Previous</a>&nbsp;
+     <a href="setblockingrun.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal"><span class="f_Format3">As declared in the <a href="element.htm" class="topiclink">Element</a> class, there are a number of functions implemented to specify what can be called as constuction directives. A construction directive is a directive on how to generate the constuction, e.g. where to place a stud, where to cut sheeting. </span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The following functions are implemented for the stick framing:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setDistributionStudLocation</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptStudX); <span style="font-weight: bold; color: #969696;">// place a stud at a particular location</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setRangeNoDistributionStud</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptFromX, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptToX); <span style="font-weight: bold; color: #969696;">// define an area where no distribution studs are to be placed</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setAreaStud</span>(<span style="font-weight: bold; color: #b90000;">PLine </span>plArea); <span style="font-weight: bold; color: #969696;">// define an area, normally inside an RangeNoDistributionStud, bounded by the polyline where studs need to be placed after all</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setAreaNoSheet</span>(<span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex, <span style="font-weight: bold; color: #b90000;">PLine </span>plArea); <span style="font-weight: bold; color: #969696;">// define an area where the sheeting of a particular zone needs to be cut</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setSheetCutLocation</span>(<span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptLocationX); <span style="font-weight: bold; color: #969696;">// define the location where the sheeting of a particular zone can be cut</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setRangeSheetGap</span>(<span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptLocation1X, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptLocation2X); <span style="font-weight: bold; color: #969696;">// define the range where there should be no sheeting placed of a particular zone</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #808080;">// void setSpecial</span><span style="font-weight: bold; color: #808080;">(</span><span style="font-weight: bold; color: #808080;">String </span><span style="font-weight: bold; color: #808080;">strName, </span><span style="font-weight: bold; color: #808080;">Point3d </span><span style="font-weight: bold; color: #808080;">ptLocationX [, </span><span style="font-weight: bold; color: #808080;">String </span><span style="font-weight: bold; color: #808080;">strVal0, </span><span style="font-weight: bold; color: #808080;">String </span><span style="font-weight: bold; color: #808080;">strVal1, ...]); </span><span style="font-weight: bold; color: #808080;">// define a special at a certain point. The number of arguments must be equal or bigger then 2. The arguments after the first 2 are interpreted as strings. (OBSOLETE since hsbCAD14.0.70)</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening); <span style="font-weight: bold; color: #969696;">// this opening is specified by tsl</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening, <span style="font-weight: bold; color: #b90000;">PLine </span>plOpening); <span style="font-weight: bold; color: #969696;">// use a different pline as opening for ElementWallPanel only</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening, <span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex); <span style="font-weight: bold; color: #969696;">// this opening is specified for a particular zone by tsl</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening, <span style="font-weight: bold; color: #b90000;">int </span>bAllowModuleAssignmentOfDistributionBeams, <span style="font-weight: bold; color: #b90000;">int </span>bInterruptBlockingRuns); <span style="font-weight: bold; color: #969696;">// (added hsbCAD2013 build 18.1.35) default values of 2nd and 3rd parameter is TRUE.</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setOpeningOverwrite</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening, <span style="font-weight: bold; color: #b90000;">PLine </span>plOpening); <span style="font-weight: bold; color: #969696;">// (added hsbCAD2013 build 18.2.7) overwrite the opening pline for sip generation.</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setDistributionReferences</span>(<span style="font-weight: bold; color: #b90000;">Opening </span>opening, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptFromX, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptToX); <span style="font-weight: bold; color: #969696;">// set reference points for the sheeting distribution, overwriting for a particular opening</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setBlockingRun</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>pt1, <span style="font-weight: bold; color: #b90000;">Point3d </span>pt2, <span style="font-weight: bold; color: #b90000;">int </span>nAmount, <span style="font-weight: bold; color: #b90000;">double </span>dYEl, <span style="font-weight: bold; color: #b90000;">double </span>dZEl, <span style="font-weight: bold; color: #b90000;">double </span>dDeduct, <span style="font-weight: bold; color: #b90000;">double </span>dTrench, <span style="font-weight: bold; color: #b90000;">double </span>dMinLength, <span style="font-weight: bold; color: #b90000;">int </span>bFront, <span style="font-weight: bold; color: #b90000;">int </span>bBack, <span style="font-weight: bold; color: #b90000;">int </span>bStaggered, <span style="font-weight: bold; color: #b90000;">int </span>bFaceMounted, <span style="font-weight: bold; color: #b90000;">int </span>bContinuous, <span style="font-weight: bold; color: #b90000;">Map </span>subMap); <span style="font-weight: bold; color: #969696;">// (added hsbCAD2013 build 18.1.8) see <a href="setblockingrun.htm" class="topiclink">SetBlockingRun</a></span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">The following functions are implemented for the panel building (sips):</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setCutLocation</span>(<span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex, <span style="font-weight: bold; color: #b90000;">Point3d </span>ptLocationXY, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecDirection); <span style="font-weight: bold; color: #969696;">// define the location, in the element XY plane of the zone where the panel can be cut. The cut will run from the point in the vecDirection.</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setRoofEdgeDirective</span>(<span style="font-weight: bold; color: #b90000;">int </span>nZoneIndex, <span style="font-weight: bold; color: #b90000;">ElemRoofEdge </span>edge); <span style="font-weight: bold; color: #969696;">// define how the panel edge at that location should be generated using <a href="elemroofedge.htm" class="topiclink">ElemRoofEdge</a>.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span class="f_Format3">When a location or range is specified, 3d points are used as argument, but only the X (and possibly Y) component in the elements coordinate system will be used.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type with insert implemented:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="constructionDir" style="margin:0;width:3.0938in;height:3.0938in;border:none" src="constructiondir.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropInt</span> nZoneIndex(0,1,<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Zone index&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropDouble</span> dStudDelta(0,<span style="font-weight: bold; color: #b90000;">U</span>(500),<span style="color: #0000ff;">T</span>(<span style="color: #ff00ff;">&quot;Stud spacing&quot;</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return;</span></p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check execute conditions</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> el = <span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!el.<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">ElemZone</span> ez = el.zone(nZoneIndex); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs = el.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// move the _Pt0 point</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Pt0</span> -= &nbsp;cs.<span style="color: #0000ff;">vecZ</span>().<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>-cs.<span style="color: #0000ff;">ptOrg</span>())*cs.<span style="color: #0000ff;">vecZ</span>(); &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> plEl = el.<span style="color: #0000ff;">plEnvelope</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pntsEl[] = plEl.<span style="color: #0000ff;">intersectPoints</span>(<span style="font-weight: bold; color: #b90000;">Line</span>(cs.<span style="color: #0000ff;">ptOrg</span>(),cs.<span style="color: #0000ff;">vecX</span>()));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (pntsEl.<span style="color: #0000ff;">length</span>()&lt;2) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptMin = pntsEl[0];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptMax = pntsEl[pntsEl.<span style="color: #0000ff;">length</span>()-1];</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dPtY = cs.<span style="color: #0000ff;">vecY</span>().<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>-ptMin);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dPtX = cs.<span style="color: #0000ff;">vecX</span>().<span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>-ptMin);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptBase = <span style="font-weight: bold; color: #006400;">_Pt0</span> - dPtY*cs.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// add the script entity to the element group itself</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">assignToElementGroup</span>(el,<span style="color: #0000ff;">TRUE</span>,0,&#39;E&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define the stud locations, and sheet cut location</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dElLen = cs.<span style="color: #0000ff;">vecX</span>().<span style="color: #0000ff;">dotProduct</span>(ptMax-ptMin);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">double</span> dLoc=0; dLoc&lt;dElLen; dLoc+=<span style="color: #0000ff;">abs</span>(dStudDelta)) {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptCut = ptMin + dLoc*cs.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;el.<span style="color: #0000ff;">setSheetCutLocation</span>(nZoneIndex,ptCut);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptStud = ptCut;</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">if</span> (dLoc==0) ptStud += 0.5*el.<span style="color: #0000ff;">dBeamWidth</span>()*cs.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;el.<span style="color: #0000ff;">setDistributionStudLocation</span>(ptStud);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define an area where no studs should be placed</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDeltaNoStuds = <span style="font-weight: bold; color: #b90000;">U</span>(1000);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptFrom = ptBase - 0.5*dDeltaNoStuds*cs.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptTo = ptBase + 0.5*dDeltaNoStuds*cs.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">el.<span style="color: #0000ff;">setRangeNoDistributionStud</span>(ptFrom, ptTo);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// set area where studs can be placed anyway</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDeltaAreaX = <span style="font-weight: bold; color: #b90000;">U</span>(800);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDeltaAreaY = dPtY;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span> = ptBase +0.5*dDeltaAreaY*cs.<span style="color: #0000ff;">vecY</span>(); <span style="font-weight: bold; color: #969696;">// define center point for PLine</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> plBeam(cs.<span style="color: #0000ff;">vecZ</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt2</span>+0.5*dDeltaAreaX*cs.<span style="color: #0000ff;">vecX</span>()+0.5*dDeltaAreaY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt2</span>+0.5*dDeltaAreaX*cs.<span style="color: #0000ff;">vecX</span>()-0.5*dDeltaAreaY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt2</span>-0.5*dDeltaAreaX*cs.<span style="color: #0000ff;">vecX</span>()-0.5*dDeltaAreaY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">addVertex</span>(<span style="color: #0000ff;">pt2</span>-0.5*dDeltaAreaX*cs.<span style="color: #0000ff;">vecX</span>()+0.5*dDeltaAreaY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">close</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">plBeam.<span style="color: #0000ff;">vis</span>(2);</p>
+<p style="margin: 0 0 0 0.2500in;">el.<span style="color: #0000ff;">setAreaStud</span>(plBeam);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define area where there should not be any spacing</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDeltaWX = <span style="font-weight: bold; color: #b90000;">U</span>(800);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dDeltaWY = <span style="font-weight: bold; color: #b90000;">U</span>(600);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt3 = ptBase +(0.5*dDeltaWY+dPtY)*cs.<span style="color: #0000ff;">vecY</span>(); <span style="font-weight: bold; color: #969696;">// define center point for PLine</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> plNoSheet(cs.<span style="color: #0000ff;">vecZ</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">addVertex</span>(pt3+0.5*dDeltaWX*cs.<span style="color: #0000ff;">vecX</span>()+0.5*dDeltaWY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">addVertex</span>(pt3+0.5*dDeltaWX*cs.<span style="color: #0000ff;">vecX</span>()-0.5*dDeltaWY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">addVertex</span>(pt3-0.5*dDeltaWX*cs.<span style="color: #0000ff;">vecX</span>()-0.5*dDeltaWY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">addVertex</span>(pt3-0.5*dDeltaWX*cs.<span style="color: #0000ff;">vecX</span>()+0.5*dDeltaWY*cs.<span style="color: #0000ff;">vecY</span>());</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">close</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">plNoSheet.<span style="color: #0000ff;">vis</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;">el.<span style="color: #0000ff;">setAreaNoSheet</span>(nZoneIndex,plNoSheet);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

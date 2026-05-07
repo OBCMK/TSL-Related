@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Double click</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Double click</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="graphicalmetalpartdefinition.htm">Previous</a>&nbsp;
+     <a href="syntaxdescription.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p><span style="font-family: Ubuntu;">To add double click actions for tsl you must add a command and the corresponding action:</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-family: Ubuntu;">Add a new command&nbsp; &nbsp; ^C^C(Hsb_RecalcTslWithKey &quot;TslDoubleClick&quot;) in one of the cuix files.</span></p>
+<p style="text-indent: 0; padding-left: 0.2500in; margin: 0 0 0 0.2500in;"><span class="f_Normal" style="font-family: 'Ubuntu';display:inline-block;width:0.2500in;margin-left:-0.2500in">1.</span><img alt="DoubleClick" style="margin:0;width:8.7396in;height:7.1875in;border:none" src="doubleclick.png"/></p><p style="text-indent: 0; padding-left: 0.2500in; margin: 0 0 0 0.2500in;"><span class="f_Normal" style="font-family: 'Ubuntu';display:inline-block;width:0.2500in;margin-left:-0.2500in">2.</span><span style="font-family: Ubuntu;">Add new action</span><br>
+<img alt="DoubleClick2" style="margin:0;width:8.7083in;height:3.8854in;border:none" src="doubleclick2.png"/></p><p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="font-family: Ubuntu;">Then you can do the following in Tsl similar to <a href="contextmenu.htm" class="topiclink">context menu</a> actions:</span></p>
+<p><span style="font-family: 'Courier New',Courier,monospace;">&nbsp; &nbsp; &nbsp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> sDoubleClick= </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;TslDoubleClick&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="text-indent: 0.4896in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==sDoubleClick)</span></p>
+<p style="text-indent: 0.4896in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="text-indent: 0.4896in;"><span style="font-family: 'Courier New',Courier,monospace;">&nbsp; &nbsp; &nbsp; […]</span></p>
+<p style="text-indent: 0.4896in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

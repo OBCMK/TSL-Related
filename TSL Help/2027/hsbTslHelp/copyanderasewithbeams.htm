@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Copy and erase with beams</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kAllBeams,_kAuto,_kBeam0,_kBeam01,_kNoBeams,kAllBeams,kAuto,kBeam0,kBeam01,kNoBeams,setCloneDuringBeamSplit,setEraseAndCopyWithBeams,setKeepReferenceToGenBeamDuringCopy" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Copy and erase with beams, and beam splits</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="execution.htm">Previous</a>&nbsp;
+     <a href="performanceusingelements.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The default behaviour of how the tsl instance reacts on erase and copy of beams, is depending on the type of the script. For the E and S type, the tsl instance is completely dependent on _Beam0. If this beam is copied, the tsl instance is copied. If the beam is erased, the tsl instance is erased.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For the T, X and G types, the tsl instance will be erased if either _Beam0 or _Beam1 is erased. During the copy, the tsl instance will only be added automatically to the selection if both beams are selected for copy. Btw, if the tsl instance is selected by the user, it stays in the selection set, even if only one of the beams is selected for copy.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The O type is independent of any beam. This means it will not be automatically erased with a beam, or copied with a beam.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The default behaviour of how the tsl instance copies and is erased with the beams can be overwritten. The behaviour can be overwritten with the function setEraseAndCopyWithBeams.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setEraseAndCopyWithBeams</span>(<span style="font-weight: bold; color: #b90000;">int </span>nSet): </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following predefines should be used.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kNoBeams</span>:  &nbsp; &nbsp; &nbsp; &nbsp;set to the default of O type</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kBeam0</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;set to the default of E and S types</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kBeam01</span>:  &nbsp; &nbsp; &nbsp; &nbsp;set to the default of T, X and G types</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">A word of caution is in order. The _Beam0 (for E, T, X, and G) and the _Beam1 (for T,X and G types) are needed for the calculation of the predefined values like _X0, _Pt1,...see <a href="generalpredefinedvariables.htm" class="topiclink">predefined variables</a>. So scripts that use these predefined variables should not change the eraseAndCopyWithBeams status.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">Besides the behaviour on what should happen when GenBeams that are referenced are erased or copied, there is also to decide on what should happen with the GenBeam references when this instance is copied. References to GenBeams that are also in the selection set are always kept. It is about the GenBeams which are not present in the copied set.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setKeepReferenceToGenBeamDuringCopy</span>(<span style="font-weight: bold; color: #b90000;">int </span>nSet): // added to hsbCAD20.0.68 and hsbCAD19.1.99</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The following predefines should be used.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kAuto</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;behaviour is set by the setEraseAndCopyWithBeams method, default</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kNoBeams</span>:  &nbsp; &nbsp; &nbsp; &nbsp;default for O type</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kBeam0</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kBeam01</span>:  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kAllBeams</span>:  &nbsp; &nbsp; &nbsp; &nbsp;default of E, S, T, X and G types</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Also on splitting of Beams, the behaviour can be set which corresponds to BeamCut behaviour.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">setCloneDuringBeamSplit</span>(<span style="font-weight: bold; color: #b90000;">int </span>nSet): // added to hsbCAD22.1.61 and hsbCAD23</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The following predefines should be used.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kAuto</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;behaviour is set by the default method</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kBeam0</span>:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;clone with Beam0 split, do not clone with any other beam. All other beam references are copied during split. Beam0 is substituted with split.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

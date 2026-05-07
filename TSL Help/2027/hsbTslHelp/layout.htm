@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Layout</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="bIsValid,currentLayout,entryName,getAllEntries,getAllEntryNames,handle,Layout,paperLowerLeft,paperSizeX,paperSizeY,plotRotation,removeSubMapX,setCurrentLayout,setSubMapX,subMapX,subMapXKeys,tslInst,typeName,viewport" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Layout</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="group.htm">Previous</a>&nbsp;
+     <a href="dictobject.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The Layout refers to the autocad layout tabs, all but Model. </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Layout </span>{ <span style="font-weight: bold; color: #969696;">// (added hsbCAD23.1.3)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Layout</span>(<span style="font-weight: bold; color: #b90000;">String </span>strEntry); <span style="font-weight: bold; color: #969696;">// constructor</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">entryName</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsValid</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">handle</span>() const; <span style="font-weight: bold; color: #969696;">// return the handle (=text representation of objectId) of the object</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">typeName</span>() const; <span style="font-weight: bold; color: #969696;">// return the name of the object type eg: AcDbLayout</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">plotRotation</span>();<span style="color: #808080;"> </span><span style="color: #808080;">// (added </span><span style="color: #808080;">24.1.91, 25.1.64</span><span style="color: #808080;">) returns 0, 90, 180 or 270</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">paperSizeX</span>();<span style="color: #808080;"> </span><span style="color: #808080;">// (added </span><span style="color: #808080;">24.1.91, 25.1.64</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">paperSizeY</span>();<span style="color: #808080;"> </span><span style="color: #808080;">// (added </span><span style="color: #808080;">24.1.91, 25.1.64</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">paperLowerLeft</span>();<span style="color: #808080;"> </span><span style="color: #808080;">// (added </span><span style="color: #808080;">24.1.91, 25.1.64</span><span style="color: #808080;">)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">subMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey) const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a>. Since V23.6.35 the strKey can also be a path into the map, returning the submap directly eg &quot;subMapXKey\\subMapA\\subsubMapB&quot;.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey, <span style="font-weight: bold; color: #b90000;">Map </span>mapNew); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String[]</span> <span style="color: #0000ff;">subMapXKeys</span>() const; <span style="font-weight: bold; color: #969696;">// return list of available sub map keys</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">removeSubMapX</span>(<span style="font-weight: bold; color: #b90000;">String </span>strKey);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static Layout[]</span> <span style="color: #0000ff;">getAllEntries</span>(); <span style="font-weight: bold; color: #969696;">// since V23.6.35 returns the sorted list based on the layout tab index</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static String[]</span> <span style="color: #0000ff;">getAllEntryNames</span>(); <span style="font-weight: bold; color: #969696;">// since V23.6.35 returns the sorted list based on the layout tab index</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Viewport[]</span> <span style="color: #0000ff;">viewport</span>(); <span style="font-weight: bold; color: #969696;">// added hsbCAD25.1.110. Returns all viewports in layout, including the base one. Also look to <a href="viewport.htm" class="topiclink">Viewport</a> for inLayoutTab method.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">TslInst[]</span> <span style="color: #0000ff;">tslInst</span>(); <span style="font-weight: bold; color: #969696;">// added hsbCAD25.1.110. Returns a tslInst which are part of the layout.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static String</span> <span style="color: #0000ff;">currentLayout</span>(); <span style="font-weight: bold; color: #969696;">// added hsbCAD23.6.35. </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">setCurrentLayout</span>(); <span style="font-weight: bold; color: #969696;">// added hsbCAD25.1.110. Return TRUE if successful. Method is only available in command mode: on insert and on custom context commands.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static int</span> <span style="color: #0000ff;">setCurrentLayout</span>(<span style="font-weight: bold; color: #b90000;">String </span>strLayoutName); <span style="font-weight: bold; color: #969696;">// added hsbCAD25.1.110. Return TRUE if successful. Method is only available in command mode.</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type TSL:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strAllDefinitions[] = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Layout</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getAllEntryNames</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// list of all available Layout</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDefinition(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">, strAllDefinitions, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Layouts|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">)); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// make property</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">{ &nbsp; &nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">showDialog</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// allow the user to change the definition</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDimStyle(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">3</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_DimStyles</span><span style="font-family: 'Courier New',Courier,monospace;"> ,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Dim style&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pTextHeight(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">20</span><span style="font-family: 'Courier New',Courier,monospace;">),</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Text height&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// compose a Layout from the String</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Layout</span><span style="font-family: 'Courier New',Courier,monospace;"> layout(pDefinition);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strLines[</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">];</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Layout&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;entryName: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+layout.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">entryName</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;handle: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+layout.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">handle</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">strLines.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;typeName: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+layout.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">typeName</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// display the lines</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">dimStyle</span><span style="font-family: 'Courier New',Courier,monospace;">(pDimStyle);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">textHeight</span><span style="font-family: 'Courier New',Courier,monospace;">(pTextHeight);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> l=</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">; l&lt;strLines.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); l++) {</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp;  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecO = -l*</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1.2</span><span style="font-family: 'Courier New',Courier,monospace;">*pTextHeight*</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;"> &nbsp; &nbsp;dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(strLines[l],</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+vecO ,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_XU</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

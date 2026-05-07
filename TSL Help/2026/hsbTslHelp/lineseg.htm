@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>LineSeg</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="LineSeg,transformBy,closestPointTo,ptStart,ptEnd,ptMid,visualize,distanceTo,length" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">LineSeg</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="pointandvectormanipulation.htm">Previous</a>&nbsp;
+     <a href="geometryfunctions.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The LineSeg type represents a bounded straight line segment between 2 points in space. A LineSeg has a start and an end point.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">LineSeg </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">LineSeg</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptStart, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptEnd); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys</span> csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">LineSeg </span>segOther) const; // (added 15.1.31, 14.4.11)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">distanceTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; // (added 15.1.38, 14.4.11)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">distanceTo</span>(<span style="font-weight: bold; color: #b90000;">LineSeg </span>segOther) const; // (added 15.1.38, 14.4.11)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptStart</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptEnd</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptMid</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">length</span>() const; // length of segment (added 15.1.39, 14.4.11)</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">static <span style="font-weight: bold; color: #b90000;">int[]</span> <span style="color: #0000ff;">findCapsuleIntersections</span>(<span style="font-weight: bold; color: #b90000;">LineSeg[]</span> arSeg, <span style="font-weight: bold; color: #b90000;">double </span>dRadiusCapsule); // (added 15.1.39, 14.4.11)</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">}; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This function can be applied on a line segment. It is used to find the closest point from another point to a line segment.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">In debug mode, the line segment can be visualized. If no color is given, the color of the instance is used, indicated by value -1.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p>static <span style="font-weight: bold; color: #b90000;">int[]</span> <span style="color: #0000ff;">findCapsuleIntersections</span>(<span style="font-weight: bold; color: #b90000;">LineSeg[]</span> arSeg, <span style="font-weight: bold; color: #b90000;">double </span>dRadiusCapsule); // (added 15.1.39, 14.4.11)</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The method returns a list of indexes into the array arSeg. The indexes appear in couples. Each couple expresses the intersection of 2 capsules. These intersections where found by comparing the distance from each segment to each other segment in the list. If an intersection is found, the couple of indexes is added to the list.</p>
+<p style="margin: 0 0 0 0.2500in;">The method is static, that means that you do not need an instance set in order to call it.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The list of indexes that the findCapsuleIntersections returns is calculated in the following way:</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2604in;"><span style="font-style: italic;">[Sample:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> arRet[0];</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=0; i&lt;arSeg.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++) {</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> j=i+1; j&lt;arSeg.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); j++) {</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (arSeg[i].</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">distanceTo</span><span style="font-family: 'Courier New',Courier,monospace;">(arSeg[j])&lt;=dRadiusCapsule) {</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">arRet.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(i);</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">arRet.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(j);</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">—end sample]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">U</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span> = <span style="font-weight: bold; color: #b90000;">U</span>(1000)*<span style="font-weight: bold; color: #006400;">_XU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// make a new LineSeg</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">LineSeg</span> lseg(<span style="font-weight: bold; color: #006400;">_Pt0</span>, <span style="font-weight: bold; color: #006400;">_Pt0</span>+<span style="color: #0000ff;">vecX</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">lseg.<span style="color: #0000ff;">vis</span>(3); <span style="font-weight: bold; color: #969696;">// just show in debug</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// find closest point to a grippoint</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptClose = lseg.<span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #006400;">_PtG</span>[0]);</p>
+<p style="margin: 0 0 0 0.2500in;">ptClose.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// also show the midpoint</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> ptMd = lseg.<span style="color: #0000ff;">ptMid</span>();</p>
+<p style="margin: 0 0 0 0.2500in;">ptMd.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="LineSeg" style="margin:0;width:4.1667in;height:1.8021in;border:none" src="lineseg.png"/></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

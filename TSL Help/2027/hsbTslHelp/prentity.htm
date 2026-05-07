@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>PrEntity</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="addAllowedClass,go,PrEntity,set" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">PrEntity</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="differentapproachespossible.htm">Previous</a>&nbsp;
+     <a href="prpoint.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The PrEntity class allows to prompt the user to select an Autocad entity. Of course only the entity types that are known in TSL can be selected. The entity types that will be excepted during the selection can be specified through the type in the constructor, or the addAllowedClass function.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">PrEntity</span> <span style="font-weight: bold; color: #b90000;"> </span>{ </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">PrEntity</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPrompt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">PrEntity</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPrompt, <span style="font-weight: bold; color: #b90000;">Entity</span> type); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">addAllowedClass</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> type);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">go</span>();</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Entity[]</span> <span style="color: #0000ff;">set</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Element[]</span> <span style="color: #0000ff;">elementSet</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">beamSet</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">sheetSet</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #808080;">// added hsbCAD 2012 build 17.1.8: pick first selection set support</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static</span> <span style="font-weight: bold; color: #b90000;">Entity[]</span> <span style="color: #0000ff;">getPickFirstSS</span>();</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">static void</span> <span style="color: #0000ff;">setPickFirstSS</span>(<span style="font-weight: bold; color: #b90000;">&lt;Entity&gt;[]</span> set);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #808080;">// allowNested supports for selection inside xrefs, added hsbCAD2013 build 18.0.2</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">allowNested</span>(<span style="font-weight: bold; color: #b90000;">int</span> bAllow); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal"><span style="color: #0000ff;">PrEntity</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPrompt);</p>
+<p class="p_Normal"><span style="color: #0000ff;">PrEntity</span>(<span style="font-weight: bold; color: #b90000;">String</span> strPrompt, <span style="font-weight: bold; color: #b90000;">Entity</span> type);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Constructor, make a new instance of the PrEntity class. Specify the question that will be asked on the command line: strPrompt. The second contructor specifies the type of entity that will be excepted during prompt.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">addAllowedClass</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> type);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Add a type of entity that will be excepted during prompt.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">int </span><span style="color: #0000ff;">go</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The actual prompt action is done. Return the success of the operation.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Entity[] </span><span style="color: #0000ff;">set</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Returns the set of entities that are selected. The set is returned as an array of entities.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Element[]</span> <span style="color: #0000ff;">elementSet</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">beamSet</span>() const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Sheet[]</span> <span style="color: #0000ff;">sheetSet</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Returns the set of entities that are selected. Each routine is dedicated to one type. The beamSet for instance, will check each entity selected, if it can be casted safely into a Beam. If it can, it is added to the array that is returned.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-style: italic;">[Example O-type that will accepts beams.</span></p>
+<p style="margin: 0 0 0 0.4896in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>){</p>
+<p style="margin: 0 0 0 0.4896in;">  <span style="font-weight: bold; color: #b90000;">PrEntity</span> ssE(T(<span style="color: #ff00ff;">&quot;|Select a set of beams|&quot;)</span>, <span style="font-weight: bold; color: #b90000;">Beam</span>());</p>
+<p style="margin: 0 0 0 0.4896in;">  <span style="color: #0000ff;">if</span> (ssE.<span style="color: #0000ff;">go</span>()) {</p>
+<p style="margin: 0 0 0 0.4896in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Beam</span> ssBeams[] = ssE.<span style="color: #0000ff;">beamSet</span>();</p>
+<p style="margin: 0 0 0 0.4896in;"> &nbsp;  <span style="color: #0000ff;">reportMessage</span> (T(<span style="color: #ff00ff;">&quot;\n|Number of beams selected:| &quot;)</span> + ssBeams.<span style="color: #0000ff;">length</span>());</p>
+<p style="margin: 0 0 0 0.4896in;"> &nbsp;}</p>
+<p style="margin: 0 0 0 0.4896in;">  <span style="color: #0000ff;">eraseInstance</span>();</p>
+<p style="margin: 0 0 0 0.4896in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.4896in;">}</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">Entity[]</span> <span style="color: #0000ff;">getPickFirstSS</span>();</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">static void <span style="color: #0000ff;">setPickFirstSS</span>(<span style="font-weight: bold; color: #b90000;">Entity[]</span> set);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The pick first selection set is the set of entities that is selected before the command is run. These methods can only be called in a context that supports user input.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-style: italic;">[Example O-type that manipulates the pick first selection set.</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) </span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PrEntity</span><span style="font-family: 'Courier New',Courier,monospace;"> ssE(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Select a set of entities|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Entity</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (ssE.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">go</span><span style="font-family: 'Courier New',Courier,monospace;">()) {</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;"> = ssE.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">set</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strChange = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Change pickfirst ss|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-family: 'Courier New',Courier,monospace;">, strChange );</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-family: 'Courier New',Courier,monospace;">==strChange ) </span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PrEntity</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setPickFirstSS</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNumber of entities set to ss: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Entity</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// show pick first selection set</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Entity</span><span style="font-family: 'Courier New',Courier,monospace;"> ents[] = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PrEntity</span><span style="font-family: 'Courier New',Courier,monospace;">().</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPickFirstSS</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nNumber of entities in ss: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+ents.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> e=0; e&lt;ents.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); e++) </span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+ents[e].</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">typeName</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.3750in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type that will accept all the elements that are selected.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(); <span style="font-weight: bold; color: #969696;">// first select the insertion point</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #969696;">// the constructor of PrEntity requires a type of entity. Here we use Element()</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #b90000;">PrEntity</span> ssE(T(<span style="color: #ff00ff;">&quot;\n|Select a set of elements|&quot;)</span>,<span style="font-weight: bold; color: #b90000;">Element</span>());</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #969696;">// let the prompt class do its job, keep requesting, until escape or nothing selected</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #969696;">//while (ssE.go() &amp;&amp; (ssE.set().length()&gt;0)) { </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="font-weight: bold; color: #969696;">//while (ssE.go()) { // let the prompt class do its job, keep requesting, until escape</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="color: #0000ff;">if</span> (ssE.<span style="color: #0000ff;">go</span>()) { <span style="font-weight: bold; color: #969696;">// let the prompt class do its job, only one run</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Entity</span> ents[0]; <span style="font-weight: bold; color: #969696;">// the PrEntity will return a list of entities, and not elements</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// copy the list of selected entities to a local array: for performance and readability</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp;ents = ssE.<span style="color: #0000ff;">set</span>(); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// turn the selected set into an array of elements</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp;  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;ents.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// The ents (but also the ssE.set() is an array of type Entity. An Element is always an Entity, but an Entity is not necessarily a Element.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// So in order to append them to a list of elements, the entity needs to be turned into an element. This is called casting. The entity,</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// if allowed, can be casted into an element. To cast, you need to use the (type) operator.</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Element</span> el = (<span style="font-weight: bold; color: #b90000;">Element</span>)ents[i]; <span style="font-weight: bold; color: #969696;">// cast the entity to a element &nbsp; &nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(el);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp; &nbsp; &nbsp;}</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"> &nbsp;}</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">}</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">reportMessage</span>(T(<span style="color: #ff00ff;">&quot;\n|Number of elements in _Element array:| &quot;)</span>+ <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>() );</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// the constructor of PrEntity requires a type of entity. This could be Beam(), Sip(), GenBeam(),...</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">PrEntity</span> ssE(T(<span style="color: #ff00ff;">&quot;\n|Select a set of beams|&quot;)</span>,<span style="font-weight: bold; color: #b90000;">Beam</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// let the prompt class do its job, keep requesting, until escape or nothing selected</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">while</span> (ssE.<span style="color: #0000ff;">go</span>() &amp;&amp; (ssE.<span style="color: #0000ff;">set</span>().<span style="color: #0000ff;">length</span>()&gt;0)) { </p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// while (ssE.go()) { // let the prompt class do its job, keep requesting, until escape</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// if (ssE.go()) { // let the prompt class do its job, only one run</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Entity</span> ents[0]; <span style="font-weight: bold; color: #969696;">// the PrEntity will return a list of entities, and not beams</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;"> &nbsp; &nbsp;// copy the list of selected entities to a local array: for performance and readability</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;ents = ssE.<span style="color: #0000ff;">set</span>(); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// turn the selected set into an array of beams</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #b90000;">Beam</span> ssBeams[0]; <span style="font-weight: bold; color: #969696;">// array of zero length </span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;ents.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;"> &nbsp; &nbsp; &nbsp; &nbsp;// The ents (but also the ssE.set() is an array of type Entity. A Beam is always an Entity, but an Entity is not necessarily a Beam.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;"> &nbsp; &nbsp; &nbsp; &nbsp;// So in order to append them to a list of beams, the entity needs to be turned into a beam. This is called casting. The entity,</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;"> &nbsp; &nbsp; &nbsp; &nbsp;// if allowed, can be casted into a beam. To cast, you need to use the (type) operator.</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Beam</span> bm = (<span style="font-weight: bold; color: #b90000;">Beam</span>)ents[i]; <span style="font-weight: bold; color: #969696;">// cast the entity to a beam &nbsp; &nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp;ssBeams.<span style="color: #0000ff;">append</span>(bm);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;}</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="color: #0000ff;">reportMessage</span>(T(<span style="color: #ff00ff;">&quot;\n|Number of beams selected:| &quot;)</span>+ ssBeams.<span style="color: #0000ff;">length</span>() );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// loop over all the beams, and for each beam, find the other beams that have</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="font-weight: bold; color: #969696;">// a head or tail face in common. If Beams are parallel, then insert tool.</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> i=0; i&lt;ssBeams.<span style="color: #0000ff;">length</span>(); i++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Beam</span> lstBeamsContact[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;lstBeamsContact = ssBeams; <span style="font-weight: bold; color: #969696;">// copy the list of beams as list of potential contact beams</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// the current beam, with index i is not a good one: replace with an invalid reference</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;lstBeamsContact[i] = <span style="font-weight: bold; color: #b90000;">Beam</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// filter out the beams that are parallel with the beam</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;lstBeamsContact = ssBeams[i].<span style="color: #0000ff;">filterBeamsParallel</span>(lstBeamsContact);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// filter out the beams that make contact at their heads with a cut</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;lstBeamsContact = ssBeams[i].<span style="color: #0000ff;">filterBeamsContactCutHead</span>(lstBeamsContact);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// for each beam that makes contact, insert a script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="color: #0000ff;">for</span> (<span style="font-weight: bold; color: #b90000;">int</span> b=0; b&lt;lstBeamsContact.<span style="color: #0000ff;">length</span>(); b++) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// find the contact plane</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Plane</span> pln = ssBeams[i].<span style="color: #0000ff;">findPlaneContactCutHead</span>(lstBeamsContact[b]); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">String</span> strScriptName = <span style="color: #0000ff;">scriptName</span>(); <span style="font-weight: bold; color: #969696;">// name of this script, insert myself</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecUcsX(1,0,0);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecUcsY(0,1,0);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Beam</span> lstBeams[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Element</span> lstElements[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Point3d</span> lstPoints[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">int</span> lstPropInt[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">double</span> lstPropDouble[0];</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">String</span> lstPropString[0];</p>
+<p style="margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp;lstPoints.<span style="color: #0000ff;">append</span>(pln.<span style="color: #0000ff;">ptOrg</span>()); <span style="font-weight: bold; color: #969696;">// will become _Pt0 because it is an E type</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp;lstBeams.<span style="color: #0000ff;">append</span>(ssBeams[i]); <span style="font-weight: bold; color: #969696;">// will become _Beam0</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp;lstBeams.<span style="color: #0000ff;">append</span>(lstBeamsContact[b]); <span style="font-weight: bold; color: #969696;">// will become _Beam1</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;"> &nbsp; &nbsp; &nbsp; &nbsp;// add to the Autcad database another instance of this TSL. Set the position, grippoints, list of beams, properties,...</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">TslInst</span> tsl;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp;tsl.<span style="color: #0000ff;">dbCreate</span>(strScriptName, vecUcsX,vecUcsY,lstBeams, lstElements, lstPoints, </p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;lstPropInt, lstPropDouble, lstPropString ); <span style="font-weight: bold; color: #969696;">// create new instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;  <span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nTsl inserted:&quot;</span>+strScriptName + <span style="color: #ff00ff;">&quot; with beams: &quot;</span> +ssBeams[i] + <span style="color: #ff00ff;">&quot; &quot;</span> +lstBeamsContact[b] );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;} <span style="font-weight: bold; color: #969696;">// end for each lstBeamsContact</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #969696;">// the current beam, with index i is not a good one: replace with an invalid reference</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp; &nbsp;ssBeams[i] = <span style="font-weight: bold; color: #b90000;">Beam</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; &nbsp;} <span style="font-weight: bold; color: #969696;">// end for each ssBeam</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;} <span style="font-weight: bold; color: #969696;">// end go</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">eraseInstance</span>(); <span style="font-weight: bold; color: #969696;">// this instance will not stay in the DB</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">} <span style="font-weight: bold; color: #969696;">// if (_bOnInsert)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Normal script.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span> (1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>, <span style="color: #0000ff;">vecY</span>, <span style="color: #0000ff;">vecZ</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecX</span> = <span style="font-weight: bold; color: #006400;">_Y0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecY</span> = <span style="font-weight: bold; color: #006400;">_Z0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecZ</span> = <span style="font-weight: bold; color: #006400;">_X0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span> = <span style="font-weight: bold; color: #006400;">_Pt0</span> +<span style="font-weight: bold; color: #006400;">_H0</span>*0.5*<span style="color: #0000ff;">vecY</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">double</span> dXwidth, dYheight, dZdepth, dAngle;</p>
+<p style="margin: 0 0 0 0.2500in;">dXwidth =<span style="font-weight: bold; color: #b90000;">U</span>(45);</p>
+<p style="margin: 0 0 0 0.2500in;">dYheight =<span style="font-weight: bold; color: #b90000;">U</span>(50);</p>
+<p style="margin: 0 0 0 0.2500in;">dZdepth = <span style="font-weight: bold; color: #b90000;">U</span>(28);</p>
+<p style="margin: 0 0 0 0.2500in;">dAngle =<span style="font-weight: bold; color: #b90000;">U</span>(0);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Dove</span> dvF (<span style="color: #0000ff;">ptOrg</span>, <span style="color: #0000ff;">vecX</span>, <span style="color: #0000ff;">vecY</span>,-<span style="color: #0000ff;">vecZ</span>, dXwidth, dYheight, dZdepth, dAngle, <span style="font-weight: bold; color: #006400;">_kFemaleEnd</span> );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Dove</span> dvM (<span style="color: #0000ff;">ptOrg</span>, <span style="color: #0000ff;">vecX</span>, <span style="color: #0000ff;">vecY</span>,<span style="color: #0000ff;">vecZ</span>, dXwidth, dYheight, dZdepth, dAngle, <span style="font-weight: bold; color: #006400;">_kFemaleEnd</span> );</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span> (dvF,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam1</span>.<span style="color: #0000ff;">addTool</span> (dvM,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecX</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecY</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vecZ</span>.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

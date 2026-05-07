@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Changing variables from inside the script</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_Viewport" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Changing variables from inside the script</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dxaoutput.htm">Previous</a>&nbsp;
+     <a href="opmfunctions.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Whenever the script is executed, all predefined variables are reinitialized by the runtime environment. At the end of the script execution, there are however some variables that are read from the script, and stored back to the script entity, to be used later:</p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="font-family: Arial,'Lucida Sans Unicode','Lucida Grande','Lucida Sans';">&#8226;</span></td><td style="border:none;padding:0">All grip points: _PtG[]</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="font-family: Arial,'Lucida Sans Unicode','Lucida Grande','Lucida Sans';">&#8226;</span></td><td style="border:none;padding:0">The _Pt0 for the O and E type</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="font-family: Arial,'Lucida Sans Unicode','Lucida Grande','Lucida Sans';">&#8226;</span></td><td style="border:none;padding:0">The ECS coordinate system for internal comparison: _XE, _YE, _ZE, _PtE</td></tr></table></div><p style="text-indent: 0; padding-left: 0.2500in; margin: 0 0 0 0.2500in;"><span style="display:inline-block;width:0.2500in;margin-left:-0.2500in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The entities that were added, or changed to the_Element[], _Beam[], _Sheet[], _Sip[], _Viewport[], _Opening[], _Entity[] arrays.</p><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.2500in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.2500in"><span style="font-family: Arial,'Lucida Sans Unicode','Lucida Grande','Lucida Sans';">&#8226;</span></td><td style="border:none;padding:0">The _Map key-value map.</td></tr></table></div><p><span style="width:1.1563in;display:inline-block">&nbsp;</span></p>
+<p class="p_Normal">The values of all other variables are lost at the end of the execution.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To have a script entity of E type that stays at &frac34; of the length of a beam, the following line can be used:</p>
+<p style="margin: 0 0 0 0.5000in;">_Pt0 = _PtL0 + (0.25*_LMin0+0.75*_LMax0)*_XF0;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

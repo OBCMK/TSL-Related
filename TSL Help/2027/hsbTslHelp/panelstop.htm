@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>PanelStop</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="PanelStop,setEdgeRecessType,kNoEdgeRecess,kSplineDouble,kSplineIJoist,kSpline2xLumber,kSplineSingleLumber,kSplineSingleTopSkin,kSplineBlock,kSplineCustom,kLetIn,kHeaderRecess,_kNoEdgeRecess,_kSplineDouble,_kSplineIJoist,_kSpline2xLumber,_kSplineSingleLumber,_kSplineSingleTopSkin,_kSplineBlock,_kSplineCustom,_kLetIn,_kHeaderRecess,setEdgeDetailCode" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">PanelStop</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="mortise.htm">Previous</a>&nbsp;
+     <a href="panelwirechase.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The PanelStop defines a foam cutout in a Sip panel. The PanelStop constructor has the following format:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">PanelStop</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Beam</span> bmLumber, <span style="font-weight: bold; color: #b90000;">String</span> strEdgeDetailCode);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">PanelStop</span> <span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Beam</span> bmLumber, <span style="font-weight: bold; color: #b90000;">String</span> strEdgeDetailCode, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptSipEdge, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecSipEdgeNormal);</p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">bmLumber: </td><td style="border:none;padding:0"> &nbsp; &nbsp; &nbsp; &nbsp;piece of lumber to be cut away</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">strEdgeDetailCode: </td><td style="border:none;padding:0">specifies the edge detail code to be used</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">ptSipEdge: </td><td style="border:none;padding:0"> &nbsp; &nbsp; &nbsp; &nbsp;point on the edge of the panel</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.0625in">vecSipEdgeNormal: </td><td style="border:none;padding:0">normal to the panel edge, must point outside the panel</td></tr></table></div><p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The PanelStop has a edge recess type. It can be set seperately by the function setEdgeRecessType. The recess type will return in the <a href="sipedge.htm" class="topiclink">SipEdge</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">PanelStop</span>::<span style="color: #0000ff;">setEdgeRecessType</span>(<span style="font-weight: bold; color: #b90000;">int</span> nRecessType);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Values of nRecessType:</p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kNoEdgeRecess</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineDouble</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineIJoist</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSpline2xLumber</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineSingleLumber</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineSingleTopSkin</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineBlock</span></p>
+<p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kSplineCustom</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.4375in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:0.0625in"><span style="font-weight: bold; color: #006400;">_kLetIn</span>: </td><td style="border:none;padding:0"> &nbsp; &nbsp; &nbsp; &nbsp;default</td></tr></table></div><p style="text-indent: -0.0625in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_kHeaderRecess</span></p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0625in; margin: 0 0 0 1.5625in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">The PanelStop has the following member function.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">PanelStop</span>::<span style="color: #0000ff;">setEdgeDetailCode</span>(<span style="font-weight: bold; color: #b90000;">String</span> strCode);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of O-type with insert done in script:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="PanelStop" style="margin:0;width:3.5208in;height:2.6875in;border:none" src="panelstop.png"/></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getBeam</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nSelect beam for panel stop&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sip</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getSip</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nSelect panel for panel stop&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nSelect Tsl location&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">  </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// check running conditions</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sip</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()==0) </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Beam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Beam</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Sip</span><span style="font-family: 'Courier New',Courier,monospace;"> pnl = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Sip</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;"> ptEdge = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">(); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// point near the edge of the panel</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;"> vecEdge = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecD</span><span style="font-family: 'Courier New',Courier,monospace;">(ptEdge - pnl.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">()); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// point outwards of panel</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PanelStop</span><span style="font-family: 'Courier New',Courier,monospace;"> ps(bm,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, ptEdge, vecEdge );</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">ps.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setEdgeRecessType</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kSplineIJoist</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">ps.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setEdgeDetailCode</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;aa&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">pnl.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addTool</span><span style="font-family: 'Courier New',Courier,monospace;">(ps);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setDependencyOnBeamLength</span><span style="font-family: 'Courier New',Courier,monospace;">(bm); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// when the beam length changes, this TSL needs to be recalculated.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

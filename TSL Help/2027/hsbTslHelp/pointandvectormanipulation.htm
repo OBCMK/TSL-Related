@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Point and Vector manipulation</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="alignCoordSysX,alignCoordSysY,alignCoordSysZ,angleTo,bIsZeroLength,closestPointTo,Coordinate System,Coordinate System Point and Vector manipulation,crossProduct,dotProduct,filterBeamsParallel,filterBeamsParallelUnique,filterBeamsPerpendicular,filterBeamsPerpendicularSort,grip-point,grip-point Move grip-point to axis of beam,isCodirectionalTo,isParallelTo,isPerpendicularTo,length,normal,normalize,normalize Point and Vector Manipulation,Point,Point Point and Vector manipulation,Point and Vector manipulation,project,project Point and Vector Manipulation,projectPoint,projectVector,rotateBy,setX,setY,setZ,transformBy,Vector,Vector Point and Vector Manipulation,X,Y,Z" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Point and Vector manipulation</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="functions.htm">Previous</a>&nbsp;
+     <a href="lineseg.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The type Point3d represents a point in 3D space. Vector3d represents a direction, with a length in 3D space. Points are automatically casted into vectors, and vice versa. When a point is interpreted as a vector, the vector is the vector from the origin.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Points and vectors have a rich set of operators: points and vectors can be added, subtracted, both with other points and vectors. Also the += and -= operators are applicable. Points and vectors can be multiplied and divided by scalars. Therefor the *= and /= with a double are also implemented.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Point3d </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">double</span> x, <span style="font-weight: bold; color: #b90000;">double</span> y, <span style="font-weight: bold; color: #b90000;">double</span> z); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vec); // automatic convertion of vector into point</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys</span> csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">normalize</span>(); // normalize as vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">setToAverage</span>(<span style="font-weight: bold; color: #b90000;">Point3d[]</span> arPnts); // set this point to the average point of the points in the array </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">length</span>() const; // length of vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>  <span style="color: #0000ff;">normal</span>() const; // return normalized vector with point seen as vector from the origin</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>  <span style="color: #0000ff;">projectVector</span>(<span style="font-weight: bold; color: #b90000;">Plane</span> plProjectionPlane) const; // project as vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>  <span style="color: #0000ff;">projectPoint</span>(<span style="font-weight: bold; color: #b90000;">Plane</span> plProjectionPlane, <span style="font-weight: bold; color: #b90000;">double </span>dDistanceToPlane) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span>  <span style="color: #0000ff;">projectPoint</span>(<span style="font-weight: bold; color: #b90000;">Plane</span> plProjectionPlane, <span style="font-weight: bold; color: #b90000;">double </span>dDistanceToPlane, <span style="font-weight: bold; color: #b90000;">Vector</span> vecDirection) const;<span style="color: #969696;"> // added </span><span style="color: #969696;">v21.0.51 and v20.3.19</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">crossProduct</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysX</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysY</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysZ</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">// normal set of operations: +,-,*,/,+=,-=,*=,/=</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator*=</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator/=</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator*</span>(<span style="font-weight: bold; color: #b90000;">double </span>dScalar) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator/</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator*</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; // same as dotProduct</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator+=</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator-=</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator+</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">operator-</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// logical operations ==, !=</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">operator==</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">operator!=</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// individual component access</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">X</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">Y</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">Z</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setX</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentX</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setY</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentY</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setZ</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentZ</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Vector3d </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>(<span style="font-weight: bold; color: #b90000;">double</span> x, <span style="font-weight: bold; color: #b90000;">double</span> y, <span style="font-weight: bold; color: #b90000;">double</span> z); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> pt); &nbsp;// automatic convertion of point into vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vec);</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptStart, <span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptStart, <span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys</span> csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">normalize</span>(); // normalize as vector</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">length</span>() const; // length of vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">bIsZeroLength</span>() const; // return TRUE if length is zero, using hsb tolerance value</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>  <span style="color: #0000ff;">normal</span>() const; // return normalized vector, does not change this vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>  <span style="color: #0000ff;">projectVector</span>(<span style="font-weight: bold; color: #b90000;">Plane</span> plProjectionPlane) const; // project as vector</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span>  <span style="color: #0000ff;">projectPoint</span>(<span style="font-weight: bold; color: #b90000;">Plane</span> plProjectionPlane, <span style="font-weight: bold; color: #b90000;">double </span>dDistanceToPlane) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecOther) const; // see <a href="dotproductrevealed.htm" class="topiclink">DotProduct revealed</a></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">crossProduct</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecOther) const; // see <a href="crossproductrevealed.htm" class="topiclink">CrossProduct revealed</a></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysX</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysY</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">alignCoordSysZ</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">angleTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">angleTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecRef) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d </span><span style="color: #0000ff;">rotateBy</span>(<span style="font-weight: bold; color: #b90000;">double </span>dAngle, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecAxis) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isParallelTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isCodirectionalTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">// normal set of operations: +,-,*,/,+=,-=,*=,/=</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator*=</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator/=</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator*</span>(<span style="font-weight: bold; color: #b90000;">double </span>dScalar) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator/</span>(<span style="font-weight: bold; color: #b90000;">double</span> dScalar) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">operator*</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; // same as dotProduct</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator+=</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator-=</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator+</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">operator-</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// logical operations ==, !=</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">operator==</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">operator!=</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// individual component access</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">X</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">Y</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">Z</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setX</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentX</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setY</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentY</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">setZ</span>(<span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dComponentZ</span>); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">// filter an array of beams</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsParallel</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsParallelUnique</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsPerpendicular</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsPerpendicularSort</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double</span> <span style="color: #0000ff;">dotProduct</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The dotProduct of 2 vectors.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">angleTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const; </p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">angleTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecRef) const; </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">The first one returns the angle between this vector and the vector vecOther in the range [0,180] (in degrees).</p>
+<p style="margin: 0 0 0 0.2500in;">The second variant returns the angle between this vector and the vector vecOther in the range [0,360].</p>
+<p style="margin: 0 0 0 0.2500in;">If (vecRef.dotProduct(vecThis.crossProduct(vecOther)) &gt;= 0.0), then the return value coincides with the return value of the function angleTo(vecOther). Otherwise the return value is 360 minus the return value of the function angleTo(vecOther).</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Vector3d </span><span style="color: #0000ff;">rotateBy</span>(<span style="font-weight: bold; color: #b90000;">double </span>dAngle, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecAxis) const; </p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">Returns 3D vector which is the result of rotation of this vector around the line with axis vecAxis, and passing through the origin. Rotation angle is given by the argument dAngle, where positive direction of rotation is defined by the right-hand rule.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isParallelTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">isCodirectionalTo</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vecOther) const;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">These functions can be used to test the direction of a vector and compared to another vector. Each of the functions above returns a 1 or a 0, a TRUE or a FALSE. The testing is done with a tolerance which is set, and also used by hsbCad internally.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example X-type, testing the direction of beams:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">String</span> strReport;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #006400;">_X1</span>)) strReport += <span style="color: #ff00ff;">&quot;\n Beams are perpendicular&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> strReport += <span style="color: #ff00ff;">&quot;\n Beams are NOT perpendicular&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">isParallelTo</span>(<span style="font-weight: bold; color: #006400;">_X1</span>)) strReport += <span style="color: #ff00ff;">&quot;\n Beams are parallel&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> strReport += <span style="color: #ff00ff;">&quot;\n Beams are NOT parallel&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">isCodirectionalTo</span>(<span style="font-weight: bold; color: #006400;">_X1</span>)) strReport += <span style="color: #ff00ff;">&quot;\n Beams are codirectional&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">else</span> strReport += <span style="color: #ff00ff;">&quot;\n Beams are NOT codirectional&quot;</span>;</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">reportMessage</span>(strReport);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsParallel</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsParallelUnique</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsPerpendicular</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Beam[]</span> <span style="color: #0000ff;">filterBeamsPerpendicularSort</span>(<span style="font-weight: bold; color: #b90000;">Beam[]</span> arBeamsToCheck) const;<span style="font-weight: bold; color: #969696;"> </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">These routines have as argument an array of beams, and also as return value an array of beams. The array returned is a subset of the array passed in as argument. Each function will filter out those beams that have certain properties, in relation with the vector that the function is called upon.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">filterBeamsParallel </span>returns the beams that are parallel with this vector.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">filterBeamsParallelUnique </span>returns the beams that are parallel with this vector, but remove beams that have their axises coinciding. The beam will be kept with the origin point most in the direction of this vector. Eg.: imagine the array of beams of a log wall, where the beams are split, calling this filterBeamsParallelUnique, will return a list of beams, with for each log, only one beam.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">filterBeamsPerpendicular </span>returns the beams that are perpendicular with this vector.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">filterBeamsPerpendicularSort </span>returns the beams that are perpendicular with this vector, and sort the list in the direction of this vector</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example O-type, ordering some beams in an element</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="elementOrderBeams" style="margin:0;width:4.2500in;height:2.8542in;border:none" src="elementorderbeams.png"/></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #b90000;">Element</span> elSs = <span style="color: #0000ff;">getElement</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #b90000;">CoordSys</span> csElSs = elSs.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.5000in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = csElSs.<span style="color: #0000ff;">ptOrg</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(elSs);</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// check execute conditions</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// _Element[0] exists</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Element</span> el =<span style="font-weight: bold; color: #006400;">_Element</span>[0];</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (!el.<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>; </p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// coordsys, and envelope of the element</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> csEl= el.<span style="color: #0000ff;">coordSys</span>(); </p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Beam</span> arBm[] = el.<span style="color: #0000ff;">beam</span>();</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDir = csEl.<span style="color: #0000ff;">vecX</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">arBm = vecDir.<span style="color: #0000ff;">filterBeamsParallelUnique</span>(arBm);</p>
+<p style="margin: 0 0 0 0.5000in;">vecDir.<span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span>,1);</p>
+<p style="margin: 0 0 0 0.5000in;">vecDir = csEl.<span style="color: #0000ff;">vecY</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">arBm = vecDir.<span style="color: #0000ff;">filterBeamsPerpendicularSort</span>(arBm);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">if</span> (arBm.<span style="color: #0000ff;">length</span>()&gt;1) { <span style="font-weight: bold; color: #969696;">// 0,1 are valid index</span></p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> pt0 = arBm[0].<span style="color: #0000ff;">ptCen</span>(); pt0.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span> = arBm[1].<span style="color: #0000ff;">ptCen</span>(); <span style="color: #0000ff;">pt1</span>.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.5000in;">  <span style="font-weight: bold; color: #b90000;">Point3d</span> ptN = arBm[ arBm.<span style="color: #0000ff;">length</span>()-1 ].<span style="color: #0000ff;">ptCen</span>(); ptN.<span style="color: #0000ff;">vis</span>(); </p>
+<p style="margin: 0 0 0 0.5000in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="color: #0000ff;">setToAverage</span>(<span style="font-weight: bold; color: #b90000;">Point3d[]</span> arPnts);</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">Sets this point to the average point of the points in the array. The coordinates of this point are set to the normal average of the coordinates of the points in the array. If the array is empty, the point is set to the origin.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

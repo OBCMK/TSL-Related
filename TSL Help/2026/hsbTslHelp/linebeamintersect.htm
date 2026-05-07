@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>LineBeamIntersect</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="LineBeamIntersect,pt1,vecNrm1,pt2,vecNrm2,bHasContact,nNumPoints" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">LineBeamIntersect</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="body.htm">Previous</a>&nbsp;
+     <a href="coordsysmatrixandtransform.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">To calculate the intersection of a line or a polyline with a beam, an instance of the LineBeamIntersect class must be made. An instance can be constructed with the following constructors:</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">LineBeamIntersect</span> name(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptViewLine, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecViewLine, <span style="font-weight: bold; color: #b90000;">Beam </span>bm);</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">LineBeamIntersect</span> name(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptViewLine, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vecViewLine, <span style="font-weight: bold; color: #b90000;">Beam </span>bm, <span style="font-weight: bold; color: #b90000;">int </span>nDirection);</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">LineBeamIntersect</span> name(<span style="font-weight: bold; color: #b90000;">PLine </span>polyline, <span style="font-weight: bold; color: #b90000;">Beam </span>bm, <span style="font-weight: bold; color: #b90000;">int </span>nDirection);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The first constructor will find the intersection of the infinite beam bm, with an infinite line through the point ptView, and with direction vecViewDirection. The second constructor allows to use a half-infinite line. Depending on the nDirection, the vecViewLine side is taken or the oposite side is taken.</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == 1: find intersection with half line from ptViewLine, in vecViewLine direction</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == -1: find intersection with half line from ptViewLine, in negative vecViewLine direction</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == 0: find intersection with beam, with an infinite line (same as first contructor)</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The third contructor, uses a polyline and a direction specification, nDirection, to find the intersection between the bounded polyline, and the infinite beam bm. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The meaning of the nDirection parameter is:</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == 1: find intersection from beginning of polyline to end of polyline (the view point is the start point of the polyline)</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == -1: find intersection from end to beginning of polyline</p>
+<p style="margin: 0 0 0 0.2500in;">nDirection == 0: find intersection with beam, independent of the polyline orientation</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The member fuctions that are defined on LineBeamIntersect are</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Point3d</span> pt1 = lbIntersect.<span style="color: #0000ff;">pt1</span>(); &nbsp; &nbsp; <span style="font-weight: bold; color: #969696;">// main intersection point</span></p>
+<p class="p_Normal"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vn1 = lbIntersect.<span style="color: #0000ff;">vecNrm1</span>(); &nbsp; &nbsp; <span style="font-weight: bold; color: #969696;">// normal in point pt1, towards inside of beam</span></p>
+<p class="p_Normal"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Point3d</span> pt2 = lbIntersect.<span style="color: #0000ff;">pt2</span>(); &nbsp; &nbsp; <span style="font-weight: bold; color: #969696;">// additional intersection point</span></p>
+<p class="p_Normal"> &nbsp; &nbsp;  <span style="font-weight: bold; color: #b90000;">Vector3d</span> vn2 = lbIntersect.<span style="color: #0000ff;">vecNrm2</span>(); &nbsp; &nbsp; <span style="font-weight: bold; color: #969696;">// normal in point pt2, towards inside of beam</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> bCntct = lbIntersect.<span style="color: #0000ff;">bHasContact</span>(); <span style="font-weight: bold; color: #969696;">// returns TRUE is pt1 is valid, and hits a surface of the infinite extended beam.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nNumPt = lbIntersect.<span style="color: #0000ff;">nNumPoints</span>(); <span style="font-weight: bold; color: #969696;">// returns the number of valid intersection points that are calculated.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To determine the two points, pt1 and pt2, a normal beam is seen as a collection of 4 infinite surfaces. Each of the 4 surfaces of the beam lies inside one of these infinite surfaces. Maximum two surfaces out of the 4 are considered for intersection calculations. The surfaces that are considered, are the ones that can be &quot;seen&quot; from the view-point, in the direction of the view-direction or polyline direction. If only one surface is &quot;seen&quot;, the member function nNumPoints, will return 1. If the axis of the beam is parallel with the intersection line, nNumPoints will return 0. For an arbitrary intersection, and a view-point far away from the beam, the nNumPoints will return 2, and 2 valid points will be calculated. </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the line/polyline, hits the infinite extended beam, the bHasContact routine returns TRUE, otherwise it returns FALSE. If bHasContact is true, nNumPoints returns at least 1.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The following illustrates the above functions.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type with 2 required beams:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Find intersection of the axis of the primary beam, _Beam0, with the second beam _Beam1.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Look in the _X0 direction to the second beam.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">LineBeamIntersect</span> LBI(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_X0</span>,<span style="font-weight: bold; color: #006400;">_Beam1,1</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (LBI.<span style="color: #0000ff;">nNumPoints</span>()==1) { <span style="font-weight: bold; color: #969696;">// only one point is calculated</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Point3d</span> ptT1 = LBI.<span style="color: #0000ff;">pt1</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecT1 = LBI.<span style="color: #0000ff;">vecNrm1</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>ptT1.<span style="color: #0000ff;">vis</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>vecT1.<span style="color: #0000ff;">vis</span>(ptT1,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Cut</span> ct(ptT1,vecT1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct,1);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> <span style="color: #0000ff;">if</span> (LBI.<span style="color: #0000ff;">nNumPoints</span>()==2) { <span style="font-weight: bold; color: #969696;">// two points are calculated</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Point3d</span> ptT1 = LBI.<span style="color: #0000ff;">pt1</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecT1 = LBI.<span style="color: #0000ff;">vecNrm1</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>ptT1.<span style="color: #0000ff;">vis</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>vecT1.<span style="color: #0000ff;">vis</span>(ptT1,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Point3d</span> ptT2 = LBI.<span style="color: #0000ff;">pt2</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecT2 = LBI.<span style="color: #0000ff;">vecNrm2</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>ptT2.<span style="color: #0000ff;">vis</span>(1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>vecT2.<span style="color: #0000ff;">vis</span>(ptT2,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">if</span> (LBI.<span style="color: #0000ff;">bHasContact</span>()) { <span style="font-weight: bold; color: #969696;">// the first point touches the beam</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #b90000;">DoubleCut</span> dct(ptT1,vecT1,ptT2,vecT2);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(dct,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nHasContact&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">else</span> {</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #b90000;">Cut</span> ct(ptT1,vecT1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ct,1); &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\nHas NO Contact&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span>}</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal"><img alt="LineBeamIntersect" style="margin:0;width:7.7188in;height:4.4479in;border:none" src="linebeamintersect.png"/></p>
+
+</td></tr></table>
+
+</body>
+</html>

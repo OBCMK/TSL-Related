@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Example of Slot and Mortise</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Slot,Slot Example of Slot and Mortise,Mortise,Mortise Example of Slot and Mortise,Example of Slot and Mortise" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Example of Slot and Mortise</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="webkit.htm">Previous</a>&nbsp;
+     <a href="examplescutbeamcutanddri.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> pp = <span style="font-weight: bold;">_L0</span>.<span style="color: #0000ff;">intersect</span>(<span style="font-weight: bold;">_Plf</span>,-30);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> len(1,400,<span style="color: #ff00ff;">&quot;Length&quot;</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> diam(2,40,<span style="color: #ff00ff;">&quot;Diameter&quot;</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> depth(3,40,<span style="color: #ff00ff;">&quot;Depth&quot;</span>);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">PropDouble</span> T1(4,6,<span style="color: #ff00ff;">&quot;T1&quot;</span>);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"> <span style="font-weight: bold;">_Y0</span>.<span style="color: #0000ff;">visualize</span>(pp,3);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// _X0.visualize(pp,3);</span></p>
+<p class="p_Normal"><span style="font-weight: bold;">_Z0</span>.<span style="color: #0000ff;">visualize</span>(pp,3);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// _Yf.visualize(_Pt0,4);</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// _Zf.visualize(_Pt0,4);</span></p>
+<p class="p_Normal"><span style="font-weight: bold;">_Z1</span>.<span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold;">_Pt0</span>,4);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// Cut firstcut(pp,_Z1);</span></p>
+<p class="p_Normal"><span style="font-weight: bold; color: #969696;">// _Beam0.addTool(firstcut,1);</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Mortise</span> &nbsp;ms(pp,<span style="font-weight: bold;">_Yf</span>,<span style="font-weight: bold;">_Zf</span>,-<span style="font-weight: bold;">_Z1</span>, diam,<span style="font-weight: bold;">_H0</span>-20,depth, 1.3,0,1,1) ;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bms(pp,<span style="font-weight: bold;">_Yf</span>,<span style="font-weight: bold;">_Zf</span>,-<span style="font-weight: bold;">_Z1</span>, diam,<span style="font-weight: bold;">_H0</span>-20,depth,-1.3,0,1) ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(ms,1);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bms);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> p2 = <span style="font-weight: bold;">_L0</span>.<span style="color: #0000ff;">intersect</span>(<span style="font-weight: bold;">_Plf</span>,-len);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> p3 = p2 - <span style="font-weight: bold;">_Z0</span>*0.5*<span style="font-weight: bold;">_H0</span>;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">p3.<span style="color: #0000ff;">visualize</span>(10);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Slot</span> &nbsp; &nbsp;sl2(p3,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>, 100,T1,0.5*<span style="font-weight: bold;">_H0</span>,0, 5,1) ;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bs2(p3,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>, 100,T1,0.5*<span style="font-weight: bold;">_H0</span>,0,-5,1) ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">p2.<span style="color: #0000ff;">visualize</span>(10);</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Slot</span> &nbsp; &nbsp;sl1(p2,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>, 100,T1,<span style="font-weight: bold;">_H0</span>,0, 10,-1) ;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">BeamCut</span> bs1(p2,<span style="font-weight: bold;">_X0</span>,<span style="font-weight: bold;">_Y0</span>,<span style="font-weight: bold;">_Z0</span>, 100,T1,<span style="font-weight: bold;">_H0</span>,0,-10,-1) ;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(sl1);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(sl2);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bs2);</p>
+<p class="p_Normal"><span style="font-weight: bold;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(bs1);</p>
+<p class="p_Normal"><img alt="FIGURE example slot and mortise" style="margin:0;width:8.8021in;height:5.3646in;border:none" src="hmfile_hash_9042001f.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Change instance group/layer</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="assignToGroups,assignToElementGroup,bExclusive,nZoneIndex,cZoneCharacter,assignToLayer,assignToElementFloorGroup" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Change instance group/layer</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="limiteduseandautomatictoolinse.htm">Previous</a>&nbsp;
+     <a href="thumbnails.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When the TSL instance is inserted in the drawing, it becomes a drawing entity. Each drawing entity resides on a layer. As is the case with a normal ETenon, or an ESurfaceDrill, the layer of the TSL instance is set automatically to the layer of the primary beam (_Beam0). This is the case for E,G,T and X types. The O-type will not have its layer set automatically. The TSL can however overwrite this automatic behaviour, by explicitly assigning the instance to a layer/group using the assignToLayer, assignToGroups or assignToElementGroup global function. For the O-type TSL, you need to call one of these functions in order to let the instance change its layer automatically.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The instance can be assigned to a particular layer with a given name. To do this the global function assignToLayer must be used. If the strLayerName is an invalid layer name (e.g. an empty string), the layer of the tsl instance will not be changed, but the automatic layer assignment will be overwritten anyway. Doing so will give the cad user the control over the layer.</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToLayer</span>(<span style="font-weight: bold; color: #b90000;">String</span> strLayerName);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The instance can be assigned to the same groups of an existing entity. To do this the global function assignToGroups must be used. The entity that is used can be a beam, sheet, element,...</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToGroups</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> ent);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToGroups</span>(<span style="font-weight: bold; color: #b90000;">Entity</span> ent,<span style="font-weight: bold; color: #b90000;"> char</span> cZoneCharacter); // &nbsp;(added since 18.1.45) </p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To assign the instance to the wall or roof element group, the function assignToElementGroup can be used. For an existing element (wall or roof), the element group might not exist yet. In that case, the instance will not be regrouped. The instance can also be added to the elements floor group with the assignToElementFloorGroup call.</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem, <span style="font-weight: bold; color: #b90000;">int</span> bExclusive);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem, <span style="font-weight: bold; color: #b90000;">int</span> bExclusive, <span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex,<span style="font-weight: bold; color: #b90000;"> char</span> cZoneCharacter);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementFloorGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementFloorGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem, <span style="font-weight: bold; color: #b90000;">int</span> bExclusive);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #0000ff;">assignToElementFloorGroup</span>(<span style="font-weight: bold; color: #b90000;">Element</span> elem, <span style="font-weight: bold; color: #b90000;">int</span> bExclusive, <span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex,<span style="font-weight: bold; color: #b90000;"> char</span> cZoneCharacter);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">elem &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: the element that the instance will be assigned to</p>
+<p style="margin: 0 0 0 0.2500in;">bExclusive &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: normally an instance would only belong to one element: bExclusive is TRUE (is default)</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;In some cases you want to specify if the instance belongs to multiple element groups.</p>
+<p style="margin: 0 0 0 0.2500in;">nZoneIndex &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;: if specified, the zone index: (-5,-4,...4,5)</p>
+<p style="margin: 0 0 0 0.2500in;">cZoneCharacter &nbsp; &nbsp; &nbsp; &nbsp;: specifies the entity set; should be equal to &#39;Z&#39; for general items, &#39;T&#39; for beam tools, (&#39;T&#39; is default), &#39;E&#39; for element tools</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">If the script adds different element tools to different zones, there is a difficulty, because the entity can only belong to one zone. Also, the entity must be put on a layer which is on, in order to be able to toggle the sub layers on which the element tools are visualized. Therefore it is needed that the tool is put on a layer that can be put on, but that essentially does not carry any visible items. The HSB-CAD software is designed that the E0 layer (cZoneCharacter &#39;E&#39; with nZoneIndex 0) should be used for that. So if the script adds different element tools to different zones, the assignToElementGroup should be called with &#39;E&#39; and 0.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">One of the following situations is true</p>
+<p class="p_Normal">- nothing is specified in the script: For T,R,G and X types, hsbCad is in control and will determine the layer depending on the beam of the tool.</p>
+<p class="p_Normal">- assignToLayer or assignToGroups or assignToElementGroup is called with a valid layer/entity/element: Now the Tsl-writer has control.</p>
+<p class="p_Normal">- assignToLayer is called with an empty layer name: The cad user has control, obviously the current layer plays an important role.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>){</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">append</span>(<span style="color: #0000ff;">getElement</span>());</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if TSL is attached to element, if not, do nothing</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Element</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// 0 is a valid index now</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// use the elToUse element reference further on</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> elToUse = <span style="font-weight: bold; color: #006400;">_Element</span>[0]; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> arGroup[]= {<span style="color: #ff00ff;">&quot;Same groups as element&quot;</span>,<span style="color: #ff00ff;">&quot;The special element group&quot;</span>};</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PropString</span> psGroup(0,arGroup,<span style="color: #ff00ff;">&quot;Group&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (psGroup==arGroup[0]) { <span style="font-weight: bold; color: #969696;">// first option</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// assign to the same groups as the element belongs to</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">assignToGroups</span>(elToUse);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #969696;">// assign to the element group if it exists</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">assignToElementGroup</span>(elToUse,<span style="color: #0000ff;">TRUE</span>,0,&#39;<span style="color: #0000ff;">E</span>&#39;);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

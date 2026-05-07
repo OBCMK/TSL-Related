@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>DimTool</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="DimTool,addPoint,addViewDirection,addText" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">DimTool</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="diagonalnotch.htm">Previous</a>&nbsp;
+     <a href="doublecut.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The DimTool tool enables to attach information to the beam that will be used during generation of the shopdrawing of the beam. Such a package of information typically consists of one or more reference points, that will be used to compose a dimension line, when looking to the beam in a particular view direction. Additionally, some text might be specified also.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">DimTool </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptRef, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecView);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">ptRef: </td><td style="border:none;padding:0">The reference point that will be added to the dimension line.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">vecView: </td><td style="border:none;padding:0">The view direction that determines the view in which this point will be added.</td></tr></table></div><p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.1250in; margin: 0 0 0 1.6250in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">There are a number of member functions that can be called on the DimTool.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">DimTool</span>::<span style="color: #0000ff;">addPoint</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptRef);</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">DimTool</span>::<span style="color: #0000ff;">addViewDirection</span>(<span style="font-weight: bold; color: #b90000;">Vector3d</span> vecView);</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold; color: #b90000;">DimTool</span>::<span style="color: #0000ff;">addText</span>(<span style="font-weight: bold; color: #b90000;">String</span> strText);</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p style="text-indent: -0.4375in; margin: 0 0 0 0.4375in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// set units to use</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">DimTool</span> dt(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_Z0</span>); <span style="font-weight: bold; color: #969696;">// construct the tool with at least one point and one view direction</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// add additional points, viewdirections and text.</span></p>
+<p style="margin: 0 0 0 0.2500in;">dt.<span style="color: #0000ff;">addPoint</span>(<span style="font-weight: bold; color: #006400;">_Pt0</span> + <span style="font-weight: bold; color: #b90000;">U</span>(100)*<span style="font-weight: bold; color: #006400;">_X0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">dt.<span style="color: #0000ff;">addViewDirection</span>(<span style="font-weight: bold; color: #006400;">_Y0</span>); <span style="font-weight: bold; color: #969696;">// can also use _YW and _ZW for reference in the world CS</span></p>
+<p style="margin: 0 0 0 0.2500in;">dt.<span style="color: #0000ff;">addText</span>( <span style="color: #0000ff;">scriptName</span>() + <span style="color: #ff00ff;">&quot; here&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(dt); <span style="font-weight: bold; color: #969696;">// add the tool as a normal tool to the beam</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

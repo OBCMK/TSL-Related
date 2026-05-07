@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>CncExport</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="CncExport,excludeMachineForCNC,Map,toolName" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">CncExport</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="chamferedlap.htm">Previous</a>&nbsp;
+     <a href="cncmessage.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The CncExport tool enables to define arbitrary machine tools for the Hsb machine generation process. The tool is meant for advanced use only.</p>
+<p class="p_Normal">The constructor has the following format:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.5000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CncExport </span><span style="color: #0000ff;">name</span>(<span style="font-weight: bold; color: #b90000;">String</span> strToolName, <span style="font-weight: bold; color: #b90000;">Map</span> map);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">strToolName: </td><td style="border:none;padding:0">The name of the tool in the Hsb machine generation process.</td></tr></table></div><div style="text-align: left; text-indent: 0; padding: 0 0 0 0; margin: 0 0 0 0.5000in;"><table cellpadding="0" cellspacing="0" style="border:none;border-spacing:0;padding:0;line-height: normal;"><tr style="vertical-align:baseline"><td style="border:none;padding:0;width:1.1250in">map: </td><td style="border:none;padding:0">The map that describes the Cnc tool to be generated.</td></tr></table></div><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">This tool will not result in any solid operations. It is therefor needed that the tool is accompanied with the proper tools that do the corresponding solid operations. The solid operations are important because the assignment of the posnums is based on the solid representation of the beam.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">See <a href="generaltool.htm" class="topiclink">General</a> for member functions applicable to all tools.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The CncExport has some member functions, which return a copy of the constructor values:</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">map</span>() const; <span style="font-weight: bold; color: #969696;">// see <a href="map.htm" class="topiclink">Map</a> </span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">toolName</span>() const; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">A copy of the CncExport tools of a <a href="genbeam.htm" class="topiclink">GenBeam</a> can be retrieved with the function: </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">CncExport[] GenBeam::</span><span style="color: #0000ff;">getToolsOfTypeCncExport</span>() const;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example E-type:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Map</span> <span style="color: #0000ff;">map</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">map</span>.<span style="color: #0000ff;">setInt</span>(<span style="color: #ff00ff;">&quot;int&quot;</span>,3);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">map</span>.<span style="color: #0000ff;">setDouble</span>(<span style="color: #ff00ff;">&quot;len&quot;</span>,<span style="font-weight: bold; color: #b90000;">U</span>(5));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">map</span>.<span style="color: #0000ff;">setPoint3d</span>(<span style="color: #ff00ff;">&quot;pt0&quot;</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">map</span>.<span style="color: #0000ff;">setVector3d</span>(<span style="color: #ff00ff;">&quot;vecXY&quot;</span>,<span style="font-weight: bold; color: #006400;">_XU</span>+<span style="font-weight: bold; color: #006400;">_YU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CncExport</span> tl(<span style="color: #ff00ff;">&quot;CNC SPECIAL TOOL&quot;</span>,<span style="color: #0000ff;">map</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">tl.<span style="color: #0000ff;">excludeMachineForCNC</span>(<span style="font-weight: bold; color: #006400;">_kHundegger</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Beam0</span>.<span style="color: #0000ff;">addTool</span>(tl);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

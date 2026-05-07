@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Limited use and automatic tool insertion</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="eraseEntity,reportMessage,reportWarning,reportError,return,automatic tool insertion,eraseInstance" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Limited use and automatic tool insertion</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="opmfunctions.htm">Previous</a>&nbsp;
+     <a href="changeinstanceproperties.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">It is often the case that a particular script can only be applied if certain conditions are met. These conditions could be:</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The width or height of the timbers is in a certain range;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The main axis (X-axis) of the timber has a certain direction;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The orientation of the first beam (_Beam0) with respect to the second beam (_Beam1) has a certain angle;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>The location of the metal piece has a certain value, eg.: the height (z-coordinate) must be bigger then a certain value;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>...</p><p class="p_Normal">Properties of a beam can easily be queried, see <a href="beam.htm" class="topiclink">declaration of beam</a>. The orientation of beams can be checked by applying the <a href="pointandvectormanipulation.htm" class="topiclink">direction test routines</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">In the case these conditions are not met, one can do a number of actions:</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>report a message in the Autocad text screen: using the <a href="globalfunctions.htm" class="topiclink">reportMessage</a> function;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>report a message in a pop up modeless dialog using the <a href="globalfunctions.htm" class="topiclink">reportNotice</a> function;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>report a message in a pop up dialog box: using the <a href="globalfunctions.htm" class="topiclink">reportWarning</a> function;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>report a message in a pop up dialog and end the execution of the script with the <a href="globalfunctions.htm" class="topiclink">reportError</a> function;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>just end the execution of the script using the <a href="jumpstatements.htm" class="topiclink">return</a> statement;</p><p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>erase the script entity from the drawing using the function eraseInstance;</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The function</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">eraseInstance</span>()</p>
+<p class="p_Normal">will fire an erase instruction from the autocad drawing database. The execution of the script will not stop however. The commands after the eraseInstance function will still be executed. To end the execution, the use of a return statement is recommended.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The eraseInstance function can also be used in combination with a huge selection set during insertion, or with the intelli-select for a T-type. Doing so, one could try to insert the script-entity in a lot of places, and let the script decide if all conditions are met for application of the script. If not, the script can be deleted using the eraseInstance function. The user would then see that the script is only inserted at these locations where the conditions are met. This is called automatic tool insertion.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-weight: bold; color: #969696;">// only inserted if the beams are perpendicular</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="color: #0000ff;">if</span> (!<span style="font-weight: bold; color: #006400;">_X0</span>.<span style="color: #0000ff;">isPerpendicularTo</span>(<span style="font-weight: bold; color: #006400;">_X1</span>)) &nbsp;{ <span style="font-weight: bold; color: #969696;">// ! means NOT</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="width:0.2604in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">eraseInstance</span>();</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="width:0.2604in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">reportMessage</span>(<span style="color: #ff00ff;">&quot;\n--&gt; Tool automatic erased: beams not perpendicular&quot;</span>);</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="width:0.2604in;display:inline-block">&nbsp;</span><span style="color: #0000ff;">return</span>;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">}</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

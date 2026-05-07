@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>NesterData</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="NesterData,minimumSpacing,setMinimumSpacing,generateDebugOutput,setGenerateDebugOutput,childOffsetX,setChildOffsetX,childOffsetY,setChildOffsetY,nesterToUse,setNesterToUse,_kNTTestNester,_kNTAutoNesterV4,_kNTAutoNesterV6,kNTTestNester,kNTAutoNesterV4,kNTAutoNesterV6,nesterNameFromType,allowedRunTimeSeconds,setAllowedRunTimeSeconds,_kNTAutoNesterV5,kNTAutoNesterV5,_kNTRectangularNester,kNTRectangularNester" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">NesterData</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="nestermaster.htm">Previous</a>&nbsp;
+     <a href="nestercaller.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">NesterData is a class that is part of the Nester Tsl Api. It holds the parameters for the <a href="nestercaller.htm" class="topiclink">NesterCaller</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The <span style="font-weight: bold; color: #b90000;">NesterData</span>::<span style="color: #0000ff;">nesterToUse()</span> returns one of the following predefined variables of type <span style="font-weight: bold; color: #b90000;">int:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kNTTestNester, </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kNTAutoNesterV4, </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kNTAutoNesterV6, </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kNTAutoNesterV5, </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;"><span style="font-weight: bold; color: #008000;">_kNTRectangularNester </span>(added to v21.0.6)</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">NesterData</span> <span style="font-weight: bold; color: #b90000;"> </span>{ <span style="font-weight: bold; color: #969696;">// (Do not use in versions before 17.0.21)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">NesterData</span>(); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">allowedRunTimeSeconds</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setAllowedRunTimeSeconds</span>(<span style="font-weight: bold; color: #b90000;">double </span>dTimeInSeconds); // maximum time that the nester is allowed to run</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">minimumSpacing</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setMinimumSpacing</span>(<span style="font-weight: bold; color: #b90000;">double </span>dGap); // distance between the NesterChilds to keep </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">generateDebugOutput</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setGenerateDebugOutput</span>(<span style="font-weight: bold; color: #b90000;">int </span>n); // set to TRUE for debug output</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">childOffsetX</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setChildOffsetX</span>(<span style="font-weight: bold; color: #b90000;">double </span>dDist); // shift NesterChild inside NesterMaster </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">double </span><span style="color: #0000ff;">childOffsetY</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void </span><span style="color: #0000ff;">setChildOffsetY</span>(<span style="font-weight: bold; color: #b90000;">double </span>dDist); // shift NesterChild inside NesterMaster </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">nesterToUse</span>() const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">void</span> <span style="color: #0000ff;">setNesterToUse</span>(<span style="font-weight: bold; color: #b90000;">int </span>n); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;">static <span style="font-weight: bold; color: #b90000;">String</span> <span style="color: #0000ff;">nesterNameFromType</span>(<span style="font-weight: bold; color: #b90000;">int </span>nNesterType); // nNesterType should be: <span style="font-weight: bold; color: #008000;">_kNTTestNester, _kNTAutoNesterV4, _kNTAutoNesterV6, _kNTAutoNesterV5, _kNTRectangularNester</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p><span style="font-style: italic;">[Example O-type TSL:</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">NesterData</span><span style="font-family: 'Courier New',Courier,monospace;"> nd;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> arIntNesters[] = {</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kNTTestNester</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kNTAutoNesterV4</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kNTAutoNesterV5</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kNTAutoNesterV6</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #008000;">, _kNTRectangularNester</span><span style="font-family: 'Courier New',Courier,monospace;">};</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> arStrNesters[arIntNesters.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">()];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">for</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> i=0; i&lt;arIntNesters.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">length</span><span style="font-family: 'Courier New',Courier,monospace;">(); i++) </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">arStrNesters[i] = nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">nesterNameFromType</span><span style="font-family: 'Courier New',Courier,monospace;">(arIntNesters[i]);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pNesterToUse(0,arStrNesters,</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Nester to use|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nNesterToUse = arIntNesters[arStrNesters.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">find</span><span style="font-family: 'Courier New',Courier,monospace;">(pNesterToUse,0)];</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setAllowedRunTimeSeconds</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(60)); </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// seconds</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setMinimumSpacing</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(10));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setGenerateDebugOutput</span><span style="font-family: 'Courier New',Courier,monospace;">(1);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setChildOffsetX</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(10));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setChildOffsetY</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(10));</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace;">nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">setNesterToUse</span><span style="font-family: 'Courier New',Courier,monospace;">(nNesterToUse);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n allowedRunTimeSeconds: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">allowedRunTimeSeconds</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n minimumSpacing: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">minimumSpacing</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n generateDebugOutput: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">generateDebugOutput</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n childOffsetX: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">childOffsetX</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n childOffsetY: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">childOffsetY</span><span style="font-family: 'Courier New',Courier,monospace;">() );</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n nesterToUse: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">nesterNameFromType</span><span style="font-family: 'Courier New',Courier,monospace;">(nd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">nesterToUse</span><span style="font-family: 'Courier New',Courier,monospace;">()) );</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

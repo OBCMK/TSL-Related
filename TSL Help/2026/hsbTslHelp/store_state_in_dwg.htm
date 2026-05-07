@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Store state in dwg</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Hsb_StoreTslStateInDwg,Store state in dwg,StoreTslStateInDwg" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Store state in dwg</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="s-type.htm">Previous</a>&nbsp;
+     <a href="shedwizard.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">There is a toggle in the Tsl editor header that is called: &quot;Store state in dwg, do not recalc at dwgin&quot;. When this toggle is selected, instances of this tsl will store there state in the drawing when the drawing is saved as dwg. The state of a tsl instance includes of course all persistent data (_Map, _Beam, _Element,...), but also the calculated data like tools, graphics,... When the toggle is turned off, the calculated data (tools, graphics, ...) is not stored inside the dwg file. The persistent data is of course always stored. When the calculated data is not stored in the dwg file, the size of the file is smaller, but on the other hand, the tsl instance will need to recalculate before it can show itself, after the file has been opened.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">For most Tsl&#39;s it is recommended that the state is stored inside the dwg. Only if the tsl uses heavy graphics, including complicated solids, the Tsl author might decide not to store the graphical state, but to recalculate it after file open.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Before this toggle was available Tsl instances used not to store their state in the dwg, but to recalculate at dwgin. Now the default for a new tsl definition has the toggle turned on.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="tsl-editor_header" style="margin:0;width:7.8333in;height:1.9271in;border:none" src="tsl-editor_header.jpg"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">To change the toggle of all loaded Tsl&#39;s in the drawing, there is a special hsbCAD command added:</p>
+<p class="p_Normal"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span style="font-weight: bold;">Hsb_StoreTslStateInDwg</span></p>
+<p class="p_Normal">When the command is fired, the user can turn on the toggle of all Tsl&#39;s in the drawing.</p>
+
+</td></tr></table>
+
+</body>
+</html>

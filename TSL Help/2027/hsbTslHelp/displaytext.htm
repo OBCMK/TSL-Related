@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Display text</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_kDevice,_kDeviceX,_kModel,draw,nTextOrientation" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Display text</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="dimdiametric.htm">Previous</a>&nbsp;
+     <a href="displayonelement.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;">The following properties of the display influence the appearence of text.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;">- color: the color of the text;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;">- dimStyle: the text style of the dimstyle is used;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;">- textHeight: the text height of the dimstyle can be overwritten.</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">draw</span>(<span style="font-weight: bold; color: #b90000;">String</span> strText, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptLocation, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">double</span> dXFlag, <span style="font-weight: bold; color: #b90000;">double</span> dYFlag);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">draw</span>(<span style="font-weight: bold; color: #b90000;">String</span> strText, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptLocation, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecX, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecY, <span style="font-weight: bold; color: #b90000;">double</span> dXFlag, <span style="font-weight: bold; color: #b90000;">double</span> dYFlag, <span style="font-weight: bold; color: #b90000;">int</span> nTextOrientation);</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">To draw text, the location point needs to be specified, as well as the text direction, and the text height direction. As with other tools, the location point can be specified with relative coordinates in the box surrounding the text by the dXFlag and dYFlag. If the flags are all equal to 0, the location point is located in the middle of the box. If all flags are equal to 1, the point is located at the corner point, in the -vecX and -vecY direction. So the flags are actually the relative coordinates of the centerpoint of the box, in the vecX, vecY coordinate system.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The text is by default oriented in the model space (nTextOrientation equals to <span style="font-weight: bold; color: #006400;">_kModel</span>), but it can also be displayed parallel to the device/screen. By specifing the nTextOrientation equal to <span style="font-weight: bold; color: #006400;">_kDevice, </span>the text will always be parallel to the screen. If specified <span style="font-weight: bold; color: #006400;">_kDeviceX</span>, the text will always be displayed horizontal as well. The following values of nTextOrientation can be used:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kModel </span>==0: means aligned in the model</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kDevice </span>==1: means parallel to the screen/device</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_kDeviceX </span>==2: means parallel to the screen/device, and also horizontal</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">Since hsbCAD2017 build 21.4.31, the strText can contain \P (new paragraph) to indicate a new line. This is in accordance with MTEXT new line.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">Beware \ is now an escape character, so to display it you need \\.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">This escaping is on top of the literal Tsl string escaping, see example below.</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;">////////////////////////////////////////////////////////////////////////////////////////////</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// Use the display system to draw some lines, and some texts</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// define unit</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// define polylines and text strings</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt1 = <span style="font-weight: bold; color: #006400;">_Pt0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt2 = <span style="font-weight: bold; color: #006400;">_Pt0</span> + <span style="font-weight: bold; color: #b90000;">U</span>(20)*<span style="font-weight: bold; color: #006400;">_YU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt3 = <span style="font-weight: bold; color: #006400;">_Pt0</span> + <span style="font-weight: bold; color: #b90000;">U</span>(40)*<span style="font-weight: bold; color: #006400;">_YU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pnt4 = <span style="font-weight: bold; color: #006400;">_Pt0</span> + <span style="font-weight: bold; color: #b90000;">U</span>(60)*<span style="font-weight: bold; color: #006400;">_YU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl1(pnt1, pnt1+<span style="font-weight: bold; color: #b90000;">U</span>(100)*<span style="font-weight: bold; color: #006400;">_XU</span>); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl2(pnt2, pnt2+<span style="font-weight: bold; color: #b90000;">U</span>(200)*<span style="font-weight: bold; color: #006400;">_XU</span>); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl3(pnt3, pnt3+<span style="font-weight: bold; color: #b90000;">U</span>(300)*<span style="font-weight: bold; color: #006400;">_XU</span>); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">PLine</span> pl4(pnt4, pnt4+<span style="font-weight: bold; color: #b90000;">U</span>(200)*<span style="font-weight: bold; color: #006400;">_XU</span>); <span style="font-weight: bold; color: #969696;">// define PLine by 2 points</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> str1 = <span style="color: #ff00ff;">&quot;First text !&quot;</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> str2 = <span style="color: #ff00ff;">&quot;Second text ?&quot;</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> str3 = <span style="color: #ff00ff;">&quot;Third text.&quot;</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">String</span> str4 = <span style="color: #ff00ff;">&quot;4th text.&quot;</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// To display a simple line</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// with the default color of the instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// and the default linetype of the instance</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Display</span> dp(-1); <span style="font-weight: bold; color: #969696;">// choose default color: -1</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl1); <span style="font-weight: bold; color: #969696;">// draw the line</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(str1,pnt1,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>,1,1); <span style="font-weight: bold; color: #969696;">// draw a string with default text style with lower left corner at pnt1 </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// the default textstyle is taken from the default dimStyle, specified in the Hsb_settings.</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">color</span>(4); <span style="font-weight: bold; color: #969696;">// change the color to colorindex 4</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">lineType</span>(<span style="color: #ff00ff;">&quot;ACAD_ISO07W100&quot;</span>); <span style="font-weight: bold; color: #969696;">// change linetype to specific linetype</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl2); <span style="font-weight: bold; color: #969696;">// draw the line</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">dimStyle</span>(<span style="color: #ff00ff;">&quot;ISO-KR&quot;</span>); <span style="font-weight: bold; color: #969696;">// specify dim and textstyle, also change the textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">textHeight</span>(10); <span style="font-weight: bold; color: #969696;">// specify textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(str2,pnt2,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>,0,0); <span style="font-weight: bold; color: #969696;">// draw a string with center point at pnt2</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">color</span>(5); <span style="font-weight: bold; color: #969696;">// change the color to colorindex 5</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">lineType</span>(<span style="color: #ff00ff;">&quot;ACAD_ISO10W100&quot;</span>); <span style="font-weight: bold; color: #969696;">// change linetype to specific linetype</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl3); <span style="font-weight: bold; color: #969696;">// draw the line</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">dimStyle</span>(<span style="color: #ff00ff;">&quot;ISO_KR2&quot;</span>); <span style="font-weight: bold; color: #969696;">// specify dim and textstyle, also change the textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(str3,pnt3,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>,0,-1); <span style="font-weight: bold; color: #969696;">// draw a string with center X and top point at pnt3</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">color</span>(-1); <span style="font-weight: bold; color: #969696;">// change color back to default color</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">lineType</span>(<span style="color: #ff00ff;">&quot;&quot;</span>); <span style="font-weight: bold; color: #969696;">// change linetype back to default</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(pl4); <span style="font-weight: bold; color: #969696;">// draw the line</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">dimStyle</span>(<span style="color: #ff00ff;">&quot;&quot;</span>); <span style="font-weight: bold; color: #969696;">// change dimstyle back to default, including the textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(str4,pnt4,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>,1.3,1.3); <span style="font-weight: bold; color: #969696;">// position text a little bit shifted to the right and top</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="display2" style="margin:0;width:9.8125in;height:2.7813in;border:none" src="display2.png"/></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example showing multi-line support, since </span><span style="font-style: italic;">hsbCAD2017 build 21.4.31</span><span style="font-style: italic;">:</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.0417in; margin: 0 0 0 0.2500in;"><img alt="DisplayTextMultiline" style="margin:0;width:7.6875in;height:3.0417in;border:none" src="displaytextmultiline.png"/></p>
+<p style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Unit</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2188in;"><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// In a literal text inside tsl all \ characters need to be escaped and become \\.</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2188in;"><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// Use \P, so literal \\P as a new line, conform the MTEXT autocad entity.</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2188in;"><span style="font-family: 'Courier New',Courier,monospace; color: #969696;">// To enter a \, escape it according to MTEXT, so this one becomes \\\\.</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> str(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;The text to\\Pdisplay\\Pis \\\\this\\\\P\\\\ TEXT&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Text|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> strOrientations[] = { </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Model&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Device&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;DeviceX&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">};</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nOrientations[] = { </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kModel</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kDevice</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_kDeviceX</span><span style="font-family: 'Courier New',Courier,monospace;"> };</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> strOrient(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">, strOrientations, </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Orientation|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nOrient = nOrientations[strOrientations.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">find</span><span style="font-family: 'Courier New',Courier,monospace;">(strOrient, </span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">)];</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropString</span><span style="font-family: 'Courier New',Courier,monospace;"> pDimStyle(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">2</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_DimStyles</span><span style="font-family: 'Courier New',Courier,monospace;"> , </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Dim style|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">PropDouble</span><span style="font-family: 'Courier New',Courier,monospace;"> pTextHeight(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">20</span><span style="font-family: 'Courier New',Courier,monospace;">), </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">T</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Text height|&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">));</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;">&nbsp;</p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Display</span><span style="font-family: 'Courier New',Courier,monospace;"> dp(-</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">showInDxa</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">TRUE</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">dimStyle</span><span style="font-family: 'Courier New',Courier,monospace;">(pDimStyle);</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">textHeight</span><span style="font-family: 'Courier New',Courier,monospace;">(pTextHeight);</span></p>
+<p class="p_Normal" style="text-indent: -0.0208in; margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">dp.</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #0000ff;">draw</span><span style="font-family: 'Courier New',Courier,monospace;">(str,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_XU</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #004000;">_YU</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">,</span><span style="font-family: 'Courier New',Courier,monospace; color: #00008b;">1</span><span style="font-family: 'Courier New',Courier,monospace;">, nOrient);</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

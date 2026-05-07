@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>TestReport</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_bOnRunTests,_kRunTestsEvent,addRecalcTrigger,assertEqual,assertFalse,assertTrue,bOnRunTests,countFailed,countSuccess,kRunTestsEvent,TestReport" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">TestReport</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="push_command_on_stack.htm">Previous</a>&nbsp;
+     <a href="parentchildgrouping.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">The TestReport class is part of the testing framework build in hsbCAD. The purpose is to add a test to the framework. When running in debug mode, tests output to the screen. But the main purpose is to report its results during the command Hsb_RunTests.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">When the command Hsb_RunTests runs, the state variable <span style="font-weight: bold; color: #006400;">_bOnRunTests</span> is TRUE.</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2292in;">&nbsp;</p>
+<p class="p_Normal">To participate in the Hsb_RunTests command, the tsl instance needs to set the recalc trigger. The recalc trigger is automatically added when a TestReport is instantiated with a test name. It can also be added explicitly however.</p>
+<p style="margin: 0 0 0 0.2604in;"><span style="color: #0000ff;">addRecalcTrigger</span>(<span style="font-weight: bold; color: #006400;">_kRunTestsEvent</span>, <span style="color: #ff00ff;">&quot;&quot;</span>);</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">TestReport</span> <span style="font-weight: bold; color: #b90000;"> </span>{ <span style="font-weight: bold; color: #969696;">// added build 18.0.5</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">TestReport</span>(<span style="font-weight: bold; color: #b90000;">String</span> strTestName); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">countFailed</span>(); <span style="font-weight: bold; color: #808080;">// return the number of tests failed (added 23.5.22)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">countSuccess</span>(); <span style="font-weight: bold; color: #808080;">// return the number of tests that worked (added 23.5.22)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #808080;">// the assert methods return TRUE or FALSE. TRUE if the test was successful (added 23.5.22)</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqual</span>(<span style="font-weight: bold; color: #b90000;">int </span>n1, <span style="font-weight: bold; color: #b90000;">int </span>n2); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqual</span>(<span style="font-weight: bold; color: #b90000;">double </span>d1, <span style="font-weight: bold; color: #b90000;">double </span>d2); <span style="font-weight: bold; color: #808080;">// compare with tolerance</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqual</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>pt1, <span style="font-weight: bold; color: #b90000;">Point3d </span>pt2); <span style="font-weight: bold; color: #808080;">// compare with tolerance</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqual</span>(<span style="font-weight: bold; color: #b90000;">Vector3d </span>vec1, <span style="font-weight: bold; color: #b90000;">Vector3d </span>vec2); <span style="font-weight: bold; color: #808080;">// compare with tolerance</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqual</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>arPnts1, <span style="font-weight: bold; color: #b90000;">Point3d[] </span>arPnts2); <span style="font-weight: bold; color: #808080;">// compare list of points but independent of sequence</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqualCase</span>(<span style="font-weight: bold; color: #b90000;">String </span>str1, <span style="font-weight: bold; color: #b90000;">String </span>str2); <span style="font-weight: bold; color: #808080;">// compare respecting case sensitivity</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertEqualNoCase</span>(<span style="font-weight: bold; color: #b90000;">String </span>str1, <span style="font-weight: bold; color: #b90000;">String </span>str2); <span style="font-weight: bold; color: #808080;">// compare not case sensitive</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertTrue</span>(<span style="font-weight: bold; color: #b90000;">int </span>bVal); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">assertFalse</span>(<span style="font-weight: bold; color: #b90000;">int </span>bVal); </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p><span style="font-style: italic;">[Example O-type TSL:</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1,</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;mm&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnInsert</span><span style="font-family: 'Courier New',Courier,monospace;">) {</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;"> = </span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getPoint</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_GenBeam</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">append</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getGenBeam</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">return</span><span style="font-family: 'Courier New',Courier,monospace;">;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">GenBeam</span><span style="font-family: 'Courier New',Courier,monospace;"> bm = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_GenBeam</span><span style="font-family: 'Courier New',Courier,monospace;">[0];</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TestReport</span><span style="font-family: 'Courier New',Courier,monospace;"> trep(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;testGenBeamGeometry&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dL</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(1000));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dW</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(100));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dH</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">U</span><span style="font-family: 'Courier New',Courier,monospace;">(200));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Point3d</span><span style="font-family: 'Courier New',Courier,monospace;">(500,0,-100));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;">(1,0,0));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;">(0,1,0));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">(),</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Vector3d</span><span style="font-family: 'Courier New',Courier,monospace;">(0,0,1));</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Body</span><span style="font-family: 'Courier New',Courier,monospace;"> bd(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">ptCen</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecX</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecY</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">vecZ</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dL</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dW</span><span style="font-family: 'Courier New',Courier,monospace;">(), bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">dH</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Body</span><span style="font-family: 'Courier New',Courier,monospace;"> bdBeamEnv = bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">envelopeBody</span><span style="font-family: 'Courier New',Courier,monospace;">();</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bd.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">allVertices</span><span style="font-family: 'Courier New',Courier,monospace;">(), bdBeamEnv.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">allVertices</span><span style="font-family: 'Courier New',Courier,monospace;">());</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">{</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">TestReport</span><span style="font-family: 'Courier New',Courier,monospace;"> trep(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;testGenBeamPosnum&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="width:0.2500in;display:inline-block">&nbsp;</span><span style="font-family: 'Courier New',Courier,monospace;">trep.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">assertEqual</span><span style="font-family: 'Courier New',Courier,monospace;">(bm.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">posnum</span><span style="font-family: 'Courier New',Courier,monospace;">(),-1);</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;">&nbsp;</p>
+<p><span style="font-style: italic;">[Example O-type TSL:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportNotice</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nRunning &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">scriptName</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; at: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Pt0</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;. _bOnRunTests=&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRunTests</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2604in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kRunTestsEvent</span><span style="font-family: 'Courier New',Courier,monospace;">, </span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.0208in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

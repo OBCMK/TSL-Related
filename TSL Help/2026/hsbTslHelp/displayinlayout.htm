@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Display in layout</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="_Viewport" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Display in layout</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="displayonelement.htm">Previous</a>&nbsp;
+     <a href="bominlayout.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">When adding a TSL in a paper space layout, the TSL will draw in paper space units. The mapping from paper space units to actual mm on your plotted paper is set through the Autocad &quot;Page setup&quot; -&gt; &quot;layout settings&quot; -&gt; &quot;plot scale&quot;. Besides this global scaling, the following is worth mentioning:</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>When a viewport displays something in the layout, there is a scaling involved from model space units to paper space units. This scaling is viewport dependent. It is this scale that changes, when you zoom inside the viewport. When the viewport is locked, you cannot change this scaling. When Hsb viewport data is added to the viewport, the scale is set, and the viewport is locked.</p><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>When drawing a dimension in paper space to dimension distances shown in a viewport, the dimension style must be adjusted to the scale of the viewport. There are 2 scalings involved: the scaling of the mesured distance, and the scaling of what is drawn (font, arrow size, line thickness,...). The scaling of the mesured distance is set through in the dimension style, &quot;Primary Units&quot; -&gt; &quot;Mesurement Scale&quot; value. While the scaling of the graphics is set in the dimension style, &quot;Fit&quot; -&gt; &quot;Scale of Dimension Features&quot; value.</p><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>Drawing a dimension through TSL, through an Hsb_Dimension, or directly through Autocad, should all react the same on the regarding scaling.</p><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>If the TSL instance is not drawing any graphics, a default &quot;marble&quot; representation consisting of 3 circles is shown. To adjust the diameter of these circles to the paper space units, the setMarbleDiameter() function can be used.</p><p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setMarbleDiameter</span>(<span style="font-weight: bold; color: #b90000;">double </span>dDiam);</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>In TSL, to transform points from model space to paper space units, for a particular viewport, the coordSys() member function of a viewport must be used, see <a href="viewport.htm" class="topiclink">Viewport</a>.</p><p class="p_Normal">&nbsp;</p>
+<p style="text-indent: 0; padding-left: 0.1354in; margin: 0 0 0 0;"><span style="display:inline-block;width:0.1354in;margin-left:-0.1354in;font-size:10pt;font-family:'Symbol';font-style:normal;color:#000000;text-decoration:none;">&#183;</span>After a TSL has been added to paper space, additional viewports can be added to the TSL by using the hsb menu command &quot;link tools&quot;.</p><p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><p class="p_Normal">The example below show a TSL that was added to the paper space in a layout. During insert is is added to a viewport. While the beams and the sheeting, shown from above are drawn inside the viewport, the dimension line is NOT. The TSL which is drawing the dimension line, checks the element of the viewport, collect the beams from it, and displays in paper space.</p>
+<p class="p_Normal">&nbsp;</p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example O-type with insert done in script. TSL should be added in Layout.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><img alt="viewport2" style="margin:0;width:5.3333in;height:1.4479in;border:none" src="viewport2.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Unit</span>(1,<span style="color: #ff00ff;">&quot;mm&quot;</span>); <span style="font-weight: bold; color: #969696;">// script uses mm</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_bOnInsert</span>) {</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp; <span style="font-weight: bold; color: #006400;">_Pt0</span> = <span style="color: #0000ff;">getPoint</span>(); <span style="font-weight: bold; color: #969696;">// select point</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #b90000;">Viewport</span> vp = <span style="color: #0000ff;">getViewport</span>(); <span style="font-weight: bold; color: #969696;">// select viewport</span></p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="font-weight: bold; color: #006400;">_Viewport</span>.<span style="color: #0000ff;">append</span>(vp);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"> <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// set the diameter of the 3 circles, shown during dragging</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">setMarbleDiameter</span>(<span style="font-weight: bold; color: #b90000;">U</span>(4));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Display</span> dp(1); <span style="font-weight: bold; color: #969696;">// use color red</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">dimStyle</span>(<span style="color: #ff00ff;">&quot;HSB-DIM2&quot;</span>); <span style="font-weight: bold; color: #969696;">// dimstyle was adjusted for display in paper space, sets textHeight</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// draw the scriptname at insert point</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(<span style="color: #0000ff;">scriptName</span>() ,<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_XW</span>,<span style="font-weight: bold; color: #006400;">_YW</span>,1,1);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// do something for the last appended viewport only</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="font-weight: bold; color: #006400;">_Viewport</span>.<span style="color: #0000ff;">length</span>()==0) <span style="color: #0000ff;">return</span>; <span style="font-weight: bold; color: #969696;">// _Viewport array has some elements</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Viewport</span> vp = <span style="font-weight: bold; color: #006400;">_Viewport</span>[<span style="font-weight: bold; color: #006400;">_Viewport</span>.<span style="color: #0000ff;">length</span>()-1]; <span style="font-weight: bold; color: #969696;">// take last element of array</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #006400;">_Viewport</span>[0] = vp; <span style="font-weight: bold; color: #969696;">// make sure the connection to the first one is lost</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #969696;">// check if the viewport has hsb data</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (!vp.<span style="color: #0000ff;">element</span>().<span style="color: #0000ff;">bIsValid</span>()) <span style="color: #0000ff;">return</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> ms2ps = vp.<span style="color: #0000ff;">coordSys</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> ps2ms = ms2ps; ps2ms.<span style="color: #0000ff;">invert</span>(); <span style="font-weight: bold; color: #969696;">// take the inverse of ms2ps</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Element</span> el = vp.<span style="color: #0000ff;">element</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">int</span> nZoneIndex = vp.<span style="color: #0000ff;">activeZoneIndex</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">DimLine</span> lnPs(<span style="font-weight: bold; color: #006400;">_Pt0</span>, <span style="font-weight: bold; color: #006400;">_XW</span>, <span style="font-weight: bold; color: #006400;">_YW</span> ); <span style="font-weight: bold; color: #969696;">// dimline in PS (Paper Space)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">DimLine</span> lnMs = lnPs; lnMs.<span style="color: #0000ff;">transformBy</span>(ps2ms); <span style="font-weight: bold; color: #969696;">// dimline in MS (Model Space)</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Beam</span> arBeams[] = el.<span style="color: #0000ff;">beam</span>(); <span style="font-weight: bold; color: #969696;">// collect all beams from element </span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pntsMs[0]; <span style="font-weight: bold; color: #969696;">// define array of points in MS</span></p>
+<p style="margin: 0 0 0 0.2500in;">pntsMs.<span style="color: #0000ff;">append</span>(el.<span style="color: #0000ff;">ptOrg</span>()); <span style="font-weight: bold; color: #969696;">// append origin of element</span></p>
+<p style="margin: 0 0 0 0.2500in;">pntsMs.<span style="color: #0000ff;">append</span>(lnMs.<span style="color: #0000ff;">collectDimPoints</span>(arBeams,<span style="font-weight: bold; color: #006400;">_kCenter</span>));</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Dim</span> dim(lnMs,pntsMs,<span style="color: #ff00ff;">&quot;&lt;&gt;&quot;</span>,<span style="color: #ff00ff;">&quot;&lt;&gt;&quot;</span>,<span style="font-weight: bold; color: #006400;">_kDimCumm</span>); <span style="font-weight: bold; color: #969696;">// def in MS</span></p>
+<p style="margin: 0 0 0 0.2500in;">dim.<span style="color: #0000ff;">transformBy</span>(ms2ps); <span style="font-weight: bold; color: #969696;">// transfrom the dim from MS to PS</span></p>
+<p style="margin: 0 0 0 0.2500in;">dp.<span style="color: #0000ff;">draw</span>(dim); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.2500in; margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

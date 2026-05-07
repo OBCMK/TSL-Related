@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Line and Plane</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Plane,Line,transformBy,intersect,closestPointTo,ptOrg,vecX,projectPoints,orderPoints,vecY,vecZ,projectLineSegs,normal,filterClosePoints,hasIntersection" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span style="width:0.5000in;display:inline-block">&nbsp;</span><span class="f_Heading1" style="font-size: 14pt; font-weight: normal;">Line and Plane</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="lineseg.htm">Previous</a>&nbsp;
+     <a href="pline.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">&nbsp;</p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Line </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Line</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnLine, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecDirection); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys</span> csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">hasIntersection</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect) const; // return TRUE if intersect can be found</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">hasIntersection</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect, <span style="font-weight: bold; color: #b90000;">Point3d&amp; </span>ptIntersect) const; // return TRUE if intersect is found, and set in ptIntersect.</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">intersect</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect, <span style="font-weight: bold; color: #b90000;">double </span>dDistanceNormalToPlane) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Line </span>lnOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">projectPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">orderPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">orderPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dTol) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dDistMax) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">class</span> <span style="font-weight: bold; color: #b90000;">Plane </span>{</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Plane</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnPlane, <span style="font-weight: bold; color: #b90000;">Vector3d</span> vecNormalToPlane); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Plane</span>(<span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnPlane, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnPlane, <span style="font-weight: bold; color: #b90000;">Point3d</span> ptOnPlane); </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">CoordSys</span> csTransformationMatrix); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">transformBy</span>(<span style="font-weight: bold; color: #b90000;">Vector</span> vecTranslate); </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="color: #0000ff;">hasIntersection</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect) const; // return TRUE if intersect can be found</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Line</span> <span style="color: #0000ff;">intersect</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span>() const; </p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">normal</span>() const; // alias for vecZ</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">projectPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">LineSeg[]</span> <span style="color: #0000ff;">projectLineSegs</span>(<span style="font-weight: bold; color: #b90000;">LineSeg[] </span>segList) const; // similar to projectPoints</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dDistMax) const;</p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;">};</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Point3d </span>ptOther) const;</p>
+<p class="p_Normal"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #b90000;">Line </span>lnOther) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">This function can be applied on a line. It is used to find the closest point from another point to a line, or the closest point from another line.</p>
+<p style="margin: 0 0 0 0.2500in;">In the example below, the grip-point _PtG[0] is moved to its closest point on the axis of the beam _Beam0.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example:</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// this script needs one extra grip/insert point: _PtG[0]</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Line</span> ln(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_X0</span>); <span style="font-weight: bold; color: #969696;">// for this definition of ln we could have used the _L0 predefined</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt = ln.<span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #006400;">_PtG[0]</span>);</p>
+<p style="margin: 0 0 0 0.5000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #969696;">// move the choosen grip-point onto the axis of the beam:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_PtG[0]</span> = pt;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">So the above example could have been written more compact as:</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">[Example:</span></p>
+<p style="margin: 0 0 0 0.5000in;"><span style="font-weight: bold; color: #006400;">_PtG[0]</span> = <span style="font-weight: bold; color: #006400;">_L0</span>.<span style="color: #0000ff;">closestPointTo</span>(<span style="font-weight: bold; color: #006400;">_PtG[0]</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-style: italic;">—end example]</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">ptOrg</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecX</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecY</span>() const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> <span style="color: #0000ff;">vecZ</span>() const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">Retrieve individual components. For the line, the point and the vecX are returned that where used in the contructor. For the plane, the vecZ is the normal to the plane, used in the constructor. For the Plane, the vecX and vecY will return a set of perpendicular vector in the plane.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">visualize</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const; </p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #0000ff;">vis</span>(<span style="font-weight: bold; color: #b90000;">int</span> indColor = -1) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">In debug mode, the line and the plane can be visualized. If no color is given, the color of the instance is used, indicated by value -1.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">projectPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Plane::</span><span style="color: #0000ff;">projectPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The projectPoints returns a new list of points. The returned points lie on the line (or plane). In case of the plane, the points are parallel projected normal to the plane. In case of the line, the points are projected onto the line, perpendicular to the line. The order of points is not changed and the length of the array that is returned is the same the length of the argument array.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">orderPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">orderPoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dTol) const;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The orderPoints returns a new list of points. The returned points are ordered with respect to the line direction from beginning to end. Also duplicate points are removed so the size of the array returned, might be smaller than the array size of the argument. The second optional argument is the distance/tolerance that is used in the point comparison. The distance calculation of the points is done with the original points, not with the points projected onto the line.</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dDistMax) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Plane::</span><span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="font-weight: bold; color: #b90000;">Point3d[]</span> <span style="font-weight: bold; color: #b90000;">Plane::</span><span style="color: #0000ff;">filterClosePoints</span>(<span style="font-weight: bold; color: #b90000;">Point3d[] </span>ptList, <span style="font-weight: bold; color: #b90000;">double </span>dDistMax) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The filterClosePoints returns a new list of points. The returned points lie at a distance equal or closer to line (or plane) then the given dDistMax.The points are not sorted. </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="text-indent: -0.7500in; margin: 0 0 0 0.7500in;"><span style="font-weight: bold; color: #b90000;">int</span> <span style="font-weight: bold; color: #b90000;">Line::</span><span style="color: #0000ff;">hasIntersection</span>(<span style="font-weight: bold; color: #b90000;">Plane </span>plIntersect, <span style="font-weight: bold; color: #b90000;">Point3d&amp; </span>ptIntersect) const;</p>
+<p style="text-indent: -1.0000in; margin: 0 0 0 1.0000in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;">The hasIntersection on Line will return TRUE if the intersection is found, otherwise it will return FALSE. In case TRUE is returned, then ptIntersect is set to the intersection point. </p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<hr style="height:1px; color:#000000; border-width:0; background-color:#000000;"><h1 class="p_Heading1"><span class="f_Heading1">&nbsp;</span></h1>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example O-type:</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec1 = <span style="font-weight: bold; color: #006400;">_XU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt1</span> = <span style="font-weight: bold; color: #006400;">_Pt0</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Line</span> ln1(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_XU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Plane</span> pl1(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_XU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;">pl1.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs1(<span style="font-weight: bold; color: #006400;">_Pt0</span>,<span style="font-weight: bold; color: #006400;">_XU</span>,<span style="font-weight: bold; color: #006400;">_YU</span>, <span style="font-weight: bold; color: #006400;">_ZU</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">CoordSys</span> cs2, cs3; </p>
+<p style="margin: 0 0 0 0.2500in;">cs3.<span style="color: #0000ff;">setToRotation</span>(-90,<span style="font-weight: bold; color: #006400;">_ZU</span>,<span style="font-weight: bold; color: #006400;">_Pt0</span>);</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> <span style="color: #0000ff;">pt2</span> = <span style="color: #0000ff;">pt1</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec2 = vec1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Line</span> ln2 = ln1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Plane</span> pl2 = pl1;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vecTranslation = 100*<span style="font-weight: bold; color: #006400;">_XU</span> + 100*<span style="font-weight: bold; color: #006400;">_YU</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">if</span> (<span style="color: #0000ff;">FALSE</span>) { <span style="font-weight: bold; color: #969696;">// 2 equivalent alternatives</span></p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;cs2.<span style="color: #0000ff;">setToTranslation</span>(vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">pt2</span>.<span style="color: #0000ff;">transformBy</span>(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec2.<span style="color: #0000ff;">transformBy</span>(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;ln2.<span style="color: #0000ff;">transformBy</span>(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;pl2.<span style="color: #0000ff;">transformBy</span>(cs2);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #0000ff;">else</span> {</p>
+<p style="margin: 0 0 0 0.2500in;">  <span style="color: #0000ff;">pt2</span>.<span style="color: #0000ff;">transformBy</span>(vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;vec2.<span style="color: #0000ff;">transformBy</span>(vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;ln2.<span style="color: #0000ff;">transformBy</span>(vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;"> &nbsp;pl2.<span style="color: #0000ff;">transformBy</span>(vecTranslation);</p>
+<p style="margin: 0 0 0 0.2500in;">}</p>
+<p style="margin: 0 0 0 0.2500in;">pl2.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Point3d</span> pt3 = <span style="color: #0000ff;">pt2</span>;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Vector3d</span> vec3 = vec2;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Line</span> ln3 = ln2;</p>
+<p style="margin: 0 0 0 0.2500in;"><span style="font-weight: bold; color: #b90000;">Plane</span> pl3 = pl2;</p>
+<p style="margin: 0 0 0 0.2500in;">pt3.<span style="color: #0000ff;">transformBy</span>(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">vec3.<span style="color: #0000ff;">transformBy</span>(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">ln3.<span style="color: #0000ff;">transformBy</span>(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">pl3.<span style="color: #0000ff;">transformBy</span>(cs3);</p>
+<p style="margin: 0 0 0 0.2500in;">pl3.<span style="color: #0000ff;">vis</span>();</p>
+<p style="margin: 0 0 0 0.2500in;"><img alt="transformBy" style="margin:0;width:4.0625in;height:2.5417in;border:none" src="transformby.png"/></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end example]</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

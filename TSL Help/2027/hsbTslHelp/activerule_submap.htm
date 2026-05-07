@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ActiveRule subMap</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ActiveRule,shopdraw" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">ActiveRule subMap</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="shopdraw_entcollector.htm">Previous</a>&nbsp;
+     <a href="shopdraw_selection_filter.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">During the running of the shopdraw enging, tls&#39;s are triggered from the ruleset specified in the shopdraw style. When these tsl&#39;s are &nbsp;triggered the _Map contains another special subMap. This subMap is called <span style="color: #ff00ff;">&quot;ActiveRule&quot;</span>. It contains information about the rule of the ruleset which is causing the tsl to be executed. One of the members of the ActiveRule is the <a href="shopdraw_categories.htm" class="topiclink">shopdraw category</a>.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">[Example of O-type that illustrates the ActiveRule map entry. This Tsl can be added to the ruleset in the shopdraw style.</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">Map</span><span style="font-family: 'Courier New',Courier,monospace;"> mpActiveRule = </span><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_Map</span><span style="font-family: 'Courier New',Courier,monospace;">.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getMap</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ActiveRule&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// String strActiveRule = mpActiveRule.getDxContent(FALSE);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #969696;">// reportMessage(&quot;\n&quot;+strActiveRule);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="color: #000000;">&nbsp;</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\n&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">scriptName</span><span style="font-family: 'Courier New',Courier,monospace;">()+</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot; AcitveRule:&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-family: 'Courier New',Courier,monospace;"> str;</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">str = mpActiveRule.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getString</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;Category&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nCategory: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+str);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">str = mpActiveRule.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getString</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ToolType&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nToolType: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+str);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace;">str = mpActiveRule.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getString</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ToolSubType&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nToolSubType: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+str);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">int</span><span style="font-family: 'Courier New',Courier,monospace;"> nVal = mpActiveRule.</span><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">getInt</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;ConsumeIt&quot;</span><span style="font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="font-family: 'Courier New',Courier,monospace; color: #0000ff;">reportMessage</span><span style="font-family: 'Courier New',Courier,monospace;">(</span><span style="font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;\nConsumeIt: &quot;</span><span style="font-family: 'Courier New',Courier,monospace;">+nVal);</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">The following output could be generated:</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">Category: _kRCTool</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">ToolType: AnalysedCut</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">ToolSubType: _kACPerpendicular</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">ConsumeIt: 0</span></p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal"><span style="font-style: italic;">—end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

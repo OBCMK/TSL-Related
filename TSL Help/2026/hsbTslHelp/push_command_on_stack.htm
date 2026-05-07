@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Push command on stack</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="pushCommandOnCommandStack" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+
+   <script type="text/javascript" src="jquery.js"></script>
+   <script type="text/javascript" src="helpman_settings.js"></script>
+   <script type="text/javascript" src="helpman_topicinit.js"></script>
+
+
+</head>
+<body>
+
+
+<table style="width:100%; border:none; border-spacing:0px; padding:5px; background:#C0C0C0">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <h1 class="p_Heading1"><span class="f_Heading1">Push command on stack</span></h1>
+
+    </td>
+    <td style="text-align:right">
+     <a href="releasenotes.htm">Top</a>&nbsp;
+     <a href="performance_profiling.htm">Previous</a>&nbsp;
+     <a href="testreport.htm">Next</a>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<p class="p_Normal">To push a command on the command stack of the current document use the pushCommandOnCommandStack. The current Tsl will not wait for the command to execute. Instead, the command will be pushed on the command stack. Whenever the current command has ended, the command stack interpreter kicks in, executing whatever is left. As you might know, lisp commands can also be pushed on the command stack. Lisp is required whenever you need to pass arguments to the command.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">The autocad command stack has a limited capacity.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal">Also, some commands require user input through the command line. Such commands will interfere with whatever is found on the command stack.</p>
+<p class="p_Normal">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="color: #b90000;">void </span><span style="color: #0000ff;">pushCommandOnCommandStack</span>(<span style="color: #b90000;">String</span> strCommand); // <span style="font-weight: bold; color: #969696;">(added hsbCAD16.0.11)</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">[Sample of O-type that illustrates the pushCommandOnCommandStack. </span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;">&nbsp;</p>
+<p style="margin: 0 0 0 0.4896in;"><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #b90000;">String</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;"> strContext = </span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #0000ff;">T</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">(</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;|Insert tsl|&quot;</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.4896in;"><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #0000ff;">addRecalcTrigger</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">(</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kContext</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">, strContext );</span></p>
+<p style="margin: 0 0 0 0.4896in;"><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #0000ff;">if</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;"> (</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_bOnRecalc</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;"> &amp;&amp; </span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; font-weight: bold; color: #006400;">_kExecuteKey</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">==strContext ) {</span></p>
+<p style="margin: 0 0 0 0.7604in;"><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #0000ff;">pushCommandOnCommandStack</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">(</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace; color: #ff00ff;">&quot;_HSB_MACROSELECT&quot;</span><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">);</span></p>
+<p style="margin: 0 0 0 0.4896in;"><span style="font-size: 11pt; font-family: 'Courier New',Courier,monospace;">}</span></p>
+<p style="margin: 0 0 0 0.2396in;"><span style="color: #000000;">&nbsp;</span></p>
+<p class="p_Normal" style="margin: 0 0 0 0.2396in;"><span style="font-style: italic;">—end sample]</span></p>
+
+</td></tr></table>
+
+</body>
+</html>
