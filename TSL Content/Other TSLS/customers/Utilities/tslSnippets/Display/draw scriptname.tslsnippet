@@ -1,0 +1,6 @@
+<tslcodesnippet>
+  <description>draws scriptname at _pt0</description>
+  <code>// Display
+	Display dp(-1);
+	dp.draw(scriptName(),_Pt0, _XW,_YW,0,0,_kDeviceX);	</code>
+</tslcodesnippet>

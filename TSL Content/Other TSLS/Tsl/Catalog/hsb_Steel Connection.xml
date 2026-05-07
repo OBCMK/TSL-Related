@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Holes per Side" lValue="0" strDesc="" nEnumIndex="0" nLineNr="73" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Top Cut Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Top Back Cut" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Bottom Cut Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Bottom Back Cut" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Left Cut Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Left Back Cut" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Right Cut Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Right Back Cut" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Plate Width Male" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Plate Height Male" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Plate Thickness Male" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Plate Width Female" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Plate Height Female" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="Plate Thickness Female" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="Drill Top Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="15" strName="Drill Side Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPDOUBLE nVersion="1" nIndex="16" strName="Drill Diameter" dValue="12" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Plate Details" strValue="--------------" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Automatic Size Male Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic Size Female Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut Plate To Follow Male Beam Orientation" strValue="No" strDesc="" nEnumIndex="0" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Location" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Flip Side" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Plate Model" strValue="Plate" strDesc="" nEnumIndex="-1" nLineNr="80" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Holes per Side" lValue="0" strDesc="" nEnumIndex="0" nLineNr="73" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Plate Details" strValue="--------------" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Automatic Size Male Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic Size Female Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut Plate To Follow Male Beam Orientation" strValue="No" strDesc="" nEnumIndex="0" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Location" strValue="Side" strDesc="" nEnumIndex="1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Flip Side" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Plate Model" strValue="Plate" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Top Cut Depth" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Top Back Cut" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Bottom Cut Depth" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Bottom Back Cut" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Left Cut Depth" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Left Back Cut" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Right Cut Depth" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Right Back Cut" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Plate Width Male" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Plate Height Male" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Plate Thickness Male" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Plate Width Female" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Plate Height Female" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="Plate Thickness Female" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="Drill Top Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="15" strName="Drill Side Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPDOUBLE nVersion="1" nIndex="16" strName="Drill Diameter" dValue="16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="355.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory="FIRST ANCHOR"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Start/End Offset" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory="FIRST ANCHOR"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Anchor" strValue="5/8&quot; x 6&quot; Titen Screw Anchor" strDesc="" nEnumIndex="7" nLineNr="12" strCategory="FIRST ANCHOR"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Installation Option" strValue="Ship Loose" strDesc="" nEnumIndex="1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="812.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory="FIRST ANCHOR"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Start/End Offset" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory="FIRST ANCHOR"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Anchor" strValue="1/2&quot; All Thread" strDesc="" nEnumIndex="0" nLineNr="12" strCategory="FIRST ANCHOR"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Installation Option" strValue="Shop Install" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

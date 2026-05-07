@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="Sequence number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Element filter catalog" strValue="Do not use an element filter" strDesc="Element filter catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Apply to zones" strValue="1" strDesc="Apply to zones" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsls during the generation of the element." nEnumIndex="-1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Element filter catalog" strValue="Do not use an element filter" strDesc="Sets the element filter to use." nEnumIndex="0" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Apply to zones" strValue="" strDesc="Specifies the zones to take the sheets from." nEnumIndex="-1" nLineNr="46" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsls during the generation of the element." nEnumIndex="-1" nLineNr="40" strCategory="Generation"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Element filter catalog" strValue="Do not use an element filter" strDesc="Sets the element filter to use." nEnumIndex="0" nLineNr="36" strCategory="Element filter"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Apply to zones" strValue="1" strDesc="Specifies the zones to take the sheets from." nEnumIndex="-1" nLineNr="46" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

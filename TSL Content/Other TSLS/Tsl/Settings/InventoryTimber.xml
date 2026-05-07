@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hsb_Map>
+<lst nm="InventoryTimber">
+<str nm="Name" vl=""/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl=""/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl=""/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="FLOOR TRUSS"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="FLOORTRUSS"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 1"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 1"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 1 SBX"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 1"/>
+<str nm="Grade" vl="SBX"/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 1 PT ACQ"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 1"/>
+<str nm="Grade" vl="PT ACQ"/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 2"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 2"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 2 SBX"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 2"/>
+<str nm="Grade" vl="SBX"/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="DF No. 2 PT ACQ"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="DF No. 2"/>
+<str nm="Grade" vl="PT ACQ"/>
+<str nm="Information" vl="NOMINAL"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="1.3E TIMBERSTRAND LSL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="1.3E TIMBERSTRAND LSL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="1.55E TIMBERSTRAND LSL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="1.55E TIMBERSTRAND LSL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="1.8E Parallam PSL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="1.8E Parallam PSL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="2.0E Parallam PSL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="2.0E Parallam PSL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="2.2E Parallam PSL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="2.2E Parallam PSL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="GLB 24F V4"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="GLB"/>
+<str nm="Grade" vl="24F V4"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="LP LSL 1.35E "/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="LP LSL 1.35E "/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="LP LSL 1.55E "/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="LP LSL 1.55E "/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="LP LVL 2.0E"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="LP LVL 2.0E"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="LP LVL 2.1E"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="LP LVL 2.1E"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="LP LVL 2.3E"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="LP LVL 2.3E"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="2.0E Microllam LVL"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="2.0E Microllam LVL"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="Versa-Lam 1.4 1800"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="Versa-Lam 1.4 1800"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="Versa-Lam 2.0 3100"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="Versa-Lam 2.0 3100"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventoryTimber">
+<str nm="Name" vl="STEADITHREAD"/>
+<str nm="ObjectType" vl="TIMBER"/>
+<str nm="Material" vl="STEADITHREAD"/>
+<str nm="Grade" vl=""/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<unit ut="L" uv="millimeter"/>
+<unit ut="A" uv="radian"/>
+</Hsb_Map>

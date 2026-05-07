@@ -1,0 +1,15 @@
+<tslcodesnippet>
+  <description>defines the trigger to update the tsl</description>
+  <code>// trigger0: update
+	if (_bOnRecalc &amp;&amp; _kExecuteKey==sTrigger[0]) 
+	{
+	 	reportMessage("\n" + T("|Updating|" + " " + scriptName() + "..."));
+	}
+
+// place these lines at the end of the script
+// trigger0: update completed
+	if (_bOnRecalc &amp;&amp; _kExecuteKey==sTrigger[0]) 
+	{
+	 	reportMessage(T("|Completed|"));
+	}</code>
+</tslcodesnippet>

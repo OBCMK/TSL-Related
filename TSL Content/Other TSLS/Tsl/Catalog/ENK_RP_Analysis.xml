@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Decimals" lValue="2" strDesc="" nEnumIndex="2" nLineNr="166" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour " lValue="9" strDesc="" nEnumIndex="-1" nLineNr="198" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour  " lValue="93" strDesc="" nEnumIndex="-1" nLineNr="208" />
+    <PROPINT nVersion="1" nIndex="3" strName="Decimals Area" lValue="2" strDesc="" nEnumIndex="2" nLineNr="169" />
+    <PROPINT nVersion="1" nIndex="4" strName="Colour   " lValue="7" strDesc="" nEnumIndex="-1" nLineNr="224" />
+    <PROPINT nVersion="1" nIndex="5" strName="Colour" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="172" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="0" nLineNr="185" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Group   " strValue="" strDesc="seperate Level by '\'" nEnumIndex="-1" nLineNr="219" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Unit" strValue="m" strDesc="" nEnumIndex="2" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Group " strValue="" strDesc="seperate Level by '\'" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Group  " strValue="" strDesc="seperate Level by '\'" nEnumIndex="-1" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hatch pattern" strValue="None" strDesc="" nEnumIndex="0" nLineNr="212" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle Shopdrawing" strValue="Enk_Blocking" strDesc="" nEnumIndex="0" nLineNr="188" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Hatch pattern " strValue="None" strDesc="" nEnumIndex="0" nLineNr="226" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Group" strValue="" strDesc="seperate Level by '\'" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch scale" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="214" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch scale " dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="228" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

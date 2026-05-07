@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Multiwall run" strValue="Delivery '1ST', multi-walled at: '05-04-2023, 13:19:03" strDesc="Multiwall run" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Grouping format" strValue="@(HSB_MultiWall.Content.GroupingKey)" strDesc="Grouping format" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical offset between panels" dValue="6096" nUnitType="0" strDesc="Vertical offset between panels" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal offset between panels" dValue="6096" nUnitType="0" strDesc="Horizontal offset between panels" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Height" dValue="101.6" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Multiwall run" strValue="Delivery '5', multi-walled at: '26-04-2023, 04:01:17" strDesc="" nEnumIndex="0" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Grouping format" strValue="" strDesc="Specifies the format for grouping the multi-elements&#xA;@(HSB_MultiWall.Content.GroupingKey)" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical offset between panels" dValue="4000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal offset between panels" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

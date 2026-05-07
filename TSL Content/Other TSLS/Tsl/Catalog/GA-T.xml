@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson-StrongTie" strDesc="Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Family" strValue="ABR 70 90 98 105" strDesc="Family" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="ABR105" strDesc="Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Nail" strValue="Comb nail CNA4,0xl" strDesc="Nail" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Side horizontal" strValue="left" strDesc="Side horizontal" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Milling Type" strValue="none" strDesc="Milling Type" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="0" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Tolerance" dValue="0" nUnitType="0" strDesc="Tolerance" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="0" nUnitType="0" strDesc="Defines the Offset" nEnumIndex="-1" nLineNr="348" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Tolerance" dValue="0" nUnitType="0" strDesc="Defines the Tolerance" nEnumIndex="-1" nLineNr="361" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson-StrongTie" strDesc="Defines the Manufacturer" nEnumIndex="0" nLineNr="310" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Family" strValue="ABR 70 90 98 105" strDesc="Defines the Family" nEnumIndex="11" nLineNr="528" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="ABR70" strDesc="Defines the Model" nEnumIndex="0" nLineNr="646" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Nail" strValue="Comb nail CNA4,0xl" strDesc="Defines the connector type, nail, screw etc. " nEnumIndex="0" nLineNr="649" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Side horizontal" strValue="left" strDesc="Defines the Side in horizontal direction" nEnumIndex="0" nLineNr="342" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Milling Type" strValue="none" strDesc="Defines the MillingType" nEnumIndex="0" nLineNr="356" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

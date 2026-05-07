@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="12.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Barcode" strDesc="Select dimstyle with proper viewport scaling and dimension format." nEnumIndex="25" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Wall Number" strDesc="" nEnumIndex="12" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="Paper space" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="Select dimstyle with proper viewport scaling and dimension format." nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Wall Description" strDesc="" nEnumIndex="0" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="Paper space" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

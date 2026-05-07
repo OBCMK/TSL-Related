@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Header color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Switch for Letter placement" lValue="2" strDesc="" nEnumIndex="1" nLineNr="21" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Leader Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="112" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Maximum rows" lValue="100" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Letter size. If 0 uses Dimstyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Multiply output by" dValue="1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Timber Name Col. Width" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Timber Name Col. Width_" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Size Col. Width" dValue="280" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Label Col. Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Qty. Col. Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="PosNum Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Width Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Height Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Length Col. Width" dValue="220" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Matrerial Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Grade Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="CutN Angle Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="CutN Bevel Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="CutP Angle Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="CutP Bevel Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Timber List" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Table direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Table Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Translate hsbId" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Ignor VTP" strValue="No" strDesc="" nEnumIndex="1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName=" " strValue=" " strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName=" _" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="All Other Beams" strValue="Unknown" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Top Plate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Very Top Plate" strValue=" VTP" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Header" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="Jack" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="King Stud" strValue="King" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Window Rail" strValue="Sill" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Header Cripple" strValue="Hdr Cripple" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header Sill" strValue="Hdr Sill" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Header Plate" strValue="Hdr Plate" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Sill Cripple" strValue="Sill Cripple" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Flat Blocking" strValue="Flat Blocking" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Studs on Left End of Panel" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Studs on Right End of Panel" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Ladder on T-Junction" strValue="Ladder" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Post" strValue="Post" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Strapping" strValue="Strapping" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Blocking Up" strValue="Blocking UP" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Blocking DN" strValue="Blocking DN" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName=" __" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Joist" strValue="Joist" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Rim" strValue="Rim" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Cantilever Block" strValue="Joist" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Furring Strips" strValue="Furring" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Joist Filler" strValue="Filler" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Laminated Lumber" strValue="LVL" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Ledger" strValue="Ledger" strDesc="" nEnumIndex="-1" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Laminated Strand Lumber" strValue="LSL" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="JoistBlocking" strValue="JoistBlocking" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="Show Seperate Angle List" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="Labels" strValue="Posnum" strDesc="" nEnumIndex="0" nLineNr="115" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Header color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Switch for Letter placement" lValue="2" strDesc="" nEnumIndex="1" nLineNr="21" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Leader Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="112" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Maximum rows" lValue="100" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Letter size. If 0 uses Dimstyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Multiply output by" dValue="1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Timber Name Col. Width" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Timber Name Col. Width_" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Size Col. Width" dValue="280" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Label Col. Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Qty. Col. Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="PosNum Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Width Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Height Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Length Col. Width" dValue="220" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Matrerial Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Grade Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="CutN Angle Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="CutN Bevel Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="CutP Angle Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="CutP Bevel Col. Width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Timber List" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Table direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Table Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Translate hsbId" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Ignor VTP" strValue="No" strDesc="" nEnumIndex="1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName=" " strValue=" " strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName=" _" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="All Other Beams" strValue="Unknown" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Top Plate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Very Top Plate" strValue=" VTP" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Header" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="Jack" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="King Stud" strValue="King" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Window Rail" strValue="Sill" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Header Cripple" strValue="Hdr Cripple" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header Sill" strValue="Hdr Sill" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Header Plate" strValue="Hdr Plate" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Sill Cripple" strValue="Sill Cripple" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Flat Blocking" strValue="Flat Blocking" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Studs on Left End of Panel" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Studs on Right End of Panel" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Ladder on T-Junction" strValue="Ladder" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Post" strValue="Post" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Strapping" strValue="Strapping" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Blocking Up" strValue="Blocking UP" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Blocking DN" strValue="Blocking DN" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName=" __" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Joist" strValue="Joist" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Rim" strValue="Rim" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Cantilever Block" strValue="Joist" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Furring Strips" strValue="Furring" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Joist Filler" strValue="Filler" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Laminated Lumber" strValue="LVL" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Ledger" strValue="Ledger" strDesc="" nEnumIndex="-1" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Laminated Strand Lumber" strValue="LSL" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="JoistBlocking" strValue="JoistBlocking" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="Show Seperate Angle List" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="Labels" strValue="Posnum" strDesc="" nEnumIndex="0" nLineNr="115" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

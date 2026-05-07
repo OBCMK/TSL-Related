@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Remove After Framing</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Area comment catalog" strValue="Area-Framing" strDesc="Area comment catalog" nEnumIndex="26" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Leader comment catalog" strValue="Remove After Framing" strDesc="Leader comment catalog" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Area comment catalog" strValue="StandardNotes" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Leader comment catalog" strValue="StandardNotes" strDesc="" nEnumIndex="0" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Sets the text direction of the comment.Default text direction for a point and an area is the entity X, for a line its the line direction." nEnumIndex="0" nLineNr="82" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

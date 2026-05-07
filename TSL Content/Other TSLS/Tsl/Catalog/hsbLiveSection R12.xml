@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="145" strDesc="" nEnumIndex="-1" nLineNr="213" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Hidden Lines (-1 = invisible)" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="215" />
+    <PROPINT nVersion="1" nIndex="2" strName="Color behind Section (-1 = invisible)" lValue="253" strDesc="" nEnumIndex="-1" nLineNr="214" />
+    <PROPINT nVersion="1" nIndex="3" strName="Color Floorlines" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="208" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Section Height" dValue="10000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="191" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="195" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="196" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="197" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="198" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="199" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="201" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="202" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="204" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Section Height below Section Line" dValue="10000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="" nEnumIndex="0" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="169" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="" nEnumIndex="2" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="" nEnumIndex="0" nLineNr="164" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="172" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="" nEnumIndex="0" nLineNr="178" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle" strValue="Roof Pitch" strDesc="" nEnumIndex="2" nLineNr="182" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Section A</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="145" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour behind Section (-1 = invisible)" lValue="253" strDesc="Colour behind Section (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour Hidden Lines (-1 = invisible)" lValue="-1" strDesc="Colour Hidden Lines (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour Floorlines" lValue="2" strDesc="Colour Floorlines" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="Show Section Body" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="Add dimension of hidden objects" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Do not show" strDesc="Show PosNum" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="No" strDesc="Show Sill/Header Elevation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="Show Plate Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="Show Grid" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Roof Info" strValue="Roof Pitch" strDesc="Roof Info" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="Show Section Height of Horizontal Beams" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="View Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="10000" nUnitType="0" strDesc="Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Height below Section Line" dValue="10000" nUnitType="0" strDesc="Height below Section Line" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="3914.99500909028" nUnitType="0" strDesc="Section Depth" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="Scale of Symbol" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="Floor Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="Floor Finished Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="2762.25" nUnitType="0" strDesc="Ceiling Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="Floor Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="Floor Finished Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="Ceiling Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="Floor Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="Floor Finished Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="Ceiling Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="Roof Reference Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Temp</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="145" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour behind Section (-1 = invisible)" lValue="253" strDesc="Colour behind Section (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour Hidden Lines (-1 = invisible)" lValue="-1" strDesc="Colour Hidden Lines (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour Floorlines" lValue="2" strDesc="Colour Floorlines" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="Show Section Body" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="Add dimension of hidden objects" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Show PosNum" strDesc="Show PosNum" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="Yes" strDesc="Show Sill/Header Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="Show Plate Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="Show Grid" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Roof Info" strValue="Roof Pitch" strDesc="Roof Info" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="Show Section Height of Horizontal Beams" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="View Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="10000" nUnitType="0" strDesc="Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Height below Section Line" dValue="10000" nUnitType="0" strDesc="Height below Section Line" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="1000" nUnitType="0" strDesc="Section Depth" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="Scale of Symbol" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="Floor Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="Floor Finished Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="0" nUnitType="0" strDesc="Ceiling Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="Floor Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="Floor Finished Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="Ceiling Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="Floor Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="Floor Finished Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="Ceiling Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="Roof Reference Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC68</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="145" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour behind Section (-1 = invisible)" lValue="253" strDesc="Colour behind Section (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour Hidden Lines (-1 = invisible)" lValue="-1" strDesc="Colour Hidden Lines (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour Floorlines" lValue="2" strDesc="Colour Floorlines" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="Show Section Body" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="Add dimension of hidden objects" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Show PosNum" strDesc="Show PosNum" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="Yes" strDesc="Show Sill/Header Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="Show Plate Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="Show Grid" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Roof Info" strValue="Roof Pitch" strDesc="Roof Info" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="Show Section Height of Horizontal Beams" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="View Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="10000" nUnitType="0" strDesc="Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Height below Section Line" dValue="10000" nUnitType="0" strDesc="Height below Section Line" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="1000" nUnitType="0" strDesc="Section Depth" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="Scale of Symbol" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="Floor Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="Floor Finished Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="0" nUnitType="0" strDesc="Ceiling Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="Floor Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="Floor Finished Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="Ceiling Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="Floor Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="Floor Finished Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="Ceiling Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="Roof Reference Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="145" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour behind Section (-1 = invisible)" lValue="253" strDesc="Colour behind Section (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour Hidden Lines (-1 = invisible)" lValue="-1" strDesc="Colour Hidden Lines (-1 = invisible)" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour Floorlines" lValue="2" strDesc="Colour Floorlines" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="Show Section Body" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="Add dimension of hidden objects" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Show PosNum" strDesc="Show PosNum" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="Yes" strDesc="Show Sill/Header Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="Show Plate Elevation" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="Show Grid" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Roof Info" strValue="Roof Pitch" strDesc="Roof Info" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="Show Section Height of Horizontal Beams" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="View Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="10000" nUnitType="0" strDesc="Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Height below Section Line" dValue="10000" nUnitType="0" strDesc="Height below Section Line" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="1000" nUnitType="0" strDesc="Section Depth" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="Scale of Symbol" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="Floor Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="Floor Finished Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="0" nUnitType="0" strDesc="Ceiling Height 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="Floor Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="Floor Finished Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="Ceiling Height 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="Floor Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="Floor Finished Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="Ceiling Height 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="Roof Reference Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="145" strDesc="" nEnumIndex="-1" nLineNr="206" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour Hidden Lines (-1 = invisible)" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="208" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour behind Section (-1 = invisible)" lValue="253" strDesc="" nEnumIndex="-1" nLineNr="207" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour Floorlines" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="201" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Section Body" strValue="No" strDesc="" nEnumIndex="0" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="View Direction" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Number" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show PosNum" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Section Height of Horizontal Beams" strValue="Parallel to Section Line" strDesc="" nEnumIndex="2" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Add dimension of hidden objects" strValue="No" strDesc="" nEnumIndex="0" nLineNr="157" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show Sill/Header Elevation" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Plate Elevation" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show Grid" strValue="No" strDesc="" nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle" strValue="Roof Pitch" strDesc="" nEnumIndex="2" nLineNr="175" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Section Height" dValue="10000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Scale of Symbol" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="184" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Section Depth" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="187" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Finished Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="188" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Ceiling Height 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="189" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Floor Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="190" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Floor Finished Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="191" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Ceiling Height 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="192" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Floor Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Floor Finished Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Ceiling Height 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="195" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Roof Reference Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="197" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Section Height below Section Line" dValue="10000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="150" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

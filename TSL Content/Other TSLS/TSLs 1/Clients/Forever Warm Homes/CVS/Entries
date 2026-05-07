@@ -1,0 +1,38 @@
+/01_Attach Wall Information In Plan.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/02_Input Text onto a Wall.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/03_Set Beam Colour and ID.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/04_Delete TSL from Elements.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/05 - Applying_Nail_Spacings.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Attach Beam to Wall - Pocket & Point Load.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/BOM_Beam.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/BOM_Beam_Floor.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Change Header ID Automatically.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/ElemInfoInPlan_Cen.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/ElemText.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Element_Text_Code_Subcode.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Floor_DimSheathingOversail.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/HSB-Dimension-Wall.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/HSB-DimensionFloor.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_BOM_Sheet.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_DIM_Elements_Type2.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_DIM_Sheathing_Oversail.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Dim_Rough_Openings.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Minidomain.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Plan_section.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Plan_section_blocking labels.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Plan_section_heightworking.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_Sheet_Text_Diagonal_Line.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_ShowElemInformation.mcr/1.1/Mon Nov 21 13:58:10 2005//
+/Layout_ShowElemSubType.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Numbers on Panels.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Place Detail Text on Floors.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Place Header Information in Plan.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Place Vents.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Remove Jacks Above Header.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Remove Jacks under Header.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Set Floor Beam Colour and ID.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Show_HSB_ID.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/SingleText.mcr/1.1/Mon Nov 21 13:58:11 2005//
+/Split Headbinder.mcr/1.1/Mon Jul 03 18:32:19 2006//
+/fwh-Lintel Packing.mcr/1.1/Wed Oct 07 09:16:49 2009//
+D

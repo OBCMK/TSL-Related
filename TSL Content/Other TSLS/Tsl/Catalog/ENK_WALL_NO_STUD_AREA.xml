@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Range Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="NO STUD RANGE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName=" Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="105" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Range Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="NO STUD RANGE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName=" Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="105" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

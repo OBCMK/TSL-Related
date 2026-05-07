@@ -1,0 +1,62 @@
+<tslcodesnippet>
+  <description>allows multiple selection of beams, filters valid t-connections and inserts an instance of this tsl for all possible connections</description>
+  <code>// basics and props
+	U(1,"mm");
+	String sArNY[] = { T("No"), T("Yes")};
+	//PropInt nXX(0, 0, T("Int"));
+	//PropDouble dXX(0, 0, T("Double"));
+	//PropString sXX(0, "hsbCAD", T("String"));	
+
+// required variables
+	double dSnap = U(200);// defines the valid range in which a connection can be found
+	
+// on insert
+	if (_bOnInsert)
+	{
+		showDialog();	
+		PrEntity ssE(T("|Select beams|"), Beam());
+		Beam bm[0];
+		if (ssE.go()) {
+			bm= ssE.beamSet();
+			reportMessage (bm.length() + " " + T("|beams selected|"));
+		}	
+		
+		// declare TSL Props
+		TslInst tsl;
+		Vector3d vUcsX = _XW;
+		Vector3d vUcsY = _YW;
+		Beam lstBeams[2];			// T-connection will be always made with 2 beams
+		Element lstElements[0];
+		Point3d lstPoints[0];
+		int lstPropInt[0];
+		double lstPropDouble[0];
+		String lstPropString[0];
+		
+		// remove comments and add properties with correct enumeration
+		//lstPoints.append(ptYourPoint);
+		//lstPropInt.append(nXX);
+		//lstPropDouble.append(dXX);
+		//lstPropString.append(sXX);
+							
+		for (int i = 0; i &lt; bm.length(); i++)
+		{
+			Beam bmFemale[0]; 			//T connection 			int bOverWriteExisting = TRUE;	//TRUE=&gt;Overwrite,  FALSE=&gt;Not Overwrite 			double dRange = dSnap;		//ExtendDistanceAllowed, use a property to allow user to control the intelliSelect behaviour 			 			// query all possible t-connections 			bmFemale = bm[i].filterBeamsTConnection(bm,dRange,bOverWriteExisting);  
+			//for each beam that makes contact, insert the local instance of this tsl
+			lstBeams[0] = bm[i];
+			for (int j = 0; j &lt; bmFemale.length();j++)
+			{ 				// make sure it's not the same beam 				if (bmFemale[j] == bm[i]) 					continue;
+				lstBeams[1] = bmFemale[j];	
+				// create new instance	
+				tsl.dbCreate(scriptName(), vUcsX,vUcsY,lstBeams, lstElements, lstPoints, 
+					lstPropInt, lstPropDouble, lstPropString ); 		
+			}// next j	
+		}// next i
+		
+		eraseInstance();
+		return;
+	}	
+//end on insert________________________________________________________________________________
+
+
+// start code here</code>
+</tslcodesnippet>

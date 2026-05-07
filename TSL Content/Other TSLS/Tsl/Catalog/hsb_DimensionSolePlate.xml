@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>GF - Walls</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimension Top" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="45"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Bottom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="51"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimension Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="02_GF Walls" strDesc="" nEnumIndex="-1" nLineNr="58"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Dimensions" strDesc="" nEnumIndex="-1" nLineNr="60"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Opening Dim in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="External Wall Type" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please set the wall types, use ; to insert more than 1" nEnumIndex="-1" nLineNr="66"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FF - Walls</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimension Top" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="45"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Bottom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="51"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimension Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="12_FF Walls" strDesc="" nEnumIndex="-1" nLineNr="58"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Dimensions" strDesc="" nEnumIndex="-1" nLineNr="60"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Opening Dim in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="External Wall Type" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please set the wall types, use ; to insert more than 1" nEnumIndex="-1" nLineNr="66"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>2F - Walls</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="hsbCAD Model 50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimension Top" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="45"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Bottom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="51"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimension Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="22_SF Walls" strDesc="" nEnumIndex="-1" nLineNr="58"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Dimensions" strDesc="" nEnumIndex="-1" nLineNr="60"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Opening Dim in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="External Wall Type" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please set the wall types, use ; to insert more than 1" nEnumIndex="-1" nLineNr="66"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="Offsets"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="62" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="63" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Dimensions" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Dimension external openings" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory="Floor plan options"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension external splits" strValue="No" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Floor plan options"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="Offsets"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="62" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Dimension external openings" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory="Floor plan options"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension external splits" strValue="No" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Floor plan options"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="Offsets"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="62" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Dimension external openings" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory="Floor plan options"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension external splits" strValue="No" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Floor plan options"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Offsets"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="Offsets"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension From" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Wall Layouts" strDesc="" nEnumIndex="14" nLineNr="62" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="63" strCategory="Dimension styles"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Grouping"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Dimension external openings" strValue="No" strDesc="" nEnumIndex="0" nLineNr="83" strCategory="Floor plan options"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension external splits" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="84" strCategory="Floor plan options"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

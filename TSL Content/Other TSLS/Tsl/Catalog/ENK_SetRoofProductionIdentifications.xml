@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Roof Framing</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Roof Framing SubType" strValue="Loose Material Roof" strDesc="Specify Roof Framing SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Roof Framing SubType" strValue="Loose Material Roof" strDesc="Specify Roof Framing SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Set the Colour for all Timbers" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Roof Framing SubType" strValue="" strDesc="Select the SubType to be assigned to the element for production routing." nEnumIndex="0" nLineNr="45" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

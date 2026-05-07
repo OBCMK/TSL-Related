@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="6" nLineNr="58" strCategory="General"/>
+<PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Drill"/>
+<PROPINT nVersion="1" nIndex="2" strName="Tooling index " lValue="1" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Depth" dValue="20" nUnitType="0" strDesc="The Depth of the CNC Operation, 0 = byZone, negative value = byZone + additional absolute value" nEnumIndex="-1" nLineNr="67" strCategory="Drill"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Diameter" dValue="68" nUnitType="0" strDesc="The Diameter of the CNC Operation" nEnumIndex="-1" nLineNr="72" strCategory="Drill"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth " dValue="0" nUnitType="0" strDesc="The Depth of the CNC Operation, 0 = byZone, negative value = byZone + additional absolute value" nEnumIndex="-1" nLineNr="82" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Diameter " dValue="0" nUnitType="0" strDesc="The Diameter of the CNC Operation" nEnumIndex="-1" nLineNr="87" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Text Height" dValue="80" nUnitType="0" strDesc="Defines the text height" nEnumIndex="-1" nLineNr="115" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Relation" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="62" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="Defines the format of the composed value.
+Samples
+   @(Diameter)@(Depth)
+   @(Label:L2) the first two characters of Label
+   @(Label:T1; the second part of Label if value is separated by blanks, i.e. &apos;EG AW 2&apos; will return AW&apos;)
+   @(Width:RL1) the rounded value of width with one decimal.
+R Right: Takes the specified number of characters from the right of the string.
+L Left: Takes the specified number of characters from the left of the string.
+S SubString: Given one number will take all characters starting at the position (zero based). Given two numbers will start at the first number and take the second number of characters.
+T ​Tokeniser: Returns the member of a delimited list using the specified index (zero based). A delimiter can be specified as an optional parameter with the default delimiter being the semcolon character..
+# Rounds a number. Specify the number of decimals to round to. Trailing zero&apos;s are removed.
+RL ​Round Local: Rounds a number using the local regional settings..
+A ​Specifies the alias ;&lt;Alias Entry&gt;" nEnumIndex="-1" nLineNr="97" strCategory="Display"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="6" nLineNr="58" strCategory="General"/>
+<PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Drill"/>
+<PROPINT nVersion="1" nIndex="2" strName="Tooling index " lValue="1" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Depth" dValue="20" nUnitType="0" strDesc="The Depth of the CNC Operation, 0 = byZone, negative value = byZone + additional absolute value" nEnumIndex="-1" nLineNr="67" strCategory="Drill"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Diameter" dValue="68" nUnitType="0" strDesc="The Diameter of the CNC Operation" nEnumIndex="-1" nLineNr="72" strCategory="Drill"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth " dValue="0" nUnitType="0" strDesc="The Depth of the CNC Operation, 0 = byZone, negative value = byZone + additional absolute value" nEnumIndex="-1" nLineNr="82" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Diameter " dValue="0" nUnitType="0" strDesc="The Diameter of the CNC Operation" nEnumIndex="-1" nLineNr="87" strCategory="Drill 2"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Text Height" dValue="80" nUnitType="0" strDesc="Defines the text height" nEnumIndex="-1" nLineNr="115" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Relation" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="62" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="Defines the format of the composed value.
+Samples
+   @(Diameter)@(Depth)
+   @(Label:L2) the first two characters of Label
+   @(Label:T1; the second part of Label if value is separated by blanks, i.e. &apos;EG AW 2&apos; will return AW&apos;)
+   @(Width:RL1) the rounded value of width with one decimal.
+R Right: Takes the specified number of characters from the right of the string.
+L Left: Takes the specified number of characters from the left of the string.
+S SubString: Given one number will take all characters starting at the position (zero based). Given two numbers will start at the first number and take the second number of characters.
+T ​Tokeniser: Returns the member of a delimited list using the specified index (zero based). A delimiter can be specified as an optional parameter with the default delimiter being the semcolon character..
+# Rounds a number. Specify the number of decimals to round to. Trailing zero&apos;s are removed.
+RL ​Round Local: Rounds a number using the local regional settings..
+A ​Specifies the alias ;&lt;Alias Entry&gt;" nEnumIndex="-1" nLineNr="97" strCategory="Display"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="1/8" strDesc="" nEnumIndex="0" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4&apos;" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="8&apos;" strDesc="" nEnumIndex="0" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

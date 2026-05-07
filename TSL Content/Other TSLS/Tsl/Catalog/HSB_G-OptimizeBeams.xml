@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="30" strCategory="General"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Length 1" dValue="61976" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="Length 1"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Length 2" dValue="137160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="Length 2"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Length 3" dValue="137160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Length 3"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Length 4" dValue="137160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Length 4"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Length 5" dValue="137160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Length 5"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Length 6" dValue="137160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Length 6"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Beamcodes 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Length 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Beamcodes 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="Length 2"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Beamcodes 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Length 3"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Beamcodes 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Length 4"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Beamcodes 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory="Length 5"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Beamcodes 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="Length 6"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="1" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="30" strCategory="General"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Length 1" dValue="3657.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="Length 1"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Length 2" dValue="4572" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="Length 2"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Length 3" dValue="5486.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Length 3"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Length 4" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Length 4"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Length 5" dValue="7620" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Length 5"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Length 6" dValue="9144" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Length 6"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Beamcodes 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Length 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Beamcodes 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="Length 2"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Beamcodes 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Length 3"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Beamcodes 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Length 4"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Beamcodes 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory="Length 5"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Beamcodes 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="Length 6"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

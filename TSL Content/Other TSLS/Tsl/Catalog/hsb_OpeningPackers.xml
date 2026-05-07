@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Assign to zone" lValue="-5" strDesc="Defines the zone where the sheets are asigned to" nEnumIndex="0" nLineNr="83" strCategory="Sheet definition"/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone to align sheet to" lValue="-5" strDesc="Defines the zone the sheet is aligned to. Negative zones are aligned to outside zone, positive are algined to inside zone. That´s what zone 6 is good for" nEnumIndex="0" nLineNr="91" strCategory="Sheet position"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset to zone" dValue="0" nUnitType="0" strDesc="Defines the offset to the zone. The sheet is algined to in wall Z direction (towards outside is positive)" nEnumIndex="-1" nLineNr="96" strCategory="Sheet position"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert as" strValue="Packer" strDesc="Defines the position of the boards. Packers are inside the opening, Covering boards cover the opening from the outside" nEnumIndex="0" nLineNr="51" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Width" strValue="100" strDesc="Defines the width of the board. Using one value set all widths. Using a semicolon separated sequence sets the width for: top; bottom; right; left independent" nEnumIndex="-1" nLineNr="57" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Thickness" strValue="20" strDesc="Defines the thickness of the board. Using one value set all thicknesses. Using a semicolon separated sequence sets the thickness for: top; bottom; right; left independent" nEnumIndex="-1" nLineNr="62" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Gap at the ends" strValue="" strDesc="Defines the Gap at the end of the sheet. Using one value, the gap is on all ends. Use a semicolon separated sequence to define an individual gap. eg: top; bottom; right; left" nEnumIndex="-1" nLineNr="67" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Gap to opening" strValue="" strDesc="Defines the Gap to the opening Using one value, the gap is on all sides. Use a semicolon separated sequence to define an individual gap. eg: top; bottom; right; left" nEnumIndex="-1" nLineNr="72" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sheet properties" strValue="" strDesc="Set sheet property. The properties are separated by a semicolon. Empty properties need a blank. Sequence: ColourIndex; Name; Material; Grade; Information; Label; SubLabel; Beamcode. E.g: 2;Packer;OSB; ;on site" nEnumIndex="-1" nLineNr="77" strCategory="Sheet definition"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Create a vertical sheet(s)" strValue="None" strDesc="Defines the vertical sheets" nEnumIndex="0" nLineNr="102" strCategory="Sheet position"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Create a horizontal sheet(s)" strValue="None" strDesc="Defines the horizontal sheets" nEnumIndex="0" nLineNr="108" strCategory="Sheet position"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Delete TSL after insertion" strValue="Yes" strDesc="Defines if the Tsl stays in the drawing, or is deleted afterwards" nEnumIndex="1" nLineNr="115" strCategory="Behavior of Tsl instance"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

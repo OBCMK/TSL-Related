@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra Standard</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MK</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="" nEnumIndex="7" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt" strDesc="" nEnumIndex="9" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : " strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra Center Justified</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue=" " strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="4th Floor - Wall_Framing_Sheathed Line" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.moen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="1st Floor - Wall_Framing_Pony Walls" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="2nd Floor - Wall_Framing_Special Line" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="1st Floor - Wall_Lot 30_Special Line" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="1st Floor - Wall_Framing_Sheathed Line" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="1st Floor - Wall_Framing_Arches" strDesc="  Cutom Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle Number" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Wall LnFt" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Number" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue=" " strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number-" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project-" strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Number-" strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight-" strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="None" strDesc="  Automatic Behavior" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC68</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="  Info Top Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="  Info Top Right" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="  Info Bottom Left" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="  Info Left Side" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC39</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="  Info Top Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="  Info Top Right" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="  Info Bottom Left" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="  Info Left Side" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC72</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC46</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Center" strDesc="  Wall Justification" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Entekra Design" strDesc="  DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="1st Floor - Stairs_Structrual_Beams" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Custom Text" strDesc="  Info Top Left" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue="Bundle/Quantity" strDesc="  Info Top Center" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="BoardFeet" strDesc="  Info Top Right" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="  Info Bottom Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue="Bundle Depth" strDesc="  Info Bottom Center" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue="Weight" strDesc="  Info Bottom Right" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Wall LnFt by Sheathing" strDesc="  Info Left Side" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="Bundle Number : #" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="Board FT : " strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="Project : " strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="Bundle Depth : " strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="Bundle Weight : " strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="6705.6" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="914.4" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC16</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="  Info Top Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="  Info Top Right" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="  Info Bottom Left" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="  Info Left Side" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_grant.bothwell</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="  Info Top Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="  Info Top Right" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="  Info Bottom Left" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="  Info Left Side" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.lieghio</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="BUNDLE PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="  Wall Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="  Automatic Behavior" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="DIMENSION PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="  Show Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="DISPLAY PROPERTIES" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="  Show Bundle Prefix" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="  Bundle Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="  Cutom Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="  Info Top Left" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="  Info Top Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="  Info Top Right" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="  Info Bottom Left" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="  Info Bottom Center" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="  Info Bottom Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="  Info Left Side" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="  Prefix Top Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="  Prefix Top Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="  Prefix Top Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="  Prefix Bottom Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="  Prefix Bottom Center" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="  Prefix Bottom Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="  Prefix Left Side" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="  Bundle Max Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="  Bundle Max Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="  Dim Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BUNDLE PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="DIMENSION PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="DISPLAY PROPERTIES" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Bundle Max Width" dValue="4267.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Bundle Max Height" dValue="1371.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

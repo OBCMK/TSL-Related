@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="A - Slab" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_kevin.hosey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW2 - Slab" strDesc="Shear Wall Reference" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="157" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="Test" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="155" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

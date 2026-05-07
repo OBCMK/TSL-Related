@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="Eaves Vent 3-1/2 x 22 P/N:LV EV31222EM" strDesc="" nEnumIndex="0" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="27" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="H1 Hurrican Clip" strDesc="" nEnumIndex="6" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design - 2.5in" strDesc="" nEnumIndex="12" nLineNr="27" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

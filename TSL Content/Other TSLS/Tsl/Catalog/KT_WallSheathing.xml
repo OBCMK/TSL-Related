@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="  Sheathing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum Width" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Top Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="115" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Bottom Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Left Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="  Right Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="MATERIAL PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Sheathing Material" strValue="**Unchanged" strDesc="" nEnumIndex="0" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="DISTRIBUTION PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Sheathing Split Rule" strValue="Vertical Sheathing" strDesc="" nEnumIndex="2" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Distribution Origin" strValue="Top Left" strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Keep First Sheet Full" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Keep Last Sheet Full" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="EDGE OFFSET PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Apply Custom Offsets" strValue="No" strDesc="" nEnumIndex="1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="FRAMING PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Stud Distribution Control" strValue="Auto" strDesc="" nEnumIndex="0" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Break Framing Actions" strValue="2 Ply" strDesc="" nEnumIndex="1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Apply to Blocking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="  Sheathing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum Width" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Top Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="115" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Bottom Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Left Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="  Right Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="MATERIAL PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Sheathing Material" strValue="**Unchanged" strDesc="" nEnumIndex="0" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="DISTRIBUTION PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Sheathing Split Rule" strValue="Vertical Sheathing" strDesc="" nEnumIndex="2" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Distribution Origin" strValue="Top Left" strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Keep First Sheet Full" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Keep Last Sheet Full" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="EDGE OFFSET PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Apply Custom Offsets" strValue="No" strDesc="" nEnumIndex="1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="FRAMING PROPERTIES" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Stud Distribution Control" strValue="Auto" strDesc="" nEnumIndex="0" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Break Framing Actions" strValue="2 Ply" strDesc="" nEnumIndex="1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Apply to Blocking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,8 @@
+<tslcodesnippet>
+  <description>project selected point to frame</description>
+  <code>// project selected point to frame
+	Point3d ptRef = ptOrg;
+	if (vz.dotProduct(_Pt0 - ptOrg) &lt;0)
+		ptRef = ptOrg - vz * el.dBeamWidth();
+	_Pt0 = _Pt0 - vz * vz.dotProduct(_Pt0 - ptRef);	</code>
+</tslcodesnippet>

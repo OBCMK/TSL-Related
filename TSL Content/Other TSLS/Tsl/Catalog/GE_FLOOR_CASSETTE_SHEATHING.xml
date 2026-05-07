@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum Staggered Offset" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Min. Hold Value" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Min. Hold Value " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="SHEATHING PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Material" strValue="4x8 T&amp;G" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Distribution from" strValue="Bottom Right" strDesc="" nEnumIndex="1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="LEFT EDGE PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Rows to Hold" strValue="None" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="RIGHT EDGE PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Rows to Hold " strValue="None" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum Staggered Offset" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Min. Hold Value" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Min. Hold Value " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="SHEATHING PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Material" strValue="4x8 T&amp;G" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Distribution from" strValue="Bottom Right" strDesc="" nEnumIndex="1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="LEFT EDGE PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Rows to Hold" strValue="None" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="RIGHT EDGE PROPERTIES" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Rows to Hold " strValue="None" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

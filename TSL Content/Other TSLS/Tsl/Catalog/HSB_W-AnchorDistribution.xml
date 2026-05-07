@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text size" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text size dimension" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset from element" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Maximum center spacing" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Minimum allowed distance between anchors" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Distance to door" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Distance to edge" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Symbol" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Article number" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension" strValue="No dimension" strDesc="" nEnumIndex="0" nLineNr="90" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Visualize anchors" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ditribute evenly" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="62" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Anchors under doors" strValue="No" strDesc="" nEnumIndex="1" nLineNr="68" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Side" strValue="Bottom" strDesc="" nEnumIndex="1" nLineNr="56" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Subtype" strValue="" strDesc="The subtype is set as dimension information.
+The dimension tsl can filter on subtype." nEnumIndex="-1" nLineNr="48" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Select anchor positions manually" strValue="No" strDesc="The anchor positions have to be selected manually. The distribution parameters are not used." nEnumIndex="1" nLineNr="52" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Apply anchors at the edge" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="77" strCategory="Anchor distribution"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text size" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text size dimension" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset from element" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Maximum center spacing" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Minimum allowed distance between anchors" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Distance to door" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory="Anchor distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Distance to edge" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Symbol" strValue="HDU8" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Article number" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension" strValue="All anchor positions" strDesc="" nEnumIndex="2" nLineNr="90" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Visualize anchors" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ditribute evenly" strValue="No" strDesc="" nEnumIndex="1" nLineNr="62" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Anchors under doors" strValue="No" strDesc="" nEnumIndex="1" nLineNr="68" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Side" strValue="Bottom" strDesc="" nEnumIndex="1" nLineNr="56" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Subtype" strValue="" strDesc="The subtype is set as dimension information.
+The dimension tsl can filter on subtype." nEnumIndex="-1" nLineNr="48" strCategory="Anchors"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Select anchor positions manually" strValue="Yes" strDesc="The anchor positions have to be selected manually. The distribution parameters are not used." nEnumIndex="0" nLineNr="52" strCategory="Anchor distribution"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Apply anchors at the edge" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="77" strCategory="Anchor distribution"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

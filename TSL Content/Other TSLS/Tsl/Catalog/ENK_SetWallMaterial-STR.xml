@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="2" strName="Inventory Item" strValue="HFX15x8" strDesc="" nEnumIndex="0" nLineNr="164" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="171" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

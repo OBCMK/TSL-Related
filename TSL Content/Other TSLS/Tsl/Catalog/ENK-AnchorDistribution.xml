@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distribution spacing" dValue="406.4" nUnitType="0" strDesc="Set the spacing between the drills." nEnumIndex="-1" nLineNr="79" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset from first point" dValue="0" nUnitType="0" strDesc="Set the offset distance from first point to start distribution from." nEnumIndex="-1" nLineNr="83" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset from last point" dValue="0" nUnitType="0" strDesc="Set the offset distance from last point to end distribution to." nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Horizontal offset for vertical lines" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="119" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Vertical offset for horizontal lines" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset in the dept of the element" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotation over X- axis" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotation over Z- axis" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU8" strDesc="Defines the catalogue of the block" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Distribution from" strValue="Left" strDesc="Select from where the distribution should start." nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Distribute evenly y/n" strValue="No" strDesc="Distribute the drills evenly with the spacing as max. spacing" nEnumIndex="1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Distribute at top" strValue="No" strDesc="Place distribution on the top of the element" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Distribute at bottom" strValue="Yes" strDesc="Place distribution on the bottom of the element" nEnumIndex="0" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Distribute at leftside" strValue="Yes" strDesc="Place distribution on the left side of the element" nEnumIndex="0" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Distribute at rightside" strValue="No" strDesc="Place distribution on the right side of the element" nEnumIndex="1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Flip X" strValue="No" strDesc="Flip in X direction" nEnumIndex="1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Flip Y" strValue="No" strDesc="Flip in Y direction" nEnumIndex="1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Flip Z" strValue="No" strDesc="Flip in Z direction" nEnumIndex="1" nLineNr="70" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="_LastInserted_mick.kelly" strDesc="Defines the catalogue of the block" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Distribution from" strValue="Left" strDesc="Select from where the distribution should start." nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Distribute evenly y/n" strValue="Yes" strDesc="Distribute the drills evenly with the spacing as max. spacing" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Distribute at top" strValue="No" strDesc="Place distribution on the top of the element" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Distribute at bottom" strValue="No" strDesc="Place distribution on the bottom of the element" nEnumIndex="1" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Distribute at leftside" strValue="No" strDesc="Place distribution on the left side of the element" nEnumIndex="1" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Distribute at rightside" strValue="No" strDesc="Place distribution on the right side of the element" nEnumIndex="1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Flip X" strValue="No" strDesc="Flip in X direction" nEnumIndex="1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Flip Y" strValue="No" strDesc="Flip in Y direction" nEnumIndex="1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Flip Z" strValue="No" strDesc="Flip in Z direction" nEnumIndex="1" nLineNr="70" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distribution spacing" dValue="300" nUnitType="0" strDesc="Set the spacing between the drills." nEnumIndex="-1" nLineNr="79" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset from first point" dValue="0" nUnitType="0" strDesc="Set the offset distance from first point to start distribution from." nEnumIndex="-1" nLineNr="83" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset from last point" dValue="0" nUnitType="0" strDesc="Set the offset distance from last point to end distribution to." nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Horizontal offset for vertical lines" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="119" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Vertical offset for horizontal lines" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset in the dept of the element" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotation over X- axis" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotation over Z- axis" nEnumIndex="-1" nLineNr="73" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

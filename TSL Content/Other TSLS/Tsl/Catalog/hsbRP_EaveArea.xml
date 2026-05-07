@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="37" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="93" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch scale" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Annotative" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Unit" strValue="feet" strDesc="" nEnumIndex="4" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Group (seperate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Roof Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="None" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Type of area" strValue="Roof area" strDesc="" nEnumIndex="0" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="37" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="93" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch scale" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Unit" strValue="feet" strDesc="" nEnumIndex="4" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Group (seperate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Roof Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="None" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Type of area" strValue="Roof area" strDesc="" nEnumIndex="0" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="37" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="93" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Unit" strValue="mm" strDesc="" nEnumIndex="0" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Group (seperate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Roof Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="None" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Type of area" strValue="Roof area" strDesc="" nEnumIndex="0" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch scale" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

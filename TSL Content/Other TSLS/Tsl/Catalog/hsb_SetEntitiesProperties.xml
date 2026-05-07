@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color to set on the entities" lValue="-1" strDesc="Set the color of the entities, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name for the entity" strValue="" strDesc="If the material is set, it will overwrite the current material of the entity" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material for the entity" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="(B)   Zone" lValue="1" strDesc="" nEnumIndex="6" nLineNr="154" />
+    <PROPINT nVersion="1" nIndex="1" strName="(I)   Tooling index" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="(F)   Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="(G)   Turning direction" strValue="Against course" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="(H)   Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="(A)   Tool" strValue="Saw" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="(E)   Relation" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="(C)   Solid Operation" strValue="no Operation" strDesc="Defines solid operation+ Adds a boxed no nail area to the tool contour (Saw or Milling)" nEnumIndex="0" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="(O)   Text" strValue="" strDesc="Defines an optional text The following variables are supported: @(Width), @(Height), @(Cross Section), @(Name)" nEnumIndex="-1" nLineNr="205" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="(D)   Depth" dValue="9.53" nUnitType="0" strDesc="The Depth of the CNC Operation, 0 = byZone, negative value = byZone + additional absolute value" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="(J)   Angle" dValue="0" nUnitType="0" strDesc="Sets the angle of the saw." nEnumIndex="-1" nLineNr="175" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="(P)   Text Height" dValue="0" nUnitType="0" strDesc="Defines the text height of an optional text" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="(K)   -X-Axis" dValue="0" nUnitType="0" strDesc="Defines an offset in the specified direction" nEnumIndex="-1" nLineNr="183" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="(L)   X-Axis" dValue="0" nUnitType="0" strDesc="Defines an offset in the specified direction" nEnumIndex="-1" nLineNr="188" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="(M)   -Y-Axis" dValue="0" nUnitType="0" strDesc="Defines an offset in the specified direction" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="(N)   Y-Axis" dValue="0" nUnitType="0" strDesc="Defines an offset in the specified direction" nEnumIndex="-1" nLineNr="198" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

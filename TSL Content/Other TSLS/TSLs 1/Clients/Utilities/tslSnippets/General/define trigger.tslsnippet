@@ -1,0 +1,10 @@
+<tslcodesnippet>
+  <description>defines the trigger action</description>
+  <code>// trigger0: 
+	if (_bOnRecalc &amp;&amp; _kExecuteKey==sTrigger[0]) 
+	{
+
+		;
+
+		}</code>
+</tslcodesnippet>

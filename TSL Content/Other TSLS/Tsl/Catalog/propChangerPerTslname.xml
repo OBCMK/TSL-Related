@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Tsl type" strValue="ENK_Wall_Blocking" strDesc="" nEnumIndex="2" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Select property" strValue="Minimum block length" strDesc="" nEnumIndex="0" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Select property type" strValue="Integer" strDesc="" nEnumIndex="0" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Prop old value" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Prop new value" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

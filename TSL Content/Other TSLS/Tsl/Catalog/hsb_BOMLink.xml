@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Entities to export" strValue="Select all entities in drawing" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="BOMLink Outputs" strValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Entities to export" strValue="Select all entities in drawing" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="BOMLink Outputs" strValue="Excel1" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

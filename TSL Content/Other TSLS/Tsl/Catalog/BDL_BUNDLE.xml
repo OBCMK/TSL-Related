@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Set Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="Shippement"/>
+<PROPINT nVersion="1" nIndex="1" strName="Truck Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="Shippement"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Width" dValue="16154.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Height" dValue="1016" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="37" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="43" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Show Bundle Groupe" strValue="No" strDesc="" nEnumIndex="1" nLineNr="52" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Bundle Group (Ent/Int/...)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="  Orientation" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Trailor Properties"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Set Number" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="Shippement"/>
+<PROPINT nVersion="1" nIndex="1" strName="Truck Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="Shippement"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Height" dValue="1219.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Automatic Behavior" strValue="Fully Automatic" strDesc="" nEnumIndex="2" nLineNr="37" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="43" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Show Bundle Groupe" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="52" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Bundle Group (Ent/Int/...)" strValue="EXT" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Cutom Text" strValue="Custom text here" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Info Top Left" strValue="Set Number" strDesc="" nEnumIndex="12" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Info Top Center" strValue="Truck Number" strDesc="" nEnumIndex="11" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Info Top Right" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Info Bottom Center" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Info Bottom Right" strValue="Bundle Depth" strDesc="" nEnumIndex="7" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Info Left Side" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="  Prefix Top Left" strValue="Prefix TL" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="  Prefix Top Center" strValue="Prefix TC" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="  Prefix Top Right" strValue="Prefix TR" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Bottom Left" strValue="Project - " strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Bottom Center" strValue="Prefix BC" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Bottom Right" strValue="Prefix BR" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Left Side" strValue="Prefix Left Side" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="  Orientation" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Trailor Properties"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>ION-Test</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Set Number" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="Shippement"/>
+<PROPINT nVersion="1" nIndex="1" strName="Truck Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="Shippement"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Width" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Height" dValue="1219.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="Trailor Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Automatic Behavior" strValue="Fully Automatic" strDesc="" nEnumIndex="2" nLineNr="37" strCategory="Trailor Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="43" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Show Bundle Groupe" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="52" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Bundle Group (Ent/Int/...)" strValue=" -" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Cutom Text" strValue="Custom text here" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory="Display Properies"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Info Top Left" strValue="Set Number" strDesc="" nEnumIndex="12" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Info Top Center" strValue="Truck Number" strDesc="" nEnumIndex="11" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Info Top Right" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Info Bottom Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Info Bottom Center" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Info Bottom Right" strValue="Bundle Depth" strDesc="" nEnumIndex="7" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Info Left Side" strValue="Weight" strDesc="" nEnumIndex="8" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="  Prefix Top Left" strValue="Prefix TL" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="  Prefix Top Center" strValue="Prefix TC" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="  Prefix Top Right" strValue="Bundle Number " strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Bottom Left" strValue="Project - " strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Bottom Center" strValue="Prefix BC" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Bottom Right" strValue="Prefix BR" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Left Side" strValue="Prefix Left Side" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="  Orientation" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Trailor Properties"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Manufacturer" strValue="USP" strDesc="Manufacturer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Face Hanger" strDesc="Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="FWHFM" strDesc="Model" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Code" strValue="123123" strDesc="Code" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Link to Beam" strValue="Joist/Beam to Support" strDesc="Link to Beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Supply Option" strValue="Factory Fit" strDesc="Supply Option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="Inverted" strDesc="Position" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixings List" strValue="1/4 x 2 1/2 SDS" strDesc="Fixings List" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Other Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixing QTY" strValue="22" strDesc="Fixing QTY" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hanger Notes" strValue="123121323131" strDesc="Hanger Notes" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC46</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Manufacturer" strValue="USP" strDesc="Manufacturer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Face Hanger" strDesc="Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="" strDesc="Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Code" strValue="MPA1" strDesc="Code" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Link to Beam" strValue="Joist/Beam to Support" strDesc="Link to Beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Supply Option" strValue="Factory Fit" strDesc="Supply Option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixings List" strValue="" strDesc="Fixings List" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Other Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixing QTY" strValue="" strDesc="Fixing QTY" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hanger Notes" strValue="" strDesc="Hanger Notes" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Face Hanger" strDesc="Specify the Hanger Type." nEnumIndex="2" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="" strDesc="Specify the Catalogue Code from the Manufacturers Catalog." nEnumIndex="0" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Manufacturer" strValue="USP" strDesc="Specify the Hanger Manufacturer." nEnumIndex="-1" nLineNr="103" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Supply Option" strValue="Factory Fit" strDesc="Controls whether the hanger is attached to an Element or not." nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hanger Notes" strValue="" strDesc="Enter any notes that you want shown with the information of the Hanger." nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="If Invested is selected, this will add in a Note to indicate that the hanger is to be installed upside down." nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixings List" strValue="" strDesc="Specifies which Fixings are to be used. Leave BLANK if fixing is not listed and use the Other Fixing Type option instead." nEnumIndex="0" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Link to Beam" strValue="Joist/Beam to Support" strDesc="Specifies which Beams Element the hanger will be linked to." nEnumIndex="0" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Code" strValue="" strDesc="Specify the Hanger Code from the Manufacturers Catalog." nEnumIndex="-1" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixing QTY" strValue="" strDesc="Specifies the QTY of Fixings required." nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Specifies which Fixings are to be used. if not within Fixings list" nEnumIndex="-1" nLineNr="145" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

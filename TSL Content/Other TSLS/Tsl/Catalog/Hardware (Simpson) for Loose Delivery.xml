@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="H1 Hurrican Clip" strDesc="" nEnumIndex="6" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design - 2.5in" strDesc="" nEnumIndex="12" nLineNr="27" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="19" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="Supplier"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="Eaves Vent 3-1/2 x 22 P/N:LV EV31222EM" strDesc="" nEnumIndex="0" nLineNr="38" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="42" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Display Notes &amp; Dimensions"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="19" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="Supplier"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="LTP4" strDesc="" nEnumIndex="21" nLineNr="38" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="42" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Display Notes &amp; Dimensions"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

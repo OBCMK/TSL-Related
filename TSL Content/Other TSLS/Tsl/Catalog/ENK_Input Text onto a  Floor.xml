@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Sample 1</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Rim - TJI - (1) 0.135x3.5&quot; Nail @ top and bottom (Face-Nail)" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Glue Floor Sheathing at Each Joist - SubFloor Adhesive" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="OSB sheathing fitted with #8 x 2&quot; Wood Screws" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="OSB Sheathing to Blocking with #8 x 2&quot; Screws @ 6&quot; o.c." strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Rim - Rim (4) 0.0135 x 3.5&quot; Nails" strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="Flat Blocking - Z Clip each side" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="Use 0.148 x 1.5&quot; Nails on Hangers @ 1-3/4&quot; Support Beams" strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Line 8" strValue="Blocking - Joists connected with 0.135 x 3.5&quot; Nails (Toe-Nail)" strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Line9" strValue="2 Ply TJI Blocking connected together with 0.131 x 3&quot; Nails @ 6&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="18" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Line 10" strValue="Perimeter Blocking - Connect with A35's @ 24&quot; o.c to Rim" strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Line 11" strValue="" strDesc="" nEnumIndex="-1" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Line 12" strValue="" strDesc="" nEnumIndex="-1" nLineNr="21" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" dgsd" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" dsgs" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" dgs" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" sdg" strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" sdg" strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Line 8" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Line9" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="18" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Line 10" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Line 11" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Line 12" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="21" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Line 8" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Line9" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="18" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Line 10" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Line 11" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Line 12" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="21" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" " strDesc="Line 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="Line 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="Line 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="Line 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="Line 5" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="Line 6" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="Line 7" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Line 8" strValue=" " strDesc="Line 8" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Line9" strValue=" " strDesc="Line9" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Line 10" strValue=" " strDesc="Line 10" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Line 11" strValue=" " strDesc="Line 11" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Line 12" strValue=" " strDesc="Line 12" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Line 8" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Line9" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="18" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Line 10" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Line 11" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Line 12" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="21" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

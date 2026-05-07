@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="29" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Timber Width" dValue="228.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Timber Height" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Back Span" dValue="650" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Thickness Spandrel" dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Distribution" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Minimum Length" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Sides Offset Cross Blocking" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Max Timber Length" dValue="4780" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Gable Ladder Name" strValue="GL1" strDesc="" nEnumIndex="-1" nLineNr="4" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="6" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Aligment" strValue="Below Plane" strDesc="" nEnumIndex="0" nLineNr="25" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber Width" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Timber Height" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Back Span" dValue="650" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Thickness Spandrel" dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Distribution" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Minimum Length" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Sides Offset Cross Blocking" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Max Timber Length" dValue="4780" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Gable Ladder Name" strValue="GL1" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Aligment" strValue="Below Plane" strDesc="" nEnumIndex="0" nLineNr="25" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber Width" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Timber Height" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Back Span" dValue="631" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Thickness Spandrel" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Distribution" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Minimum Length" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Sides Offset Cross Blocking" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Max Timber Length" dValue="2700" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Gable Ladder Name" strValue="GL-01" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Aligment" strValue="Above Plane" strDesc="" nEnumIndex="1" nLineNr="25" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

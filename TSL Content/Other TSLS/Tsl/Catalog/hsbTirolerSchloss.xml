@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="37" strDesc="Colour of the log/log connection symbol" nEnumIndex="-1" nLineNr="105" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap of the tool" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Seat width" dValue="0" nUnitType="0" strDesc="The width of the seat cut or the diagonal milling, Negative values forcing an additional beamcut." nEnumIndex="-1" nLineNr="76" strCategory="Seatcut / Tapering"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Seat depth" dValue="0" nUnitType="0" strDesc="The width of the seat cut or the diagonal milling, Negative values forcing an additional beamcut." nEnumIndex="-1" nLineNr="83" strCategory="Seatcut / Tapering"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Flankenwinkel" dValue="203.2" nUnitType="0" strDesc="The side angle" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Protrusion" dValue="0" nUnitType="0" strDesc="The protrusion of the connection" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="Moves the tool in vertical direction" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Tool Shape" strValue="Corner convex" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="37" strDesc="Colour of the log/log connection symbol" nEnumIndex="-1" nLineNr="105" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap of the tool" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Seat width" dValue="0" nUnitType="0" strDesc="The width of the seat cut or the diagonal milling, Negative values forcing an additional beamcut." nEnumIndex="-1" nLineNr="76" strCategory="Seatcut / Tapering"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Seat depth" dValue="0" nUnitType="0" strDesc="The width of the seat cut or the diagonal milling, Negative values forcing an additional beamcut." nEnumIndex="-1" nLineNr="83" strCategory="Seatcut / Tapering"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Flankenwinkel" dValue="203.2" nUnitType="0" strDesc="The side angle" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Protrusion" dValue="0" nUnitType="0" strDesc="The protrusion of the connection" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="Moves the tool in vertical direction" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Tool Shape" strValue="Corner convex" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

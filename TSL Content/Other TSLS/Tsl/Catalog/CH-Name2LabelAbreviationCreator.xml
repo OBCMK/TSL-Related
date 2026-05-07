@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="4" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Corbel" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Label Abreviation" strValue="CO" strDesc="Label Abreviation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name - Label (read only)" strValue="CORBEL - CO - Color: -2" strDesc="Name - Label (read only)" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-2" strDesc="Sets the default color of the selected entity. -1 = ByLayer, -2 = do not change" nEnumIndex="-1" nLineNr="4" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="" strDesc="The Name of the entity must be unique.&#xA;An entry of the same name will overwrite the previous entry in the file" nEnumIndex="-1" nLineNr="2" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Label Abreviation" strValue="" strDesc="The abreviation as label may cover multiple names." nEnumIndex="-1" nLineNr="3" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name - Label (read only)" strValue="CORBEL - CO - Color: -2" strDesc="information only" nEnumIndex="0" nLineNr="37" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

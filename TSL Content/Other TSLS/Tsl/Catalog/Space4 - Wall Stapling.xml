@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sheeting Zone" lValue="1" strDesc="" nEnumIndex="5" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Staple pitch:" dValue="65" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance from sheet edge" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance from beam end" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance from beam edge" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Max. staple spacing" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Min. nail line length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sheeting Zone" lValue="6" strDesc="" nEnumIndex="4" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Staple pitch:" dValue="65" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance from sheet edge" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance from beam end" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance from beam edge" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Max. staple spacing" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Min. nail line length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Material" strValue="osb" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

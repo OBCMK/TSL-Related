@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you don't need to list on the BOM, use ';' as separator if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim StylePosnum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="None" strDesc="Shows selected reference on each beam" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Using Defaults Editor" strValue="No" strDesc="" nEnumIndex="0" nLineNr="49" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

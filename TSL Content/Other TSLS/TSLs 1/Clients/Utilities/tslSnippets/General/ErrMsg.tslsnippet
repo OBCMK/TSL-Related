@@ -1,0 +1,10 @@
+<tslcodesnippet>
+  <description>rises reportnotice with scriptname and erases the instance</description>
+  <code>	reportNotice("\n*****************************************************************\n" + 
+		scriptName() + ": " + T("Incorrect user input.") + "\n" + 
+		T("ErrMsg") + "\n" + 
+		T("ErrMsg") + "\n" +
+	"*****************************************************************");
+		eraseInstance();
+	return;</code>
+</tslcodesnippet>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ShowCircle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="40" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="60" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="64" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="68" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="368.3" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing of wall stickframe is checked" nEnumIndex="-1" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add Studs" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="Yes" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AddStud</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="40" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="-1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="60" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="-1" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="64" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="-1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="68" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="368.3" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing of wall stickframe is checked" nEnumIndex="-1" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add Studs" strValue="In center" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="2" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="Yes" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ShowCircle24</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="86" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="571.5" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="Yes" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="102" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin.Campbell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="86" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="571.5" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="Yes" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="102" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="86" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="304.8" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="102" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC06</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC84</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC38a</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC64</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MasterToSatellite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="86" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="Yes" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="102" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="368.3" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="66" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl's during generate construction" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color of the circle" lValue="1" strDesc="Sets the color of the circle" nEnumIndex="-1" nLineNr="86" />
+    <PROPINT nVersion="1" nIndex="9" strName="Colour" lValue="1" strDesc="Set the color of the new beam" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="0" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams. If zero, spacing set in element is checked" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Automatic add beams" strValue="No" strDesc="Automaticaly add vertical beams from left, in center or from right" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode's that can be excluded from the calculation" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show circle" strValue="No" strDesc="Add a circle when exceeding the maximum spacing between the studs" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Beam name" strValue="" strDesc="Set the name of the new beam" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Beam type" strValue="Stud" strDesc="Set the type of the new beam" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Beam material" strValue="" strDesc="Set the material of the new beam" nEnumIndex="-1" nLineNr="102" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>AutoMatic</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="21" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="MW_@(Seq:PL3;0)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>1</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="23" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="@(Code)_@(SW)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="21" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="MW_@(Seq:PL3;0)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="Excel - Floor Panels" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="@(Code)_@(SW)" strDesc="The name format for naming the multi elements.@(Code)_@(SW) will be used when left blank.&#xA;Other example for a name format is: MW_@(Seq)" nEnumIndex="-1" nLineNr="51" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Redistribute the Sheets" lValue="1" strDesc="" nEnumIndex="0" nLineNr="23" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Sheeting Width" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Sheeting Length" dValue="2400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Sheeting Thickness" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum sheet length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Mininum sheet width" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Trim waste length by" dValue="4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Distribution location" strValue="Top left" strDesc="" nEnumIndex="0" nLineNr="19" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

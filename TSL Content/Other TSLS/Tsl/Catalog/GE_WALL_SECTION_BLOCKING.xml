@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="BLOCK PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="BLOCK ELEVATION (0 will not place block)" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Orientation 1" strValue="Edge" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Orientation 2" strValue="Edge" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Orientation 3" strValue="Edge" strDesc="" nEnumIndex="0" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Orientation 4" strValue="Edge" strDesc="" nEnumIndex="0" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="130" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Elevation of block 1" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="136" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Elevation of block 2" dValue="2133.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Elevation of block 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Elevation of block 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

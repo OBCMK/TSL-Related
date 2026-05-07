@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ENK_SetBeamAsNotched</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Timber as Notched" strValue="Notched" strDesc="By setting a label type within this option, you will be adding the Notched value to the Label field" nEnumIndex="1" nLineNr="74" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Timber as Notched" strValue="Notched" strDesc="Set Timber as Notched" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Timber as Notched" strValue="" strDesc="By setting a label type within this option, you will be adding the Notched value to the Label field" nEnumIndex="0" nLineNr="74" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Add1 - Man Hours" dValue="0.414" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Multiply1 - Man Hours" dValue="0.00022" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max area for first variables " dValue="275" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Add2 - Man Hours" dValue="0.414" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Multiply2 - Man Hours" dValue="0.00022" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="21" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sufix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="86" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Add1 - Man Hours" dValue="0.414" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Multiply1 - Man Hours" dValue="0.00022" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max area for first variables " dValue="275" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Add2 - Man Hours" dValue="0.414" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Multiply2 - Man Hours" dValue="0.00022" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Stairs_I" strDesc="" nEnumIndex="0" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sufix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="86" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

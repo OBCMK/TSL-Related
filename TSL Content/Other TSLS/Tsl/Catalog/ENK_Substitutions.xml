@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC74</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC84</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC72</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC71</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC46</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC16</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams and Sheets" strDesc="Entity types to show" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Entity types to show" strValue="Beams" strDesc="" nEnumIndex="0" nLineNr="20" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

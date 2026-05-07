@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Center Justified" strDesc="" nEnumIndex="6" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="" nEnumIndex="0" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="_LastInserted_StephenKerr" strDesc="" nEnumIndex="10" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="18" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="" nEnumIndex="0" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Center Justified" strDesc="" nEnumIndex="5" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MK</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="MK" strDesc="" nEnumIndex="9" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Center Justified" strDesc="" nEnumIndex="10" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Center Justified" strDesc="" nEnumIndex="10" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_James.McCarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="MK" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Selection" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.moen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC06</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="Sort by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow mixing of LB and NLB" strValue="Yes" strDesc="Allow mixing of LB and NLB" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Bundle settings" strValue="Entekra Standard" strDesc="" nEnumIndex="0" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Sort by" strValue="Element Number" strDesc="" nEnumIndex="0" nLineNr="21" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow mixing of LB and NLB" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="22" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

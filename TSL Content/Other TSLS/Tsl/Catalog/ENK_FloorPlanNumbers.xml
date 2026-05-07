@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Center</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Arrow Size Percentage" lValue="1" strDesc="Arrow Size Percentage" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Vertical Offset Percentage" lValue="1" strDesc="Vertical Offset Percentage" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Horizontal Offset Percentage" lValue="0" strDesc="Horizontal Offset Percentage" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour" lValue="0" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="@(ElementNumber)" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection Mode" strValue="Wall" strDesc="Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Alignment Horizontal" strValue="Center" strDesc="Alignment Horizontal" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Alignment Vertical" strValue="Bottom" strDesc="Alignment Vertical" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="101.6" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Arrow Size Percentage" lValue="1" strDesc="" nEnumIndex="0" nLineNr="77" />
+    <PROPINT nVersion="1" nIndex="1" strName="Vertical Offset Percentage" lValue="1" strDesc="" nEnumIndex="0" nLineNr="81" />
+    <PROPINT nVersion="1" nIndex="2" strName="Horizontal Offset Percentage" lValue="0" strDesc="" nEnumIndex="0" nLineNr="85" />
+    <PROPINT nVersion="1" nIndex="3" strName="Colour" lValue="0" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="@(ElementNumber)" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection Mode" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Alignment Horizontal" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Alignment Vertical" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="97" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="0" nLineNr="73" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection Mode" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Alignment Horizontal" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Alignment Vertical" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

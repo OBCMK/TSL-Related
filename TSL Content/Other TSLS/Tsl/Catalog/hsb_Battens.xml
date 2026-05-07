@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Create extra battens above opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Create extra battens below opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="34" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Create extra battens above opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Create extra battens below opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="34" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>ATD Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="93"/>
+<PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="108"/>
+<PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="1" strDesc="" nEnumIndex="1" nLineNr="125"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="hsbCAD Layout Wall Elev" strDesc="" nEnumIndex="11" nLineNr="91"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="Plasterboard" strDesc="Please fill the materials that you dont need to be list on the BOM, use &apos;;&apos; if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="89"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="hsbCAD Layout 35" strDesc="" nEnumIndex="10" nLineNr="107"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Posnum/Joist Ref" strValue="No" strDesc="Shows Beam Posnum or Joist References" nEnumIndex="0" nLineNr="119"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="101"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="104"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="128"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="External Saw" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="110"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use &apos;;&apos; if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Posnum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="122" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use &apos;;&apos; if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Posnum" strValue="No" strDesc="" nEnumIndex="0" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="122" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

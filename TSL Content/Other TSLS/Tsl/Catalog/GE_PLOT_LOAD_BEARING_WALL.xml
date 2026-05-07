@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Load bearing walls color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPINT nVersion="1" nIndex="1" strName="Structural wood beam color " lValue="3" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="1" strName=" " strValue=" " strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Load bearing walls display" strValue="cross hatch" strDesc="" nEnumIndex="1" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Structural wood beam display" strValue="single line hatch" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Load bearing walls pattern" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Structural wood beam pattern" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

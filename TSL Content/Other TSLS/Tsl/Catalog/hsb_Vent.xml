@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Tooling index" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="176" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Create Vent as a Module" strValue="No" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Fixed vent" strValue="No" strDesc="" nEnumIndex="0" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Turning direction" strValue="Against course" strDesc="" nEnumIndex="0" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Vacuum" strValue="No" strDesc="" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Display Representation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Create Vertical Blocks" strValue="Yes" strDesc="This option allow you to create vertical beams around the vent" nEnumIndex="1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Create Milling" strValue="Yes" strDesc="This option allow you to create milling around the vent for all the zones" nEnumIndex="1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Snap to existing studs" strValue="Yes" strDesc="If the vent is not fixed this can allow the vent to be created next to existing studs." nEnumIndex="1" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Format Label" strValue="Vent" strDesc="Defines the format of the description." nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Vent Shape" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Set Beams as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show exclusion zone" strValue="No" strDesc="" nEnumIndex="0" nLineNr="188" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Stretch vertical" strValue="Do not stretch" strDesc="Options for stretching the vertical beams around the vent" nEnumIndex="0" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Zones to Mill" strValue="1;2;10;" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="173" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Freeze vent" strValue="No" strDesc="It will freeze the beams creation so they can be manualy modified" nEnumIndex="0" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Batten" strValue="No" strDesc="Defines the Batten type" nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Zone" strValue="None" strDesc="Defines the Batten Zone" nEnumIndex="5" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Delete existing stud" strValue="No" strDesc="If option yes is selected, then the existing stud that collides with vent will be deleted unless it lands at a sheet joint" nEnumIndex="0" nLineNr="114" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height to underside of top timber" dValue="1270" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width of vent" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height of vent" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Diameter of Vent" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Distance exclusion zone" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="189" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Tolerance" dValue="0" nUnitType="0" strDesc="Defines the BattenTolerance" nEnumIndex="-1" nLineNr="140" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>Left Detail Flush</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="D6" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Left Detail 1-8</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="D7" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Right Detail Flush</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="D6" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Right Detail 1-8</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="D7" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Left &amp; Right Detail 1-8</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="D7" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="D7" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Left &amp; Right Detail Flush</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="D6" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="D6" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="D6" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="D6" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail Left" strValue="" strDesc="Defines details for left side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Right" strValue="" strDesc="Defines details for right side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Top" strValue="" strDesc="Defines details for top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Bottom" strValue="" strDesc="Defines details for bottom side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Left Top" strValue="" strDesc="Defines details for left top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Detail Right Top" strValue="" strDesc="Defines details for right top side of the element. String must not contain Elementcode!" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Overwrite existing details" strValue="No" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Add Elementcode to Detailname" strValue="No" strDesc="" nEnumIndex="0" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,26 @@
+<tslcodesnippet>
+  <description>Milling property definitions.</description>
+  <code>PropInt nToolingIndex(1,1,T("Tooling index"));
+
+String arSSide[]= {T("Left"),T("Right")};
+int arNSide[]={_kLeft, _kRight};
+PropString strSide(0,arSSide,T("Side"),0);
+int nSide = arNSide[arSSide.find(strSide,0)];
+
+String arSTurn[]= {T("Against course"),T("With course")};
+int arNTurn[]={_kTurnAgainstCourse, _kTurnWithCourse};
+PropString strTurn(1,arSTurn,T("Turning direction"),1);
+int nTurn = arNTurn[arSTurn.find(strTurn,0)];
+
+String arSOShoot[]= {T("No"),T("Yes")};
+int arNOShoot[]={_kNo, _kYes};
+PropString strOShoot(2,arSOShoot,T("Overshoot"));
+int nOShoot = arNOShoot[arSOShoot.find(strOShoot,0)];
+
+String arSVacuum[]= {T("No"),T("Yes")};
+int arNVacuum[]={_kNo, _kYes};
+PropString strVacuum(3,arSVacuum,T("Vacuum"),1);
+int nVacuum = arNVacuum[arSVacuum.find(strVacuum,0)];
+PropDouble millDepth (0,U(9/16),T("Milling Depth")); 
+</code>
+</tslcodesnippet>

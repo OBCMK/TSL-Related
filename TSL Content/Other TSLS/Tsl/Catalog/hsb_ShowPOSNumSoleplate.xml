@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="X Offset" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Y Offset" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="X Offset" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Y Offset" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

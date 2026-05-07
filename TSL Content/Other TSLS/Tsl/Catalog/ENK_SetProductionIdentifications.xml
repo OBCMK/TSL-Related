@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Sheathed Line</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Sheathed Line" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Non Sheathed Line</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Non Sheathed Line" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Special Line</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Special Line" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Post</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Post" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Floor Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Floor Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Roof Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Roof Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Manufactured Component</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Manufactured Component" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stock</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Stock" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Special Order</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Special Order" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Material</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Loose Material" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Outsourced Loose Material</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="1" strDesc="Color 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Outsourced Loose Material" strDesc="Specify Components Element SubType" nEnumIndex="13" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Specify Type" strValue="Outsourced" strDesc="Specify Type" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Outsourced Manufactured Component</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="1" strDesc="Color 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Outsourced Manufactured Component" strDesc="Specify Components Element SubType" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Specify Type" strValue="Outsourced" strDesc="Specify Type" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Manufactured Element</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Manufactured Element" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Outsourced Manufactured Element</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="1" strDesc="Color 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Outsourced Manufactured Element" strDesc="Specify Components Element SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Specify Type" strValue="Outsourced" strDesc="Specify Type" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Outsourced Manufactured Element" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Set the Colour for all Timbers" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="" strDesc="Select the SubType to be assigned to the element for production routing." nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Specify Type" strValue="" strDesc="Select the SubType to be assigned to the element for production routing." nEnumIndex="-1" nLineNr="49" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,8 @@
+<tslcodesnippet>
+  <description>converts +T0~ layername to corresponding I layer </description>
+  <code>// assign to info layer
+	String sMyLayer = _ThisInst.layerName();
+	int nFindTLayer = sMyLayer.find("+T0~",0);
+	sMyLayer.delete(nFindTLayer,4);
+	assignToLayer(sMyLayer + "+I0~");</code>
+</tslcodesnippet>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC71</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.fullen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="155" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC68</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="155" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB-Struct1_3/8_4x9" strDesc="" nEnumIndex="6" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="155" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC47</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="PLYWOOD(T&amp;G)_3/4_4x8" strDesc="" nEnumIndex="20" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="155" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Inventory Item" strValue="OSB_3/8_4x8" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Within Shear Area?" strValue="No" strDesc="If Sheathing is in a Shear area, then the colour will be set to Green" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="155" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

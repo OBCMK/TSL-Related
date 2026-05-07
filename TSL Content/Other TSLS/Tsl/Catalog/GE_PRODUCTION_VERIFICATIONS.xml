@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="  Color For Faulty Beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="1524" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="4878.39" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Tolerance From Bottom PLate End" dValue="1.5875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Tolerance From Blocking Length" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Maximum angle cut" dValue="45" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Panel Length Properties" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Start/End Stud Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Apply This Rule " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ladder Blocking Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Apply This Rule  " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Opening Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Report difference in RO" strValue="No" strDesc="" nEnumIndex="1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Report difference in KJ assemblies" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Look at extra side beams" strValue="No" strDesc="" nEnumIndex="1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Oversize Sheet Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Apply This Rule     " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="ANGULAR CUTS" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Apply This Rule       " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="  Color For Faulty Beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6097.59" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="4878.39" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Tolerance From Bottom PLate End" dValue="1.5875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Tolerance From Blocking Length" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Maximum angle cut" dValue="45" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Panel Length Properties" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Start/End Stud Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Apply This Rule " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ladder Blocking Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Apply This Rule  " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Opening Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Report difference in RO" strValue="No" strDesc="" nEnumIndex="1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Report difference in KJ assemblies" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Look at extra side beams" strValue="No" strDesc="" nEnumIndex="1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Oversize Sheet Check" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Apply This Rule     " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="ANGULAR CUTS" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Apply This Rule       " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

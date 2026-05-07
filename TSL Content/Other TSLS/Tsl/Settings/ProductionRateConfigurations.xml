@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hsb_Map>
+<lst nm="ProductionRateConfiguration">
+<str nm="Name" vl="Default Production Rates"/>
+<lst nm="Shape[]">
+<lst nm="Shape">
+<str nm="Name" vl="Rectangle"/>
+<dbl nm="Rate" ut="L" vl="6.35"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Triangle"/>
+<dbl nm="Rate" ut="L" vl="17.78"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Hip"/>
+<dbl nm="Rate" ut="L" vl="10.16"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Valley"/>
+<dbl nm="Rate" ut="L" vl="11.43"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Internal valley"/>
+<dbl nm="Rate" ut="L" vl="22.86"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Default"/>
+<dbl nm="Rate" ut="L" vl="19.05"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+</lst>
+<lst nm="Addition[]">
+<lst nm="Addition"/>
+</lst>
+</lst>
+<lst nm="ProductionRateConfiguration">
+<str nm="Name" vl="A&amp;T Default Production Rates"/>
+<lst nm="Shape[]">
+<lst nm="Shape">
+<str nm="Name" vl="Rectangle"/>
+<dbl nm="Rate" ut="L" vl="5.08"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Triangle"/>
+<dbl nm="Rate" ut="L" vl="20.32"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Hip"/>
+<dbl nm="Rate" ut="L" vl="12.7"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Valley"/>
+<dbl nm="Rate" ut="L" vl="12.7"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Internal valley"/>
+<dbl nm="Rate" ut="L" vl="16.51"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+<lst nm="Shape">
+<str nm="Name" vl="Default"/>
+<dbl nm="Rate" ut="L" vl="12.7"/>
+<str nm="Units" vl="h/m2"/>
+</lst>
+</lst>
+<lst nm="Addition[]">
+<lst nm="Addition"/>
+</lst>
+</lst>
+<unit ut="L" uv="millimeter"/>
+<unit ut="A" uv="radian"/>
+</Hsb_Map>

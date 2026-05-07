@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="10" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="|Model|" strValue="LTP4" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Face" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Spacing Option" strValue="Exact" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Display Option" strValue="Linework" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Framing Surface" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Notes &amp; Dimensions" strValue="No" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="609.6" nUnitType="0" strDesc="Set to 0 or below to do single instance" nEnumIndex="-1" nLineNr="64" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate" dValue="0" nUnitType="4" strDesc="" nEnumIndex="0" nLineNr="60" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

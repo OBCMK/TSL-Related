@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone Index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max Wall Length" dValue="3657.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BREAK PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Starting Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Sides" strValue="No" strDesc="" nEnumIndex="1" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Wall Centerlines" strValue="No" strDesc="" nEnumIndex="1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Openings" strValue="Sides" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone Index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max Wall Length" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BREAK PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Starting Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Sides" strValue="No" strDesc="" nEnumIndex="1" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Wall Centerlines" strValue="No" strDesc="" nEnumIndex="1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Openings" strValue="Sides" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

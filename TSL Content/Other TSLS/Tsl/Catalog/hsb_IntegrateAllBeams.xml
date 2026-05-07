@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Depth inside Plate" dValue="8" nUnitType="0" strDesc="Depth that the Studs are going to be cut inside the top and bottom plate" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Rim Board" strValue="No" strDesc="" nEnumIndex="0" nLineNr="73" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Jack Over Opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="50" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Under Opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="51" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Cripple Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="52" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Transom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="53" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="King Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sill" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="55" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Angled TopPlate Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="56" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="57" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="TopPlate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="58" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Bottom Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="59" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Blocking" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="60" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Supporting Beam" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="61" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="62" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="63" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Header" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Brace" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="66" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Locating Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="67" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Packer" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="68" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="SolePlate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="69" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="HeadBinder/Very Top Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Vent" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="71" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Square tool to plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Joist" strValue="No" strDesc="" nEnumIndex="0" nLineNr="74" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Trimmer" strValue="No" strDesc="" nEnumIndex="0" nLineNr="75" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Rim Joist" strValue="No" strDesc="" nEnumIndex="0" nLineNr="76" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Blocking_" strValue="No" strDesc="" nEnumIndex="0" nLineNr="77" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Strongbacks" strValue="No" strDesc="" nEnumIndex="0" nLineNr="79" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Exclude elements with Information field" strValue="" strDesc="Please type the information separated by ; " nEnumIndex="-1" nLineNr="45" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Depth inside Plate" dValue="2" nUnitType="0" strDesc="Depth that the Studs are going to be cut inside the top and bottom plate" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Rim Board" strValue="No" strDesc="" nEnumIndex="0" nLineNr="73" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Jack Over Opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="50" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Under Opening" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="51" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Cripple Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="52" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Transom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="53" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="King Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sill" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="55" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Angled TopPlate Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="56" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="57" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="TopPlate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="58" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Bottom Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="59" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Blocking" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="60" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Supporting Beam" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="61" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Stud" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="62" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="63" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Header" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Brace" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="66" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Locating Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="67" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Packer" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="68" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="SolePlate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="69" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="HeadBinder/Very Top Plate" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Vent" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="71" strCategory="Wall beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Square tool to plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Joist" strValue="No" strDesc="" nEnumIndex="0" nLineNr="74" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Trimmer" strValue="No" strDesc="" nEnumIndex="0" nLineNr="75" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Rim Joist" strValue="No" strDesc="" nEnumIndex="0" nLineNr="76" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Blocking_" strValue="No" strDesc="" nEnumIndex="0" nLineNr="77" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Strongbacks" strValue="No" strDesc="" nEnumIndex="0" nLineNr="79" strCategory="Floor beams to notch"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Exclude elements with Information field" strValue="" strDesc="Please type the information separated by ; " nEnumIndex="-1" nLineNr="45" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Bottom" strDesc="Horizontal Dimension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Right" strDesc="Vertical Dimmension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="Middle Center" strDesc="Header Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="Middle Center" strDesc="Sill Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Ft-inch" strDesc="Display Units" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="76.2" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="25.4" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="4.99999999999999" nUnitType="0" strDesc="Text Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="25.4" nUnitType="0" strDesc="Arrow Length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="12.7" nUnitType="0" strDesc="Arrow Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="3" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="0" strDesc="Line Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Top" strDesc="Horizontal Dimension Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Left" strDesc="Vertical Dimmension Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="None" strDesc="Header Text Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="None" strDesc="Sill Text Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Decimal Inch" strDesc="Display Units" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="0" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="0" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="5" nUnitType="0" strDesc="Text Padding" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="10" nUnitType="0" strDesc="Arrow Length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="6" nUnitType="0" strDesc="Arrow Width" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Bottom" strDesc="Horizontal Dimension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Right" strDesc="Vertical Dimmension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="Middle Center" strDesc="Header Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="Middle Center" strDesc="Sill Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Ft-inch" strDesc="Display Units" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="76.2" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="25.4" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="4.99999999999999" nUnitType="0" strDesc="Text Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="25.4" nUnitType="0" strDesc="Arrow Length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="12.7" nUnitType="0" strDesc="Arrow Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Bottom" strDesc="Horizontal Dimension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Right" strDesc="Vertical Dimmension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="Middle Center" strDesc="Header Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="Middle Center" strDesc="Sill Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Ft-inch" strDesc="Display Units" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="76.2" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="25.4" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="4.99999999999999" nUnitType="0" strDesc="Text Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="25.4" nUnitType="0" strDesc="Arrow Length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="12.7" nUnitType="0" strDesc="Arrow Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Bottom" strDesc="Horizontal Dimension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Right" strDesc="Vertical Dimmension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="Middle Center" strDesc="Header Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="Middle Center" strDesc="Sill Text Location" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Ft-inch" strDesc="Display Units" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="76.2" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="25.4" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="4.99999999999999" nUnitType="0" strDesc="Text Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="25.4" nUnitType="0" strDesc="Arrow Length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="12.7" nUnitType="0" strDesc="Arrow Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Bottom" strDesc="Horizontal Dimension Location" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Left" strDesc="Vertical Dimmension Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="None" strDesc="Header Text Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="Header Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="None" strDesc="Sill Text Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="Sill Prefix" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Ft-inch" strDesc="Display Units" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="50.8" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="63.5" nUnitType="0" strDesc="Horizontal Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="63.5" nUnitType="0" strDesc="Vertical Dimension Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="4.99999999999999" nUnitType="0" strDesc="Text Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="38.1" nUnitType="0" strDesc="Arrow Length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="25.4" nUnitType="0" strDesc="Arrow Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Horizontal Dimension Location" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Vertical Dimmension Location" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Header Text Location" strValue="None" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Sill Text Location" strValue="None" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Units" strValue="Decimal Inch" strDesc="" nEnumIndex="0" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Header Prefix" strValue="HH: " strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sill Prefix" strValue="Sill: " strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="0 or less uses DimStyle settings" nEnumIndex="-1" nLineNr="49" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal Dimension Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Vertical Dimension Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text Padding" dValue="5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Arrow Length" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Arrow Width" dValue="6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

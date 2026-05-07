@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BF_AecSpace", "BF_AecSpace.csproj", "{9DC27957-05D4-4057-B3CA-BE1390878F7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceTester", "SpaceTester\SpaceTester.csproj", "{FA37F591-7E9C-4102-93D1-B3C49E0D5FDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DC27957-05D4-4057-B3CA-BE1390878F7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DC27957-05D4-4057-B3CA-BE1390878F7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DC27957-05D4-4057-B3CA-BE1390878F7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DC27957-05D4-4057-B3CA-BE1390878F7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA37F591-7E9C-4102-93D1-B3C49E0D5FDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA37F591-7E9C-4102-93D1-B3C49E0D5FDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA37F591-7E9C-4102-93D1-B3C49E0D5FDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA37F591-7E9C-4102-93D1-B3C49E0D5FDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

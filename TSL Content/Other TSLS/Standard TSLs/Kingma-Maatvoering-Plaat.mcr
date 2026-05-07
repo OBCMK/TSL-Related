@@ -1,0 +1,437 @@
+#Version 8
+#BeginDescription
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#FileState 0
+#MajorVersion 1
+#MinorVersion 1
+#KeyWords 
+#BeginContents
+/*
+*  COPYRIGHT
+*  ---------
+*  Copyright (C) 2005 by
+*  hsbSOFT N.V.
+*  THE NETHERLANDS
+*
+*  The program may be used and/or copied only with the written
+*  permission from hsbSOFT N.V., or in accordance with
+*  the terms and conditions stipulated in the agreement/contract
+*  under which the program has been supplied.
+*
+*  All rights reserved.
+*
+*
+* REVISION HISTORY
+* ----------------
+*
+* Revised: Anno Sportel 050527
+* Change:  First revision
+*
+* Revised: Alberto Jena 15/11/2010
+* Change:  Add Color and scale factor
+*/
+
+
+Unit(1,"mm"); // script uses mm
+
+double dEps = U(0.1);
+
+PropDouble dDimStart(0,U(100),T("Distance dimension line to element"));
+double dDimOff = dDimStart;
+PropDouble dDimBetween(1,U(50),T("Distance between dimlines"));
+PropDouble dTextOff(2,U(100),T("Distance text"));
+
+String arSDescr[] = {"Zone", "Material"};
+int arNDescr[] = {TRUE, FALSE};
+PropString sDescr(0, arSDescr, "Description");
+int nDescrIsZone = arNDescr[arSDescr.find(sDescr,0)];
+
+String arSAlignment[] = {"Horizontal left", "Horizontal right", "Vertical top", "Vertical bottom" };
+int arNAlignment[] = {0, 1, 2, 3};
+PropString sAlignment(1, arSAlignment, "Alignment");
+int nAlignment = arNAlignment[arSAlignment.find(sAlignment,0)];
+
+//Used to set the dimensioning layout.
+PropString sDimLayout(2,_DimStyles,"Dimension layout");
+
+PropInt nColor(0, 1, T("Color"));
+
+if (_bOnInsert) {
+  Viewport vp = getViewport(T("Select a viewport.")); // select viewport
+  _Viewport.append(vp);
+
+  showDialogOnce();
+  return;
+}
+
+// do something for the last appended viewport only
+if (_Viewport.length()==0) return; // _Viewport array has some elements
+Viewport vp = _Viewport[_Viewport.length()-1]; // take last element of array
+_Viewport[0] = vp; // make sure the connection to the first one is lost
+
+// check if the viewport has hsb data
+if (!vp.element().bIsValid()) return;
+
+CoordSys ms2ps = vp.coordSys();
+CoordSys ps2ms = ms2ps; ps2ms.invert(); // take the inverse of ms2ps
+Element el = vp.element();
+CoordSys csEl = el.coordSys();
+
+Display dp(-1);
+dp.dimStyle(sDimLayout, ps2ms.scale()); // dimstyle was adjusted for display in paper space, sets textHeight
+
+Vector3d vx = el.vecX();
+Vector3d vy = el.vecY();
+Vector3d vz = el.vecZ();
+
+
+Beam arBm[] = el.beam();
+
+int nMinMaxXSet = FALSE;
+double dMinX;
+double dMaxX;
+
+int nMinMaxYSet = FALSE;
+double dMinY;
+double dMaxY;
+for(int i=0;i<arBm.length();i++){
+  Beam bm = arBm[i];
+  
+  Point3d arPtBm[] = bm.realBody().allVertices();
+  for(int j=0;j<arPtBm.length();j++){
+    Point3d pt = arPtBm[j];
+    double dDistX = el.vecX().dotProduct(pt - el.ptOrg());
+    if( !nMinMaxXSet ){
+      nMinMaxXSet = TRUE;
+      dMinX = dDistX;
+      dMaxX = dDistX;
+    }
+    else{
+      if( (dMinX - dDistX) > dEps ){
+        dMinX = dDistX;
+      }
+      if( (dDistX - dMaxX) > dEps ){
+        dMaxX = dDistX;
+      }
+    }
+
+    double dDistY = el.vecY().dotProduct(pt - el.ptOrg());
+    if( !nMinMaxYSet ){
+      nMinMaxYSet = TRUE;
+      dMinY = dDistY;
+      dMaxY = dDistY;
+    }
+    else{
+      if( (dMinY - dDistY) > dEps ){
+        dMinY = dDistY;
+      }
+      if( (dDistY - dMaxY) > dEps ){
+        dMaxY = dDistY;
+      }
+    }
+  }
+}
+Point3d ptMinX = el.ptOrg() + vx * dMinX;
+Point3d ptMaxX = el.ptOrg() + vx * dMaxX;
+Point3d ptMinY = el.ptOrg() + vy * dMinY;
+Point3d ptMaxY = el.ptOrg() + vy * dMaxY;
+
+Sheet arSh[] = el.sheet();
+
+//Back of element
+for(int zn=-1;zn>=-5;zn--){
+  int nMinMaxShXSet = FALSE;
+  double dMinShX;
+  double dMaxShX;
+
+  int nMinMaxShYSet = FALSE;
+  double dMinShY;
+  double dMaxShY;
+  for(int i=0;i<arSh.length();i++){
+    Sheet sh = arSh[i];
+    if(sh.myZoneIndex() != zn)continue;
+
+    Point3d arPtSh[] = sh.realBody().allVertices();
+    for(int j=0;j<arPtSh.length();j++){
+      Point3d pt = arPtSh[j];
+      double dDistX = el.vecX().dotProduct(pt - el.ptOrg());
+      if( !nMinMaxShXSet ){
+        nMinMaxShXSet = TRUE;
+        dMinShX = dDistX;
+        dMaxShX = dDistX;
+      }
+      else{
+        if( (dMinShX - dDistX) > dEps ){
+          dMinShX = dDistX;
+        }
+        if( (dDistX - dMaxShX) > dEps ){
+          dMaxShX = dDistX;
+        }
+      }
+
+      double dDistY = el.vecY().dotProduct(pt - el.ptOrg());
+      if( !nMinMaxShYSet ){
+        nMinMaxShYSet = TRUE;
+        dMinShY = dDistY;
+        dMaxShY = dDistY;
+      }
+      else{
+        if( (dMinShY - dDistY) > dEps ){
+          dMinShY = dDistY;
+        }
+        if( (dDistY - dMaxShY) > dEps ){
+          dMaxShY = dDistY;
+        }
+      }
+    }
+  }
+  
+  //Check if there are sheetings available in this zone.
+  if( !nMinMaxShXSet || !nMinMaxShYSet )continue;
+
+  Point3d ptDimLine;
+  Vector3d vDimX;
+  Vector3d vDimY;
+  Point3d arPtDim[0];
+  Point3d ptText;
+  String sText = el.zone(zn).material();
+  if( nDescrIsZone ) sText = "Zone "+zn;
+  Vector3d vTextX;
+  Vector3d vTextY;
+  int nTextX;
+  
+  if( nAlignment == 0 ){//horizontal left
+    ptDimLine = ptMinX + vz * (el.dPosZOutlineBack() - dDimOff);
+    vDimX = _XW;vDimX.transformBy(ps2ms);
+    vDimY = _YW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vx * dMinShX);
+    arPtDim.append(ptMinX);
+    ptText = ptDimLine - vx * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = -1;
+  }
+  else if( nAlignment == 1 ){//horizontal right
+    ptDimLine = ptMaxX + vz * (el.dPosZOutlineBack() - dDimOff);
+    vDimX = _XW;vDimX.transformBy(ps2ms);
+    vDimY = _YW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vx * dMaxShX);
+    arPtDim.append(ptMaxX);
+    ptText = ptDimLine + vx * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = 1;
+  }
+  else if( nAlignment == 2 ){//vertical top
+    ptDimLine = ptMaxY + vz * (el.dPosZOutlineBack() - dDimOff);
+    vDimX = _YW;vDimX.transformBy(ps2ms);
+    vDimY = -_XW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vy * dMaxShY);
+    arPtDim.append(ptMaxY);
+    ptText = ptDimLine + vy * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = 1;
+  }
+  else if( nAlignment == 3 ){//vertical bottom
+    ptDimLine = ptMinY + vz * (el.dPosZOutlineBack() - dDimOff);
+    vDimX = _YW;vDimX.transformBy(ps2ms);
+    vDimY = -_XW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vy * dMinShY);
+    arPtDim.append(ptMinY);
+    ptText = ptDimLine - vy * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = -1;
+  }
+  else{
+    //should be impossible to end up here
+    reportError("\nContact hsb: as@hsb-cad.com.");
+  }
+  
+  DimLine dimLine(ptDimLine, vDimX, vDimY);
+  Dim dim(dimLine, arPtDim, "<>", "<>", _kDimDelta);
+  dim.transformBy(ms2ps);
+  dp.draw(dim);
+
+  dp.draw(sText, ptText, vTextX, vTextY, nTextX, 0, _kDevice);
+  
+  dDimOff = dDimOff + dDimBetween;
+}
+
+//Front of element
+for(int zn=1;zn<=5;zn++){
+  int nMinMaxShXSet = FALSE;
+  double dMinShX;
+  double dMaxShX;
+
+  int nMinMaxShYSet = FALSE;
+  double dMinShY;
+  double dMaxShY;
+  for(int i=0;i<arSh.length();i++){
+    Sheet sh = arSh[i];
+    if(sh.myZoneIndex() != zn)continue;
+
+    Point3d arPtSh[] = sh.realBody().allVertices();
+    for(int j=0;j<arPtSh.length();j++){
+      Point3d pt = arPtSh[j];
+      double dDistX = el.vecX().dotProduct(pt - el.ptOrg());
+      if( !nMinMaxShXSet ){
+        nMinMaxShXSet = TRUE;
+        dMinShX = dDistX;
+        dMaxShX = dDistX;
+      }
+      else{
+        if( (dMinShX - dDistX) > dEps ){
+          dMinShX = dDistX;
+        }
+        if( (dDistX - dMaxShX) > dEps ){
+          dMaxShX = dDistX;
+        }
+      }
+
+      double dDistY = el.vecY().dotProduct(pt - el.ptOrg());
+      if( !nMinMaxShYSet ){
+        nMinMaxShYSet = TRUE;
+        dMinShY = dDistY;
+        dMaxShY = dDistY;
+      }
+      else{
+        if( (dMinShY - dDistY) > dEps ){
+          dMinShY = dDistY;
+        }
+        if( (dDistY - dMaxShY) > dEps ){
+          dMaxShY = dDistY;
+        }
+      }
+    }
+  }
+  
+  //Check if there are sheetings available in this zone.
+  if( !nMinMaxShXSet || !nMinMaxShYSet )continue;
+
+  Point3d ptDimLine;
+  Vector3d vDimX;
+  Vector3d vDimY;
+  Point3d arPtDim[0];
+  Point3d ptText;
+  String sText = el.zone(zn).material();
+  if( nDescrIsZone ) sText = "Zone "+zn;
+  Vector3d vTextX;
+  Vector3d vTextY;
+  int nTextX;
+  
+  if( nAlignment == 0 ){//horizontal left
+    ptDimLine = ptMinX + vz * (el.dPosZOutlineFront() + dDimOff);
+    vDimX = _XW;vDimX.transformBy(ps2ms);
+    vDimY = _YW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vx * dMinShX);
+    arPtDim.append(ptMinX);
+    ptText = ptDimLine - vx * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = -1;
+  }
+  else if( nAlignment == 1 ){//horizontal right
+    ptDimLine = ptMaxX + vz * (el.dPosZOutlineFront() + dDimOff);
+    vDimX = _XW;vDimX.transformBy(ps2ms);
+    vDimY = _YW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vx * dMaxShX);
+    arPtDim.append(ptMaxX);
+    ptText = ptDimLine + vx * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = 1;
+  }
+  else if( nAlignment == 2 ){//vertical top
+    ptDimLine = ptMaxY + vz * (el.dPosZOutlineFront() + dDimOff);
+    vDimX = _YW;vDimX.transformBy(ps2ms);
+    vDimY = -_XW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vy * dMaxShY);
+    arPtDim.append(ptMaxY);
+    ptText = ptDimLine + vy * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = 1;
+  }
+  else if( nAlignment == 3 ){//vertical bottom
+    ptDimLine = ptMinY + vz * (el.dPosZOutlineFront() + dDimOff);
+    vDimX = _YW;vDimX.transformBy(ps2ms);
+    vDimY = -_XW;vDimY.transformBy(ps2ms);
+    arPtDim.append(el.ptOrg() + vy * dMinShY);
+    arPtDim.append(ptMinY);
+    ptText = ptDimLine - vy * dTextOff;
+    ptText.transformBy(ms2ps);
+    vTextX = vDimX; vTextX.transformBy(ms2ps);
+    vTextY = vDimY; vTextY.transformBy(ms2ps);
+    nTextX = -1;
+  }
+  else{
+    //should be impossible to end up here
+    reportError("\nContact hsb: as@hsb-cad.com.");
+  }
+  
+  DimLine dimLine(ptDimLine, vDimX, vDimY);
+  Dim dim(dimLine, arPtDim, "<>", "<>", _kDimDelta);
+  dim.transformBy(ms2ps);
+  dp.draw(dim);
+
+  dp.draw(sText, ptText, vTextX, vTextY, nTextX, 0, _kDevice);
+  
+  dDimOff = dDimOff + dDimBetween;
+}
+
+if(_bOnDebug){
+  GenBeam arGBm[] = el.genBeam();
+  Display dpDebug(-1);
+  for(int i=0;i<arGBm.length();i++){
+    GenBeam gBm = arGBm[i];
+    if(gBm.myZoneIndex() != 0)continue;
+    dpDebug.color(gBm.color());
+    Body bd(gBm.realBody());
+    bd.transformBy(ms2ps);
+    dpDebug.draw( bd );
+  }
+}
+
+
+
+
+
+
+#End
+#BeginThumbnail
+
+#End

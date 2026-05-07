@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Grid Color" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="254" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Scale Factor" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Title: " strValue="Wall Schedule" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="String Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Double Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Int Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Pline Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Grid Color" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="254" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Scale Factor" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Title: " strValue="Wall Schedule" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="String Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Double Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Int Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Pline Type Align" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

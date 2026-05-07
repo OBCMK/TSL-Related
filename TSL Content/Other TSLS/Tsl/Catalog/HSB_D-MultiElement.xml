@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="1" strDesc="     Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Default name color" lValue="-1" strDesc="     Default name color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Object" strValue="" strDesc="Dimension Object" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Dimension object" strValue="Single elements" strDesc="     Dimension object" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Positioning" strValue="" strDesc="Positioning" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Offset in paperspace units" strValue="Yes" strDesc="     Offset in paperspace units" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Position" strValue="Horizontal Bottom" strDesc="     Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="1 inch" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Description" strValue="" strDesc="     Description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Name and description" strValue="" strDesc="Name and description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Dimension style name" strValue="0.25 inch" strDesc="     Dimension style name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Extra description" strValue="" strDesc="     Extra description" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="15" nUnitType="0" strDesc="     Offset dimension line" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="2" nUnitType="0" strDesc="     Offset description" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Dimension object" strValue="Single elements" strDesc="" nEnumIndex="0" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Offset in paperspace units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Position" strValue="Horizontal Bottom" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="1 inch" strDesc="" nEnumIndex="1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Dimension style name" strValue="0.25 inch" strDesc="" nEnumIndex="0" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

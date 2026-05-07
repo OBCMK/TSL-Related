@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Start Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  End Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Spacing" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="PLACEMENT PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="MATERIAL PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Material" strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Grade" strValue="#2" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Start Offset" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  End Offset" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Spacing" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="PLACEMENT PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="MATERIAL PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Material" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

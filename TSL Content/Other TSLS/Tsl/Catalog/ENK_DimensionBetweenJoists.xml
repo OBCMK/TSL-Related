@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="Dimension color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="Dimension style" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="OSB Perimeter" strDesc="Filter definition beams" nEnumIndex="27" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show at bottom" strValue="No" strDesc="Show at bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show at top" strValue="No" strDesc="Show at top" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="69.85" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="304.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset for the dimensionline at the bottom" dValue="228.6" nUnitType="0" strDesc="Offset for the dimensionline at the bottom" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset for the dimensionline at the top" dValue="228.6" nUnitType="0" strDesc="Offset for the dimensionline at the top" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC74</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC39</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design - 2.5in" strDesc="" nEnumIndex="16" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_aaron.smith</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="69.85" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="OSB Perimeter" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="27" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show at bottom" strValue="Yes" strDesc="Show the overall dimension at the bottom of the panel" nEnumIndex="1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show at top" strValue="Yes" strDesc="Show the overall dimension at the top of the panel" nEnumIndex="1" nLineNr="68" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="69.85" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="381" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset for the dimensionline at the top" dValue="228.6" nUnitType="0" strDesc="Give in the offset for the dimensionline at the top of the element, offsetting towards the inside of the element" nEnumIndex="-1" nLineNr="72" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset for the dimensionline at the bottom" dValue="228.6" nUnitType="0" strDesc="Give in the offset for the dimensionline at the bottom of the element, offsetting towards the inside of the element" nEnumIndex="-1" nLineNr="64" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

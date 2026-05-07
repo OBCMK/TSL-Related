@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all entities in drawing" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="" strDesc="Select the group that needs to be exported. If empty the single export is used" nEnumIndex="0" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Select the single export that needs to be exported. If empty the group export is used" nEnumIndex="0" nLineNr="77" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

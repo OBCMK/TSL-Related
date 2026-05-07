@@ -1,0 +1,1153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Beazer Shower</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="431.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1905" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="2" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="1" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Clovis - Toilet Roll Holder</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="" nEnumIndex="3" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Toilet Roll Blocking" strDesc="" nEnumIndex="4" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="" nEnumIndex="9" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Clovis - Shower</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1701.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="1" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Clovis - Bath</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="431.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1905" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="2" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="2" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Party Wall - Mid Height</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1343.02" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="" nEnumIndex="3" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="" nEnumIndex="9" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Towel Bar Blocking</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1343.02" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="" nEnumIndex="3" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="" nEnumIndex="9" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1270" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1117.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="" nEnumIndex="2" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="8" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="8" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1300.16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2133.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="" nEnumIndex="2" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Stair Flat Blocking" strDesc="" nEnumIndex="5" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stair Horizontal Handrail</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="796.925" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x10" strDesc="" nEnumIndex="6" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x8" strDesc="" nEnumIndex="2" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Handrail Blocking" strDesc="" nEnumIndex="7" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="8" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Party wall blocking</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1212.85" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1352.55" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x8" strDesc="" nEnumIndex="2" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="8" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="8" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin.Campbell</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="6.35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2400.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Drop Soffit Blocking" strDesc="" nEnumIndex="10" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="577.85" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x4" strDesc="" nEnumIndex="3" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="2" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="628.65" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="" nEnumIndex="2" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Handrail Blocking" strDesc="" nEnumIndex="7" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_James.McCarron</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2565.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Thomas.Killen</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="381" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1746.25" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="" nEnumIndex="1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Drop Soffit Blocking" strDesc="" nEnumIndex="10" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="" nEnumIndex="1" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Other" strDesc="" nEnumIndex="11" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Building H - 5' Ope Strapping</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x4" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Strapping Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="822.325" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2454.275" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Toilet Paper</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Toilet Roll Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="571.5" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Toilet Paper Acc.</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Toilet Roll Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="533.4" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Towel Rail Acc.</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Towel Rail Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="939.8" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="25.4" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1270" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1841.5" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="1841.5" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="4x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Roof Backing Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Other" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Other" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="161.925" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Towel Rail Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Other" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Shower Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1584.325" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Bath - 1st Floor</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x8" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Shower Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="381" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="1746.25" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="781.05" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Bath Back - 1st Floor</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x8" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x8" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Shower Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Shower Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="381" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="596.9" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="781.05" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="1746.25" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - Toilet Grab Bar</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="4x4" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Other" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Strapping Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="781.05" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WC - Cypress - TR - 27/08/20 JN</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Towel Rail Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Bath Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Shower Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="50.8" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1584.325" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WC Cypress - MC - 27.08.20 JN</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Bath Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Shower Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="50.8" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1231.9" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2184.4" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="4x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="4x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Bath Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Bath Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1828.8" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Conor.Moen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Towel Rail Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="0" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2406.65" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton - HVAC - 7' 7 1/2"</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x12" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Other" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2324.1" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1524" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="609.6" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="1828.8" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="127" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SOFFIT</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Drop Soffit Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Other" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Other" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Other" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="6.35" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2400.3" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2738.4375" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Towel Rail Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1177.925" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x8" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Other" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="717.55" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LANDING</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x8" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Stair Sloped Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1336.675" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Atherton Handrail Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x8" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Handrail Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="762" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x8" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Strapping Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Shower Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Shower Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1301.75" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Shower Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="0" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="38.354" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="609.6" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Roof Backing Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="50.8" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2997.2" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="4x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="4x4" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="4x4" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="25.4" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="977.9" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="533.4" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="4x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="4x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Drop Soffit Blocking" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Bath Blocking" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Bath Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Bath Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="1828.8" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="533.4" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x6" strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x6" strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Edge" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Bath Blocking" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Edge" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Shower Blocking" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="50.8" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="2457.45" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="SPECIFY BLOCKING SIZES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x6" strDesc="  Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="  Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x6" strDesc="  Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="  Blocking 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="SET BLOCKING ELEVATION" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="     On Flat or On Edge 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="     Blocking 1 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Edge" strDesc="     On Flat or On Edge 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="     Blocking 2 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Edge" strDesc="     On Flat or On Edge 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="     Blocking 3 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="     On Flat or On Edge 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="     Blocking 4 SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="DISPLAY" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="  DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="0" nUnitType="0" strDesc="  Minimum block length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="609.6" nUnitType="0" strDesc="  Height to Bottom of Blocking 1" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2133.6" nUnitType="0" strDesc="  Height to Bottom of Blocking 2" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 3" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="  Height to Bottom of Blocking 4" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Height to Bottom of Blocking 1" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Height to Bottom of Blocking 2" dValue="2133.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="  Height to Bottom of Blocking 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="  Height to Bottom of Blocking 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="Standard" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Blocking 1 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Blocking 2 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Blocking 3 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Blocking 4 SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  DimStyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="-1" nLineNr="160" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

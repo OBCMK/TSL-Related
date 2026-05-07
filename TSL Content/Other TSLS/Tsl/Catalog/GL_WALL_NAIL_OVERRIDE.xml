@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Framing Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheathing Orientation" strValue="None" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Staggered" strValue="No" strDesc="" nEnumIndex="1" nLineNr="13" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Framing Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheathing Orientation" strValue="None" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Staggered" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="13" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

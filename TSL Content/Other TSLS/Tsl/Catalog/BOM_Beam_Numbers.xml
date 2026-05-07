@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="2" strName="Header color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="HSB-BOM" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Timber Cut List" strDesc="" nEnumIndex="-1" nLineNr="13" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Translate hsbId" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="All Other Beams" strValue="Unknown" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Top Plate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Header" strValue="Lintel" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Supporting Beam" strValue="Jack" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Window Rail" strValue="Window Shelf" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Jack Over Ope" strValue="Cripple" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Frame Rail" strValue="Header Sill" strDesc="" nEnumIndex="-1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Jacks under Ope" strValue="Cripple" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Studs on Left End of Panel" strValue="Stud" strDesc="" nEnumIndex="0" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Studs on Right End of Panel" strValue="Stud" strDesc="" nEnumIndex="0" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Ladder on T-Junction" strValue="Nogging" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Post" strValue="Post" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Strapping" strValue="Strapping" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Blocking Up" strValue="Blocking UP" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Blocking DN" strValue="Blocking DN" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Shear Stud" strValue="Shear Stud" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Shear Filler" strValue="Shear Filler" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Double Top Plate" strValue="Double Top" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="3X Stud" strValue="3X Stud" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="4X Stud" strValue="4X Stud" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="6X Stud" strValue="6X Stud" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="2" strName="Header color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="HSB-BOM" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Timber Cut List" strDesc="" nEnumIndex="-1" nLineNr="13" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Translate hsbId" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="All Other Beams" strValue="Unknown" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Top Plate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Header" strValue="Lintel" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Supporting Beam" strValue="Jack" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Window Rail" strValue="Window Shelf" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Jack Over Ope" strValue="Cripple" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Frame Rail" strValue="Header Sill" strDesc="" nEnumIndex="-1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Jacks under Ope" strValue="Cripple" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Studs on Left End of Panel" strValue="Stud" strDesc="" nEnumIndex="0" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Studs on Right End of Panel" strValue="Stud" strDesc="" nEnumIndex="0" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Ladder on T-Junction" strValue="Nogging" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Post" strValue="Post" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Strapping" strValue="Strapping" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Blocking Up" strValue="Blocking UP" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Blocking DN" strValue="Blocking DN" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Shear Stud" strValue="Shear Stud" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Shear Filler" strValue="Shear Filler" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Double Top Plate" strValue="Double Top" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="3X Stud" strValue="3X Stud" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="4X Stud" strValue="4X Stud" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="6X Stud" strValue="6X Stud" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

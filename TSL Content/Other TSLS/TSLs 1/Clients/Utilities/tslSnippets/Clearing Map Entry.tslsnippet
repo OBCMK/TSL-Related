@@ -1,0 +1,14 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DT</author>
+    <description>Clearing a Map Entry.</description>
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>if(_Map.hasEntity("bmAbove")){
+  Entity ent = _Map.getEntity("bmAbove");
+  ent.dbErase();
+}
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

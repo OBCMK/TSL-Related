@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="|Model|" strValue="LTP5" strDesc="|Model|" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Face" strValue="Outside" strDesc="Face" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Sheathing Surface" strDesc="Placement" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Spacing Option" strValue="Exact" strDesc="Spacing Option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Display Option" strValue="Solid" strDesc="Display Option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Installation" strValue="No" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Manufacturer" strValue="Simpson" strDesc="Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Notes" strValue="Notes" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate" dValue="0" nUnitType="4" strDesc="Rotate" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="0" nUnitType="0" strDesc="Spacing" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="609.6" nUnitType="0" strDesc="Set to 0 or below to do single instance" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate" dValue="0" nUnitType="4" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="|Model|" strValue="LTP4" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Face" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Spacing Option" strValue="Exact" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Display Option" strValue="Linework" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Framing Surface" strDesc="" nEnumIndex="0" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Installation" strValue="No" strDesc="" nEnumIndex="0" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

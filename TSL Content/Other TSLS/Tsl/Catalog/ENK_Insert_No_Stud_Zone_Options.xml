@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="Yes" strDesc="Property not available Autofill active" nEnumIndex="1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="Stud Size" strDesc="Property not available Autofill active" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="Yes" strDesc="Property not available Autofill active" nEnumIndex="1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="Stud Size" strDesc="Property not available Autofill active" nEnumIndex="0" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="Yes" strDesc="Property not available Autofill active" nEnumIndex="1" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="99" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="Property not available Autofill active" nEnumIndex="-1" nLineNr="95" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="102" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

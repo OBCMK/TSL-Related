@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="Multiwall" strDesc="Select an export group. Only groups containing &quot;Multi&quot; are shown." nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="@(Code)_@(SW)" strDesc="The name format for naming the multi elements.@(Code)_@(SW) will be used when left blank.&#xA;Other example for a name format is: MW_@(Seq)" nEnumIndex="-1" nLineNr="22" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Update existing multi elements" strValue="Yes" strDesc="Defines if existing multi elements are updated and loose all changes." nEnumIndex="1" nLineNr="26" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Clear multi element meta data" strValue="No" strDesc="Deletes all existing multi elements and clears the data." nEnumIndex="0" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Recalc existing multi element tsls" strValue="Yes" strDesc="Defines if existing multi element tsls recalculated" nEnumIndex="1" nLineNr="33" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

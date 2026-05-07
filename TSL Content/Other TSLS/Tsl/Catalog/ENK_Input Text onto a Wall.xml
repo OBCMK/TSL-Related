@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top &amp; Bottom Plates to Studs with 0.135x3.5&quot; nails, 2 No. for 2x4 and 3 No. for 2x6 or bigger. Nail Top/Bottom Plate to Posts with (4) 0.135x3.5&quot; nails.  --  Exception Studs or Posts to 3x Sill or Soleplate use 2 No. 20d" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Double Head plate Face nailed with 0.135x3.5&quot; nails @ 12&quot; c/c and 8 No. 0.135x3.5&quot; nails @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Headers in 2 pieces 2 Rows of 0.131x3&quot;  nails @ 16&quot; c/c                    Header to King stud 6 No. 0.131x3&quot;  nails Face nailed" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="Double Studs Face nailed with 0.131x3&quot;  nails @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening." strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All this text needs to be checked and changed to suit the engineers notes for the specific job." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top &amp; Bottom Plates to Studs with 0.135x3.5&quot; nails, 2 No. for 2x4 and 3 No. for 2x6 or bigger. Nail Top/Bottom Plate to Posts with (4) 0.135x3.5&quot; nails.  --  Exception Studs or Posts to 3x Sill or Soleplate use 2 No. 20d" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Double Head plate Face nailed with 0.135x3.5&quot; nails @ 12&quot; c/c and 8 No. 0.135x3.5&quot; nails @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Headers in 2 pieces 2 Rows of 0.131x3&quot;  nails @ 16&quot; c/c                    Header to King stud 6 No. 0.131x3&quot;  nails Face nailed                    Double Studs Face nailed with 0.131x3&quot;  nails @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening. Min nails required to beam/top plate/ truss/joist/rafter = (13) 8d for CS16 or (11) 10d for RS150" strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Strap nails to narrow face of scl members may not be located closer than the manufacturer's specified min spacing. Lengthen strap as needed to install min required nails Min 4&quot; end distance from edge of member to first nail in strap @ scl or manufactured joist." strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All this text needs to be checked and changed to suit the engineers notes for the specific job." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" ERERERE" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Test" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Test" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top Plate to Studs with 3 No. 16d (2No. at 2x4). Nail Top Plate to Posts with 4 No. 16d.   ¦      Double Head plate Face nailed with 12d @ 12&quot; c/c and 8 No. 12d @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Headers in 2 pieces 2 Rows of 16d @ 16&quot; c/c                                                       ¦      Header to King stud 4 No. 16d Face nailed or 4 No. 8d Toenailed" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Stud or Post to Sill or Soleplate 3 No.16d / 2 No. 20d at 3x Sillplate                     ¦      Double Studs Face nailed with 12d @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="King Stud to Header - 4No. 16d   ¦  MP34 to bottom at 4x or 6x King Post ¦ " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Trimmer to King Stud - 16d @ 12&quot; o.c &amp; 4No. at each end.  ¦ Sill Trimmer to Main Trimmer - 16d @ 12&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="Header Cripples to Header - 3No. 16d Toe nailed" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Beazer Homes - Artisan Cove - MK</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top Plate to Studs with 3 No. 16d (2No. at 2x4). Nail Top Plate to Posts with 4 No. 16d.   ¦      Double Head plate Face nailed with 12d @ 12&quot; c/c and 8 No. 12d @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Headers in 2 pieces 2 Rows of 16d @ 16&quot; c/c                                                       ¦      Header to King stud 4 No. 16d Face nailed or 4 No. 8d Toenailed" strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Stud or Post to Sill or Soleplate 3 No.16d / 2 No. 20d at 3x Sillplate                     ¦      Double Studs Face nailed with 12d @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="King Stud to Header - 4No. 16d                                                                             ¦      MP34 to bottom at 4x or 6x King Post ¦ " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Trimmer to King Stud - 16d @ 12&quot; o.c &amp; 4No. at each end.                                   ¦      Sill Trimmer to Main Trimmer - 16d @ 12&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="Header Cripples to Header - 3No. 16d Toe nailed                                                 ¦      Packers under headers / beams to be Face nailed with 0.131x3&quot; @ 12” oc u.o.s." strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top &amp; Bottom Plates to Studs with 0.135x3.5&quot; nails, 2 No. for 2x4 and 3 No. for 2x6 or bigger. Nail Top/Bottom Plate to Posts with (4) 0.135x3.5&quot; nails.  --  Exception Studs or Posts to 3x Sill or Soleplate use 2 No. 20d" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Double Top plate Face nailed with 0.135x3.5&quot; nails @ 12&quot; c/c and 8 No. 0.135x3.5&quot; nails @ splice lap.         ¦          Packers under headers / beams to be Face nailed with 0.131x3&quot; @ 12” oc u.o.s." strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Headers in 2 pieces 2 Rows of 0.131x3&quot;  nails @ 16&quot; c/c         ¦          Header to King stud 6 No. 0.131x3&quot;  nails Face nailed         ¦          Double Studs Face nailed with 0.131x3&quot;  nails @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening. Min nails required to beam/top plate/ truss/joist/rafter = (13) 8d for CS16 or (11) 10d for RS150" strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Strap nails to narrow face of scl members may not be located closer than the manufacturer's specified min spacing. Lengthen strap as needed to install min required nails Min 4&quot; end distance from edge of member to first nail in strap @ scl or manufactured joist." strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All this text needs to be checked and changed to suit the engineers notes for the specific job." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Harris &amp; Sloan Typical Specification</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Nail Top &amp; Bottom Plates to Studs with 0.135x3.5&quot; nails, 2 No. for 2x4 and 3 No. for 2x6 or bigger. Nail Top/Bottom Plate to Posts with (4) 0.135x3.5&quot; nails.  --  Exception Studs or Posts to 3x Sill or Soleplate use 2 No. 20d" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="Double Top plate Face nailed with 0.135x3.5&quot; nails @ 12&quot; c/c and 8 No. 0.135x3.5&quot; nails @ splice lap.         ¦          Packers under headers / beams to be Face nailed with 0.131x3&quot; @ 12” oc u.o.s." strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Headers in 2 pieces 2 Rows of 0.131x3&quot;  nails @ 16&quot; c/c         ¦          Header to King stud 6 No. 0.131x3&quot;  nails Face nailed          ¦          Header to Jack Stud 4 No. 0.131x2.5” Toenail          ¦      A34 to bottom of header at 4x or 6x King Post " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="All Straps above/below openings to be kept 1 ½” above/below the opening. Min nails required to beam/top plate/ truss/joist/rafter = (13) 8d for CS16 or (11) 10d for RS150" strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Strap nails to narrow face of scl members may not be located closer than the manufacturer's specified min spacing. Lengthen strap as needed to install min required nails Min 4&quot; end distance from edge of member to first nail in strap @ scl or manufactured joist." strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue="Double Studs Face nailed with 0.131x3&quot;  nails @ 16&quot; c/c		¦         2x End Stud to Post - fixed together at Shear Wall Edge Nailing          ¦          Trimmer to King Stud - 0.131 x 3&quot; @ 12&quot; o.c &amp; 4No. at each end          ¦      Sill Trimmer to Main Trimmer - 0.131 x 3&quot; @ 12&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue="All this text needs to be checked and changed to suit the engineers notes for the specific job." strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_John.Naughton</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" NOTE: Staggered Nailing to be Applied to Wall" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Line 6" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Line 7" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color table" lValue="-1" strDesc="Color table" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color content" lValue="5" strDesc="Color content" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design - 4in$7" strDesc="Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hide when amount is '0'" strValue="No" strDesc="Hide when amount is '0'" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Delivery name" strValue="new delivery" strDesc="Delivery name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Delivery description" strValue="new description" strDesc="Delivery description" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color table" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color content" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Delivery name" strValue="new delivery" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Delivery description" strValue="new description" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hide when amount is '0'" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

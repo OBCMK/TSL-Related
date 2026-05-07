@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="42"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="hsbCAD Layout Floor" strDesc="" nEnumIndex="12" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use &apos;;&apos; if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="44"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="42"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use &apos;;&apos; if you want to filter more that 1 material" nEnumIndex="-1" nLineNr="44"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

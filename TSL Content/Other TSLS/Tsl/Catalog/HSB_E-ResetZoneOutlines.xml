@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Try to keep opening information" strValue="Yes" strDesc="Try to keep opening information" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Try to set the height of the zone" strValue="Yes" strDesc="Try to set the height of the zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter definition for height" strValue="" strDesc="Filter definition for height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zones</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Try to keep opening information" strValue="Yes" strDesc="Try to keep opening information" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Try to set the height of the zone" strValue="Yes" strDesc="Try to set the height of the zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter definition for height" strValue="" strDesc="Filter definition for height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Try to keep opening information" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Try to set the height of the zone" strValue="No" strDesc="" nEnumIndex="1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter definition for height" strValue="" strDesc="The filter definition used to filter the special beams and sheets.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="48" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

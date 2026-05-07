@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="No" strDesc="" nEnumIndex="0" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="38"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

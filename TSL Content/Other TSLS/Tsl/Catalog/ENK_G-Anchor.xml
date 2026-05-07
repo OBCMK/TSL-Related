@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>X</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU8" strDesc="BlockName" nEnumIndex="46" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="SDS2.5HDG" strDesc="Hardware catalog" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="Yes" strDesc="Show leader topview text" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="254" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="0" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="127" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Y</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="SSW12X10" strDesc="BlockName" nEnumIndex="45" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="SSW12X10" strDesc="Hardware catalog" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Back" strDesc="Align frontview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Center" strDesc="Align topview text" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="254" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="0" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="0" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="127" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU8" strDesc="BlockName" nEnumIndex="45" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-431.8" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH12x7</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH12X7" strDesc="BlockName" nEnumIndex="48" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HD12</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HD12" strDesc="BlockName" nEnumIndex="49" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-457.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HD19</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HD19" strDesc="BlockName" nEnumIndex="50" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-558.8" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDQ8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDQ8" strDesc="BlockName" nEnumIndex="51" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-381" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU11</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU11" strDesc="BlockName" nEnumIndex="52" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-584.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU14</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU14" strDesc="BlockName" nEnumIndex="53" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-660.4" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU2" strDesc="BlockName" nEnumIndex="54" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-241.3" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU4</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU4" strDesc="BlockName" nEnumIndex="55" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-279.4" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HDU5</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HDU5" strDesc="BlockName" nEnumIndex="56" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-355.6" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HHDQ11</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HHDQ11" strDesc="BlockName" nEnumIndex="57" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-406.4" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HHDQ14</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HHDQ14" strDesc="BlockName" nEnumIndex="58" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-495.3" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HTT4</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HTT4" strDesc="BlockName" nEnumIndex="59" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-304.8" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HTT5</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HTT5" strDesc="BlockName" nEnumIndex="60" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-406.4" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HTT5.75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="HTT5.75" strDesc="BlockName" nEnumIndex="61" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Back" strDesc="Align topview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-406.4" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-101.6" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-152.4" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH12x10</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH12X10" strDesc="BlockName" nEnumIndex="62" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH12x12</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH12X12" strDesc="BlockName" nEnumIndex="47" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH12x8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH12X8" strDesc="BlockName" nEnumIndex="63" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH12x9</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH12X9" strDesc="BlockName" nEnumIndex="64" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x10</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X10" strDesc="BlockName" nEnumIndex="65" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x12</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X12" strDesc="BlockName" nEnumIndex="66" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x14</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X14" strDesc="BlockName" nEnumIndex="67" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x20</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X20" strDesc="BlockName" nEnumIndex="68" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x7</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X7" strDesc="BlockName" nEnumIndex="69" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X8" strDesc="BlockName" nEnumIndex="70" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH18x9</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH18X9" strDesc="BlockName" nEnumIndex="71" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x10</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24x10" strDesc="BlockName" nEnumIndex="72" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="Yes" strDesc="Flip X" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="Yes" strDesc="Flip Y" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x12</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X12" strDesc="BlockName" nEnumIndex="73" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x14</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X14" strDesc="BlockName" nEnumIndex="74" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x16</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X16" strDesc="BlockName" nEnumIndex="75" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x20</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X20" strDesc="BlockName" nEnumIndex="76" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X8" strDesc="BlockName" nEnumIndex="77" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WSWH24x9</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="WSWH24X9" strDesc="BlockName" nEnumIndex="78" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default Fixings Supplied" strDesc="Hardware catalog" nEnumIndex="573" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="Align frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-711.2" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="-38.1" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="50.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="-76.2" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MGU3.63</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="MGU3.63" strDesc="BlockName" nEnumIndex="80" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="Hardware catalog" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="Hardware comment" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip X" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip Y" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip Z" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Back" strDesc="Align frontview text" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="Show leader frontview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="Align topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="Show leader topview text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotate X" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotate Z" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="50.8" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="90.0000000000002" nUnitType="4" strDesc="Rotate frontview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="-254" nUnitType="0" strDesc="Offset frontview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="0" nUnitType="0" strDesc="Offset frontview text vertically" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="Rotate topview text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="-177.8" nUnitType="0" strDesc="Offset topview text horizontally" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="0" nUnitType="0" strDesc="Offset topview text vertically" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_rebecca.rainey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="Entekra Logo June 2018" strDesc="Defines the BlockName" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip in X direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip in Y direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip in Z direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotation over X- axis" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotation over Z- axis" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="3.54330708661417" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="Entekra Logo June 2018" strDesc="Defines the BlockName" nEnumIndex="0" nLineNr="21" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip in X direction" nEnumIndex="0" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip in Y direction" nEnumIndex="0" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip in Z direction" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="!Default" strDesc="" nEnumIndex="0" nLineNr="26" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="" nEnumIndex="-1" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Align frontview text" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Align topview text" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show leader frontview text" strValue="No" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show leader topview text" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotation over X- axis" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotation over Z- axis" nEnumIndex="-1" nLineNr="58" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Rotate frontview text" dValue="3.54330708661417" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Rotate topview text" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="88" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Offset frontview text horizontally" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset topview text vertically" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="98" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Offset frontview text vertically" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Offset topview text horizontally" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

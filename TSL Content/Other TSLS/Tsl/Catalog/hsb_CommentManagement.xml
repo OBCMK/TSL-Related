@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Horizontal" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Leader</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Point</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Point" strDesc="Location geometry" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>NoLocation</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LineSegment</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Line segment" strDesc="Location geometry" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Area</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Tack</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Vertical" strDesc="Text orientation" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Frame</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="254" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="127" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>RemoveAfterFraming</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="Remove After Framing" strDesc="Comment Catalogue Entry" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="38.1" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="76.2" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>TackSheathingShearwall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="TackShearwallSheathing" strDesc="Comment Catalogue Entry" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Vertical" strDesc="Text orientation" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>TackSheathing</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="Tack Sheathing" strDesc="Comment Catalogue Entry" nEnumIndex="12" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Vertical" strDesc="Text orientation" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>CutTopplate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="CutTopplate" strDesc="Comment Catalogue Entry" nEnumIndex="13" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>FoldStrap</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="FoldStrap" strDesc="Comment Catalogue Entry" nEnumIndex="14" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Point" strDesc="Location geometry" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Delete Comments</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Edit</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SplicePlate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="SplicePlate" strDesc="Comment Catalogue Entry" nEnumIndex="15" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LPT4toKingPost</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="LPT4toKingPost" strDesc="Comment Catalogue Entry" nEnumIndex="16" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>TackShear</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="TackShearwallSheathing" strDesc="Comment Catalogue Entry" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Vertical" strDesc="Text orientation" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="TackShearwallSheathing" strDesc="Comment Catalogue Entry" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Vertical" strDesc="Text orientation" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.fullen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Horizontal" strDesc="Text orientation" nEnumIndex="1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_kevin.hosey</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Leader" strDesc="Location geometry" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_aidan.clerkin</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC84</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Sets the execution mode of the comment manager." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Specifies what geometry to use for the location of the comment." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Sets the text direction of the comment.Default text direction for a point and an area is the entity X, for a line its the line direction." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Shows the Edit Comments List after adding comments" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Adds a comment with the selected comment catalogue entry without showing the comment dialogue if a valid catalogue entry is selected." nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Sets the horizontal offset.The offset is relative to the linked geometry, or in the entity X direction if there is no geometry linked." nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Sets the vertical offset.The offset is relative to the linked geometry, or in the entity Y direction if there is no geometry linked." nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC06</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC64</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="Yes" strDesc="Show Edit Comments: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="254" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="127" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="Area" strDesc="Location geometry" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.leonard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Sets the execution mode of the comment manager." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Specifies what geometry to use for the location of the comment." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Sets the text direction of the comment.Default text direction for a point and an area is the entity X, for a line its the line direction." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Shows the Edit Comments List after adding comments" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Adds a comment with the selected comment catalogue entry without showing the comment dialogue if a valid catalogue entry is selected." nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Sets the horizontal offset.The offset is relative to the linked geometry, or in the entity X direction if there is no geometry linked." nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Sets the vertical offset.The offset is relative to the linked geometry, or in the entity Y direction if there is no geometry linked." nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Edit comments" strDesc="Action: " nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.daly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Action: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Show Edit Comments: " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Comment Catalogue Entry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Location geometry" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Text orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Horizontal offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Vertical offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Action: " strValue="Add comment" strDesc="Sets the execution mode of the comment manager." nEnumIndex="0" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Location geometry" strValue="No location" strDesc="Specifies what geometry to use for the location of the comment." nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text orientation" strValue="Default" strDesc="Sets the text direction of the comment.Default text direction for a point and an area is the entity X, for a line its the line direction." nEnumIndex="0" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Edit Comments: " strValue="No" strDesc="Shows the Edit Comments List after adding comments" nEnumIndex="0" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Comment Catalogue Entry" strValue="" strDesc="Adds a comment with the selected comment catalogue entry without showing the comment dialogue if a valid catalogue entry is selected." nEnumIndex="0" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Horizontal offset" dValue="0" nUnitType="0" strDesc="Sets the horizontal offset.The offset is relative to the linked geometry, or in the entity X direction if there is no geometry linked." nEnumIndex="-1" nLineNr="115" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Vertical offset" dValue="0" nUnitType="0" strDesc="Sets the vertical offset.The offset is relative to the linked geometry, or in the entity Y direction if there is no geometry linked." nEnumIndex="-1" nLineNr="119" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

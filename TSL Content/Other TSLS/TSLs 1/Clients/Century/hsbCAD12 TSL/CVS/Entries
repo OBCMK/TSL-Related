@@ -1,0 +1,96 @@
+/Applying_Nail_Spacings.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Assign Colours & hsbID to Floor Beams.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Assign Grades to Walls.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Assign Milling to Openings (Master).mcr/1.2/Mon Jul 31 18:05:25 2006//
+/Assign Milling to Openings (Slave).mcr/1.2/Mon Jul 31 18:05:25 2006//
+/Assign Sheeting Material to Zone 1 (Master).mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Assign Sheeting Material to Zone 1(Slave).mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Attach Beam to Wall - Pocket & Point Load.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/Attach Wall Information In Plan.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/BMF Column shoe D.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/BMF Column shoe ISB maxi.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/BMF U Shoe.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/BOM_Beam_Century with Shortest Length.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/BOM_Beam_Floor.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/CH CreateComponent.mcr/1.3/Mon Jul 31 18:05:25 2006//
+/CH GableLadder.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Alpine Plate and Packing.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Alpine Plate.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-AttachRigidInsulation.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Bridging.mcr/1.3/Mon Jul 31 18:05:25 2006//
+/CH-Connectors-Otype.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/CH-Connectors.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-DisplayLooseMaterial.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Ironmongrey Input.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/CH-Ironmongrey for Elements.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/CH-Ironmongrey for Loose Delivery.mcr/1.1/Mon Jul 31 18:05:25 2006//
+/CH-LabelEntities.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/CH-LooseRoofIndex.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Name2LabelAbreviationCreator.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Part Insertions.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/CH-RoofIndex.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-RoofSingleIndex.mcr/1.2/Mon Jul 31 18:05:25 2006//
+/CH-Set Material Types.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/CH-Split Joists.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/CH-Split rafters.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/CH-seatcut Master.mcr/1.2/Sat Feb 04 19:33:02 2006//
+/CH-seatcut satellite.mcr/1.3/Mon Jul 31 18:05:26 2006//
+/Calculate & show Shortest Length.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Century-CreateSoleplate(s).mcr/1.2/Mon Jul 31 18:05:26 2006//
+/Century-Lintel Packing.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Century-LooseMaterials.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/Century-Place Vent.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/Change Header ID Automatically.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Delete TSL from Elements.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/ElemInfoInPlan_Cen.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/ElemText.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Element_Text_Code_Subcode.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/Element_Text_Code_Subcode_Floor.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Floor Elemtext.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Floor Labels.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Floor Labels1.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Floor Labels_Loose.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Floor_DimBridging1.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/GR-Treated.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/GR-White.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/HSB-CopyGroupStructure.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-CreateElement.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/HSB-CreateGroupStructure.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-Dimension-Wall.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-DimensionFloor.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-Move-Header.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-MultiPointLoad.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/HSB-PointLoad.mcr/1.2/Mon Jul 31 18:05:26 2006//
+/Horzontal Length.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Input Text onto a Wall.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Layout_BOM_Sheet.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Link Elements of Beam.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Link Elements of Portal Beam.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Link Timber for ShopDrawings.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Numbers on Floor Panels.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Place Detail Text on Floors.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Place Header Information in Plan.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Place Manual 3 Stud Point Load.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Remove Jacks Above Header.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Remove Jacks under Header.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/SABREFIX_girder_truss_shoe.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/Set Beam Colour and ID.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Set Floor Beam Colour and ID.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Set Material Types.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/ShowInfoInLayout.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/Show_HSB_ID.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/SingleText.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/Steel Detailing.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/TSL_truss_clip.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/TSL_truss_clip22.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/Text Notes for Floor Panels.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/WriteInfoToElement.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/XX_Sample Simpson Connectors.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/elemtextModel.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/hsbBOM.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/hsbElementDetails.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/hsbLayoutDetails.mcr/1.1/Mon Jul 31 18:05:26 2006//
+/jiffy hanger long leg.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/jiffy hanger.mcr/1.1/Sat Feb 04 19:33:02 2006//
+/old CH-Set Material Types.mcr/1.1/Mon Jul 31 18:05:26 2006//
+D

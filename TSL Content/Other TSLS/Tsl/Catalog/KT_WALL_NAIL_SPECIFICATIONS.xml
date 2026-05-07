@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="Sheathing Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="Sheathing Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Spacing" dValue="2" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Stud Pack Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Spacing " dValue="2" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply Sheathing Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="12" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Framing Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Sheathing Orientation" strValue="None" strDesc="" nEnumIndex="0" nLineNr="18" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Staggered" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Apply Stud Pack Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Nail Pattern" strValue="Staggerd" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Apply Plate Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="44" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Nail Type " strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Nail Pattern " strValue="Staggerd" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Plate Specifications"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="Sheathing Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="Sheathing Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Spacing" dValue="2" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Stud Pack Specifications"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Spacing " dValue="2" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply Sheathing Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="12" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Framing Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Sheathing Orientation" strValue="None" strDesc="" nEnumIndex="0" nLineNr="18" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Staggered" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" strCategory="Sheathing Specifications"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Apply Stud Pack Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Nail Type" strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Nail Pattern" strValue="Staggerd" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="Stud Pack Specifications"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Apply Plate Specifications" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="44" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Nail Type " strValue="8d (3 1/4&quot; x 0.113)" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Plate Specifications"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Nail Pattern " strValue="Staggerd" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Plate Specifications"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

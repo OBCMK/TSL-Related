@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>Opening text test</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Text" dValue="1.5875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset All Text-X" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset All Text-Y" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Text Height" dValue="1.5875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Scale output by" dValue="1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Display Sill Height" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sill Prefix" strValue="Sill: " strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Head Height" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Head Height Prefix" strValue="HH:" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Display Module Name" strValue="No" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Module Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Display RO" strValue="No" strDesc="" nEnumIndex="1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="RO Prefix" strValue="RO: " strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Take Opening Properties from" strValue="Framed hole" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Set To Brockport Defaults" strValue="No" strDesc="" nEnumIndex="1" nLineNr="51" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

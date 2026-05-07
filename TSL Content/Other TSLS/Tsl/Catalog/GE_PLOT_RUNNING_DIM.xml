@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>Entekra</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="  Precision" lValue="4" strDesc="" nEnumIndex="4" nLineNr="49" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="  O.C. Line Color" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="  Zone" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Offset From Element" dValue="6.35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Distribution Point Offset" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Text Heigth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Text Width Factor" dValue="0" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DISPLAY PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="DIMENSION PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Reference Point" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Side Of Beams" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Dim On Center Joists/Studs" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Dim Cripples" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Dim ROs" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  RO Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Bottom Text" strValue="C/C" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Ignor Packed Beams" strValue="No" strDesc="" nEnumIndex="1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Add Element End Points" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Units" strValue="Architectural" strDesc="" nEnumIndex="3" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Dim Anchors" strValue="No" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="  Anchor Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

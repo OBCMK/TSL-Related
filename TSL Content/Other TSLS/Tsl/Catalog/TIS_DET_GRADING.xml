@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="King stud" strValue="" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="2x4 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="2x4 - Grade" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="2x6 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="2x6 - Grade" strValue="2" strDesc="" nEnumIndex="-1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="2x8 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="2x8 - Grade" strValue="2" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Supporting beam" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="2x4 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="2x4 - Grade    " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="2x6 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="2x6 - Grade    " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="2x8 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="2x8 - Grade    " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Jack over opening" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="2x4 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="2x4 - Grade  " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="2x6 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="2x6 - Grade  " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="2x8 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="2x8 - Grade  " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Jack under opening" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="2x4 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="2x4 - Grade     " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="2x6 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="2x6 - Grade     " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="2x8 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="2x8 - Grade     " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="2x4 - Material " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="2x4 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="2x6 - Material " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="2x6 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="2x8 - Materia l" strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="2x8 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Sills" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="2x4 - Material      " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="2x4 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="2x6 - Material      " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="2x6 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="2x8 - Material      " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="2x8 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="Cripple stabilizers" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="1x4 - Material  " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="1x4 - Grade  " strValue="3" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="1x6 - Material  " strValue="PONDPINE" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="1x6 - Grade  " strValue="0" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="47" strName="1x8 - Material  " strValue="PONDPINE" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="48" strName="1x8 - Grade  " strValue="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="49" strName="Extra feature" strValue="" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="King stud" strValue="" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="2x4 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="2x4 - Grade" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="2x6 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="2x6 - Grade" strValue="2" strDesc="" nEnumIndex="-1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="2x8 - Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="2x8 - Grade" strValue="2" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Supporting beam" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="2x4 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="2x4 - Grade    " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="2x6 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="2x6 - Grade    " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="2x8 - Material    " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="2x8 - Grade    " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Jack over opening" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="2x4 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="2x4 - Grade  " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="2x6 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="2x6 - Grade  " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="2x8 - Material  " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="2x8 - Grade  " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Jack under opening" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="2x4 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="2x4 - Grade     " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="2x6 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="2x6 - Grade     " strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="2x8 - Material     " strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="2x8 - Grade     " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="2x4 - Material " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="2x4 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="2x6 - Material " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="2x6 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="2x8 - Materia l" strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="2x8 - Grade " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Sills" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="2x4 - Material      " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="2x4 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="2x6 - Material      " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="2x6 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="2x8 - Material      " strValue="HF" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="2x8 - Grade      " strValue="2" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="Cripple stabilizers" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="1x4 - Material  " strValue="SPF" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="1x4 - Grade  " strValue="3" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="1x6 - Material  " strValue="PONDPINE" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="1x6 - Grade  " strValue="0" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="47" strName="1x8 - Material  " strValue="PONDPINE" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="48" strName="1x8 - Grade  " strValue="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="49" strName="Extra feature" strValue="" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

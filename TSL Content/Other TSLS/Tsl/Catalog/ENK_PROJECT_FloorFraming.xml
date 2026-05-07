@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Floor Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory="FLOOR DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Floor Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Floor Type" strValue=" " strDesc="" nEnumIndex="0" nLineNr="29" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Joist Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Rimboard Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Joist Spacing" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Floor Sheathing" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Adhesive Glue" strValue="" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Floor Sheathing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="FLOOR DETAILS"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Floor Edge Nail Spacing" dValue="0" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory="FLOOR DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Floor Field Nail Spacing" dValue="0" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Floor Type" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Joist Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Rimboard Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Joist Spacing" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Floor Sheathing" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Adhesive Glue" strValue="" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="FLOOR DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Floor Sheathing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="FLOOR DETAILS"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

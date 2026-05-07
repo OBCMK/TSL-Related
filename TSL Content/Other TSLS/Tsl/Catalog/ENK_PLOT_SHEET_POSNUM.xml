@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="17" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="4" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="3" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Vertical Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Horizontal Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="17" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="4" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="3" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Vertical Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Horizontal Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="-1" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Vertical Offset" strValue="1.5" strDesc="Vertical Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Horizontal Offset" strValue="1.5" strDesc="Horizontal Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="Use zone index" strDesc="Zones to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="Text Size. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Vertical Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Horizontal Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

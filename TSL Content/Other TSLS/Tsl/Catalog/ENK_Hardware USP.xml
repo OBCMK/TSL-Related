@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Display"/>
+<PROPINT nVersion="1" nIndex="9" strName="Text Height" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Ship Loose" strDesc="" nEnumIndex="1" nLineNr="13" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="USP" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Select Item" strValue="3x10 MT20 " strDesc="" nEnumIndex="3" nLineNr="23" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Note" strValue="Thisis my Noteeeee" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="View Direction" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="34" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Write Direction" strValue="0" strDesc="" nEnumIndex="0" nLineNr="38" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="41" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Show on Elevation" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="50" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show on Plan" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show on 3D" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="56" strCategory="Display Position"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Display"/>
+<PROPINT nVersion="1" nIndex="9" strName="Text Height" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Shop Install" strDesc="" nEnumIndex="0" nLineNr="13" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="USP" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Select Item" strValue="15/24 1-1/8 STD Tension Connector Kit" strDesc="" nEnumIndex="1" nLineNr="23" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Note" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="View Direction" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="34" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Write Direction" strValue="0" strDesc="" nEnumIndex="0" nLineNr="38" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="41" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Show on Elevation" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="50" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show on Plan" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show on 3D" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="56" strCategory="Display Position"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Display"/>
+<PROPINT nVersion="1" nIndex="9" strName="Text Height" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Shop Install" strDesc="" nEnumIndex="0" nLineNr="13" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="USP" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Select Item" strValue="1/2in x 6in Screw Bolts" strDesc="" nEnumIndex="0" nLineNr="23" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Note" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="30" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="View Direction" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="34" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Write Direction" strValue="0" strDesc="" nEnumIndex="0" nLineNr="38" strCategory="Display Notes"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="41" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Show on Elevation" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="50" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show on Plan" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" strCategory="Display Position"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show on 3D" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="56" strCategory="Display Position"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

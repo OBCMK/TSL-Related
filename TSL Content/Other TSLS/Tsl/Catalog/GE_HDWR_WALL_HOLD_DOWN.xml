@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ION test</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color index for my beams" lValue="3" strDesc="My beams are colored with the color defined by the index. Color -1 means the color of this TSL instance." nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical Offset" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Connector to use" strValue="HDU14-SDS2.5 SIMPSON" strDesc="" nEnumIndex="8" nLineNr="112" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Side to place connector" strValue="Bottom Right" strDesc="" nEnumIndex="1" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Stretch beams" strValue="Yes" strDesc="During generate construction stretch my vertical beams to the generated top and bottom plates." nEnumIndex="0" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Erase intersecting beams" strValue="No" strDesc="During generate construction erase the generated beams that have an intersection with my beams." nEnumIndex="1" nLineNr="120" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Notes" strValue="Your notes here" strDesc="" nEnumIndex="-1" nLineNr="135" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color index for my beams" lValue="3" strDesc="My beams are colored with the color defined by the index. Color -1 means the color of this TSL instance." nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical Offset" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Connector to use" strValue="HDU4-SDS2.5 SIMPSON" strDesc="" nEnumIndex="10" nLineNr="112" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Side to place connector" strValue="Bottom Left" strDesc="" nEnumIndex="0" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Stretch beams" strValue="Yes" strDesc="During generate construction stretch my vertical beams to the generated top and bottom plates." nEnumIndex="0" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Erase intersecting beams" strValue="Yes" strDesc="During generate construction erase the generated beams that have an intersection with my beams." nEnumIndex="0" nLineNr="120" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color index for my beams" lValue="3" strDesc="My beams are colored with the color defined by the index. Color -1 means the color of this TSL instance." nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Connector to use" strValue="HTT4 USP" strDesc="" nEnumIndex="19" nLineNr="112" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Side to place connector" strValue="Bottom Right" strDesc="" nEnumIndex="1" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Stretch beams" strValue="Yes" strDesc="During generate construction stretch my vertical beams to the generated top and bottom plates." nEnumIndex="0" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Erase intersecting beams" strValue="Yes" strDesc="During generate construction erase the generated beams that have an intersection with my beams." nEnumIndex="0" nLineNr="120" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="126" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color index for my beams" lValue="3" strDesc="My beams are colored with the color defined by the index. Color -1 means the color of this TSL instance." nEnumIndex="-1" nLineNr="126" />
+    <PROPINT nVersion="1" nIndex="7" strName="Fasteners Quantity" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Side to place connector" strValue="Bottom Left" strDesc="" nEnumIndex="0" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Stretch beams" strValue="Yes" strDesc="During generate construction stretch my vertical beams to the generated top and bottom plates." nEnumIndex="0" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Erase intersecting beams" strValue="Yes" strDesc="During generate construction erase the generated beams that have an intersection with my beams." nEnumIndex="0" nLineNr="116" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hold Down Type" strValue="HTT4 SIMPSON" strDesc="" nEnumIndex="0" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Fasteners Type" strValue="0.148 x 1 1/2&quot;" strDesc="" nEnumIndex="0" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Installation Options" strValue="Fully Installed" strDesc="" nEnumIndex="0" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="111" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Number of columns" lValue="3" strDesc="     Number of columns" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Number of rows" lValue="3" strDesc="     Number of rows" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Show only those details (; seperated list)" strValue="" strDesc="     Show only those details (; seperated list)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hide those details (; seperated list)" strValue="" strDesc="     Hide those details (; seperated list)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Filter beams with beamcode for section" strValue="" strDesc="     Filter beams with beamcode for section" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Matrix" strValue="" strDesc="Matrix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Style" strValue="" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Representation type" strValue="As drawn" strDesc="     Representation type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Prefix blockname" strValue="Detail-" strDesc="     Prefix blockname" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Horizontal alignment block" strValue="Left" strDesc="     Horizontal alignment block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Vertical alignment block" strValue="Bottom" strDesc="     Vertical alignment block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Standard" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style position number" strValue="Standard" strDesc="     Dimension style position number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Show position number" strValue="Yes" strDesc="     Show position number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Viewport layer" strValue="Defpoints" strDesc="     Viewport layer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Detailname layer" strValue="" strDesc="     Detailname layer" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Distance to next detail (horizontal)" dValue="2540" nUnitType="0" strDesc="     Distance to next detail (horizontal)" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Distance to next detail (vertical)" dValue="2540" nUnitType="0" strDesc="     Distance to next detail (vertical)" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Distance to next viewport (horizontal)" dValue="254" nUnitType="0" strDesc="     Distance to next viewport (horizontal)" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Distance to next viewport (vertical)" dValue="254" nUnitType="0" strDesc="     Distance to next viewport (vertical)" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Scale" dValue="25.4" nUnitType="0" strDesc="     Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Number of columns" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Number of rows" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="91" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Scale" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="102" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Distance to next detail (horizontal)" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Distance to next detail (vertical)" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Distance to next viewport (horizontal)" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Distance to next viewport (vertical)" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Show only those details (; seperated list)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hide those details (; seperated list)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Show position number" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="103" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style position number" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Matrix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Filter beams with beamcode for section" strValue="" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Representation type" strValue="As drawn" strDesc="" nEnumIndex="0" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Prefix blockname" strValue="Detail-" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Horizontal alignment block" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Vertical alignment block" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="99" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Viewport layer" strValue="Defpoints" strDesc="" nEnumIndex="-1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Detailname layer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="105" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

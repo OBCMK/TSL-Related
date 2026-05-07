@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Entakra Beam Names</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Over Opening" strValue="Header Cripple" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Under Opening" strValue="Sill Cripple" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cripple Stud" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="170" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Transom" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="King Stud" strValue="King Stud" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sill" strValue="Window Sill" strDesc="" nEnumIndex="-1" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Left" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Right" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="TopPlate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Left" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud Right" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header" strValue="Header Cap" strDesc="Leave Empty to use name set in details" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Brace" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Locating Plate" strValue="Locating Plate" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="SolePlate" strValue="Very Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="197" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="No" strDesc="Set the information field if it doesnt have any" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="Very Top Plate" strDesc="" nEnumIndex="-1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Vent" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="No" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="0" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Angle Fillet" strValue="ANGLE FILLET" strDesc="" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="154" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Entekra Wall Beams</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Over Opening" strValue="Header Cripple" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Under Opening" strValue="Sill Cripple" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cripple Stud" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="170" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Transom" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="King Stud" strValue="King Stud" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sill" strValue="Window Sill" strDesc="" nEnumIndex="-1" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Left" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Right" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="TopPlate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Left" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud Right" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header" strValue="Header Cap" strDesc="Leave Empty to use name set in details" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Brace" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Locating Plate" strValue="Locating Plate" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="SolePlate" strValue="Very Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="197" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="No" strDesc="Set the information field if it doesnt have any" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="Very Top Plate" strDesc="" nEnumIndex="-1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Vent" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="No" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="0" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Angle Fillet" strValue="ANGLE FILLET" strDesc="" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="154" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Over Opening" strValue="LINTOL PACKERS" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Under Opening" strValue="SILL STUDS" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cripple Stud" strValue="CRIPPLE" strDesc="" nEnumIndex="-1" nLineNr="170" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Transom" strValue="TRANSOM" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="King Stud" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sill" strValue="SILL" strDesc="" nEnumIndex="-1" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Left" strValue="TOP PLATE" strDesc="" nEnumIndex="-1" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Right" strValue="TOP PLATE" strDesc="" nEnumIndex="-1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="TopPlate" strValue="TOP PLATE" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="BOTTOM PLATE" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Blocking" strValue="BLOCKING" strDesc="" nEnumIndex="-1" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="CRIPPLE" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Left" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud Right" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header" strValue="LINTOL" strDesc="Leave Empty to use name set in details" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Brace" strValue="BRACE" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Locating Plate" strValue="LOCATING PLATE" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Packer" strValue="PACKER" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="SolePlate" strValue="SOLEPLATE" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="197" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="Yes" strDesc="Set the information field if it doesnt have any" nEnumIndex="1" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="VERY TOP PLATE" strDesc="" nEnumIndex="-1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Vent" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="1" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="Yes" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="X;" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Angle Fillet" strValue="ANGLE FILLET" strDesc="" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="154" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Jack Over Opening" strValue="Header Cripple" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Under Opening" strValue="Sill Cripple" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cripple Stud" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="170" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Transom" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="King Stud" strValue="King Stud" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sill" strValue="Window Sill" strDesc="" nEnumIndex="-1" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Angled TopPlate Left" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Right" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="TopPlate" strValue="Top Plate" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Supporting Beam" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Stud" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Stud Left" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud Right" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Header" strValue="Header Cap" strDesc="Leave Empty to use name set in details" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Brace" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Locating Plate" strValue="Locating Plate" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="SolePlate" strValue="Very Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="197" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="No" strDesc="Set the information field if it doesnt have any" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="Very Top Plate" strDesc="" nEnumIndex="-1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Vent" strValue="VENT" strDesc="" nEnumIndex="-1" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="No" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="0" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="DF" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Angle Fillet" strValue="ANGLE FILLET" strDesc="" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="154" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

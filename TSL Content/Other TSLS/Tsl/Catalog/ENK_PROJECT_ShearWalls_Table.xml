@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Oakwood Apts Shearwall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="Dim Style" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Engineer" strValue="Miller Consulting Engineers" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Engineering Drawing No." strValue="" strDesc="Engineering Drawing No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Option Number" strValue="2" strDesc="Option Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Level Reference" strValue="A - Base AB" strDesc="Shear Wall Level Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shear Wall Reference" strValue="A" strDesc="Shear Wall Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hold Down Type &amp; Centers" strValue="5/8&quot;d x 7&quot; AB @ 48&quot;o.c" strDesc="Hold Down Type &amp; Centers" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sheathing Material" strValue="OSB" strDesc="Sheathing Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Thickness" strValue="15/32" strDesc="Sheathing Thickness" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate Detail" strValue="Bottomplate - 2x Treated" strDesc="Bottom Plate Detail" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimal Sheathing Width" dValue="406.4" nUnitType="0" strDesc="Minimal Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Edge Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Field Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="Dim Style" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Engineer" strValue="Harris &amp; Sloan" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Engineering Drawing No." strValue="HS19474" strDesc="Engineering Drawing No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Option Number" strValue="24" strDesc="Option Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Level Reference" strValue="A Slab CDX" strDesc="Shear Wall Level Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shear Wall Reference" strValue="B" strDesc="Shear Wall Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hold Down Type &amp; Centers" strValue="5/8&quot; AB @ 48&quot; O/C" strDesc="Hold Down Type &amp; Centers" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sheathing Material" strValue="Plywood (CDX)" strDesc="Sheathing Material" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Thickness" strValue="Default" strDesc="Sheathing Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate Detail" strValue="Bottomplate - 2x Treated" strDesc="Bottom Plate Detail" nEnumIndex="10" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimal Sheathing Width" dValue="406.4" nUnitType="0" strDesc="Minimal Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Edge Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Field Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Spanos - Alder Creek</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="Dim Style" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Engineer" strValue="Harris &amp; Slone" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Engineering Drawing No." strValue="S1.2" strDesc="Engineering Drawing No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Option Number" strValue="11" strDesc="Option Number" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Level Reference" strValue="12 - Floor Blocking" strDesc="Shear Wall Level Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shear Wall Reference" strValue="12" strDesc="Shear Wall Reference" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hold Down Type &amp; Centers" strValue="(2) Rows 6&quot; SDWC @ 6&quot; OC" strDesc="Hold Down Type &amp; Centers" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sheathing Material" strValue="OSB" strDesc="Sheathing Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Thickness" strValue="15/32" strDesc="Sheathing Thickness" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate Detail" strValue="Bottomplate - 3x" strDesc="Bottom Plate Detail" nEnumIndex="12" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimal Sheathing Width" dValue="406.4" nUnitType="0" strDesc="Minimal Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="Edge Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Field Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Engineer" strValue="KPFF" strDesc="" nEnumIndex="-1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Engineering Drawing No." strValue="S7.11" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Option Number" strValue="1" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Level Reference" strValue="Test" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Shear Wall Reference" strValue="B" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hold Down Type &amp; Centers" strValue="1/4&quot; x 4 1/2&quot; SDS @ 8&quot; O/C" strDesc="" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sheathing Material" strValue="OSB Struct1" strDesc="" nEnumIndex="1" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Thickness" strValue="3/8" strDesc="" nEnumIndex="3" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Bottom Plate Detail" strValue="Bottomplate - 2x" strDesc="" nEnumIndex="8" nLineNr="165" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="159" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimal Sheathing Width" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

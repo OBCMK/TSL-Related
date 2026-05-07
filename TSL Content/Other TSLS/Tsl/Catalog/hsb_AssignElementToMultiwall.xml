@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence Number" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="29"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Enter the prefix number" strValue="1" strDesc="" nEnumIndex="-1" nLineNr="26"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="27"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence Number" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="29"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Enter the prefix number" strValue="2" strDesc="" nEnumIndex="-1" nLineNr="26"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="27"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

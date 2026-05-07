@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="161" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="1" strName="Custom Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color visible section" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Visible sections"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Standard section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="41" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Opening section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="44" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Custom section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="47" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="No-plot layer name" strValue="G-Anno-View" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Visualize sections" strValue="No" strDesc="" nEnumIndex="1" nLineNr="60" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line type visible section" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="64" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Offset visible sections from" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Visible sections"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="161" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="1" strName="Custom Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color visible section" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Visible sections"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Standard section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="41" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Opening section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="44" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Custom section depth" dValue="500" nUnitType="0" strDesc="Depth can be adjusted through the context menu" nEnumIndex="-1" nLineNr="47" strCategory="Sections"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="No-plot layer name" strValue="G-Anno-View" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Visualize sections" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="60" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line type visible section" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="64" strCategory="Visible sections"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Offset visible sections from" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Visible sections"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

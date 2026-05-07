@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="X-Dimline Seat Cuts" strValue="two points" strDesc="Influences the dimpoints on a potential seat cut." nEnumIndex="0" nLineNr="305" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="X-Dimline Lap Joints" strValue="two points" strDesc="Influences the dimpoints on a potential lap joint." nEnumIndex="0" nLineNr="308" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hatch Lap Joint" strValue="No" strDesc="Hatches a lap joint in the perpendicular view to the viewing direction The pattern and the color of the  hatch can be set in the hatch settings of the layout override." nEnumIndex="0" nLineNr="309" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Seat depth" strValue="at beam head" strDesc="Displays the depth of any seat in the appropriate view" nEnumIndex="0" nLineNr="306" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Obholz" strValue="Do not show" strDesc="" nEnumIndex="0" nLineNr="300" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Preferred Viewing Direction of X-Dimline" strValue="Default, can vary from tool properties" strDesc="Sets the preferred side of the dimension in X-Direction of the beam" nEnumIndex="0" nLineNr="299" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Stereotype Depth Housings" strValue="" strDesc="Defines the Name of Stereotype for any Housing" nEnumIndex="-1" nLineNr="311" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show all in one dimline on left side" strValue="No" strDesc="The dimpoints will be collected to a stereotype called LeftStart As this option can be set on beam level (sd_BmXX)other tools might collect their dimpoints to the same dimline. The result will be dimline which consists of all tooling dimpoints on this side of the beam. If the option &apos;DimFromStartEndLength&apos; is enabled two dimlines on the referenced side will be created. The stereotype which is used for the second dimline is called &apos;EndLeft&apos; or &apos;EndRight&apos;" nEnumIndex="0" nLineNr="301" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show all in one dimline on right side" strValue="No" strDesc="The dimpoints will be collected to a stereotype called RightStart As this option can be set on beam level (sd_BmXX)other tools might collect their dimpoints to the same dimline. The result will be dimline which consists of all tooling dimpoints on this side of the beam. If the option &apos;DimFromStartEndLength&apos; is enabled two dimlines on the referenced side will be created. The stereotype which is used for the second dimline is called &apos;EndLeft&apos; or &apos;EndRight&apos;" nEnumIndex="0" nLineNr="302" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Add dimensions from Start and End" strValue="0" strDesc="One dimline is collecting the dimension points from the start to the middle of the beam while the second 
+		 dimline is collecting the points from the end of the beam to the middle" nEnumIndex="-1" nLineNr="303" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Set Japanese Style" strValue="No" strDesc="Sets various japanese dimensioning and symbol settings." nEnumIndex="0" nLineNr="312" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show 6 Sides" strValue="No" strDesc="The collection of the dimpoints will be done for each possible viewing direction" nEnumIndex="0" nLineNr="313" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show Compass Views" strValue="No" strDesc="The main viewing directions will be replaced by the viewing direction which are most aligned with the corresponding side of the beam. The substitution is done in the sequence East = -World X, North = -World Y, West = World X, South = World Y. If the flag show6Sides is disabled only East and North are displayed. This option applies only for a beam which axis is parallel to World Z." nEnumIndex="0" nLineNr="314" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Color of Markings" strValue="16" strDesc="" nEnumIndex="-1" nLineNr="315" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Hide Angular Dimensions" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="316" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Hide Tools" strValue="none" strDesc="" nEnumIndex="0" nLineNr="307" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

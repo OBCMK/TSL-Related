@@ -1,0 +1,114 @@
+#tslTranslation Version 1.4
+#Date: 1-2-2005 9:33:24
+Anchor Type;Anker type
+Select an element;Selecteer een element
+Select an insert point;Selecteer een invoegpunt
+Distance to edge;Afstand tot rand
+Centre spacing;H.O.H. maat
+Select a point for the height;Selecteer een punt voor de hoogte
+M10 x 180;M10 x 180
+M10 x 200;M10 x 200
+M10 x 220;M10 x 220
+M10 x 240;M10 x 240
+M10 x 260;M10 x 260
+M10 x 280;M10 x 280
+M10 x 300;M10 x 300
+M12 x 320;M12 x 320
+M12 x 340;M12 x 340
+Volgplaat 40x40x3;Volgplaat 40x40x3
+Volgplaat 50x100x8;Volgplaat 50x100x8
+Volgplaat ø35 mm;Volgplaat ø35 mm
+Name;Naam
+Amount;Aantal
+Text heigth;Teksthoogte
+Color;Kleur
+Add to element;Toevoegen aan element
+Table header;Tabel titel
+Select upper left point of rectangle;Selecteer rechter bovenhoek
+Select the viewport from which the element is taken;Selecteer de viewport waar het element in staat
+Select a beam;Selecteer een balk
+Select second beam;Selecteer 2de balk
+Select a side;Selecteer een kant
+Number of BMF-Anchors;Aantal BMF-Beugels
+Diameter;Diameter
+Overrule diameter;Overschrijf diameter
+Select a position;Selecteer een positie
+Roof is placed vertical;Dak is verticaal
+Opening has too much overlap with beam. (Max 0.5 * beamheight.);Opening heeft te veel overlap met de balk. (maximaal de halve balkhoogte)
+Beamcode is not valid 1.;Balkcode is niet geldig 1
+Beamcode is not valid 2.;Balkcode is niet geldig 2
+PVC-BUIS;
+Length (per 50 mm);Lengte (per 50 mm)
+Width;Breedte
+Dimension style;Maatvoeringsstijl
+Select center point;Selecteer het middelpunt
+DPC-SLABBE;
+Number of wall sockets.;Aantal wandcontactdozen
+Height;Hoogte
+Angle;Hoek
+Front side;Voorkant
+Back side;Achterkant
+Side;Kant
+Electric cord;Elektrische leiding
+Extra length electric cord;Overlengte elektrische leiding
+Below;Onderkant
+Above;Bovenkant
+Side of electric cord in element;Kant van elektrische leiding in element
+Left;Linkerkant
+Bottom;Onderkant
+Right;Rechterkant
+Top;Bovenkant
+Side of electric cord in wcd;Kant van elektrische leiding in wcd
+The combination: \"Side of electric cord in wcd = Bottom\" and \"Side of electric cord in element = Above\" is not valid.\nSide of electric cord in wcd is set to: Top.;
+The combination: \"Side of electric cord in wcd = Top\" and \"Side of electric cord in element = Below\" is not valid.\nSide of electric cord in wcd is set to: Bottom.;
+Select an insertion point;Selecteer een invoegpunt
+ELEKTRADOOS;
+ELEKTRALEIDING;
+Hoist anchor;Hijanker
+Hoist rope;Hijstouw
+Hoist Type left;Hijsvoorziening links
+Hoist Type right;Hijsvoorziening rechts
+HIJSSTRIP;
+SLOTBOUT;
+HIJSTOUW;
+Length (per 100 mm);Lengte (per 100 mm)
+Quality [pounds];Kwaliteit (ponds)
+LOOD-SLABBE;
+Distance dimension line to element;Afstand maatlijn tot element
+Distance between dimlines;Afstand tussen maatlijnen
+Distance text;Afstand text tot maatlijn
+Select a viewport.;Selecteer een viewport
+SW-Anchor A;SW-Anker A
+SW-Anchor B;SW-Anker B
+SW-Anchor C;SW-Anker C
+SW-Anchor D;SW-Anker D
+SW-Anchor E;SW-Anker E
+Groin;Ribbe
+Zone 1;Zone 1
+Zone 2;Zone 2
+Zone 3;Zone 3
+Zone 4;Zone 4
+Zone 5;Zone 5
+Zone 6;Zone 6
+Zone 7;Zone 7
+Zone 8;Zone 8
+Zone 9;Zone 9
+Zone 10;Zone 10
+Total length;Totaalmaat
+Opening;Opening
+Heater beams;Achterhout
+SW-Elektra;SW-Elektra
+SW-Hijsvoorziening;SW-Hijsvoorziening
+Rafters;Sporen
+Center spacing rafters;H.O.H. Sporen
+Select insertion point for m2 element, beams and opening.;Selecteer invoegpunt voor m2 element, balken en opening
+Center spacing studs;H.O.H. Stijlen
+Square meters element:;M2 Element
+Square meters timbers:;M2 Hout
+Square meters opening:;M2 Opening
+Type;Type
+Thickness;Dikte
+Length 1;Lengte 1
+Length 2;Lengte 2
+SCHOORSTEENBEUGEL;
+;

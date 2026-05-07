@@ -1,0 +1,228 @@
+D/BMF////
+D/GH////
+D/LOG////
+D/Panel////
+D/Simpson////
+/Applying_Nail_Spacings.mcr/1.2/Mon Aug 30 13:43:35 2004//
+/Assign Colours to Beams.mcr/1.1/Mon Oct 11 21:52:36 2004//
+/Assign Grades to Timbers.mcr/1.2/Tue Apr 11 11:15:43 2006//
+/BMF Balkenschuh.mcr/1.8/Mon Feb 15 17:27:15 2010//
+/BMF Balkenträger.mcr/1.4/Mon Feb 15 17:27:19 2010//
+/BMF Column shoe D.mcr/1.1/Wed Mar 15 11:12:44 2006//
+/BMF Column shoe ISB maxi.mcr/1.1/Wed Mar 15 11:12:44 2006//
+/BMF Column shoe vertically adjustable LS type.mcr/1.1/Wed Mar 15 11:12:44 2006//
+/BMF Topverbinder EL.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BMF U Shoe.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BMF-Gerbervervinder.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BMF-Lochblech.mcr/1.2/Mon Feb 23 14:34:38 2009//
+/BMF-Sparrenpfettenanker.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BMF-Winkelverbinder _ T.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BMF-Winkelverbinder.mcr/1.1/Wed Mar 15 11:12:43 2006//
+/BOM_Beam_Numbers.mcr/1.1/Mon Oct 11 10:09:56 2004//
+/BOM_Sheet.mcr/1.1/Mon Oct 11 10:09:47 2004//
+/BeA-HVV-Typ1.mcr/1.5/Mon Feb 15 17:27:25 2010//
+/CNC_DrillElement.mcr/1.2/Sat Feb 11 18:08:48 2006//
+/CraigSpline.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/Delete all TSLs from Element.mcr/1.1/Wed Jan 12 20:56:15 2005//
+/ElectroObject.mcr/1.2/Tue Jun 21 11:06:35 2005//
+/ElektroObjekt.mcr/1.2/Mon Apr 05 15:25:54 2004//
+/ElemInfoInPlan.mcr/1.1/Tue Jun 01 16:38:19 2004//
+/ElemText.mcr/1.3/Fri Aug 13 16:12:56 2004//
+/ElemText3d.mcr/1.2/Wed Sep 23 08:54:35 2009//
+/Element Einfräsung.mcr/1.2/Tue Apr 11 11:15:43 2006//
+/ElementInfo.mcr/1.1/Thu Mar 25 15:58:42 2004//
+/Element_Text_Code_Subcode.mcr/1.2/Mon Dec 19 11:38:17 2005//
+/Elementarea.mcr/1.1/Sat May 08 09:56:25 2004//
+/ExtraDim.mcr/1.1/Thu Mar 25 15:58:42 2004//
+/Find back of studs.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/FlatCutsOnRoundLog.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/HSB-BillOfMaterial.mcr/1.1/Wed Dec 20 16:08:43 2006//
+/HSB-CreateElement.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-CreateGroupStructure.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-DRILL.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-DimElement.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-Dimension-HighWall.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-Dimension-Wall-Grip.mcr/1.1/Wed Nov 15 16:45:15 2006//
+/HSB-Dimension-Wall.mcr/1.4/Wed Dec 20 16:08:43 2006//
+/HSB-Dimension-Windows.mcr/1.1/Fri Nov 26 16:45:42 2004//
+/HSB-DimensionFloor.mcr/1.2/Thu Jan 08 16:49:01 2009//
+/HSB-FlatStud.mcr/1.1/Thu Jan 08 16:49:01 2009//
+/HSB-Hatch.mcr/1.1/Fri Feb 06 14:13:11 2009//
+/HSB-Ladder.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-Lifting.mcr/1.1/Thu Jan 08 16:49:01 2009//
+/HSB-Mark Beam.mcr/1.1/Mon Dec 19 11:38:17 2005//
+/HSB-Mark-Beams.mcr/1.3/Mon Dec 19 11:38:17 2005//
+/HSB-MultipleStuds.mcr/1.1/Thu Jan 08 16:49:01 2009//
+/HSB-Topplate.mcr/1.1/Tue Nov 02 10:56:42 2004//
+/HSB_Sheet_Text_Dia.mcr/1.1/Tue Aug 10 17:25:34 2004//
+/HeadSlot.mcr/1.1/Wed Feb 24 15:08:47 2010//
+/HipRafterBirdsmouth.mcr/1.2/Mon Jan 12 12:46:47 2009//
+/IdeFix.mcr/1.2/Mon Feb 15 17:27:29 2010//
+/Jane-TU.mcr/1.4/Fri Apr 16 16:06:34 2010//
+/Kamin.mcr/1.1/Thu May 27 19:10:19 2004//
+/Layout Minidomain.mcr/1.6/Mon Feb 23 14:34:38 2009//
+/Layout Stückliste.mcr/1.1/Sat May 08 09:56:25 2004//
+/Layout diagonale Plattenbemassung.mcr/1.1/Fri Oct 29 10:49:46 2004//
+/Layout_Dim_Beam_Longest_length.mcr/1.1/Wed Aug 25 15:55:48 2004//
+/Layout_Element_Text.mcr/1.2/Mon Sep 27 13:37:28 2004//
+/Layout_ShowElemInformation.mcr/1.1/Thu May 27 14:09:36 2004//
+/Layout_ShowElemNumber.mcr/1.1/Tue Aug 10 17:25:34 2004//
+/Layout_ShowElemSubType.mcr/1.1/Thu May 27 14:09:36 2004//
+/Markierung OK.Bauteile.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/Markierung.mcr/1.1/Sat May 08 09:56:25 2004//
+/Merk NHT Type H.mcr/1.1/Fri Feb 16 14:36:35 2007//
+/Merk Stützenfuss.mcr/1.5/Mon Feb 15 17:27:35 2010//
+/Opening Sawlines.mcr/1.1/Fri Oct 29 10:49:45 2004//
+/Plattenzonen zuordnen.mcr/1.1/Mon Oct 11 15:53:51 2004//
+/RafterRidgeArcHousing.mcr/1.1/Tue Apr 11 11:15:43 2006//
+/RidgeRafterShoulder.mcr/1.1/Tue Apr 11 11:15:43 2006//
+/Rothoblass ALU.mcr/1.1/Thu Apr 01 13:35:44 2010//
+/SABREFIX GirderTrussShoe.mcr/1.1/Tue Apr 11 11:15:43 2006//
+/Set Beam Colour and ID.mcr/1.2/Thu Oct 14 14:18:00 2004//
+/Sherpa-Verbinder.mcr/1.3/Mon Feb 15 17:27:40 2010//
+/Show_HSB_ID.mcr/1.1/Mon Aug 16 15:26:21 2004//
+/Show_TSL_attached.mcr/1.1/Thu Dec 16 13:45:08 2004//
+/Simpson StrongTie - Adjustable Pitch Connector.mcr/1.1/Fri Feb 16 14:36:35 2007//
+/Simpson StrongTie - I-Joist Hanger.mcr/1.1/Fri Feb 16 14:36:35 2007//
+/Simpson StrongTie - ITB Backer Free Connector.mcr/1.2/Tue Apr 11 11:15:43 2006//
+/Sonderfenster.mcr/1.1/Thu May 27 19:10:19 2004//
+/Stellbrett Verteilung.mcr/1.4/Mon Oct 11 15:53:51 2004//
+/Stellbrett.mcr/1.5/Tue Apr 11 11:15:43 2006//
+/Stellbrett.zip/1.1/Fri Oct 29 10:49:45 2004//
+/T-Anschluss Stahlträger.mcr/1.4/Mon Feb 15 17:27:46 2010//
+/T-Einfräsung.mcr/1.4/Mon Feb 15 17:27:52 2010//
+/TSL_MatchProps.mcr/1.1/Tue Mar 25 18:22:45 2008//
+/Template 1 Element.mcr/1.2/Wed Aug 09 13:17:53 2006//
+/TirolerFachwerk-T.mcr/1.4/Fri Apr 16 16:06:35 2010//
+/TirolerFachwerk-X.mcr/1.2/Wed Aug 09 13:17:53 2006//
+/WandMarkierung.mcr/1.1/Fri Oct 29 10:49:44 2004//
+/WandMarkierung2.mcr/1.1/Fri Oct 29 10:49:44 2004//
+/_hsbArea.mcr/1.1/Wed Mar 15 11:12:52 2006//
+/addSheetingToGroupZone.mcr/1.2/Mon Jun 19 11:07:20 2006//
+/anchorBeamToRoofPlane.mcr/1.1/Mon Aug 23 18:20:38 2004//
+/behaveAsOne.mcr/1.1/Mon Aug 23 18:20:38 2004//
+/change_grade.mcr/1.1/Fri Jul 02 20:29:47 2004//
+/hsb-AreaOfZone (Model).mcr/1.1/Mon Dec 19 11:38:17 2005//
+/hsbBOM.mcr/1.29/Mon Feb 15 17:27:53 2010//
+/hsbCAD CreateFreeElement.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbCAD Element-Einfräsung.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbCAD Layout-Bemassung.mcr/1.5/Tue Oct 02 11:59:42 2007//
+/hsbCAD Multi-Wandknoten.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbCAD MultiElementConnector.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbCAD Wandverankerung.mcr/1.4/Mon Feb 15 17:27:59 2010//
+/hsbCAD_Layout_Panels_Dimension.mcr/1.1/Wed Aug 29 10:03:50 2007//
+/hsbCAD_Multi Point Load.mcr/1.1/Mon May 25 10:33:09 2009//
+/hsbCAD_Point Load.mcr/1.1/Mon May 25 10:33:09 2009//
+/hsbCombiDrill.mcr/1.3/Tue Nov 07 14:54:51 2006//
+/hsbConvertSip2Beam.mcr/1.1/Wed Aug 29 10:03:50 2007//
+/hsbCreateSubElement.mcr/1.1/Thu Jan 21 16:45:48 2010//
+/hsbDemoNailPlate.mcr/1.1/Fri Feb 16 14:36:35 2007//
+/hsbDemoShopDrawing TSL.mcr/1.2/Tue Oct 02 11:59:42 2007//
+/hsbDensityDefinition.mcr/1.1/Thu Oct 12 14:14:34 2006//
+/hsbDrillBeam.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/hsbElektro 2008.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/hsbElektro Symbol.mcr/1.1/Fri Oct 29 10:49:46 2004//
+/hsbElektro Typ1.mcr/1.8/Fri Feb 16 14:36:35 2007//
+/hsbElektro Typ2.mcr/1.1/Fri Oct 29 10:49:46 2004//
+/hsbElektro Typ3.mcr/1.4/Thu Dec 06 08:38:12 2007//
+/hsbElementDetails.mcr/1.3/Tue Apr 11 11:15:43 2006//
+/hsbExcelOutput.mcr/1.1/Thu Jan 21 16:45:48 2010//
+/hsbExtendedElementData.mcr/1.7/Mon Feb 15 17:28:21 2010//
+/hsbExtraDetails.mcr/1.1/Mon Apr 04 09:59:50 2005//
+/hsbFräslinie.mcr/1.3/Thu Sep 07 08:39:31 2006//
+/hsbFührungsbeschriftung.mcr/1.1/Wed Mar 15 11:12:26 2006//
+/hsbGewichtsdefinition.mcr/1.1/Wed Mar 15 11:12:26 2006//
+/hsbHalfCut.mcr/1.3/Fri Apr 16 16:06:36 2010//
+/hsbInsulationHatch.mcr/1.2/Mon Feb 15 17:28:23 2010//
+/hsbKamin.mcr/1.3/Fri Feb 16 14:36:35 2007//
+/hsbLayout ElementWeightVolume.mcr/1.1/Thu Oct 12 14:14:34 2006//
+/hsbLayout Stückliste.mcr/1.1/Thu May 27 19:10:20 2004//
+/hsbLayoutDetails.mcr/1.4/Mon Feb 15 17:28:23 2010//
+/hsbLiveSection R12 Dimensioning.mcr/1.1/Wed Mar 15 11:12:26 2006//
+/hsbLiveSection R12.zip/1.1/Fri Feb 16 14:36:35 2007//
+/hsbMarkerlinie.mcr/1.1/Mon Jul 24 13:58:13 2006//
+/hsbMoveRotate.mcr/1.1/Thu Oct 12 14:14:34 2006//
+/hsbMultiBeamCut.mcr/1.3/Wed May 14 11:06:12 2008//
+/hsbMultiHouse.mcr/1.9/Thu Aug 27 16:23:46 2009//
+/hsbOpeningZone.mcr/1.1/Thu Jan 21 16:45:48 2010//
+/hsbPLineRecorder.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbPolyBeamCut.mcr/1.3/Mon May 25 10:33:09 2009//
+/hsbProfileConnection.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/hsbProfileConnectionCurved.mcr/1.1/Wed May 14 11:07:45 2008/-kb/
+/hsbRP_Analysis.mcr/1.11/Fri Oct 17 19:26:52 2008//
+/hsbRP_BOM.mcr/1.2/Fri Dec 01 09:18:15 2006//
+/hsbRP_EaveArea.mcr/1.7/Fri May 25 14:06:10 2007//
+/hsbRP_Roofline.mcr/1.7/Tue Oct 02 11:59:42 2007//
+/hsbSawline.mcr/1.1/Fri Feb 16 14:36:35 2007//
+/hsbSetStand.mcr/1.1/Thu Jan 21 16:45:48 2010//
+/hsbShowAngleToWCS.mcr/1.1/Thu Aug 02 08:27:07 2007//
+/hsbShowCenterOfGravity.mcr/1.2/Fri Apr 16 16:06:39 2010/-kb/
+/hsbSperrfläche.mcr/1.3/Tue Oct 02 11:59:42 2007//
+/hsbSplitSheets.mcr/1.4/Tue Aug 04 16:18:34 2009//
+/hsbStellbrettnut.mcr/1.3/Wed Aug 12 16:11:47 2009//
+/hsbStrahlenschifter.mcr/1.1/Thu Jan 21 16:45:48 2010//
+/hsbStretchNailings.mcr/1.1/Thu Aug 02 08:27:07 2007//
+/hsbStretchToProfile.mcr/1.1/Thu Aug 02 08:27:07 2007//
+/hsbSubtractSolidFromBeam.mcr/1.1/Thu Aug 02 08:27:07 2007//
+/hsbSurfRoof.mcr/1.1/Mon May 25 10:36:00 2009//
+/hsbSymbolRecorder.mcr/1.3/Fri Oct 17 19:26:52 2008//
+/hsbSägelinie.mcr/1.4/Thu Apr 05 08:18:54 2007//
+/hsbT-Markierung.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/hsbTbl_Row.mcr/1.1/Thu Jan 08 16:49:01 2009//
+/hsbTbl_Table.mcr/1.1/Thu Jan 08 16:49:01 2009//
+/hsbTenonOnBeamcut.mcr/1.5/Fri Apr 16 16:06:40 2010//
+/hsbTileCatalogViewer.mcr/1.2/Tue Oct 02 11:59:42 2007//
+/hsbTileEdge.mcr/1.1/Wed Aug 29 10:03:50 2007//
+/hsbTileMaster.mcr/1.4/Mon May 25 10:33:09 2009//
+/hsbTileSingle.mcr/1.3/Thu Dec 06 08:38:12 2007//
+/hsbTraufschalung.mcr/1.2/Mon Feb 15 17:28:40 2010//
+/hsbTslDim.mcr/1.15/Fri Oct 09 07:09:20 2009//
+/hsbTslDummy.mcr/1.1/Wed Mar 15 11:12:07 2006//
+/hsbViewScale.mcr/1.1/Tue Mar 04 15:16:01 2008//
+/hsbWall2Post.mcr/1.1/Thu Oct 12 14:14:35 2006//
+/hsbWallBirdsmouth.mcr/1.4/Fri Feb 20 10:07:46 2009//
+/hsbWriteElementnumber2Name.mcr/1.1/Wed Aug 29 10:03:50 2007//
+/hsbX-Marking.mcr/1.3/Fri Oct 17 19:26:52 2008//
+/hsbÖffnungsstempel.mcr/1.1/Fri Dec 01 09:18:15 2006//
+/mapIO_LayerAssignment.mcr/1.1/Wed Aug 12 16:11:47 2009//
+/mapIO_TslInstAttached.mcr/1.2/Fri Oct 09 07:09:20 2009//
+/marking_nogging.mcr/1.1/Tue Aug 10 17:25:34 2004//
+/propChanger.mcr/1.1/Thu Sep 04 17:00:39 2008//
+/propChangerPerTslname.mcr/1.1/Thu Sep 04 17:00:39 2008//
+/sdBmCutBirdsmouthDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmCutClosedBirdsmouthDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmCutDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmCutRisingBirdsmouth.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmCutSeatCut.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmHexCutDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmJapaneseHipCutDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBmValleyCutDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdBm_DE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdCutCompoundDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdCutSimpleAngledDE.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/sdDiagonalSeatCut.mcr/1.1/Tue Mar 11 11:01:11 2008//
+/show only beams of a certain beamcode.mcr/1.1/Thu Oct 14 14:17:54 2004//
+/triggerAllTslsWithCertainName.mcr/1.1/Mon Feb 09 00:29:05 2009//
+/Merk Stützenfuss K1.mcr/1.1/Mon Apr 26 14:09:24 2010//
+/Rothoblaas ALU.mcr/1.1/Tue Jun 01 07:49:00 2010//
+/hsbAcisExport.mcr/1.1/Tue Jun 01 07:49:00 2010//
+/hsbLiveSection R12.mcr/1.11/Fri Jun 11 08:39:32 2010//
+D/Tutorial////
+/HSB-Dimension-Wall-Autoscale.mcr/1.1/Wed Jul 07 09:14:54 2010//
+/HSB-Gate.mcr/1.1/Wed Jul 07 09:01:05 2010//
+/HSB-PLineTool.mcr/1.1/Wed Jul 07 09:01:05 2010//
+/HSB-Pocket.mcr/1.1/Wed Jul 07 09:01:05 2010//
+/LayoutBemassung.mcr/1.13/Thu Sep 02 07:57:35 2010//
+/Layout_DIM_Elements_AutoScale.mcr/1.1/Wed Jul 07 09:14:54 2010//
+/Layout_Dim_Rough_Openings_AutoScale.mcr/1.1/Wed Jul 07 09:14:54 2010//
+/Layout_Dim_Sheets_Autoscale.mcr/1.1/Wed Jul 07 09:14:54 2010//
+/SingleText.mcr/1.3/Thu Sep 02 07:57:36 2010//
+/hsbAngledRabbet.mcr/1.1/Tue Jul 13 15:06:49 2010//
+/hsbCAD SheetToBeamConverter.mcr/1.2/Thu Sep 02 07:57:37 2010/-kb/
+/hsbDA-ConstructionDirectives.mcr/1.1/Tue Aug 24 07:03:02 2010//
+/hsbDA-EdgeRelation.mcr/1.1/Tue Aug 24 07:03:02 2010//
+/hsbDA-Opening.mcr/1.1/Tue Aug 24 07:03:02 2010//
+/hsbDimensionModule.mcr/1.3/Thu Sep 02 07:57:39 2010//
+/hsbGratleiste.mcr/1.1/Tue Aug 24 07:03:02 2010//
+/hsbLayoutDim.mcr/1.24/Thu Sep 02 07:57:43 2010/-kb/
+/hsbRaum.mcr/1.4/Thu Sep 02 07:57:45 2010//

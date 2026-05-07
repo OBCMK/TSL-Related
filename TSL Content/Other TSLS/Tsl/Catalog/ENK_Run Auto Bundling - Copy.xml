@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Auto Bundle settings" strValue="Entekra" strDesc="" nEnumIndex="0" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection" strValue="Select elements" strDesc="" nEnumIndex="0" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Distance beween auto bundlers" dValue="10160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Entity filter catalog" strValue="" strDesc="Select the catalog to filter the entities from the element" nEnumIndex="0" nLineNr="43" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Group format" strValue="@(GroupLevel1)\@(GroupLevel2)" strDesc="Specify the format of the group to where the entities should be added
+Please make sure to use \ between the different group name parts" nEnumIndex="-1" nLineNr="47" strCategory="General"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

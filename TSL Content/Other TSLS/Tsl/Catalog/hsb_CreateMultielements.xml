@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign to group" strValue="0_Project Data Tables\Project" strDesc="" nEnumIndex="0" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Grouping format" strValue="" strDesc="Specifies the format for grouping the multi-elements&#xA;@(HSB_MultiWall.Content.GroupingKey)" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single elements group" strValue="0_Project Data Tables\Project" strDesc="" nEnumIndex="0" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Groups to check" strValue="All" strDesc="Specifies whether to check all groups or just the groups from this tsl" nEnumIndex="0" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName=" Vertical offset between multielements" dValue="4000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName=" Horizontal offset between multielements" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="   Association" strValue="Automatic" strDesc="Defines the associated type." nEnumIndex="0" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="   Type" strValue="Automatic" strDesc="Defines the subtype of the lifting family." nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="   Distribution Offset" strValue="1/3" strDesc="Defines offset if more than 1 device is required. Enter a relation to the CLT dimension i.e. '1/3' or the offset itself" nEnumIndex="-1" nLineNr="196" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="   Diameter" dValue="0" nUnitType="0" strDesc="0 = automatic" nEnumIndex="-1" nLineNr="85" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="   Depth" dValue="0" nUnitType="0" strDesc="0 = automatic" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="   Interdistance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="   Edge Offset" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="99" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

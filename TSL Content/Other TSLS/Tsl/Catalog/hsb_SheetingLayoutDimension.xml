@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Zone to dimension" lValue="0" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Element" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Side of beams/sheets" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Side of delta dimensioning" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension type" strValue="Delta perpendicular" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="78" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Zone to dimension" lValue="7" strDesc="" nEnumIndex="7" nLineNr="51" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Element" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Side of beams/sheets" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Side of delta dimensioning" strValue="Below" strDesc="" nEnumIndex="1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension type" strValue="Delta parallel" strDesc="" nEnumIndex="1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Style" strValue="hsbCAD Layout Wall Elevation" strDesc="" nEnumIndex="6" nLineNr="78" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

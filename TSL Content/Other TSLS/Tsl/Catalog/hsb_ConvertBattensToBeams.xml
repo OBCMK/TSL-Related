@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>Alexanders</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="8" strDesc="" nEnumIndex="7" nLineNr="60" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="14" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="84" strCategory="Beam Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue=" Batten" strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="68" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue=" CLS" strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="72" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue=" C16" strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="76" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beam Code" strValue=" " strDesc="Set the Beam Code" nEnumIndex="-1" nLineNr="80" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Align height to Z of the element" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Party Closed</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="9" strDesc="" nEnumIndex="8" nLineNr="60" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="14" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="84" strCategory="Beam Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue=" Batten" strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="68" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue=" CLS" strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="72" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue=" C16" strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="76" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beam Code" strValue=" " strDesc="Set the Beam Code" nEnumIndex="-1" nLineNr="80" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Align height to Z of the element" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>test</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="60" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="14" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="84" strCategory="Beam Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue=" Batten" strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="68" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue=" CLS" strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="72" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue=" C16" strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="76" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beam Code" strValue=" " strDesc="Set the Beam Code" nEnumIndex="-1" nLineNr="80" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Align height to Z of the element" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="60" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="14" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="84" strCategory="Beam Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue="" strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="68" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue="" strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="72" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue="" strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="76" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beam Code" strValue="" strDesc="Set the Beam Code" nEnumIndex="-1" nLineNr="80" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Align height to Z of the element" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="52" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="-1" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue=" " strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue=" " strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue=" " strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Convert the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="52" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="-1" strDesc="Set the color of the battens, (-1) will keep the existing color" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to cut the Top of the Battens" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Name" strValue=" " strDesc="Set the name of the battens" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Material" strValue=" " strDesc="Set the material of the battens" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam Grade" strValue=" " strDesc="Set the grade of the battens" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

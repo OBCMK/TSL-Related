@@ -1,0 +1,17 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DT</author>
+    <description>Gets the coordinate system for the selected element.</description>
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>// Assign selected element to el.
+Element el = _Element[0];
+// Define coordinate system.
+CoordSys csEl = el.coordSys();
+Vector3d vx = csEl.vecX();
+Vector3d vy = csEl.vecY();
+Vector3d vz = csEl.vecZ();
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

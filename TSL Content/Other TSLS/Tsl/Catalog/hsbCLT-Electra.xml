@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Quantity" lValue="1" strDesc="Sets the amount of boxes" nEnumIndex="1" nLineNr="50" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Elevation" dValue="350" nUnitType="0" strDesc="Sets the elevation. The elevation on more than 3 vertical boxes is set to the second from top" nEnumIndex="-1" nLineNr="55" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Diameter" dValue="70" nUnitType="0" strDesc="Sets the diameter." nEnumIndex="-1" nLineNr="71" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="70" nUnitType="0" strDesc="Sets the depth." nEnumIndex="-1" nLineNr="76" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset between Installations" dValue="68" nUnitType="0" strDesc="Sets the Offset between Installations." nEnumIndex="-1" nLineNr="81" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Depth " dValue="27" nUnitType="0" strDesc="Sets the Depth of milling." nEnumIndex="-1" nLineNr="94" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Width " dValue="57" nUnitType="0" strDesc="Sets the Width of milling." nEnumIndex="-1" nLineNr="99" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="X-Offset" dValue="0" nUnitType="0" strDesc="Sets an offset in X-direction." nEnumIndex="-1" nLineNr="104" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Z-Offset" dValue="20" nUnitType="0" strDesc="Sets an offset in Z-direction. NOTE: CNC Tooling might be limited." nEnumIndex="-1" nLineNr="109" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Overshoot" dValue="20" nUnitType="0" strDesc="Sets the the overlapping of the wirechase with the outmost drill." nEnumIndex="-1" nLineNr="114" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Text Height" dValue="40" nUnitType="0" strDesc="Overrides the text size of the selected dimstyle." nEnumIndex="-1" nLineNr="140" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Tooling Shape" strValue="Drill" strDesc="Defines the shape installation tooling." nEnumIndex="0" nLineNr="61" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Alignment" strValue="Horizontal" strDesc="Sets the aligment. The elevation on more than 3 vertical boxes is set to the second from top" nEnumIndex="0" nLineNr="66" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment " strValue="bottom left" strDesc="Defines the orientation of the wirechase milling." nEnumIndex="0" nLineNr="89" strCategory="Wirechase"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Side" strValue="unchanged" strDesc="Defines the side of the wirechase milling." nEnumIndex="0" nLineNr="120" strCategory="Wirechase"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimstyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="0" nLineNr="136" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Colours" strValue="-1;3;4" strDesc="Defines symbol colors. invalid or empty will display ByBlock. Different colors can be selected by semicolon, the first entry will set plan view color, second entry sets color on element icon side, last entry defines opposite icon side color." nEnumIndex="-1" nLineNr="146" strCategory="Display"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Quantity" lValue="1" strDesc="Sets the amount of boxes" nEnumIndex="1" nLineNr="50" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Elevation" dValue="350" nUnitType="0" strDesc="Sets the elevation. The elevation on more than 3 vertical boxes is set to the second from top" nEnumIndex="-1" nLineNr="55" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Diameter" dValue="70" nUnitType="0" strDesc="Sets the diameter." nEnumIndex="-1" nLineNr="71" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="70" nUnitType="0" strDesc="Sets the depth." nEnumIndex="-1" nLineNr="76" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset between Installations" dValue="68" nUnitType="0" strDesc="Sets the Offset between Installations." nEnumIndex="-1" nLineNr="81" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Depth " dValue="27" nUnitType="0" strDesc="Sets the Depth of milling." nEnumIndex="-1" nLineNr="94" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Width " dValue="57" nUnitType="0" strDesc="Sets the Width of milling." nEnumIndex="-1" nLineNr="99" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="X-Offset" dValue="0" nUnitType="0" strDesc="Sets an offset in X-direction." nEnumIndex="-1" nLineNr="104" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Z-Offset" dValue="20" nUnitType="0" strDesc="Sets an offset in Z-direction. NOTE: CNC Tooling might be limited." nEnumIndex="-1" nLineNr="109" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Overshoot" dValue="20" nUnitType="0" strDesc="Sets the the overlapping of the wirechase with the outmost drill." nEnumIndex="-1" nLineNr="114" strCategory="Wirechase"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Text Height" dValue="40" nUnitType="0" strDesc="Overrides the text size of the selected dimstyle." nEnumIndex="-1" nLineNr="140" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Tooling Shape" strValue="Drill" strDesc="Defines the shape installation tooling." nEnumIndex="0" nLineNr="61" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Alignment" strValue="Horizontal" strDesc="Sets the aligment. The elevation on more than 3 vertical boxes is set to the second from top" nEnumIndex="0" nLineNr="66" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment " strValue="bottom left" strDesc="Defines the orientation of the wirechase milling." nEnumIndex="0" nLineNr="89" strCategory="Wirechase"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Side" strValue="unchanged" strDesc="Defines the side of the wirechase milling." nEnumIndex="0" nLineNr="120" strCategory="Wirechase"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimstyle" strValue="Enk_Blocking" strDesc="" nEnumIndex="0" nLineNr="136" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Colours" strValue="-1;3;4" strDesc="Defines symbol colors. invalid or empty will display ByBlock. Different colors can be selected by semicolon, the first entry will set plan view color, second entry sets color on element icon side, last entry defines opposite icon side color." nEnumIndex="-1" nLineNr="146" strCategory="Display"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

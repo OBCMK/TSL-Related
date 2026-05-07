@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ENK_Reset</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="3" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="3" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>xx</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stairs</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stair Settings</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="129" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Corey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="169" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="214" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra - Metalparts</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="169" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing Posnum" strDesc="" nEnumIndex="4" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="None" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="0" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="214" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="178" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM half size" strDesc="" nEnumIndex="12" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="Posnum" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="1" nLineNr="178" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="No" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Andrew.Leonard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="None" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="0" nLineNr="178" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum &amp; dimension" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="0" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="202" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_grant.bothwell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="1" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="7" strDesc="Color Posnum" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="Show Posnum Zone, 0=none" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="Drawing space" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing Posnum" strDesc="Dim Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Beam names to exclude from the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Exclude zones from BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Materials to exclude from the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum" strDesc="Group by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="Switch to Complementary Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="No" strDesc="Show Sheets in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="No" strDesc="Show Beams in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="No" strDesc="Show SIPs in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="Show Metalparts in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="No" strDesc="Show Trusses in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Shopdrawing BOM" strDesc="Dim Style Posnum" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="Joist Reference Catalogue" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="None" strDesc="Show Beam Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Allign To Beam Axis" strDesc="Beam Reference Orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="No" strDesc="Show Label Column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="Show Short Length" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="Show Angle Column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="Show Name Column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="Show Material Column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="Show Grade/Treatment Column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="Show table in two columns" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="138" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color Posnum" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="172" />
+    <PROPINT nVersion="1" nIndex="2" strName="Show Posnum Zone, 0=none" lValue="0" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Materials to exclude from the BOM" strValue="" strDesc="Please fill the materials that you dont need to be list on the BOM, use ';' if you want to filter more than 1 material" nEnumIndex="-1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style Posnum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show Beam Reference" strValue="None" strDesc="Define the orientation of the posnum, length or reference on top of the beam" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Sheets in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Beams in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show Label Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Joist Reference Catalogue" strValue="" strDesc="If using Joist References in Exporter, Enter the catalogue name" nEnumIndex="-1" nLineNr="174" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show Metalparts in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show Material Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show Grade/Treatment Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="214" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Show SIPs in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Show Trusses in the BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Show table in two columns" strValue="No" strDesc="" nEnumIndex="0" nLineNr="217" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Show Angle Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam names to exclude from the BOM" strValue="" strDesc="Please fill the beam names that you dont need to be list on the BOM, use ';' if you want to filter more than 1 name" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Beam Reference Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Exclude zones from BOM" strValue="" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Show Short Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Group by" strValue="Posnum &amp; dimension" strDesc="Groups by PosNum or Posnum &amp; dimension of entity" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Show Name Column" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="208" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

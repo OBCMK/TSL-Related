@@ -1,0 +1,20 @@
+<tslcodesnippet>
+  <description>event on insert to select one SF element</description>
+  <code>// on insert
+	if (_bOnInsert){
+		showDialog();
+		
+		// selection of element		
+		PrEntity ssEl(T("Select Element"), ElementWallSF());
+		Element el[0];
+  		if (ssEl.go())
+    		el = ssEl.elementSet();
+		if (el.length() &gt; 0)
+			_Element.append(el[0]);
+		else
+		{
+			eraseInstance();
+			return;
+		}
+	}// end on insert</code>
+</tslcodesnippet>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="showIndividualDepth" strValue="at beam head" strDesc="|Creates an individual dimline for the depth of each tool closed to tool location. Otherwise all relevant dimpoints will be collected in one dimline at the head of the beam." nEnumIndex="0" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="showIndividualWidth" strValue="at beam head" strDesc="|Creates an individual dimline for the width of each tool closed to tool location. Otherwise all relevant dimpoints will be collected in one dimline at the head of the beam." nEnumIndex="0" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="showNotchReverse" strValue="No" strDesc="Creates a reversed dimline for the notch location." nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="NotchDimMode" strValue="All" strDesc="Sets the mode which point along the x-axis will be dimensioned" nEnumIndex="0" nLineNr="85" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="showIndividualDepth" strValue="at tool" strDesc="|Creates an individual dimline for the depth of each tool closed to tool location. Otherwise all relevant dimpoints will be collected in one dimline at the head of the beam." nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="showIndividualWidth" strValue="at tool" strDesc="|Creates an individual dimline for the width of each tool closed to tool location. Otherwise all relevant dimpoints will be collected in one dimline at the head of the beam." nEnumIndex="1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="showNotchReverse" strValue="No" strDesc="Creates a reversed dimline for the notch location." nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="NotchDimMode" strValue="Center" strDesc="Sets the mode which point along the x-axis will be dimensioned" nEnumIndex="2" nLineNr="85" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

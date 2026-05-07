@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset between double connector" dValue="80" nUnitType="0" strDesc="Describes the offset between double connectors, needs to be &gt;= 80mm" nEnumIndex="-1" nLineNr="219" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Y" dValue="0" nUnitType="0" strDesc="Describes the offset of the  location of the metalpart in Y-direction" nEnumIndex="-1" nLineNr="223" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Z" dValue="0" nUnitType="0" strDesc="Describes the offset of the  location of the metalpart in Z-direction" nEnumIndex="-1" nLineNr="227" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset Screw Heads" dValue="20" nUnitType="0" strDesc="Defines the depth of the end beam lap or the offset of the sawcut." nEnumIndex="-1" nLineNr="245" strCategory="Connecting Tool"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Gap (X) " dValue="2" nUnitType="0" strDesc="Describes the additional depth of the beamcut" nEnumIndex="-1" nLineNr="249" strCategory="Connecting Tool"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Gap (YZ)" dValue="2" nUnitType="0" strDesc="Describes the gap around the metalpart of the beamcut" nEnumIndex="-1" nLineNr="253" strCategory="Connecting Tool"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Gap (X)" dValue="20" nUnitType="0" strDesc="Describes the additional length of the slot" nEnumIndex="-1" nLineNr="265" strCategory="Slot"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Gap (Y)" dValue="2" nUnitType="0" strDesc="Describes the additional width of the slot" nEnumIndex="-1" nLineNr="269" strCategory="Slot"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Gap (Z)" dValue="20" nUnitType="0" strDesc="Describes the additional height of the slot" nEnumIndex="-1" nLineNr="273" strCategory="Slot"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Drill offset X" dValue="1" nUnitType="0" strDesc="Moves the Drills in negative connection direction to create mounting tension" nEnumIndex="-1" nLineNr="280" strCategory="Drill"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="TU" strDesc="Defines the Family" nEnumIndex="5" nLineNr="194" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Female Beam" strDesc="Option to define the beam of the beamcut" nEnumIndex="0" nLineNr="235" strCategory="Connecting Tool"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Bottom" strDesc="Option to define the location of the beamcut" nEnumIndex="0" nLineNr="241" strCategory="Connecting Tool"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Alignment " strValue="Top" strDesc="Describes the location of the slot" nEnumIndex="0" nLineNr="261" strCategory="Slot"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Marking" strValue="None" strDesc="Sets a marking at the center of the metalpart." nEnumIndex="3" nLineNr="294" strCategory="Marking"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Drill Alignment" strValue="Right" strDesc="Defines the DrillAlignment" nEnumIndex="0" nLineNr="287" strCategory="Drill"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Model" strValue="Automatic" strDesc="Defines the model" nEnumIndex="0" nLineNr="337" strCategory="Model"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

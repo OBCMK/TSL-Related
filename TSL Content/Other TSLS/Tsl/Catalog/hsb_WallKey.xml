@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Draw elements in group" strValue="House" strDesc="" nEnumIndex="0" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Draw elements in group" strValue="House" strDesc="" nEnumIndex="0" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

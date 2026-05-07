@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Top" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimension Top_" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Bottom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimension Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="00_GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Opening Dim in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="External Wall Type" strValue="A;B;C;D" strDesc="Please set the wall types, use ; to insert more than 1" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance to the outside elements" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance between dimension lines" dValue="350" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset Dimline Internal Wall" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Top" strValue="FloorPlan" strDesc="" nEnumIndex="1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension style outside elements" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Dimension style inside elements" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimension Top_" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Bottom" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension Left" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimension Right" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="00_GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Opening Dim in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="External Wall Type" strValue="EA;EB;ED" strDesc="Please set the wall types, use ; to insert more than 1" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

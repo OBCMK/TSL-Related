@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="2" strName="Mode" strValue="from scratch" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Update from xml" strValue="Yes" strDesc="Update from xml" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Update from xml" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Mode" strValue="keep existing" strDesc="" nEnumIndex="1" nLineNr="4" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

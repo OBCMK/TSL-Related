@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="          Custom color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Blocking info" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Auto" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="          Lumber item" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Manually " strValue="If no value is set, values are taken from inventory (one or many). " strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="          Beam size" strValue="From inventory" strDesc="" nEnumIndex="10" nLineNr="112" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="          Blocking color" strValue="Copy from assembly" strDesc="" nEnumIndex="0" nLineNr="115" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="          Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="          Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="          Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="          Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="          Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="          Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="          Sublabel2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="          Beam code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="          Custom color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Blocking info" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Auto" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="          Lumber item" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Manually " strValue="If no value is set, values are taken from inventory (one or many). " strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="          Beam size" strValue="2x1" strDesc="" nEnumIndex="0" nLineNr="112" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="          Blocking color" strValue="Custom" strDesc="" nEnumIndex="1" nLineNr="115" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="          Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="          Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="          Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="          Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="          Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="          Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="          Sublabel2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="          Beam code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

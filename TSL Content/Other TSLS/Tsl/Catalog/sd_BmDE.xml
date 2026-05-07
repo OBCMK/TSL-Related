@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="StereotypeTsl" strValue="" strDesc="In conjunction with the option &apos;showContact&apos; the given value will be used as stereotype for all tsl&apos;s collected from contacting beams." nEnumIndex="-1" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="swapXDirection" strValue="No" strDesc="This option swaps the reading direction of the X-dimension between Left-&gt;Right (Default) and Right-&gt;Left" nEnumIndex="0" nLineNr="219" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="show contacting beams" strValue="No" strDesc="" nEnumIndex="0" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="draw section of contacting beams" strValue="No" strDesc="" nEnumIndex="0" nLineNr="221" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="add dimensions of contacting section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="222" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="show contacting name" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="223" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="show contacting posnum" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="224" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="show classic german description" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="225" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="show Z-elevation of contacting beam" strValue="Appendix 1" strDesc="" nEnumIndex="1" nLineNr="226" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="show tsl name of contact" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="227" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="show tsl name of contact in section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="suppress dimlines in section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="229" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show 6 Sides" strValue="No" strDesc="The collection of the dimpoints will be done for each possible viewing direction" nEnumIndex="0" nLineNr="230" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Compass Views" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="231" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="add TSL roof pitch" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="232" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="suppress roof pitch" strValue="No" strDesc="" nEnumIndex="0" nLineNr="233" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="StereotypeTsl" strValue="" strDesc="In conjunction with the option &apos;showContact&apos; the given value will be used as stereotype for all tsl&apos;s collected from contacting beams." nEnumIndex="-1" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="swapXDirection" strValue="No" strDesc="This option swaps the reading direction of the X-dimension between Left-&gt;Right (Default) and Right-&gt;Left" nEnumIndex="0" nLineNr="219" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="show contacting beams" strValue="No" strDesc="" nEnumIndex="0" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="draw section of contacting beams" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="221" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="add dimensions of contacting section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="222" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="show contacting name" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="223" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="show contacting posnum" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="224" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="show classic german description" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="225" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="show Z-elevation of contacting beam" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="226" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="show tsl name of contact" strValue="do not show" strDesc="" nEnumIndex="0" nLineNr="227" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="show tsl name of contact in section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="suppress dimlines in section" strValue="No" strDesc="" nEnumIndex="0" nLineNr="229" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show 6 Sides" strValue="No" strDesc="The collection of the dimpoints will be done for each possible viewing direction" nEnumIndex="0" nLineNr="230" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Compass Views" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="231" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="add TSL roof pitch" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="232" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="suppress roof pitch" strValue="No" strDesc="" nEnumIndex="0" nLineNr="233" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

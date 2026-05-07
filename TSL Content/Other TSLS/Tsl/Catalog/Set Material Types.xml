@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Groups" strValue="Wall Stock Component" strDesc="" nEnumIndex="2" nLineNr="19" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Select Beam Type" strValue="Studs" strDesc="" nEnumIndex="0" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Treated/White" strValue="White" strDesc="" nEnumIndex="0" nLineNr="139" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Groups" strValue="Wall Manufactured Elements" strDesc="" nEnumIndex="0" nLineNr="19" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

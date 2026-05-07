@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>GF - 38mm Soleplate (check Ancills)</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="220"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="222"/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="227"/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="247"/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="262"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="229"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="245"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="94"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="97"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="103"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="00_GF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="121"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="Soleplates" strDesc="" nEnumIndex="-1" nLineNr="123"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="148"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="Yes" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="1" nLineNr="154"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="157"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="161"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="164"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="169"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="173"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="177"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="External" strDesc="" nEnumIndex="1" nLineNr="184"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="188"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="198"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="202"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="218"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="224"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="232"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="235"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="250"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="254"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="213"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="179"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="191"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="205"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="139"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="257"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="242"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>GF - 44mm Soleplate (check Ancills)</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="220"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="222"/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="227"/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="247"/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="262"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="229"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="245"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="94"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="97"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="103"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="00_GF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="121"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="Soleplates" strDesc="" nEnumIndex="-1" nLineNr="123"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="148"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="Yes" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="1" nLineNr="154"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="157"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="161"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="164"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="169"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="173"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="177"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="External" strDesc="" nEnumIndex="1" nLineNr="184"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="188"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="198"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="202"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="218"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="224"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="232"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="235"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="250"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="254"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="213"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="179"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="191"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="205"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="139"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="257"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="242"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>00_GF Soleplates (38mm)</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="220"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="222"/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="227"/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="247"/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="262"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="30000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="229"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="245"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="94"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="97"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="Timber" strDesc="" nEnumIndex="-1" nLineNr="103"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="00_GF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="121"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="123"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="148"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="No" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="0" nLineNr="154"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="157"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="161"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="164"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="169"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="173"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="177"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="No" strDesc="" nEnumIndex="0" nLineNr="184"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="188"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="198"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="202"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="218"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="224"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="No" strDesc="" nEnumIndex="0" nLineNr="232"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="235"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="250"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="254"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="213"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="179"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="191"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="205"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="139"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="257"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="242"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>11_FF Soleplates (38mm)</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="220"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="222"/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="227"/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="247"/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="262"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="133"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="30000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="145"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="229"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="245"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="94"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="97"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="Timber" strDesc="" nEnumIndex="-1" nLineNr="103"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="11_FF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="121"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="FF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="123"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="148"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="No" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="0" nLineNr="154"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="157"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="161"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="164"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="169"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="173"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="177"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="No" strDesc="" nEnumIndex="0" nLineNr="184"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="188"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="198"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="202"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="218"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="224"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="No" strDesc="" nEnumIndex="0" nLineNr="232"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="235"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="250"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="254"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="213"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="179"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="191"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="205"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="139"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="257"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="242"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>21_SF Soleplates (38mm)</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="226"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="228"/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="233"/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="272"/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="292"/>
+<PROPINT nVersion="1" nIndex="5" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="141"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="132"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="134"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="136"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="138"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="148"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="30000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="151"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="200"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="214"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="235"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="270"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="290"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="295"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="99"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="102"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="105"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="Timber" strDesc="" nEnumIndex="-1" nLineNr="108"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="111"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="118"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="121"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="21_SF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="126"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="SF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="128"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="154"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="No" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="0" nLineNr="160"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="163"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="167"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="170"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="175"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="179"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="183"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="No" strDesc="" nEnumIndex="0" nLineNr="190"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="194"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="204"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="208"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="222"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="224"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="230"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="No" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="253"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="264"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="276"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="284"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="219"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="185"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="197"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="211"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="145"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="287"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="267"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="235" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="237" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="242" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="281" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="147" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="140" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="144" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="154" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="30000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="209" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="223" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="244" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="279" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="299" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="304" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="PA;PB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="Timber" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="00_GF Soleplates" strDesc="" nEnumIndex="-1" nLineNr="132" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="160" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="No" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="0" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="No" strDesc="" nEnumIndex="0" nLineNr="199" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="213" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="217" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="231" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="233" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="No" strDesc="" nEnumIndex="0" nLineNr="248" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="262" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="273" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="285" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="293" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="206" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="296" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="276" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Wall types filter for Locating Plate" strValue="" strDesc="Only creates locating plates for the walls in the filter.  If the filter is empty all wall types will get a locating plate. Please type the codes of the walls separate by ; " nEnumIndex="-1" nLineNr="166" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="235" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="237" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Number of Packers" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="242" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Screws per Box" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="281" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="147" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of soleplate 1" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height of soleplate 2" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="140" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height of soleplate 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height of soleplate 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="144" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="154" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Locating Plate" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Distance Between Straps" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="209" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Distance Between Anchors" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="223" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Distance Between Packers" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="244" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Distance Between Screws" dValue="900" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="279" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="299" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="304" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code External Walls" strValue="A;B;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Code Party Walls" strValue="F;G;" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="SolePlate" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="House Level group name" strValue="00_GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="132" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level group name" strValue="GF-Soleplates" strDesc="" nEnumIndex="-1" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Create Locating Plate" strValue="No" strDesc="This allow the user to create the Soleplate 1 as Locating Plate with a diferent width" nEnumIndex="0" nLineNr="160" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="T Junction Soleplate Overlap" strValue="No" strDesc="This allow you to overlap the soleplate of internal walls with the external" nEnumIndex="0" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Create Precut Group" strValue="No" strDesc="" nEnumIndex="0" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Soleplate Location" strValue="Below Wall" strDesc="" nEnumIndex="0" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Overwrite Bottom Detail" strValue="No" strDesc="If the Soleplate plate location is set to be Within the Wall, then you must have your Wall details modified to permit this." nEnumIndex="0" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="184" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nail Plates" strValue="No" strDesc="" nEnumIndex="0" nLineNr="188" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nail Plate Model" strValue="NP-80-100" strDesc="" nEnumIndex="1" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Insert Holding Down Straps" strValue="No" strDesc="" nEnumIndex="0" nLineNr="199" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Holding Down Straps" strValue="ST-PFS-50" strDesc="" nEnumIndex="1" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Insert Soleplate Anchors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="213" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Anchor Model" strValue="SP90" strDesc="" nEnumIndex="1" nLineNr="217" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="231" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="233" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Insert Packers" strValue="No" strDesc="" nEnumIndex="0" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Insert DPC" strValue="No" strDesc="" nEnumIndex="0" nLineNr="248" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Insert Screws" strValue="No" strDesc="" nEnumIndex="0" nLineNr="262" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Screw Material Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="273" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="285" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Nails Type Description" strValue="Other Model Type" strDesc="" nEnumIndex="0" nLineNr="293" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Other Nail Plate Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Other Restraint Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="206" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Other Anchor Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Chamfer soleplate 1" strValue="No" strDesc="This option allow to cut the edges of the fisrt level of the soleplate" nEnumIndex="0" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Other Nail Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="296" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Other Screws Type" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Model Type&apos; above" nEnumIndex="-1" nLineNr="276" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Wall types filter for Locating Plate" strValue="" strDesc="Only creates locating plates for the walls in the filter.  If the filter is empty all wall types will get a locating plate. Please type the codes of the walls separate by ; " nEnumIndex="-1" nLineNr="166" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

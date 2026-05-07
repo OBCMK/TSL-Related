@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Entekra 4-12 &amp; 48 O.C.</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="2" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Drill soleplate as indicated on plan view - Between 4 - 12&quot; in from each end. 48&quot; O.C. thereafter." strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Nail Top Plate to Studs with 3 No. 16d. Nail Top Plate to Posts with 4 No. 16d.   ¦      Double Head plate Face nailed with 16d @ 12&quot; c/c and 12 No. 16d @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="Headers in 2 pieces 2 Rows of 16d @ 16&quot; c/c                                                       ¦      Header to King stud 4 No. 16d Face nailed or 4 No. 8d Toenailed" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Stud or Post to Sill or Soleplate 3 No.16d / 2 No. 20d at 3x Sillplate                     ¦      Double Studs Face nailed with 16d @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Entekra 4-12 &amp; 36 O.C.</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="2" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="Drill soleplate as indicated on plan view - Between 4 - 12&quot; in from each end. 36&quot; O.C. thereafter." strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="Nail Top Plate to Studs with 3 No. 16d. Nail Top Plate to Posts with 4 No. 16d.   ¦      Double Head plate Face nailed with 16d @ 12&quot; c/c and 12 No. 16d @ splice lap." strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="Headers in 2 pieces 2 Rows of 16d @ 16&quot; c/c                                                       ¦      Header to King stud 4 No. 16d Face nailed or 4 No. 8d Toenailed" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="Stud or Post to Sill or Soleplate 3 No.16d / 2 No. 20d at 3x Sillplate                     ¦      Double Studs Face nailed with 16d @ 16&quot; c/c" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="2" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="2" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line 1" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Line 2" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Line 3" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Line 4" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Line 5" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of lifting rows" lValue="2" strDesc="Number of lifting rows" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Number of lifting columns" lValue="2" strDesc="Number of lifting columns" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Drill sheeting in zone" lValue="1" strDesc="Drill sheeting in zone" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Tool index drill sheeting" lValue="1" strDesc="Tool index drill sheeting" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Assign to zone" lValue="0" strDesc="Assign to zone" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Symbol color" lValue="2" strDesc="Symbol color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="   General" strValue="Pos 1" strDesc="   General" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Lifting side" strValue="Allign with joist" strDesc="Lifting side" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Filter beamcodes" strValue="" strDesc="Filter beamcodes" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="Description" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Minimum distance from the edge of the element" dValue="100" nUnitType="0" strDesc="Minimum distance from the edge of the element" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Drill diameter beam" dValue="30" nUnitType="0" strDesc="Drill diameter beam" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset drill sheeting" dValue="30" nUnitType="0" strDesc="Offset drill sheeting" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Drill diameter sheeting" dValue="30" nUnitType="0" strDesc="Drill diameter sheeting" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Extra depth drill sheeting" dValue="1" nUnitType="0" strDesc="Extra depth drill sheeting" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Symbol width" dValue="100" nUnitType="0" strDesc="Symbol width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Symbol height" dValue="100" nUnitType="0" strDesc="Symbol height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Hatch scale" dValue="1" nUnitType="0" strDesc="Hatch scale" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text size" dValue="100" nUnitType="0" strDesc="Text size" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of lifting rows" lValue="2" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPINT nVersion="1" nIndex="1" strName="Number of lifting columns" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPINT nVersion="1" nIndex="2" strName="Assign to zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="85" />
+    <PROPINT nVersion="1" nIndex="3" strName="Symbol color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="91" />
+    <PROPINT nVersion="1" nIndex="4" strName="Tool index drill sheeting" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="5" strName="Drill sheeting in zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="74" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Symbol width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Symbol height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Hatch scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Text size" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="99" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Drill diameter beam" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Drill diameter sheeting" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Offset drill sheeting" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Extra depth drill sheeting" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Minimum distance from the edge of the element" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Lifting side" strValue="Allign with joist" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Filter beamcodes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="   General" strValue="Pos 1" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="55" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of lifting rows" lValue="2" strDesc="" nEnumIndex="0" nLineNr="61" strCategory="Lifting grid"/>
+<PROPINT nVersion="1" nIndex="1" strName="Number of lifting columns" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory="Lifting grid"/>
+<PROPINT nVersion="1" nIndex="2" strName="Assign to zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="85" strCategory="Lifting symbol"/>
+<PROPINT nVersion="1" nIndex="3" strName="Symbol color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Lifting symbol"/>
+<PROPINT nVersion="1" nIndex="4" strName="Tool index drill sheeting" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Drill in sheeting"/>
+<PROPINT nVersion="1" nIndex="5" strName="Drill sheeting in zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="74" strCategory="Drill in sheeting"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Symbol width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory="Lifting symbol"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Symbol height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory="Lifting symbol"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Hatch scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Lifting symbol"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Text size" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory="Lifting symbol"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Drill diameter beam" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory="Drill in beam"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Drill diameter sheeting" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory="Drill in sheeting"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Offset drill sheeting" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory="Drill in sheeting"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Extra depth drill sheeting" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory="Drill in sheeting"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Minimum distance from the edge of the element" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory="Lifting grid"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Lifting symbol"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Lifting symbol"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Lifting side" strValue="Allign with joist" strDesc="" nEnumIndex="0" nLineNr="59" strCategory="Lifting grid"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Filter beamcodes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Drill in beam"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="   General" strValue="Pos 1" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

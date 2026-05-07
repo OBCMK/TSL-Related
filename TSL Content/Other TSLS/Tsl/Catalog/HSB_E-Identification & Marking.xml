@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra Beam Marking</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Identifier" strValue="" strDesc="Identifier" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Preferred beam face" strValue="Outside" strDesc="Preferred beam face" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter definition female beams" strValue="" strDesc="Filter definition female beams" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Female beam codes to filter" strValue="" strDesc="Female beam codes to filter" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Filter definition male beams" strValue="" strDesc="Filter definition male beams" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Male beam codes to filter" strValue="" strDesc="Male beam codes to filter" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Add beam identification" strValue="No" strDesc="Add beam identification" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Override beam identification" strValue="" strDesc="Override beam identification" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Position Text" strValue="Start" strDesc="Position Text" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="UCS used for position" strValue="Use beam ucs" strDesc="UCS used for position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Recalculate Position" strValue="Yes" strDesc="Recalculate Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Add beam marking" strValue="Yes" strDesc="Add beam marking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Mark supporting beams" strValue="No" strDesc="Mark supporting beams" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Mark touching face" strValue="Yes" strDesc="Mark touching face" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Allow Markerline" strValue="No" strDesc="Allow Markerline" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Face marking" strValue="Reference side" strDesc="Face marking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Face marking text" strValue="Reference side" strDesc="Face marking text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Marking text" strValue="" strDesc="Marking text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Set reference face" strValue="No" strDesc="Set reference face" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Add markerline and text as one tool" strValue="Yes" strDesc="Add markerline and text as one tool" nEnumIndex="1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Add beam ID for beams longer than" dValue="0" nUnitType="0" strDesc="Add beam ID for beams longer than" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Add element number for beams longer than" dValue="250" nUnitType="0" strDesc="Add element number for beams longer than" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Add project number for beams longer than" dValue="499.999999999999" nUnitType="0" strDesc="Add project number for beams longer than" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset Text" dValue="0" nUnitType="0" strDesc="Offset Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Symbol size" dValue="40" nUnitType="0" strDesc="Symbol size" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Specifies the color of the visualisation symbol." nEnumIndex="-1" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Identifier" strValue="" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Preferred beam face" strValue="Outside" strDesc="Sets the prefered marking face.&#xA;The face which is most aligned with the inside, or outside, of the element is used." nEnumIndex="0" nLineNr="111" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Female beam codes to filter" strValue="" strDesc="Filter female beams with these beam codes.&#xA;NOTE: These beam codes are only filtered if the filter definition for female beams is left blank!" nEnumIndex="-1" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Male beam codes to filter" strValue="" strDesc="Filter male beams with these beam codes.&#xA;NOTE: These beam codes are only filtered if the filter definition for male beams is left blank!" nEnumIndex="-1" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Add beam identification" strValue="Yes" strDesc="Specifies whether beam identification should be added." nEnumIndex="0" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Override beam identification" strValue="#@(PosNum) \ @(ElementNumber) @(ProjectComment:T0;-)" strDesc="Sets the override for the identification." nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Add beam marking" strValue="Yes" strDesc="Specifies whether beam marking should be added." nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Mark supporting beams" strValue="No" strDesc="Specifies whether supporting beams should be marked on the frame.&#xA;The general marking should be enabled too." nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Face marking" strValue="Reference side" strDesc="Specifies the face for the marking." nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Face marking text" strValue="Reference side" strDesc="Specifies the face for the marking text." nEnumIndex="0" nLineNr="191" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Marking text" strValue="No text" strDesc="Specifies what should be used as marking text." nEnumIndex="-1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter definition female beams" strValue="" strDesc="Filter definition for female beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Filter definition male beams" strValue="" strDesc="Filter definition for male beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="123" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Allow Markerline" strValue="No" strDesc="Allow a markerline. A markerline can be angled, a mark cannot" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Position Text" strValue="Start" strDesc="Specify the position for the text." nEnumIndex="1" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="UCS used for position" strValue="Use beam ucs" strDesc="Specify which ucs is used for positioning the text." nEnumIndex="0" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Recalculate Position" strValue="Yes" strDesc="Specifies whether the identification is moved when clashing with intersecting marks." nEnumIndex="0" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Mark touching face" strValue="Yes" strDesc="Specifies whether supporting beams should be marked on the touching face or their complete width/height." nEnumIndex="1" nLineNr="179" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Set reference face" strValue="No" strDesc="Specifies whether the reference for machining will be set to the face of the marking or identification." nEnumIndex="0" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Add markerline and text as one tool" strValue="Yes" strDesc="Specifies whether the the text is a seperate mark." nEnumIndex="1" nLineNr="204" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Add beam ID for beams longer than" dValue="0" nUnitType="0" strDesc="Sets the required beam length for the ID to be printed on the beam." nEnumIndex="-1" nLineNr="137" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Add element number for beams longer than" dValue="250" nUnitType="0" strDesc="Sets the required beam length for the element number to be printed on the beam." nEnumIndex="-1" nLineNr="142" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Add project number for beams longer than" dValue="500" nUnitType="0" strDesc="Sets the required beam length for the project number to be printed on the beam." nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Symbol size" dValue="40" nUnitType="0" strDesc="Specifies the size of the visualisation symbol." nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset Text" dValue="0" nUnitType="0" strDesc="Specify the offset for the text." nEnumIndex="-1" nLineNr="158" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Specifies the color of the visualisation symbol." nEnumIndex="-1" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Identifier" strValue="" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Preferred beam face" strValue="Outside" strDesc="Sets the prefered marking face.&#xA;The face which is most aligned with the inside, or outside, of the element is used." nEnumIndex="0" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Female beam codes to filter" strValue="" strDesc="Filter female beams with these beam codes.&#xA;NOTE: These beam codes are only filtered if the filter definition for female beams is left blank!" nEnumIndex="-1" nLineNr="118" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Male beam codes to filter" strValue="" strDesc="Filter male beams with these beam codes.&#xA;NOTE: These beam codes are only filtered if the filter definition for male beams is left blank!" nEnumIndex="-1" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Add beam identification" strValue="Yes" strDesc="Specifies whether beam identification should be added." nEnumIndex="0" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Override beam identification" strValue="" strDesc="Sets the override for the identification." nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Add beam marking" strValue="Yes" strDesc="Specifies whether beam marking should be added." nEnumIndex="0" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Mark supporting beams" strValue="No" strDesc="Specifies whether supporting beams should be marked on the frame.&#xA;The general marking should be enabled too." nEnumIndex="1" nLineNr="174" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Face marking" strValue="Reference side" strDesc="Specifies the face for the marking." nEnumIndex="0" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Face marking text" strValue="Reference side" strDesc="Specifies the face for the marking text." nEnumIndex="0" nLineNr="190" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Marking text" strValue="Position number" strDesc="Specifies what should be used as marking text." nEnumIndex="0" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter definition female beams" strValue="" strDesc="Filter definition for female beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="114" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Filter definition male beams" strValue="" strDesc="Filter definition for male beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="122" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Allow Markerline" strValue="No" strDesc="Allow a markerline. A markerline can be angled, a mark cannot" nEnumIndex="1" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Position Text" strValue="Center" strDesc="Specify the position for the text." nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="UCS used for position" strValue="Use beam ucs" strDesc="Specify which ucs is used for positioning the text." nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Recalculate Position" strValue="Yes" strDesc="Specifies whether the identification is moved when clashing with intersecting marks." nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Mark touching face" strValue="Yes" strDesc="Specifies whether supporting beams should be marked on the touching face or their complete width/height." nEnumIndex="1" nLineNr="178" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Set reference face" strValue="No" strDesc="Specifies whether the reference for machining will be set to the face of the marking or identification." nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Add markerline and text as one tool" strValue="Yes" strDesc="Specifies whether the the text is a seperate mark." nEnumIndex="1" nLineNr="202" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Add beam ID for beams longer than" dValue="0" nUnitType="0" strDesc="Sets the required beam length for the ID to be printed on the beam." nEnumIndex="-1" nLineNr="136" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Add element number for beams longer than" dValue="250" nUnitType="0" strDesc="Sets the required beam length for the element number to be printed on the beam." nEnumIndex="-1" nLineNr="141" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Add project number for beams longer than" dValue="500" nUnitType="0" strDesc="Sets the required beam length for the project number to be printed on the beam." nEnumIndex="-1" nLineNr="145" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Symbol size" dValue="40" nUnitType="0" strDesc="Specifies the size of the visualisation symbol." nEnumIndex="-1" nLineNr="210" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset Text" dValue="0" nUnitType="0" strDesc="Specify the offset for the text." nEnumIndex="-1" nLineNr="157" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

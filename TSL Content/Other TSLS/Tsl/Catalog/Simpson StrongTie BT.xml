@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="TU" strDesc="Family" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="BT" strDesc="Defines the Family" nEnumIndex="0" nLineNr="194" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

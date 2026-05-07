@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Catalog" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Catalog name" strValue="HSB-ElementDefinitionCatalog" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Catalog" strValue="" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Catalog name" strValue="HSB-ElementDefinitionCatalog" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

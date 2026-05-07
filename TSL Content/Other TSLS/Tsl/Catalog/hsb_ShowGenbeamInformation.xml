@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="130" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Enter Text Height" lValue="80" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Beam" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Set Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Disp Rep Header" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Delimiters between properties" strValue="-" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Name" strValue="1" strDesc="" nEnumIndex="1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Material" strValue="1" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Show Grade" strValue="1" strDesc="" nEnumIndex="1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Show Information" strValue="1" strDesc="" nEnumIndex="1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show Label" strValue="1" strDesc="" nEnumIndex="1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show SubLabel" strValue="1" strDesc="" nEnumIndex="1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show SubLabel2" strValue="1" strDesc="" nEnumIndex="1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Show Length" strValue="1" strDesc="" nEnumIndex="1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show Posnum" strValue="1" strDesc="" nEnumIndex="1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show Width" strValue="1" strDesc="" nEnumIndex="1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Height" strValue="1" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="130" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Enter Text Height" lValue="80" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Beam" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Set Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Disp Rep Header" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Delimiters between properties" strValue="-" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Name" strValue="1" strDesc="" nEnumIndex="1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Material" strValue="No" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Show Grade" strValue="No" strDesc="" nEnumIndex="0" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Show Information" strValue="No" strDesc="" nEnumIndex="0" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Show Label" strValue="No" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Show SubLabel" strValue="No" strDesc="" nEnumIndex="0" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show SubLabel2" strValue="No" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Show Length" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show Posnum" strValue="No" strDesc="" nEnumIndex="0" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show Width" strValue="No" strDesc="" nEnumIndex="0" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Height" strValue="No" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

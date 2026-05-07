@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Range Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Elevation of block 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Elevation of block 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="  Elevation of block 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="  Elevation of block 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="NO STUD RANGE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="BLOCK PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 1" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 2" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Blocking 3" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Blocking 4" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="BLOCK ELEVATION (0 will not place block)" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Orientation 1" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Orientation 2" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Orientation 3" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="97" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Orientation 4" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName=" Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="102" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Range Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Elevation of block 1" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Elevation of block 2" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="  Elevation of block 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="  Elevation of block 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="NO STUD RANGE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="BLOCK PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 1" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 2" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Blocking 3" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Blocking 4" strValue="2x3" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="BLOCK ELEVATION (0 will not place block)" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Orientation 1" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="  Orientation 2" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Orientation 3" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="97" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  Orientation 4" strValue="Upright" strDesc="" nEnumIndex="0" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName=" Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="102" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>test</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="17" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Vertical Offset" strValue="1.25" strDesc="" nEnumIndex="1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Horizontal Offset" strValue="1.5" strDesc="" nEnumIndex="2" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

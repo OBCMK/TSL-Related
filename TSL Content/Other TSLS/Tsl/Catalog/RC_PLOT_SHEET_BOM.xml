@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>test</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Header color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="17" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Width Material Col." dValue="355.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Width Qty Col." dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Width Width Col." dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Length Col." dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Width Num Col." dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Width Zone Col." dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Growth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Sheathing List" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zones to use" strValue="All" strDesc="" nEnumIndex="1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="GYP" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Apply sheathing growth factor" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

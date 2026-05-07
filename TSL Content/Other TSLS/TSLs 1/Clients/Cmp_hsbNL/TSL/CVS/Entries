@@ -1,0 +1,80 @@
+/HSB-Amount.mcr/1.1/Wed Dec 09 12:04:02 2009//
+/HSB-Area.mcr/1.1/Wed Mar 21 10:18:23 2007//
+/HSB-AssignEntitiesToZone.mcr/1.2/Thu Jan 08 16:17:32 2009//
+/HSB-Balk naar plaat transformatie.mcr/1.4/Wed Mar 04 12:16:27 2009//
+/HSB-ChangeSheetSize.mcr/1.1/Wed Mar 04 12:23:06 2009//
+/HSB-ControlPointForDistributionStuds.mcr/1.1/Tue Feb 02 10:51:17 2010//
+/HSB-CreateElement.mcr/1.1/Tue Nov 13 17:33:02 2007//
+/HSB-Delivery.mcr/1.1/Wed Sep 23 08:43:21 2009//
+/HSB-DeliveryItem.mcr/1.1/Wed Sep 23 08:43:21 2009//
+/HSB-Detail tekst (PS).mcr/1.1/Wed Dec 20 15:59:54 2006//
+/HSB-DetailInformation.mcr/1.1/Fri Feb 06 17:11:25 2009//
+/HSB-DetailText.mcr/1.3/Wed Mar 04 12:16:27 2009//
+/HSB-Diameter van boring in spoor (PS).mcr/1.1/Wed Dec 20 15:59:54 2006//
+/HSB-DimensionElement.mcr/1.2/Mon Feb 15 17:25:58 2010//
+/HSB-DrillBeam.mcr/1.1/Wed Dec 09 12:04:02 2009//
+/HSB-DrillLogCourses.mcr/1.1/Wed Dec 09 12:04:02 2009//
+/HSB-Electra.mcr/1.5/Mon Feb 15 17:25:59 2010//
+/HSB-ElementInfo.mcr/1.2/Mon Feb 15 17:26:00 2010//
+/HSB-ElementMarkerLine.mcr/1.1/Wed Sep 23 08:43:21 2009//
+/HSB-ElementNumber.mcr/1.1/Wed Dec 09 12:04:02 2009//
+/HSB-Frees.mcr/1.2/Tue Nov 13 17:33:02 2007//
+/HSB-GrooveAtSplit.mcr/1.1/Tue Feb 02 10:51:17 2010//
+/HSB-Hatch.mcr/1.1/Fri Feb 06 17:11:25 2009//
+/HSB-Hijsvoorziening.mcr/1.1/Wed Dec 20 15:59:54 2006//
+/HSB-Information.mcr/1.1/Wed Dec 09 12:04:02 2009//
+/HSB-Kleuren.mcr/1.1/Wed Dec 20 15:59:54 2006//
+/HSB-Maatvoering Schuine Wanden.mcr/1.1/Thu Jan 08 16:17:33 2009//
+/HSB-Maatvoering opening wand.mcr/1.1/Wed Sep 23 08:43:21 2009//
+/HSB-Maatvoering opening.mcr/1.2/Mon Feb 15 17:26:01 2010//
+/HSB-Maatvoering plaat.mcr/1.2/Thu Jan 08 16:17:32 2009//
+/HSB-Maatvoering schuin.mcr/1.4/Wed Sep 23 08:43:21 2009//
+/HSB-Maatvoering-Element.mcr/1.1/Thu Jan 08 16:17:33 2009//
+/HSB-Magnifier.mcr/1.1/Thu Jan 08 16:17:33 2009//
+/HSB-Mark.mcr/1.1/Fri Feb 06 17:11:25 2009//
+/HSB-MarkTopPlates.mcr/1.2/Fri Feb 06 17:11:25 2009//
+/HSB-Markeringen op balken.mcr/1.5/Mon Feb 15 17:26:01 2010//
+/HSB-MultipleBeamIdentifier.mcr/1.3/Thu Jan 08 16:17:32 2009//
+/HSB-Overstekklossen.mcr/1.1/Wed Mar 21 10:18:23 2007//
+/HSB-Plaatafmeting (PS).mcr/1.1/Wed Dec 20 15:59:54 2006//
+/HSB-SplitLocator.mcr/1.1/Tue Feb 02 10:51:17 2010//
+/HSB-Square Tiles.mcr/1.1/Mon Jan 12 15:17:33 2009//
+/HSB-Viewport schaal.mcr/1.1/Wed Dec 20 15:59:54 2006//
+/Hsb-Insulation.mcr/1.1/Thu Jan 08 16:17:33 2009//
+/Hsb-LooseMaterials.mcr/1.1/Wed Sep 23 08:43:21 2009//
+/Hsb-OpeningDescription.mcr/1.1/Tue Nov 13 17:33:02 2007//
+/Hsb-SetOpeningDescription.mcr/1.1/Tue Nov 13 17:33:02 2007//
+/Maatvoering Schuine Wanden.mcr/1.1/Wed Mar 04 12:23:06 2009//
+/OmschrijvingTSL's.doc/1.1/Wed Dec 20 15:59:55 2006/-kb/
+/Opening Description.mcr/1.1/Wed Mar 04 12:23:06 2009//
+/hsbInsulationHatch.mcr/1.1/Wed Mar 21 10:18:23 2007//
+/hsb_DimensionSolePlate.mcr/1.1/Thu Jan 08 16:17:33 2009//
+/Automate Howick.mcr/1.1/Wed Jul 07 08:43:40 2010//
+/CNC_DrillElement.mcr/1.3/Thu Sep 02 07:57:08 2010//
+/HSB-BeamToSheet.mcr/1.2/Thu Sep 02 07:57:08 2010//
+/HSB-ChangeColor.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-ColorBeams.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-DiagonalLineInSheet.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-DisplayNumbering.mcr/1.1/Wed Jul 07 08:43:53 2010//
+/HSB-DisplayWeight.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-ElemNail.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-IntegrateTimbers-Cut.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-IntegrateTimbers.mcr/1.1/Wed Jul 07 08:43:39 2010//
+/HSB-Maatvoering element.mcr/1.5/Thu Sep 02 07:57:09 2010//
+/HSB-Maatvoering panlatten.mcr/1.4/Thu Sep 02 07:57:09 2010//
+/HSB-Materiaallijst.mcr/1.5/Thu Sep 02 07:57:09 2010//
+/HSB-MultipleStuds.mcr/1.1/Wed Jul 07 08:59:40 2010//
+/HSB-Piping.mcr/1.2/Thu Sep 02 07:57:10 2010//
+/HSB-Production details (MS).mcr/1.2/Thu Sep 02 07:57:10 2010//
+/HSB-Production details (PS).mcr/1.2/Thu Sep 02 07:57:10 2010//
+/HSB-Profile Code.mcr/1.4/Thu Sep 02 07:57:10 2010//
+/HSB-Section (PS).mcr/1.1/Wed Jul 07 08:43:38 2010//
+/HSB-Section.mcr/1.2/Thu Sep 02 07:57:10 2010//
+/HSB-SetBeamCode.mcr/1.2/Thu Sep 02 07:57:10 2010//
+/HSB-SheetToBeam.mcr/1.1/Wed Jul 07 08:43:38 2010//
+/HSB-Stud.mcr/1.1/Wed Jul 07 08:43:38 2010//
+/HSB-Volume (MS).mcr/1.1/Wed Jul 07 08:43:38 2010//
+/HSB-Volume (PS).mcr/1.1/Wed Jul 07 08:43:38 2010//
+/HSB-Weight.mcr/1.2/Thu Sep 02 07:57:11 2010//
+/Howick Tool.mcr/1.1/Wed Jul 07 08:43:40 2010//
+D

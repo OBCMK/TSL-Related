@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="57" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory="Supplier"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="78" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="75" strCategory="Hardware"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="57" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory="Supplier"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="78" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Model" strValue="Test" strDesc="" nEnumIndex="1" nLineNr="75" strCategory="Hardware"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

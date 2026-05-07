@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>100 x 150</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>100 x 155 Void</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="155" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>300 x 210 x 38</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="210" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>300 x 125 x 38</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="125" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>300 x 125 x 27</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="125" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="27" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="27" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>300 x 125 x 19</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="125" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="19" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="19" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>300 x 150 x 36</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="36" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="36" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>100 x 150 x 18</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="18" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="18" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="" nEnumIndex="2" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="41" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Zone" lValue="0" strDesc="Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="" strValue="DF No. 2" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Both" strDesc="Location" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Backer Block" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="Beam Name Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="Beam Name Squash Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Material" strValue="" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="DF No. 2" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Information" strValue="" strDesc="Information" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Backer Block Code" strValue="" strDesc="Backer Block Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Squash Block Code" strValue="" strDesc="Squash Block Code" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="50.8" nUnitType="0" strDesc="Backer Block Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="285.75" nUnitType="0" strDesc="Backer Block Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="25.4" nUnitType="0" strDesc="Backer Block Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="15" nUnitType="0" strDesc="Squeeze Block Thickness" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="100" />
+    <PROPINT nVersion="1" nIndex="1" strName="Zone" lValue="0" strDesc="" nEnumIndex="5" nLineNr="101" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Block Width" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Block Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Backer Block Thickness" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Squeeze Block Thickness" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Squash Block" strDesc="" nEnumIndex="1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Beam Name Backer Block" strValue="Backer Block" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beam Name Squash Block" strValue="Squash Block" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Insertion Mode" strValue="Single Instance" strDesc="" nEnumIndex="0" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Backer Block Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Squash Block Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="98" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

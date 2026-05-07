@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Post</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="6" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Post" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Floor Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Floor Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Roof Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Roof Beams" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Material Floor Panels</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Loose Material Floor Panels" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Material Roof Panels</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Loose Material Roof Panels" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Material Roof</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Loose Material Roof" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="5" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="Loose Material Roof" strDesc="Specify Components Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Set the Colour for all Timbers" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Components Element SubType" strValue="" strDesc="Select the SubType to be assigned to the element for production routing." nEnumIndex="0" nLineNr="45" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

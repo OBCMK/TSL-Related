@@ -1,0 +1,1737 @@
+namespace hsbHartl
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.comboBox9 = new System.Windows.Forms.ComboBox();
+            this.numericUpDown7 = new System.Windows.Forms.NumericUpDown();
+            this.label7 = new System.Windows.Forms.Label();
+            this.comboBox4 = new System.Windows.Forms.ComboBox();
+            this.label8 = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.comboBox8 = new System.Windows.Forms.ComboBox();
+            this.numericUpDown6 = new System.Windows.Forms.NumericUpDown();
+            this.comboBox3 = new System.Windows.Forms.ComboBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.comboBox7 = new System.Windows.Forms.ComboBox();
+            this.numericUpDown5 = new System.Windows.Forms.NumericUpDown();
+            this.label4 = new System.Windows.Forms.Label();
+            this.comboBox2 = new System.Windows.Forms.ComboBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.comboBox6 = new System.Windows.Forms.ComboBox();
+            this.numericUpDown4 = new System.Windows.Forms.NumericUpDown();
+            this.label1 = new System.Windows.Forms.Label();
+            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.button4 = new System.Windows.Forms.Button();
+            this.button5 = new System.Windows.Forms.Button();
+            this.button27 = new System.Windows.Forms.Button();
+            this.button19 = new System.Windows.Forms.Button();
+            this.button25 = new System.Windows.Forms.Button();
+            this.button24 = new System.Windows.Forms.Button();
+            this.button23 = new System.Windows.Forms.Button();
+            this.button18 = new System.Windows.Forms.Button();
+            this.button17 = new System.Windows.Forms.Button();
+            this.button16 = new System.Windows.Forms.Button();
+            this.button12 = new System.Windows.Forms.Button();
+            this.button6 = new System.Windows.Forms.Button();
+            this.button8 = new System.Windows.Forms.Button();
+            this.button13 = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.numericUpDown8 = new System.Windows.Forms.NumericUpDown();
+            this.comboBox5 = new System.Windows.Forms.ComboBox();
+            this.comboBox10 = new System.Windows.Forms.ComboBox();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.button7 = new System.Windows.Forms.Button();
+            this.button9 = new System.Windows.Forms.Button();
+            this.button10 = new System.Windows.Forms.Button();
+            this.button11 = new System.Windows.Forms.Button();
+            this.button14 = new System.Windows.Forms.Button();
+            this.button15 = new System.Windows.Forms.Button();
+            this.button20 = new System.Windows.Forms.Button();
+            this.button21 = new System.Windows.Forms.Button();
+            this.button22 = new System.Windows.Forms.Button();
+            this.button26 = new System.Windows.Forms.Button();
+            this.listView1 = new System.Windows.Forms.ListView();
+            this.TestColumn1 = new System.Windows.Forms.ColumnHeader();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label11 = new System.Windows.Forms.Label();
+            this.tabControl2 = new System.Windows.Forms.TabControl();
+            this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.groupBox7 = new System.Windows.Forms.GroupBox();
+            this.label35 = new System.Windows.Forms.Label();
+            this.textBox21 = new System.Windows.Forms.TextBox();
+            this.textBox16 = new System.Windows.Forms.TextBox();
+            this.comboBox12 = new System.Windows.Forms.ComboBox();
+            this.label19 = new System.Windows.Forms.Label();
+            this.textBox12 = new System.Windows.Forms.TextBox();
+            this.label36 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label24 = new System.Windows.Forms.Label();
+            this.textBox15 = new System.Windows.Forms.TextBox();
+            this.tabPage5 = new System.Windows.Forms.TabPage();
+            this.label26 = new System.Windows.Forms.Label();
+            this.button28 = new System.Windows.Forms.Button();
+            this.textBox13 = new System.Windows.Forms.TextBox();
+            this.label22 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.textBox6 = new System.Windows.Forms.TextBox();
+            this.comboBox13 = new System.Windows.Forms.ComboBox();
+            this.label13 = new System.Windows.Forms.Label();
+            this.button37 = new System.Windows.Forms.Button();
+            this.button51 = new System.Windows.Forms.Button();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.contextMenuStripButton = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabControl1 = new System.Windows.Forms.TabControl();
+            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.label25 = new System.Windows.Forms.Label();
+            this.comboBox11 = new System.Windows.Forms.ComboBox();
+            this.textBox17 = new System.Windows.Forms.TextBox();
+            this.numericUpDown2 = new System.Windows.Forms.NumericUpDown();
+            this.textBox22 = new System.Windows.Forms.TextBox();
+            this.textBox10 = new System.Windows.Forms.TextBox();
+            this.label38 = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.textBox11 = new System.Windows.Forms.TextBox();
+            this.label32 = new System.Windows.Forms.Label();
+            this.label33 = new System.Windows.Forms.Label();
+            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.label14 = new System.Windows.Forms.Label();
+            this.groupBox3.SuspendLayout();
+            this.tableLayoutPanel2.SuspendLayout();
+            this.panel5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown7)).BeginInit();
+            this.panel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown6)).BeginInit();
+            this.panel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown5)).BeginInit();
+            this.panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown4)).BeginInit();
+            this.panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown8)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.tabControl2.SuspendLayout();
+            this.tabPage4.SuspendLayout();
+            this.groupBox7.SuspendLayout();
+            this.tabPage5.SuspendLayout();
+            this.contextMenuStripButton.SuspendLayout();
+            this.tabControl1.SuspendLayout();
+            this.tabPage1.SuspendLayout();
+            this.groupBox5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown2)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // groupBox3
+            // 
+            this.groupBox3.Controls.Add(this.tableLayoutPanel2);
+            this.groupBox3.Location = new System.Drawing.Point(12, 12);
+            this.groupBox3.Name = "groupBox3";
+            this.groupBox3.Size = new System.Drawing.Size(441, 296);
+            this.groupBox3.TabIndex = 91;
+            this.groupBox3.TabStop = false;
+            this.groupBox3.Text = "Installationen";
+            // 
+            // tableLayoutPanel2
+            // 
+            this.tableLayoutPanel2.BackColor = System.Drawing.Color.Transparent;
+            this.tableLayoutPanel2.ColumnCount = 6;
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.tableLayoutPanel2.Controls.Add(this.panel5, 0, 3);
+            this.tableLayoutPanel2.Controls.Add(this.panel4, 0, 2);
+            this.tableLayoutPanel2.Controls.Add(this.panel3, 0, 1);
+            this.tableLayoutPanel2.Controls.Add(this.panel2, 0, 0);
+            this.tableLayoutPanel2.Controls.Add(this.button4, 2, 0);
+            this.tableLayoutPanel2.Controls.Add(this.button5, 3, 0);
+            this.tableLayoutPanel2.Controls.Add(this.button27, 5, 4);
+            this.tableLayoutPanel2.Controls.Add(this.button19, 2, 3);
+            this.tableLayoutPanel2.Controls.Add(this.button25, 3, 4);
+            this.tableLayoutPanel2.Controls.Add(this.button24, 2, 4);
+            this.tableLayoutPanel2.Controls.Add(this.button23, 1, 4);
+            this.tableLayoutPanel2.Controls.Add(this.button18, 1, 3);
+            this.tableLayoutPanel2.Controls.Add(this.button17, 5, 2);
+            this.tableLayoutPanel2.Controls.Add(this.button16, 4, 2);
+            this.tableLayoutPanel2.Controls.Add(this.button12, 5, 1);
+            this.tableLayoutPanel2.Controls.Add(this.button6, 4, 0);
+            this.tableLayoutPanel2.Controls.Add(this.button8, 1, 1);
+            this.tableLayoutPanel2.Controls.Add(this.button13, 1, 2);
+            this.tableLayoutPanel2.Controls.Add(this.button3, 1, 0);
+            this.tableLayoutPanel2.Controls.Add(this.panel1, 0, 4);
+            this.tableLayoutPanel2.Controls.Add(this.button7, 5, 0);
+            this.tableLayoutPanel2.Controls.Add(this.button9, 2, 1);
+            this.tableLayoutPanel2.Controls.Add(this.button10, 3, 1);
+            this.tableLayoutPanel2.Controls.Add(this.button11, 4, 1);
+            this.tableLayoutPanel2.Controls.Add(this.button14, 2, 2);
+            this.tableLayoutPanel2.Controls.Add(this.button15, 3, 2);
+            this.tableLayoutPanel2.Controls.Add(this.button20, 3, 3);
+            this.tableLayoutPanel2.Controls.Add(this.button21, 4, 3);
+            this.tableLayoutPanel2.Controls.Add(this.button22, 5, 3);
+            this.tableLayoutPanel2.Controls.Add(this.button26, 4, 4);
+            this.tableLayoutPanel2.Location = new System.Drawing.Point(6, 9);
+            this.tableLayoutPanel2.Name = "tableLayoutPanel2";
+            this.tableLayoutPanel2.RowCount = 5;
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(430, 280);
+            this.tableLayoutPanel2.TabIndex = 96;
+            // 
+            // panel5
+            // 
+            this.panel5.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.panel5.Controls.Add(this.comboBox9);
+            this.panel5.Controls.Add(this.numericUpDown7);
+            this.panel5.Controls.Add(this.label7);
+            this.panel5.Controls.Add(this.comboBox4);
+            this.panel5.Controls.Add(this.label8);
+            this.panel5.Location = new System.Drawing.Point(3, 171);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(190, 50);
+            this.panel5.TabIndex = 102;
+            // 
+            // comboBox9
+            // 
+            this.comboBox9.FormattingEnabled = true;
+            this.comboBox9.Items.AddRange(new object[] {
+            "445",
+            "475",
+            "1245",
+            "1275",
+            "1845",
+            "1875"});
+            this.comboBox9.Location = new System.Drawing.Point(80, 2);
+            this.comboBox9.Name = "comboBox9";
+            this.comboBox9.Size = new System.Drawing.Size(58, 21);
+            this.comboBox9.TabIndex = 119;
+            // 
+            // numericUpDown7
+            // 
+            this.numericUpDown7.Location = new System.Drawing.Point(144, 2);
+            this.numericUpDown7.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown7.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown7.Name = "numericUpDown7";
+            this.numericUpDown7.Size = new System.Drawing.Size(36, 20);
+            this.numericUpDown7.TabIndex = 119;
+            this.numericUpDown7.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(6, 32);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(63, 13);
+            this.label7.TabIndex = 75;
+            this.label7.Text = "Ausrichtung";
+            // 
+            // comboBox4
+            // 
+            this.comboBox4.FormattingEnabled = true;
+            this.comboBox4.Items.AddRange(new object[] {
+            "Links",
+            "Mitte",
+            "Rechts",
+            "Vertikal"});
+            this.comboBox4.Location = new System.Drawing.Point(80, 26);
+            this.comboBox4.Name = "comboBox4";
+            this.comboBox4.Size = new System.Drawing.Size(100, 21);
+            this.comboBox4.TabIndex = 76;
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(6, 9);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(33, 13);
+            this.label8.TabIndex = 74;
+            this.label8.Text = "Höhe";
+            // 
+            // panel4
+            // 
+            this.panel4.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.panel4.Controls.Add(this.comboBox8);
+            this.panel4.Controls.Add(this.numericUpDown6);
+            this.panel4.Controls.Add(this.comboBox3);
+            this.panel4.Controls.Add(this.label5);
+            this.panel4.Controls.Add(this.label6);
+            this.panel4.Location = new System.Drawing.Point(3, 115);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(190, 50);
+            this.panel4.TabIndex = 101;
+            // 
+            // comboBox8
+            // 
+            this.comboBox8.FormattingEnabled = true;
+            this.comboBox8.Items.AddRange(new object[] {
+            "445",
+            "475",
+            "1245",
+            "1275",
+            "1845",
+            "1875"});
+            this.comboBox8.Location = new System.Drawing.Point(80, 2);
+            this.comboBox8.Name = "comboBox8";
+            this.comboBox8.Size = new System.Drawing.Size(58, 21);
+            this.comboBox8.TabIndex = 120;
+            // 
+            // numericUpDown6
+            // 
+            this.numericUpDown6.Location = new System.Drawing.Point(144, 2);
+            this.numericUpDown6.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown6.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown6.Name = "numericUpDown6";
+            this.numericUpDown6.Size = new System.Drawing.Size(36, 20);
+            this.numericUpDown6.TabIndex = 119;
+            this.numericUpDown6.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // comboBox3
+            // 
+            this.comboBox3.FormattingEnabled = true;
+            this.comboBox3.Items.AddRange(new object[] {
+            "Links",
+            "Mitte",
+            "Rechts",
+            "Vertikal"});
+            this.comboBox3.Location = new System.Drawing.Point(80, 26);
+            this.comboBox3.Name = "comboBox3";
+            this.comboBox3.Size = new System.Drawing.Size(100, 21);
+            this.comboBox3.TabIndex = 65;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(6, 32);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(63, 13);
+            this.label5.TabIndex = 64;
+            this.label5.Text = "Ausrichtung";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(6, 9);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(33, 13);
+            this.label6.TabIndex = 63;
+            this.label6.Text = "Höhe";
+            // 
+            // panel3
+            // 
+            this.panel3.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.panel3.Controls.Add(this.comboBox7);
+            this.panel3.Controls.Add(this.numericUpDown5);
+            this.panel3.Controls.Add(this.label4);
+            this.panel3.Controls.Add(this.comboBox2);
+            this.panel3.Controls.Add(this.label3);
+            this.panel3.Location = new System.Drawing.Point(3, 59);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(190, 50);
+            this.panel3.TabIndex = 100;
+            // 
+            // comboBox7
+            // 
+            this.comboBox7.FormattingEnabled = true;
+            this.comboBox7.Items.AddRange(new object[] {
+            "445",
+            "475",
+            "1245",
+            "1275",
+            "1845",
+            "1875"});
+            this.comboBox7.Location = new System.Drawing.Point(80, 2);
+            this.comboBox7.Name = "comboBox7";
+            this.comboBox7.Size = new System.Drawing.Size(58, 21);
+            this.comboBox7.TabIndex = 120;
+            // 
+            // numericUpDown5
+            // 
+            this.numericUpDown5.Location = new System.Drawing.Point(144, 2);
+            this.numericUpDown5.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown5.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown5.Name = "numericUpDown5";
+            this.numericUpDown5.Size = new System.Drawing.Size(36, 20);
+            this.numericUpDown5.TabIndex = 119;
+            this.numericUpDown5.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(6, 9);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(33, 13);
+            this.label4.TabIndex = 52;
+            this.label4.Text = "Höhe";
+            // 
+            // comboBox2
+            // 
+            this.comboBox2.FormattingEnabled = true;
+            this.comboBox2.Items.AddRange(new object[] {
+            "Links",
+            "Mitte",
+            "Rechts",
+            "Vertikal"});
+            this.comboBox2.Location = new System.Drawing.Point(80, 26);
+            this.comboBox2.Name = "comboBox2";
+            this.comboBox2.Size = new System.Drawing.Size(100, 21);
+            this.comboBox2.TabIndex = 54;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(6, 34);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(63, 13);
+            this.label3.TabIndex = 53;
+            this.label3.Text = "Ausrichtung";
+            // 
+            // panel2
+            // 
+            this.panel2.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.panel2.Controls.Add(this.comboBox6);
+            this.panel2.Controls.Add(this.numericUpDown4);
+            this.panel2.Controls.Add(this.label1);
+            this.panel2.Controls.Add(this.comboBox1);
+            this.panel2.Controls.Add(this.label2);
+            this.panel2.Location = new System.Drawing.Point(3, 3);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(190, 50);
+            this.panel2.TabIndex = 99;
+            // 
+            // comboBox6
+            // 
+            this.comboBox6.FormattingEnabled = true;
+            this.comboBox6.Items.AddRange(new object[] {
+            "445",
+            "475",
+            "1245",
+            "1275",
+            "1845",
+            "1875"});
+            this.comboBox6.Location = new System.Drawing.Point(80, 2);
+            this.comboBox6.Name = "comboBox6";
+            this.comboBox6.Size = new System.Drawing.Size(58, 21);
+            this.comboBox6.TabIndex = 120;
+            // 
+            // numericUpDown4
+            // 
+            this.numericUpDown4.Location = new System.Drawing.Point(144, 3);
+            this.numericUpDown4.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown4.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown4.Name = "numericUpDown4";
+            this.numericUpDown4.Size = new System.Drawing.Size(36, 20);
+            this.numericUpDown4.TabIndex = 118;
+            this.numericUpDown4.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(6, 6);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(69, 13);
+            this.label1.TabIndex = 41;
+            this.label1.Text = "Höhe / Zone";
+            // 
+            // comboBox1
+            // 
+            this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Items.AddRange(new object[] {
+            "Links",
+            "Mitte",
+            "Rechts",
+            "Vertikal"});
+            this.comboBox1.Location = new System.Drawing.Point(80, 26);
+            this.comboBox1.Name = "comboBox1";
+            this.comboBox1.Size = new System.Drawing.Size(100, 21);
+            this.comboBox1.TabIndex = 43;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(6, 29);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(63, 13);
+            this.label2.TabIndex = 42;
+            this.label2.Text = "Ausrichtung";
+            // 
+            // button4
+            // 
+            this.button4.AllowDrop = true;
+            this.button4.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button4.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button4.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button4.Location = new System.Drawing.Point(245, 8);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(40, 40);
+            this.button4.TabIndex = 27;
+            this.button4.UseVisualStyleBackColor = true;
+            this.button4.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button4.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button4.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button4.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button4.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button5
+            // 
+            this.button5.AllowDrop = true;
+            this.button5.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button5.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button5.Location = new System.Drawing.Point(291, 8);
+            this.button5.Name = "button5";
+            this.button5.Size = new System.Drawing.Size(40, 40);
+            this.button5.TabIndex = 30;
+            this.button5.UseVisualStyleBackColor = true;
+            this.button5.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button5.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button5.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button5.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button5.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button27
+            // 
+            this.button27.AllowDrop = true;
+            this.button27.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button27.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button27.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button27.Location = new System.Drawing.Point(383, 232);
+            this.button27.Name = "button27";
+            this.button27.Size = new System.Drawing.Size(40, 40);
+            this.button27.TabIndex = 68;
+            this.button27.UseVisualStyleBackColor = true;
+            this.button27.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button27.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button27.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button27.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button27.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button19
+            // 
+            this.button19.AllowDrop = true;
+            this.button19.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button19.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button19.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button19.Location = new System.Drawing.Point(245, 176);
+            this.button19.Name = "button19";
+            this.button19.Size = new System.Drawing.Size(40, 40);
+            this.button19.TabIndex = 58;
+            this.button19.UseVisualStyleBackColor = true;
+            this.button19.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button19.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button19.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button19.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button19.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button25
+            // 
+            this.button25.AllowDrop = true;
+            this.button25.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button25.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button25.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button25.Location = new System.Drawing.Point(291, 232);
+            this.button25.Name = "button25";
+            this.button25.Size = new System.Drawing.Size(40, 40);
+            this.button25.TabIndex = 70;
+            this.button25.UseVisualStyleBackColor = true;
+            this.button25.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button25.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button25.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button25.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button25.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button24
+            // 
+            this.button24.AllowDrop = true;
+            this.button24.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button24.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button24.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button24.Location = new System.Drawing.Point(245, 232);
+            this.button24.Name = "button24";
+            this.button24.Size = new System.Drawing.Size(40, 40);
+            this.button24.TabIndex = 71;
+            this.button24.UseVisualStyleBackColor = true;
+            this.button24.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button24.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button24.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button24.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button24.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button23
+            // 
+            this.button23.AllowDrop = true;
+            this.button23.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button23.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button23.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button23.Location = new System.Drawing.Point(199, 232);
+            this.button23.Name = "button23";
+            this.button23.Size = new System.Drawing.Size(40, 40);
+            this.button23.TabIndex = 72;
+            this.button23.UseVisualStyleBackColor = true;
+            this.button23.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button23.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button23.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button23.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button23.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button18
+            // 
+            this.button18.AllowDrop = true;
+            this.button18.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button18.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button18.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button18.Location = new System.Drawing.Point(199, 176);
+            this.button18.Name = "button18";
+            this.button18.Size = new System.Drawing.Size(40, 40);
+            this.button18.TabIndex = 59;
+            this.button18.UseVisualStyleBackColor = true;
+            this.button18.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button18.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button18.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button18.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button18.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button17
+            // 
+            this.button17.AllowDrop = true;
+            this.button17.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button17.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button17.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button17.Location = new System.Drawing.Point(383, 120);
+            this.button17.Name = "button17";
+            this.button17.Size = new System.Drawing.Size(40, 40);
+            this.button17.TabIndex = 60;
+            this.button17.UseVisualStyleBackColor = true;
+            this.button17.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button17.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button17.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button17.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button17.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button16
+            // 
+            this.button16.AllowDrop = true;
+            this.button16.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button16.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button16.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button16.Location = new System.Drawing.Point(337, 120);
+            this.button16.Name = "button16";
+            this.button16.Size = new System.Drawing.Size(40, 40);
+            this.button16.TabIndex = 61;
+            this.button16.UseVisualStyleBackColor = true;
+            this.button16.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button16.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button16.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button16.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button16.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button12
+            // 
+            this.button12.AllowDrop = true;
+            this.button12.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button12.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button12.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button12.Location = new System.Drawing.Point(383, 64);
+            this.button12.Name = "button12";
+            this.button12.Size = new System.Drawing.Size(40, 40);
+            this.button12.TabIndex = 47;
+            this.button12.UseVisualStyleBackColor = true;
+            this.button12.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button12.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button12.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button12.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button12.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button6
+            // 
+            this.button6.AllowDrop = true;
+            this.button6.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button6.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button6.Location = new System.Drawing.Point(337, 8);
+            this.button6.Name = "button6";
+            this.button6.Size = new System.Drawing.Size(40, 40);
+            this.button6.TabIndex = 29;
+            this.button6.UseVisualStyleBackColor = true;
+            this.button6.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button6.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button6.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button6.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button6.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button8
+            // 
+            this.button8.AllowDrop = true;
+            this.button8.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button8.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button8.Location = new System.Drawing.Point(199, 64);
+            this.button8.Name = "button8";
+            this.button8.Size = new System.Drawing.Size(40, 40);
+            this.button8.TabIndex = 46;
+            this.button8.UseVisualStyleBackColor = true;
+            this.button8.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button8.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button8.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button8.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button8.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button13
+            // 
+            this.button13.AllowDrop = true;
+            this.button13.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button13.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button13.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button13.Location = new System.Drawing.Point(199, 120);
+            this.button13.Name = "button13";
+            this.button13.Size = new System.Drawing.Size(40, 40);
+            this.button13.TabIndex = 57;
+            this.button13.UseVisualStyleBackColor = true;
+            this.button13.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button13.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button13.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button13.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button13.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button3
+            // 
+            this.button3.AllowDrop = true;
+            this.button3.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button3.ForeColor = System.Drawing.Color.DarkGray;
+            this.button3.Location = new System.Drawing.Point(199, 8);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(40, 40);
+            this.button3.TabIndex = 26;
+            this.button3.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.button3.UseVisualStyleBackColor = true;
+            this.button3.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button3.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button3.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button3.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button3.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // panel1
+            // 
+            this.panel1.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.panel1.Controls.Add(this.numericUpDown8);
+            this.panel1.Controls.Add(this.comboBox5);
+            this.panel1.Controls.Add(this.comboBox10);
+            this.panel1.Controls.Add(this.label10);
+            this.panel1.Controls.Add(this.label9);
+            this.panel1.Location = new System.Drawing.Point(3, 227);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(190, 50);
+            this.panel1.TabIndex = 98;
+            // 
+            // numericUpDown8
+            // 
+            this.numericUpDown8.Location = new System.Drawing.Point(144, 2);
+            this.numericUpDown8.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown8.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown8.Name = "numericUpDown8";
+            this.numericUpDown8.Size = new System.Drawing.Size(36, 20);
+            this.numericUpDown8.TabIndex = 119;
+            this.numericUpDown8.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // comboBox5
+            // 
+            this.comboBox5.FormattingEnabled = true;
+            this.comboBox5.Items.AddRange(new object[] {
+            "Links",
+            "Mitte",
+            "Rechts",
+            "Vertikal"});
+            this.comboBox5.Location = new System.Drawing.Point(80, 26);
+            this.comboBox5.Name = "comboBox5";
+            this.comboBox5.Size = new System.Drawing.Size(100, 21);
+            this.comboBox5.TabIndex = 87;
+            // 
+            // comboBox10
+            // 
+            this.comboBox10.FormattingEnabled = true;
+            this.comboBox10.Items.AddRange(new object[] {
+            "445",
+            "475",
+            "1245",
+            "1275",
+            "1845",
+            "1875"});
+            this.comboBox10.Location = new System.Drawing.Point(80, 2);
+            this.comboBox10.Name = "comboBox10";
+            this.comboBox10.Size = new System.Drawing.Size(63, 21);
+            this.comboBox10.TabIndex = 43;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(6, 9);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(33, 13);
+            this.label10.TabIndex = 85;
+            this.label10.Text = "Höhe";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(6, 32);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(63, 13);
+            this.label9.TabIndex = 86;
+            this.label9.Text = "Ausrichtung";
+            // 
+            // button7
+            // 
+            this.button7.AllowDrop = true;
+            this.button7.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button7.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button7.Location = new System.Drawing.Point(383, 8);
+            this.button7.Name = "button7";
+            this.button7.Size = new System.Drawing.Size(40, 40);
+            this.button7.TabIndex = 28;
+            this.button7.UseVisualStyleBackColor = true;
+            this.button7.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button7.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button7.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button7.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button7.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button9
+            // 
+            this.button9.AllowDrop = true;
+            this.button9.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button9.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button9.Location = new System.Drawing.Point(245, 64);
+            this.button9.Name = "button9";
+            this.button9.Size = new System.Drawing.Size(40, 40);
+            this.button9.TabIndex = 50;
+            this.button9.UseVisualStyleBackColor = true;
+            this.button9.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button9.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button9.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button9.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button9.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button10
+            // 
+            this.button10.AllowDrop = true;
+            this.button10.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button10.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button10.Location = new System.Drawing.Point(291, 64);
+            this.button10.Name = "button10";
+            this.button10.Size = new System.Drawing.Size(40, 40);
+            this.button10.TabIndex = 49;
+            this.button10.UseVisualStyleBackColor = true;
+            this.button10.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button10.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button10.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button10.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button10.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button11
+            // 
+            this.button11.AllowDrop = true;
+            this.button11.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button11.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button11.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button11.Location = new System.Drawing.Point(337, 64);
+            this.button11.Name = "button11";
+            this.button11.Size = new System.Drawing.Size(40, 40);
+            this.button11.TabIndex = 48;
+            this.button11.UseVisualStyleBackColor = true;
+            this.button11.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button11.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button11.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button11.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button11.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button14
+            // 
+            this.button14.AllowDrop = true;
+            this.button14.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button14.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button14.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button14.Location = new System.Drawing.Point(245, 120);
+            this.button14.Name = "button14";
+            this.button14.Size = new System.Drawing.Size(40, 40);
+            this.button14.TabIndex = 79;
+            this.button14.UseVisualStyleBackColor = true;
+            this.button14.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button14.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button14.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button14.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button14.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button15
+            // 
+            this.button15.AllowDrop = true;
+            this.button15.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button15.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button15.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button15.Location = new System.Drawing.Point(291, 120);
+            this.button15.Name = "button15";
+            this.button15.Size = new System.Drawing.Size(40, 40);
+            this.button15.TabIndex = 80;
+            this.button15.UseVisualStyleBackColor = true;
+            this.button15.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button15.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button15.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button15.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button15.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button20
+            // 
+            this.button20.AllowDrop = true;
+            this.button20.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button20.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button20.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button20.Location = new System.Drawing.Point(291, 176);
+            this.button20.Name = "button20";
+            this.button20.Size = new System.Drawing.Size(40, 40);
+            this.button20.TabIndex = 69;
+            this.button20.UseVisualStyleBackColor = true;
+            this.button20.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button20.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button20.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button20.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button20.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button21
+            // 
+            this.button21.AllowDrop = true;
+            this.button21.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button21.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button21.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button21.Location = new System.Drawing.Point(337, 176);
+            this.button21.Name = "button21";
+            this.button21.Size = new System.Drawing.Size(40, 40);
+            this.button21.TabIndex = 83;
+            this.button21.UseVisualStyleBackColor = true;
+            this.button21.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button21.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button21.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button21.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button21.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button22
+            // 
+            this.button22.AllowDrop = true;
+            this.button22.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button22.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button22.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button22.Location = new System.Drawing.Point(383, 176);
+            this.button22.Name = "button22";
+            this.button22.Size = new System.Drawing.Size(40, 40);
+            this.button22.TabIndex = 82;
+            this.button22.UseVisualStyleBackColor = true;
+            this.button22.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button22.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button22.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button22.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button22.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // button26
+            // 
+            this.button26.AllowDrop = true;
+            this.button26.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.button26.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button26.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.button26.Location = new System.Drawing.Point(337, 232);
+            this.button26.Name = "button26";
+            this.button26.Size = new System.Drawing.Size(40, 40);
+            this.button26.TabIndex = 81;
+            this.button26.UseVisualStyleBackColor = true;
+            this.button26.DragOver += new System.Windows.Forms.DragEventHandler(this.button_DragOver);
+            this.button26.MouseDown += new System.Windows.Forms.MouseEventHandler(this.button_MouseDown);
+            this.button26.DragDrop += new System.Windows.Forms.DragEventHandler(this.button_DragDrop);
+            this.button26.DragEnter += new System.Windows.Forms.DragEventHandler(this.button_DragEnter);
+            this.button26.DragLeave += new System.EventHandler(this.button_DragLeave);
+            // 
+            // listView1
+            // 
+            this.listView1.BackgroundImageTiled = true;
+            this.listView1.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
+            this.TestColumn1});
+            this.listView1.Cursor = System.Windows.Forms.Cursors.Default;
+            this.listView1.FullRowSelect = true;
+            this.listView1.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.Nonclickable;
+            this.listView1.LargeImageList = this.imageList1;
+            this.listView1.Location = new System.Drawing.Point(459, 17);
+            this.listView1.MultiSelect = false;
+            this.listView1.Name = "listView1";
+            this.listView1.Size = new System.Drawing.Size(295, 501);
+            this.listView1.SmallImageList = this.imageList1;
+            this.listView1.Sorting = System.Windows.Forms.SortOrder.Ascending;
+            this.listView1.StateImageList = this.imageList1;
+            this.listView1.TabIndex = 92;
+            this.listView1.TileSize = new System.Drawing.Size(184, 64);
+            this.listView1.UseCompatibleStateImageBehavior = false;
+            this.listView1.DragEnter += new System.Windows.Forms.DragEventHandler(this.listView1_DragEnter);
+            this.listView1.ItemDrag += new System.Windows.Forms.ItemDragEventHandler(this.listView1_ItemDrag);
+            this.listView1.HelpRequested += new System.Windows.Forms.HelpEventHandler(this.ShowHelpContents);
+            // 
+            // TestColumn1
+            // 
+            this.TestColumn1.Text = "Bezeichnung";
+            this.TestColumn1.Width = 200;
+            // 
+            // imageList1
+            // 
+            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
+            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
+            this.imageList1.Images.SetKeyName(0, "schalter1.png");
+            this.imageList1.Images.SetKeyName(1, "wechselschalter.png");
+            this.imageList1.Images.SetKeyName(2, "schalter2.png");
+            this.imageList1.Images.SetKeyName(3, "steckdose.png");
+            this.imageList1.Images.SetKeyName(4, "hsbElektra02.JPG");
+            this.imageList1.Images.SetKeyName(5, "Jalousie.png");
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.InitialImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.InitialImage")));
+            this.pictureBox1.Location = new System.Drawing.Point(724, 523);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(30, 30);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 94;
+            this.pictureBox1.TabStop = false;
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Verdana", 14.13084F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.SystemColors.ControlDark;
+            this.label11.Location = new System.Drawing.Point(616, 528);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(102, 25);
+            this.label11.TabIndex = 93;
+            this.label11.Text = "hsbCAD";
+            // 
+            // tabControl2
+            // 
+            this.tabControl2.Appearance = System.Windows.Forms.TabAppearance.FlatButtons;
+            this.tabControl2.Controls.Add(this.tabPage4);
+            this.tabControl2.Controls.Add(this.tabPage5);
+            this.tabControl2.Location = new System.Drawing.Point(236, 314);
+            this.tabControl2.Name = "tabControl2";
+            this.tabControl2.Padding = new System.Drawing.Point(2, 2);
+            this.tabControl2.SelectedIndex = 0;
+            this.tabControl2.Size = new System.Drawing.Size(217, 208);
+            this.tabControl2.TabIndex = 96;
+            // 
+            // tabPage4
+            // 
+            this.tabPage4.BackColor = System.Drawing.SystemColors.Control;
+            this.tabPage4.Controls.Add(this.groupBox7);
+            this.tabPage4.Location = new System.Drawing.Point(4, 23);
+            this.tabPage4.Name = "tabPage4";
+            this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage4.Size = new System.Drawing.Size(209, 181);
+            this.tabPage4.TabIndex = 0;
+            this.tabPage4.Text = "Installation";
+            // 
+            // groupBox7
+            // 
+            this.groupBox7.BackColor = System.Drawing.Color.Transparent;
+            this.groupBox7.Controls.Add(this.label35);
+            this.groupBox7.Controls.Add(this.textBox21);
+            this.groupBox7.Controls.Add(this.textBox16);
+            this.groupBox7.Controls.Add(this.comboBox12);
+            this.groupBox7.Controls.Add(this.label19);
+            this.groupBox7.Controls.Add(this.textBox12);
+            this.groupBox7.Controls.Add(this.label36);
+            this.groupBox7.Controls.Add(this.label20);
+            this.groupBox7.Controls.Add(this.label24);
+            this.groupBox7.Controls.Add(this.textBox15);
+            this.groupBox7.Location = new System.Drawing.Point(6, 6);
+            this.groupBox7.Name = "groupBox7";
+            this.groupBox7.Size = new System.Drawing.Size(195, 171);
+            this.groupBox7.TabIndex = 118;
+            this.groupBox7.TabStop = false;
+            this.groupBox7.Text = "CNC + Geometrie";
+            // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Enabled = false;
+            this.label35.Location = new System.Drawing.Point(6, 70);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(53, 13);
+            this.label35.TabIndex = 112;
+            this.label35.Text = "Wekzeug";
+            this.label35.Visible = false;
+            // 
+            // textBox21
+            // 
+            this.textBox21.AllowDrop = true;
+            this.textBox21.Enabled = false;
+            this.textBox21.Location = new System.Drawing.Point(112, 93);
+            this.textBox21.Name = "textBox21";
+            this.textBox21.Size = new System.Drawing.Size(77, 20);
+            this.textBox21.TabIndex = 114;
+            this.textBox21.Visible = false;
+            // 
+            // textBox16
+            // 
+            this.textBox16.AllowDrop = true;
+            this.textBox16.Location = new System.Drawing.Point(112, 120);
+            this.textBox16.Name = "textBox16";
+            this.textBox16.Size = new System.Drawing.Size(77, 20);
+            this.textBox16.TabIndex = 74;
+            this.textBox16.Visible = false;
+            // 
+            // comboBox12
+            // 
+            this.comboBox12.Enabled = false;
+            this.comboBox12.FormattingEnabled = true;
+            this.comboBox12.Items.AddRange(new object[] {
+            "Fräsung",
+            "Bohrung"});
+            this.comboBox12.Location = new System.Drawing.Point(112, 66);
+            this.comboBox12.Name = "comboBox12";
+            this.comboBox12.Size = new System.Drawing.Size(77, 21);
+            this.comboBox12.TabIndex = 113;
+            this.comboBox12.Visible = false;
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Location = new System.Drawing.Point(6, 123);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(84, 13);
+            this.label19.TabIndex = 73;
+            this.label19.Text = "Höhenausgleich";
+            this.label19.Visible = false;
+            // 
+            // textBox12
+            // 
+            this.textBox12.AllowDrop = true;
+            this.textBox12.Location = new System.Drawing.Point(112, 41);
+            this.textBox12.Name = "textBox12";
+            this.textBox12.Size = new System.Drawing.Size(77, 20);
+            this.textBox12.TabIndex = 72;
+            // 
+            // label36
+            // 
+            this.label36.AutoSize = true;
+            this.label36.Enabled = false;
+            this.label36.Location = new System.Drawing.Point(6, 96);
+            this.label36.Name = "label36";
+            this.label36.Size = new System.Drawing.Size(81, 13);
+            this.label36.TabIndex = 115;
+            this.label36.Text = "Werkzeugindex";
+            this.label36.Visible = false;
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Location = new System.Drawing.Point(6, 18);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(69, 13);
+            this.label20.TabIndex = 68;
+            this.label20.Text = "Durchmesser";
+            // 
+            // label24
+            // 
+            this.label24.AutoSize = true;
+            this.label24.Location = new System.Drawing.Point(6, 44);
+            this.label24.Name = "label24";
+            this.label24.Size = new System.Drawing.Size(31, 13);
+            this.label24.TabIndex = 71;
+            this.label24.Text = "Tiefe";
+            // 
+            // textBox15
+            // 
+            this.textBox15.AllowDrop = true;
+            this.textBox15.Location = new System.Drawing.Point(112, 15);
+            this.textBox15.Name = "textBox15";
+            this.textBox15.Size = new System.Drawing.Size(77, 20);
+            this.textBox15.TabIndex = 70;
+            // 
+            // tabPage5
+            // 
+            this.tabPage5.BackColor = System.Drawing.SystemColors.Control;
+            this.tabPage5.Controls.Add(this.textBox1);
+            this.tabPage5.Controls.Add(this.label14);
+            this.tabPage5.Controls.Add(this.label26);
+            this.tabPage5.Controls.Add(this.button28);
+            this.tabPage5.Controls.Add(this.textBox13);
+            this.tabPage5.Controls.Add(this.label22);
+            this.tabPage5.Controls.Add(this.label12);
+            this.tabPage5.Controls.Add(this.textBox6);
+            this.tabPage5.Controls.Add(this.comboBox13);
+            this.tabPage5.Controls.Add(this.label13);
+            this.tabPage5.Location = new System.Drawing.Point(4, 23);
+            this.tabPage5.Name = "tabPage5";
+            this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage5.Size = new System.Drawing.Size(209, 181);
+            this.tabPage5.TabIndex = 1;
+            this.tabPage5.Text = "Darstellung";
+            // 
+            // label26
+            // 
+            this.label26.AutoSize = true;
+            this.label26.Font = new System.Drawing.Font("Microsoft Sans Serif", 6.056075F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label26.Location = new System.Drawing.Point(8, 155);
+            this.label26.Name = "label26";
+            this.label26.Size = new System.Drawing.Size(41, 13);
+            this.label26.TabIndex = 69;
+            this.label26.Text = "label26";
+            // 
+            // button28
+            // 
+            this.button28.Location = new System.Drawing.Point(11, 122);
+            this.button28.Name = "button28";
+            this.button28.Size = new System.Drawing.Size(98, 23);
+            this.button28.TabIndex = 68;
+            this.button28.Text = "Symbolbibliothek";
+            this.button28.UseVisualStyleBackColor = true;
+            this.button28.Click += new System.EventHandler(this.button28_Click);
+            // 
+            // textBox13
+            // 
+            this.textBox13.AllowDrop = true;
+            this.textBox13.Location = new System.Drawing.Point(112, 99);
+            this.textBox13.Name = "textBox13";
+            this.textBox13.Size = new System.Drawing.Size(91, 20);
+            this.textBox13.TabIndex = 66;
+            // 
+            // label22
+            // 
+            this.label22.AutoSize = true;
+            this.label22.Location = new System.Drawing.Point(8, 102);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(66, 13);
+            this.label22.TabIndex = 67;
+            this.label22.Text = "Skalierfaktor";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(7, 24);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(79, 13);
+            this.label12.TabIndex = 44;
+            this.label12.Text = "Bemassungsstil";
+            // 
+            // textBox6
+            // 
+            this.textBox6.AllowDrop = true;
+            this.textBox6.Location = new System.Drawing.Point(112, 47);
+            this.textBox6.Name = "textBox6";
+            this.textBox6.Size = new System.Drawing.Size(91, 20);
+            this.textBox6.TabIndex = 64;
+            // 
+            // comboBox13
+            // 
+            this.comboBox13.FormattingEnabled = true;
+            this.comboBox13.Location = new System.Drawing.Point(112, 21);
+            this.comboBox13.Name = "comboBox13";
+            this.comboBox13.Size = new System.Drawing.Size(91, 21);
+            this.comboBox13.TabIndex = 45;
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.Location = new System.Drawing.Point(7, 50);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(34, 13);
+            this.label13.TabIndex = 65;
+            this.label13.Text = "Farbe";
+            // 
+            // button37
+            // 
+            this.button37.Location = new System.Drawing.Point(235, 527);
+            this.button37.Name = "button37";
+            this.button37.Size = new System.Drawing.Size(114, 26);
+            this.button37.TabIndex = 98;
+            this.button37.Text = "Abbrechen";
+            this.button37.UseVisualStyleBackColor = true;
+            this.button37.Click += new System.EventHandler(this.button37_Click);
+            // 
+            // button51
+            // 
+            this.button51.Location = new System.Drawing.Point(115, 527);
+            this.button51.Name = "button51";
+            this.button51.Size = new System.Drawing.Size(114, 26);
+            this.button51.TabIndex = 97;
+            this.button51.Text = "OK";
+            this.button51.UseVisualStyleBackColor = true;
+            this.button51.Click += new System.EventHandler(this.button51_Click);
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
+            // contextMenuStripButton
+            // 
+            this.contextMenuStripButton.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.deleteToolStripMenuItem});
+            this.contextMenuStripButton.Name = "contextMenuStripButton";
+            this.contextMenuStripButton.Size = new System.Drawing.Size(116, 26);
+            // 
+            // deleteToolStripMenuItem
+            // 
+            this.deleteToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("deleteToolStripMenuItem.Image")));
+            this.deleteToolStripMenuItem.Name = "deleteToolStripMenuItem";
+            this.deleteToolStripMenuItem.Size = new System.Drawing.Size(115, 22);
+            this.deleteToolStripMenuItem.Text = "löschen";
+            // 
+            // tabControl1
+            // 
+            this.tabControl1.Appearance = System.Windows.Forms.TabAppearance.FlatButtons;
+            this.tabControl1.Controls.Add(this.tabPage1);
+            this.tabControl1.Location = new System.Drawing.Point(12, 314);
+            this.tabControl1.Name = "tabControl1";
+            this.tabControl1.Padding = new System.Drawing.Point(2, 2);
+            this.tabControl1.SelectedIndex = 0;
+            this.tabControl1.Size = new System.Drawing.Size(217, 208);
+            this.tabControl1.TabIndex = 100;
+            // 
+            // tabPage1
+            // 
+            this.tabPage1.BackColor = System.Drawing.Color.Transparent;
+            this.tabPage1.Controls.Add(this.groupBox5);
+            this.tabPage1.Location = new System.Drawing.Point(4, 23);
+            this.tabPage1.Name = "tabPage1";
+            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage1.Size = new System.Drawing.Size(209, 181);
+            this.tabPage1.TabIndex = 0;
+            this.tabPage1.Text = "HRB";
+            this.tabPage1.ToolTipText = "Holzrahmenbau";
+            this.tabPage1.UseVisualStyleBackColor = true;
+            // 
+            // groupBox5
+            // 
+            this.groupBox5.BackColor = System.Drawing.SystemColors.Control;
+            this.groupBox5.Controls.Add(this.label25);
+            this.groupBox5.Controls.Add(this.comboBox11);
+            this.groupBox5.Controls.Add(this.textBox17);
+            this.groupBox5.Controls.Add(this.numericUpDown2);
+            this.groupBox5.Controls.Add(this.textBox22);
+            this.groupBox5.Controls.Add(this.textBox10);
+            this.groupBox5.Controls.Add(this.label38);
+            this.groupBox5.Controls.Add(this.label17);
+            this.groupBox5.Controls.Add(this.label18);
+            this.groupBox5.Controls.Add(this.textBox11);
+            this.groupBox5.Controls.Add(this.label32);
+            this.groupBox5.Controls.Add(this.label33);
+            this.groupBox5.Location = new System.Drawing.Point(6, 6);
+            this.groupBox5.Name = "groupBox5";
+            this.groupBox5.Size = new System.Drawing.Size(195, 171);
+            this.groupBox5.TabIndex = 110;
+            this.groupBox5.TabStop = false;
+            this.groupBox5.Text = "CNC Schwelle + Leitung";
+            // 
+            // label25
+            // 
+            this.label25.AutoSize = true;
+            this.label25.Location = new System.Drawing.Point(6, 148);
+            this.label25.Name = "label25";
+            this.label25.Size = new System.Drawing.Size(54, 13);
+            this.label25.TabIndex = 90;
+            this.label25.Text = "Leitungen";
+            // 
+            // comboBox11
+            // 
+            this.comboBox11.FormattingEnabled = true;
+            this.comboBox11.Items.AddRange(new object[] {
+            "Keine",
+            "Unten",
+            "Beide",
+            "Oben"});
+            this.comboBox11.Location = new System.Drawing.Point(112, 145);
+            this.comboBox11.Name = "comboBox11";
+            this.comboBox11.Size = new System.Drawing.Size(77, 21);
+            this.comboBox11.TabIndex = 89;
+            // 
+            // textBox17
+            // 
+            this.textBox17.AllowDrop = true;
+            this.textBox17.Location = new System.Drawing.Point(112, 93);
+            this.textBox17.Name = "textBox17";
+            this.textBox17.Size = new System.Drawing.Size(77, 20);
+            this.textBox17.TabIndex = 118;
+            // 
+            // numericUpDown2
+            // 
+            this.numericUpDown2.Location = new System.Drawing.Point(112, 119);
+            this.numericUpDown2.Maximum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            0});
+            this.numericUpDown2.Minimum = new decimal(new int[] {
+            5,
+            0,
+            0,
+            -2147483648});
+            this.numericUpDown2.Name = "numericUpDown2";
+            this.numericUpDown2.Size = new System.Drawing.Size(77, 20);
+            this.numericUpDown2.TabIndex = 117;
+            this.numericUpDown2.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // textBox22
+            // 
+            this.textBox22.AllowDrop = true;
+            this.textBox22.Location = new System.Drawing.Point(112, 67);
+            this.textBox22.Name = "textBox22";
+            this.textBox22.Size = new System.Drawing.Size(77, 20);
+            this.textBox22.TabIndex = 116;
+            this.textBox22.Visible = false;
+            // 
+            // textBox10
+            // 
+            this.textBox10.AllowDrop = true;
+            this.textBox10.Location = new System.Drawing.Point(112, 40);
+            this.textBox10.Name = "textBox10";
+            this.textBox10.Size = new System.Drawing.Size(77, 20);
+            this.textBox10.TabIndex = 111;
+            // 
+            // label38
+            // 
+            this.label38.AutoSize = true;
+            this.label38.Location = new System.Drawing.Point(6, 96);
+            this.label38.Name = "label38";
+            this.label38.Size = new System.Drawing.Size(81, 13);
+            this.label38.TabIndex = 114;
+            this.label38.Text = "Werkzeugindex";
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.Location = new System.Drawing.Point(6, 44);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(31, 13);
+            this.label17.TabIndex = 112;
+            this.label17.Text = "Tiefe";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Location = new System.Drawing.Point(6, 71);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(33, 13);
+            this.label18.TabIndex = 110;
+            this.label18.Text = "Höhe";
+            this.label18.Visible = false;
+            // 
+            // textBox11
+            // 
+            this.textBox11.AllowDrop = true;
+            this.textBox11.Location = new System.Drawing.Point(112, 14);
+            this.textBox11.Name = "textBox11";
+            this.textBox11.Size = new System.Drawing.Size(77, 20);
+            this.textBox11.TabIndex = 108;
+            // 
+            // label32
+            // 
+            this.label32.AutoSize = true;
+            this.label32.Location = new System.Drawing.Point(6, 18);
+            this.label32.Name = "label32";
+            this.label32.Size = new System.Drawing.Size(34, 13);
+            this.label32.TabIndex = 109;
+            this.label32.Text = "Breite";
+            // 
+            // label33
+            // 
+            this.label33.AutoSize = true;
+            this.label33.Location = new System.Drawing.Point(6, 122);
+            this.label33.Name = "label33";
+            this.label33.Size = new System.Drawing.Size(32, 13);
+            this.label33.TabIndex = 106;
+            this.label33.Text = "Zone";
+            // 
+            // textBox1
+            // 
+            this.textBox1.AllowDrop = true;
+            this.textBox1.Location = new System.Drawing.Point(112, 74);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(91, 20);
+            this.textBox1.TabIndex = 70;
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Location = new System.Drawing.Point(8, 77);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(101, 13);
+            this.label14.TabIndex = 71;
+            this.label14.Text = "Farbe Schalterindex";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(760, 559);
+            this.Controls.Add(this.tabControl1);
+            this.Controls.Add(this.button37);
+            this.Controls.Add(this.button51);
+            this.Controls.Add(this.tabControl2);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.label11);
+            this.Controls.Add(this.listView1);
+            this.Controls.Add(this.groupBox3);
+            this.HelpButton = true;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Name = "Form1";
+            this.Text = "Elektrodefinition";
+            this.HelpRequested += new System.Windows.Forms.HelpEventHandler(this.ShowHelpContents);
+            this.Load += new System.EventHandler(this.Form1_Load_1);
+            this.groupBox3.ResumeLayout(false);
+            this.tableLayoutPanel2.ResumeLayout(false);
+            this.panel5.ResumeLayout(false);
+            this.panel5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown7)).EndInit();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown6)).EndInit();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown5)).EndInit();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown4)).EndInit();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown8)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.tabControl2.ResumeLayout(false);
+            this.tabPage4.ResumeLayout(false);
+            this.groupBox7.ResumeLayout(false);
+            this.groupBox7.PerformLayout();
+            this.tabPage5.ResumeLayout(false);
+            this.tabPage5.PerformLayout();
+            this.contextMenuStripButton.ResumeLayout(false);
+            this.tabControl1.ResumeLayout(false);
+            this.tabPage1.ResumeLayout(false);
+            this.groupBox5.ResumeLayout(false);
+            this.groupBox5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown2)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.GroupBox groupBox3;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel2;
+        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.ComboBox comboBox9;
+        private System.Windows.Forms.NumericUpDown numericUpDown7;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.ComboBox comboBox4;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.ComboBox comboBox8;
+        private System.Windows.Forms.NumericUpDown numericUpDown6;
+        private System.Windows.Forms.ComboBox comboBox3;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.ComboBox comboBox7;
+        private System.Windows.Forms.NumericUpDown numericUpDown5;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.ComboBox comboBox6;
+        private System.Windows.Forms.NumericUpDown numericUpDown4;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Button button27;
+        private System.Windows.Forms.Button button19;
+        private System.Windows.Forms.Button button25;
+        private System.Windows.Forms.Button button24;
+        private System.Windows.Forms.Button button23;
+        private System.Windows.Forms.Button button18;
+        private System.Windows.Forms.Button button17;
+        private System.Windows.Forms.Button button16;
+        private System.Windows.Forms.Button button12;
+        private System.Windows.Forms.Button button6;
+        private System.Windows.Forms.Button button8;
+        private System.Windows.Forms.Button button13;
+        private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.NumericUpDown numericUpDown8;
+        private System.Windows.Forms.ComboBox comboBox5;
+        private System.Windows.Forms.ComboBox comboBox10;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Button button7;
+        private System.Windows.Forms.Button button9;
+        private System.Windows.Forms.Button button10;
+        private System.Windows.Forms.Button button11;
+        private System.Windows.Forms.Button button14;
+        private System.Windows.Forms.Button button15;
+        private System.Windows.Forms.Button button20;
+        private System.Windows.Forms.Button button21;
+        private System.Windows.Forms.Button button22;
+        private System.Windows.Forms.Button button26;
+        public System.Windows.Forms.ListView listView1;
+        private System.Windows.Forms.ColumnHeader TestColumn1;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.TabControl tabControl2;
+        private System.Windows.Forms.TabPage tabPage4;
+        private System.Windows.Forms.GroupBox groupBox7;
+        private System.Windows.Forms.Label label35;
+        private System.Windows.Forms.TextBox textBox21;
+        private System.Windows.Forms.TextBox textBox16;
+        private System.Windows.Forms.ComboBox comboBox12;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.TextBox textBox12;
+        private System.Windows.Forms.Label label36;
+        private System.Windows.Forms.Label label20;
+        private System.Windows.Forms.Label label24;
+        private System.Windows.Forms.TextBox textBox15;
+        private System.Windows.Forms.TabPage tabPage5;
+        private System.Windows.Forms.Label label26;
+        private System.Windows.Forms.Button button28;
+        private System.Windows.Forms.TextBox textBox13;
+        private System.Windows.Forms.Label label22;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.TextBox textBox6;
+        private System.Windows.Forms.ComboBox comboBox13;
+        private System.Windows.Forms.Label label13;
+        private System.Windows.Forms.Button button37;
+        private System.Windows.Forms.Button button51;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        public System.Windows.Forms.ImageList imageList1;
+        private System.Windows.Forms.ContextMenuStrip contextMenuStripButton;
+        private System.Windows.Forms.ToolStripMenuItem deleteToolStripMenuItem;
+        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.GroupBox groupBox5;
+        private System.Windows.Forms.Label label25;
+        private System.Windows.Forms.ComboBox comboBox11;
+        private System.Windows.Forms.TextBox textBox17;
+        private System.Windows.Forms.NumericUpDown numericUpDown2;
+        private System.Windows.Forms.TextBox textBox22;
+        private System.Windows.Forms.TextBox textBox10;
+        private System.Windows.Forms.Label label38;
+        private System.Windows.Forms.Label label17;
+        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.TextBox textBox11;
+        private System.Windows.Forms.Label label32;
+        private System.Windows.Forms.Label label33;
+        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Label label14;
+    }
+}
+

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>3X</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Stud Width" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Stud Width" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="20" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Stud Width" dValue="63.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="23" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

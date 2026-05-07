@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>OSB</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter a minimum width of sheeting for horizontal distribution" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter a minimum width of sheeting for vertical distribution" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Zones to Redistribute the Sheets" strValue="1" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials to ignore" strValue="" strDesc="Fill the Materials of the sheets that need to be ignored, use ; to separate them" nEnumIndex="-1" nLineNr="45" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Alexanders</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter a minimum width of sheeting for horizontal distribution" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter a minimum width of sheeting for vertical distribution" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Zones to Redistribute the Sheets" strValue="1;2;3;4;5;6;8;9;10" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials to ignore" strValue="" strDesc="Fill the Materials of the sheets that need to be ignored, use ; to separate them" nEnumIndex="-1" nLineNr="48" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Zones to Redistribute the Sheets" strValue="1;2" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials to ignore" strValue="" strDesc="Fill the Materials of the sheets that need to be ignored, use ; to separate them" nEnumIndex="-1" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter a minimum width of sheeting for horizontal distribution" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter a minimum width of sheeting for vertical distribution" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

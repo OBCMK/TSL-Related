@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection Mode" strValue="Current Delivery" strDesc="Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="B@(GroupingKey:T0;-)-MW-@(Seq:PL3;0)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Remove existing multi element data" strValue="Selection set" strDesc="Remove existing multi element data" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AutoMW</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection Mode" strValue="Current Delivery" strDesc="Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="@(GroupingKey:T0;-)-MW-@(Seq:PL3;0)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Remove existing multi element data" strValue="Selection set" strDesc="Remove existing multi element data" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>mk</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection Mode" strValue="Current Delivery" strDesc="Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Export Group" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="B@(GroupingKey:T0;-)-MW-@(Seq:PL3;0)" strDesc="Name Format" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Remove existing multi element data" strValue="Selection set" strDesc="Remove existing multi element data" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Export Group" strValue="AutoMultiWalling" strDesc="Select an export group. Only groups containing &quot;Multi&quot; are shown." nEnumIndex="1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Name Format" strValue="B@(GroupingKey:T0;-)-MW-@(Seq:PL3;0)" strDesc="The name format for naming the multi elements.@(Code)_@(SW) will be used when left blank.&#xA;Other example for a name format is: MW_@(Seq)" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Remove existing multi element data" strValue="Entire drawing" strDesc="Removes the meta data from the single elements." nEnumIndex="1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection Mode" strValue="Current Delivery" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

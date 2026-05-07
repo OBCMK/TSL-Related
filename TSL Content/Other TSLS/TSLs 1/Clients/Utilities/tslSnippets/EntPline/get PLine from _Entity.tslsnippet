@@ -1,0 +1,11 @@
+<tslcodesnippet>
+  <description />
+  <code>// get plines from _Entity
+	PLine pl[0];
+	for (int i=0; i&lt;_Entity.length(); i++) 
+	{
+  		EntPLine epl = (EntPLine)_Entity[i];
+		if (epl.bIsValid())
+  			pl.append(epl.getPLine());
+	}</code>
+</tslcodesnippet>

@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="1" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Shopdrawing Posnum" strDesc="Dimension Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show OverAll Dimension" strValue="Yes" strDesc="Show OverAll Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show OverAll Shape Dimension" strValue="Yes" strDesc="Show OverAll Shape Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show Beams Dimension" strValue="No" strDesc="Show Beams Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beams Dimension Type" strValue="Delta" strDesc="Beams Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Joist Dimension Side" strValue="Left" strDesc="Joist Dimension Side" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="150" nUnitType="0" strDesc="Offset From Element" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Between Lines" dValue="150" nUnitType="0" strDesc="Offset Between Lines" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Between Lines" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show OverAll Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show OverAll Shape Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Beams Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Joist Dimension Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beams Dimension Type" strValue="Delta" strDesc="" nEnumIndex="0" nLineNr="61" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Between Lines" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Shopdrawing Posnum" strDesc="" nEnumIndex="4" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show OverAll Dimension" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show OverAll Shape Dimension" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Beams Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Joist Dimension Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beams Dimension Type" strValue="Delta" strDesc="" nEnumIndex="0" nLineNr="61" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

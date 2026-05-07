@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Tooling index" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance between beam and outlet  / vent" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Vent radius" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Tolerance" dValue="2.54" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance between vent and outlet" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type of outlet" strValue="Range Electric" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Face to place Outlet" strValue="Back" strDesc="" nEnumIndex="0" nLineNr="96" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side to place Outlet from beam" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Wire chase direction" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Turning direction" strValue="Against course" strDesc="" nEnumIndex="0" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Vacuum" strValue="No" strDesc="" nEnumIndex="0" nLineNr="121" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Tooling index" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance between beam and outlet  / vent" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Vent radius" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Tolerance" dValue="2.54" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance between vent and outlet" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type of outlet" strValue="Single Vent" strDesc="" nEnumIndex="2" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Face to place Outlet" strValue="Back" strDesc="" nEnumIndex="0" nLineNr="96" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side to place Outlet from beam" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Wire chase direction" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Turning direction" strValue="Against course" strDesc="" nEnumIndex="0" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Vacuum" strValue="No" strDesc="" nEnumIndex="0" nLineNr="121" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

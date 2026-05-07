@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>k</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Material" strValue="" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Nailing" strValue="Enabled" strDesc="Nailing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Bottom Clearance" strValue="Unit(0.984252)" strDesc="Bottom Clearance" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Post Filter" strValue="" strDesc="Post Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Split Filter" strValue="" strDesc="Split Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Alignment" strValue="Icon Side" strDesc="Alignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Staggered Distribution" strValue="No" strDesc="Staggered Distribution" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="88.9" nUnitType="0" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="139.7" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Material" strValue="" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Nailing" strValue="Enabled" strDesc="Nailing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Bottom Clearance" strValue="48" strDesc="Bottom Clearance" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Post Filter" strValue="" strDesc="Post Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Split Filter" strValue="" strDesc="Split Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Alignment" strValue="Icon Side" strDesc="Alignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Staggered Distribution" strValue="No" strDesc="Staggered Distribution" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="304.8" nUnitType="0" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="139.7" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Defines the Color" nEnumIndex="-1" nLineNr="78" strCategory="Beam Properties"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height" dValue="0" nUnitType="0" strDesc="Defines the Height 0 = by zone" nEnumIndex="-1" nLineNr="52" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="0" nUnitType="0" strDesc="Defines the Width 0 = by zone" nEnumIndex="-1" nLineNr="57" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Gap" dValue="0" nUnitType="0" strDesc="Defines the gap between partial intersecting beams and the blocking." nEnumIndex="-1" nLineNr="122" strCategory="Tooling"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Material" strValue="" strDesc="Defines the Material" nEnumIndex="-1" nLineNr="63" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Grade" strValue="" strDesc="Defines the Grade" nEnumIndex="-1" nLineNr="68" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="" strDesc="Defines the Name" nEnumIndex="-1" nLineNr="73" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Post Filter" strValue="" strDesc="Defines the criteria to identify a post, Color and/or beamtypes are supported, separate entries by semikolon" nEnumIndex="-1" nLineNr="99" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Split Filter" strValue="" strDesc="Defines the criteria to identify splitting studs, Color and/or beamtypes are supported, separate entries by semikolon" nEnumIndex="-1" nLineNr="104" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Alignment" strValue="Icon Side" strDesc="Defines the Alignment" nEnumIndex="0" nLineNr="110" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Staggered Distribution" strValue="No" strDesc="Defines the if the blocking distribution will be staggered." nEnumIndex="0" nLineNr="115" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Nailing" strValue="Disabled" strDesc="Defines the Nailing" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Bottom Clearance" strValue="Unit(0.984252)" strDesc="Defines the clearance between the bottom rail or lower blocking and the next blocking.Separate multiple entries by semicolon &apos;;&apos; You can specify absolute values like 400;400;300 or a fraction of the maximum inner height i.e. 1/3;1/3;1/5" nEnumIndex="-1" nLineNr="93" strCategory="Alignment"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

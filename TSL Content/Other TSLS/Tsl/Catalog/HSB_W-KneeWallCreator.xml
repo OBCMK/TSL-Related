@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam codes top plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam codes bottom plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam codes studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Group name dummy knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Knee wall type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beam codes zone 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Group name knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam codes top plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam codes bottom plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam codes studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Group name dummy knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Knee wall type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beam codes zone 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Group name knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam codes top plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam codes bottom plates" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Beam codes studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Group name dummy knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Knee wall type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beam codes zone 6" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Group name knee walls" strValue="5th Floor - Floor\Annotation" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

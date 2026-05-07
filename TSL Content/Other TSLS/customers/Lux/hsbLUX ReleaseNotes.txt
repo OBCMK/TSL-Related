@@ -1,0 +1,276 @@
+15.02.2004 Version 1.32
+- Versionsinfos sind verfügbar
+- Änderugen an bereits eingefügten TSL's werden erst wirksam,
+  wenn das TSL ausgführt wird. Dies ist bei Änderungen der
+  Eigenschaften der Fall, sowie durch den Aufruf von dem
+  Befehl HSB_RECALC möglich.
+  z.B. wird die Änderung der Textangabe "0cm aufdoppeln" in
+  LOP.MCR Version 1.47 so erst nach Aufruf des Befehls
+  aktualisiert (= nicht mehr angezeigt)
+- Öffnungseingabe
+  + aktuelles TSL: LOP.MCR Version 1.48
+  + Haustüren werden nun grundsätzlich "ohne Rollo" übergeben,
+    ältere Zeichnungen müssen manuell in den Eigenschaften auf
+    "ohne Rollo" umgestellt werden
+
+16.02.04 Version 1.32
+- Änderungen an Plattenüberständen im Sturzbereich und Sturzlinie bei FE+TT oR
+
+08.03.04 Version 1.33
+- Höhe Gurtwickler geändert in Gurtwickler Offset (vorgabe 0mm). Das Gurt-
+  wickleroffset verschiebt die Höhe der Gurtwicklerausklinkung um das an-
+  gegebene Mass relativ zur Brüstungshöhe
+- Versionsinfos auch in Elektrodialog sind verfügbar
+
+15.03.04 Elektro-TSL
+- neue Eigenschaft 'Tiefe': Vorgabe ist die Plattenstärke, bei Bedarf kann die
+  Tiefe der Bohrung auf 70mm erhöht werden
+- Linientyp geändert
+- Ausfräsung unten/frei mit Option Falz, Bohrungen als Fräsungen implementiert
+- Maschinenbearbeitung ergänzt, Größe geändert
+
+15.03.04 Version 1.33  A.L.
+- Sturzhöhe Terrassentüre auf 2230 mm geä.
+- bei HE Luft oben auf 15 mm geä.
+
+15.03.04 Version 1.34  A.L.
+
+15.03.04 Version 1.35 Elektro
+- Bezugshöhe bei senkrechten Dosen ist der Mittelpunkt der obersten Dose
+- Auswahlliste zeigt alle Blöcke
+- Sonderhöhe kann über die AutoCAD-Eigenschaften
+      TSL -> zur Anzeige ... klicken
+          -> Sonderhöhe 1 - Sonderhöhe 5
+  eingestellt werden.
+- Mehrfachinstallationen in gleicher Wand ohne erneute Auswahl möglich
+- nach Befehlsende muss ein neues Element gewählt werden
+
+01.04.04 Version 1.36 Layout
+- editieren von Wanddaten über neues TSL "Lux-ElementInfo" (Rahmenstärke,
+  Leitungen etc.) möglich
+- Darstellung im Layout über automatisch eingefügtes TSL "Lux-Stammdaten"
+  Die Daten werden einmalig aus den Stammdaten ausgelesen und können nur
+  über das TSL "Lux-ElementInfo" editiert werden
+- Die Beschriftung des Masstabes kann über die Eigenschaften des TSL's
+  geändert werden. Beachte: die Skalierung der Ansichtsfenster wird dadurch
+  nicht angepaßt.
+- HINWEIS: bei älteren Zeichnungen muss der Block "hsbSchriftkopf"
+  bereinigt und neu eingefügt werden, da sich die Verwendung der Attribute
+  geändert hat. Das TSL "LayoutInfo" ist nicht mehr erforderlich und kann
+  gelöscht werden
+- <hsb>\ARX2000\HSB_LANGUAGE_MCR.MAP muss neuer 31.04.2004 sein 
+
+01.04.04 Version 1.37 Layout
+- Zeichnungen mit altem Schriftkopfblock und TSL "LayoutInfo" werden auch
+  unterstützt.
+
+08.04.04 Version 1.38
+- Änderungen an Plattenüberständen im Sturzbereich und Sturzlinie bei FE+TT+HE berichtigt!
+
+08.05.04 Version 1.39  AL
+- Sturzliste erweitert
+
+13.05.04 Version 1.40 Layout Schriftkopf
+- der Schriftkopf wird nun immer auf Layer "0" eingefügt
+
+EXCEL Version 1.24
+- Versionsinfos auch in Excelstückliste über 'über LuxListe' -> 'Release x.xx' verfügbar
+- Stückliste für HK-Verteiler verfügbar
+  Anleitung für Liste HK-Verteiler:
+    * alle Bauteile nummerieren
+    * Liste aus hsbCAD über Schaltfläche 'Excel' exportieren
+    * Excel starten und Liste generieren
+- INSTA-Platten werden aufgelistet
+  Anleitung Instaplatten
+    * die hsbEigenschaft 'LABEL' einer Platte wird für die Information INSTA
+      ausgewertet -> den gewünschten Text (z.B. INSTA) in das Feld 'Label'
+      eintragen
+
+EXCEL Version 1.25
+- Verknüpfung zur STAMMDAT.DBF wird wieder freigegeben
+
+17.05.2004 EXCEL Version 1.26 & LOP 1.66
+- HK-Verteiler wird mit Wandstärke exportiert
+
+17.05.2004 hsbLUX Version 1.41
+- Umlaute werden korrekt im Schriftkopf dargestellt
+
+08.06.2004
+- die Funktionen LUX-Elektro und LUX-Öffnung laden hsbCAD automatisch
+
+
+17.06.2004 Version 1.43
+- automatisches Laden der Funktionen LUX-Elektro und LUX-Öffnung entfernt
+ELEKTRO:
+- letzte Eingabe bleibt in Dialogbox erhalten
+- aktuelles TSL: LUX_Elektroinstallation Version 1.27
+
+18.06.2004 Version 1.44
+ELEKTRO:
+- letzte Eingabe bleibt nicht in Dialogbox erhalten
+- aktuelles TSL: LUX_Elektroinstallation Version 1.28
+
+
+18.06.2004 EXCEL Version 1.27
+- bugFix Plattenanzahl
+  Unter bestimmten Umständen wurden vereinzelt Positionen nicht gelistet.
+  Dieser Fehler ist jetzt behoben.
+
+01.07.2004 EXCEL Version 1.28
+- Wandflächen werden ausgegeben, Flächen für IW werden doppelt ausgewiesen
+
+02.07.2004 EXCEL Version 1.29
+- Elemente die nicht der Namenskonvention entsprechen (Name enthält nicht IW, AW, KN, GI)
+  werden nicht ausgegeben
+- Hinweistext in Flächenliste
+
+03.07.2004 VB Version 1.45
+LOP:
+- Sturzliste erweitert , HEM100, IPE160
+
+03.09.2004 EXCEL Version 1.31
+- Elemente die nicht der Namenskonvention entsprechen (Name enthält nicht IW, AW, KN, GI, KS)
+  werden nicht ausgegeben
+
+03.09.2004 VB Version 1.48
+- der Aussenwasserhahn wurde als Öffnungstyp ergänzt
+
+07.09.2004 VB Version 1.50  AL
+- in UserForm1 (LOP) wurde in der ComboBox9 (Material) ListRows auf 22 gesetzt
+
+13.09.2004 VB Version 1.51  AL
+- HKV Vorgaben für Höhe, Breite u. BRH geä.
+
+17.09.2004 Version 1.52 th@hsb-systems.de
+ELEKTRO:
+- die Breite der CNC-Ausfräsung wird über die Anzahl der Leerrohre errechnet
+
+27.09.2004 Version 1.53 th@hsb-systems.de
+- Brüstungshöhe bei Tapetentüren wird nicht mehr überschrieben
+
+28.10.2004 Version 1.55  th@hsb-systems.de
+- Giebeldefinitionen ergänzt
+- Aufruf über: ^C^C-vbarun hsbLux.dvb!modGiebel.main_giebel oder benutzerdefinierte Subroutine
+- die Giebelfunktion benutz die TSL's
+	LUX-Giebel_FP1_8.mcr
+	LUX-Giebelbalkon.mcr
+	LUX-Giebeldefinition.mcr
+
+02.11.2004 Version 1.55  AL
+- bei Innetüren werden oben 15 mm Luft vorgegeben
+
+12.11.2004 Version 1.56  th@hsb-systems.de
+- Giebeldefinitionen ergänzt
+
+18.11.2004 Version 1.57  th@hsb-systems.de
+- Giebeldefinitionen ergänzt
+
+19.11.2004 Version 1.58  th@hsb-systems.de
+- Giebeldefinitionen ergänzt
+
+09.12.2004 Version 1.60 AL
+- Fehler in "readStammDatNew" berichtigt!
+  DATName = sDbfPathname & "\stammdat.dbf" --> backslash vor stammdat hat gefehlt!
+
+17.12.2004 Version 1.61  th@hsb-systems.de
+- Giebeldefinition und Balkondefinition überarbeitet
+
+
+17.02.2005 Version 1.62  th@hsb-systems.de
+ELEKTRO
+- ist die Anzahl Leerrohre = 0, so wird keine Ausfräsung ausgeführt (Breite Ausklinkung = 0)
+
+18.02.2005 Version 1.63  th@hsb-systems.de
+GIEBEL
+- Auswahl von mehreren Giebeln im möglich
+
+25.02.2005 Version 1.65  th@hsb-systems.de
+GIEBEL
+- Giebeldefinition erweitert
+- Logikprüfung der Parameter
+- Giebelspitze vorbereitet
+
+03.03.2005 Version 1.66  th@hsb-systems.de
+GIEBEL
+- Übergabe Balkondaten korrigiert
+
+04.03.2005 Version 1.69  th@hsb-systems.de
+GIEBEL
+- Validitätssprüfung bei Holzschalung korrigiert
+
+
+11.03.2005 Version 1.71  th@hsb-systems.de
+GIEBEL
+- Binderdach: Vorgabe ohne Dämmung
+
+
+13.04.2005 Version 1.72  th@hsb-systems.de
+GIEBEL
+- diverse Änderungen der Vorgabewerte
+- Dialog Vorbereitung zur Eingabe abweichender Untergurthöhen
+
+15.04.2005 Version 1.73  th@hsb-systems.de
+GIEBEL
+- Dialog und Vorschaubitmap angepaßt
+
+15.04.2005 Version 1.74  th@hsb-systems.de
+ELEKTRO
+- neue Option: Extra Abstand Bemassung gibt ein zusätzliches Abstandsmaß der Bemassung an
+
+01.07.2005
+GIEBEL
+- bei Holzgiebeln werden die Details O4 (Giebelspitze) bzw. O6 (andere FP) vergeben und
+  sind editierbar
+
+18.08.2005 A.L.
+LOP
+- Stahlstürze ergänzt
+13.10.2005 Version 1.77  th@hsb-systems.de
+LOP
+- Vorgabemaße für GKB geändert
+- Stahlstürze ergänzt
+14.10.2005 Version 1.78  th@hsb-systems.de
+LOP
+- Vorgabemaße für GKB von 79 auf 89mm für TT und FE geändert
+
+24.10.2005 Version 1.79  AL
+LOP
+- GKB-Plattenüberstand der Fensterbrüstung von 30 auf 0 mm geä.
+
+03.11.2005 th@hsbCAD.de
+EXCEL Version 1.37
+- Platten mit der Materialbezeichnung 'Montage GKB' werden abgesetzt in der GKB Liste aufgeführt
+
+24.10.2005 Version 1.80  AL
+LOP
+- Bei FE und TT Inthermo-Brüstungs-Plattenrücksprung von 2 mm unten festgelegt
+
+12.12.2005 Version 1.81  AL
+LOP
+- Vorgabemaße für GKB von 89 auf 91 mm für TT und FE geändert
+
+09.01.2006 Version 1.82  AL
+LOP
+- Stahlsturz I-200 ergänzt
+
+25.04.2006 Version 1.83  AL
+In allen Dialogfenstern die Tab-Indexe optimiert.
+LOP-Dialogfentser wurde vergrößert.
+Plattenrücksprünge und -überstände geä.
+
+11.05.2006 Version 1.84  TH
+Fenstereingabe ohne Fenster-Datenbank wieder möglich.
+
+
+01.08.2006 Version 1.85  TH
+Giebel: neue Optionen schräge Details und Vorgabedetail bei Versatz = 0
+
+02.08.2006 Version 1.86  AL
+Elektro: In Formular ListRow's von 12 auf 14 geä.
+
+09.11.2006 Version 1.88  AL
+LOP: Plattenüber- und rücksrpunge optimiert.
+
+08.01.2007 Version 1.89  AL
+LOP: Stürze HEM 120 und 140 ergänzt.
+Giebel: Farbpalette aktualisiert.

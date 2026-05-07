@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="137" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="3/8&quot; ATC Rod" strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="112" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="No" strDesc="" nEnumIndex="1" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="135" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="146" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="137" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="3/8&quot; ATC Rod" strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="112" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="No" strDesc="" nEnumIndex="1" nLineNr="119" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="No" strDesc="" nEnumIndex="1" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="135" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="146" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

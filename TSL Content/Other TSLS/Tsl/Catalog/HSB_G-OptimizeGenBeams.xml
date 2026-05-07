@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Distance between splits" dValue="12700" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="The minimum genbeam length" dValue="12700" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset for first split" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Single split" strValue="No" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Continue optimizing" strValue="No" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="40" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance between splits" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory="Split information"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="The minimum genbeam length" dValue="1524" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory="Split information"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset for first split" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory="Split information"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Single split" strValue="No" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Split information"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Continue optimizing" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33" strCategory="Split information"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Filter definition beams" strValue="_Default" strDesc="Filter definition for beams.
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="29" nLineNr="40" strCategory="Filter"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

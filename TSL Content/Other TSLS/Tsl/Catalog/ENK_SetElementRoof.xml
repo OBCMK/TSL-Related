@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Floor Panels</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Element Type" strValue="Floor Panels" strDesc="Select the Element Type to be used." nEnumIndex="0" nLineNr="16" strCategory="Type"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Roof Panels</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Element Type" strValue="Roof Panels" strDesc="Select the Element Type to be used." nEnumIndex="1" nLineNr="16" strCategory="Type"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Element Type" strValue="Floor Panels" strDesc="Select the Element Type to be used." nEnumIndex="0" nLineNr="16" strCategory="Type"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

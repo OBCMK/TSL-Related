@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Start count on" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Limit area (sq ft)" dValue="35" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

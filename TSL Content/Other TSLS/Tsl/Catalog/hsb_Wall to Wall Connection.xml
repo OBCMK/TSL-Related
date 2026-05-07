@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Example</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Studs Qty" lValue="1" strDesc="Only valid when Multiple Studs are selected above" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Module Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Beam Height" dValue="139.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Beam Width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="U Shape" strDesc="" nEnumIndex="2" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Center Stud to Wall Edge" strValue="Yes" strDesc="Valid on L Backer Connections" nEnumIndex="1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Double Stud On L Backer" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Create Beams as a Module" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Stud Details" strValue="-----------" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Stud Name" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Stud Material" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Stud Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Stud Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Stud Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Stud Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Backer Details" strValue="----------" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Backer Name" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Backer Material" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Backer Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Backer Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Backer Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Backer Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Studs Qty" lValue="1" strDesc="Only valid when Multiple Studs are selected above" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Module Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Beam Height" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Beam Width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="L Backer" strDesc="" nEnumIndex="0" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Center Stud to Wall Edge" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Double Stud On L Backer" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Create Beams as a Module" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Stud Details" strValue="-----------" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Stud Name" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Stud Material" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Stud Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Stud Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Stud Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Stud Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Backer Details" strValue="----------" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Backer Name" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Backer Material" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Backer Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Backer Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Backer Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Backer Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Donal</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Studs Qty" lValue="4" strDesc="Only valid when Multiple Studs are selected above" nEnumIndex="3" nLineNr="78" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Module Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Color" lValue="12" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Beam Height" dValue="139.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Beam Width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Multiple Studs" strDesc="" nEnumIndex="3" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Center Stud to Wall Edge" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Double Stud On L Backer" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Create Beams as a Module" strValue="No" strDesc="" nEnumIndex="0" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Stud Details" strValue="-----------" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Stud Name" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Stud Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Stud Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Stud Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Stud Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Stud Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Backer Details" strValue="----------" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Backer Name" strValue="BACKER" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Backer Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Backer Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Backer Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Backer Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Backer Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Studs Qty" lValue="1" strDesc="Only valid when Multiple Studs are selected above" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Module Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Color" lValue="12" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Backer Beam Height" dValue="2260.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Backer Beam Width" dValue="965.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="L Backer" strDesc="" nEnumIndex="0" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Center Stud to Wall Edge" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Double Stud On L Backer" strValue="No" strDesc="Valid on L Backer Connections" nEnumIndex="0" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Create Beams as a Module" strValue="No" strDesc="" nEnumIndex="0" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Stud Details" strValue="-----------" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Stud Name" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Stud Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Stud Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Stud Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Stud Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Stud Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Backer Details" strValue="----------" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Backer Name" strValue="BACKER" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Backer Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Backer Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Backer Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Backer Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Backer Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

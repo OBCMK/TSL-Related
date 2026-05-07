@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of Items per column" lValue="20" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Sheet Color Diagonal" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Sheet Color Outline" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="390" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="List Spacing" dValue="5.08" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="212" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="X Offset for List" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="213" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Y Offset for List" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Timber density (kg/m3)" dValue="11430" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="222" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset From Element" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="286" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset Between Text Lines" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="287" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Offset Bottom Dimension/Text &gt;From PickPoint" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="288" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Offset Horizontal Opening Dim" dValue="0" nUnitType="0" strDesc="This Offset apply when the dim line is in the middle of the opening" nEnumIndex="-1" nLineNr="296" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Offset Header Description" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="302" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Offset Stud Dim Line" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="348" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Offset Top Text From PickPoint in VP Units" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="289" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Offset Running Dimension" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="291" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Length Running Dimension Lines" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="294" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="Offset Stud References" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="293" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="Blocking Dim Offset From Element (left side only)" dValue="101.6" nUnitType="0" strDesc="Only appliable when is on left side of element" nEnumIndex="-1" nLineNr="337" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Left Dimension List" strValue="None" strDesc="" nEnumIndex="3" nLineNr="209" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="229" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Panel Diagonal Dimension" strValue="No" strDesc="" nEnumIndex="1" nLineNr="262" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Diagonal for Sheets" strValue="No" strDesc="" nEnumIndex="0" nLineNr="265" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Show Sheet Outline" strValue="No" strDesc="" nEnumIndex="0" nLineNr="269" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter sheets by material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="284" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Vertical Opening Dimension " strValue="Center of Opening" strDesc="" nEnumIndex="1" nLineNr="305" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Horizontal Opening Dimension " strValue="Below Element" strDesc="" nEnumIndex="1" nLineNr="309" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Angle Stud Dim" strValue="Dimension" strDesc="" nEnumIndex="1" nLineNr="341" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension From" strValue="Long Side" strDesc="" nEnumIndex="0" nLineNr="345" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Dim Angle Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="350" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show Header Description" strValue="From Beam Size" strDesc="" nEnumIndex="2" nLineNr="300" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Nailing Information" strValue="No" strDesc="" nEnumIndex="0" nLineNr="353" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Show Blocking Dim" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="328" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Include Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="249" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Show Cummulative Opening Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="321" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Show Wall Information" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="359" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Exclude Rotated Studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="255" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="356" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Show Angular Dimensions" strValue="No" strDesc="Allow you to show or hide any angular dimension that is coming from the calculation of the shape of the panel base on the beams" nEnumIndex="0" nLineNr="365" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Show Blocking Length" strValue="No" strDesc="Allow you to show or hide the length og the blocking pieces" nEnumIndex="0" nLineNr="369" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="206" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Hatch Flat Studs" strValue="No" strDesc="Allow you to add a hatch pattern to the flat studs" nEnumIndex="0" nLineNr="376" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="384" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Dim Style Studs Only" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Show Flat Studs Description" strValue="No" strDesc="Allow to see the description of the flat beams" nEnumIndex="0" nLineNr="386" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Show Frame Weight" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="362" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Dimensions Include Headbinder" strValue="No" strDesc="Allow you to show or hide the length og the blocking pieces" nEnumIndex="0" nLineNr="224" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Sheet Zone" strValue="All" strDesc="" nEnumIndex="0" nLineNr="275" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Show Window/Door size" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Show as" strValue="Line and Text" strDesc="" nEnumIndex="0" nLineNr="237" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Running Dimension Orientation" strValue="Parallel" strDesc="" nEnumIndex="0" nLineNr="246" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Show Stud References" strValue="Yes" strDesc="Shows &apos;S&apos;, &apos;J&apos; etc. under each stud" nEnumIndex="1" nLineNr="380" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Show Jacks Length" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="373" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Show Window Head/Sill Heights " strValue="Head Height" strDesc="" nEnumIndex="1" nLineNr="325" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Show Window/Door Description" strValue="None" strDesc="" nEnumIndex="0" nLineNr="313" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Property set name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="316" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Exclude Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="252" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Blocking Dimline alignment" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="334" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="Show Vertical Dim Names" strValue="No" strDesc="" nEnumIndex="0" nLineNr="258" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="Dimension blocking to" strValue="Top" strDesc="" nEnumIndex="2" nLineNr="331" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="Bottom Dimension From" strValue="Left Side" strDesc="" nEnumIndex="0" nLineNr="233" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="Text location" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="241" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of Items per column" lValue="20" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Sheet Color Diagonal" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Sheet Color Outline" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="390" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="List Spacing" dValue="5.08" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="212" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="X Offset for List" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="213" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Y Offset for List" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Timber density (kg/m3)" dValue="11430" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="222" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset From Element" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="286" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset Between Text Lines" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="287" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Offset Bottom Dimension/Text &gt;From PickPoint" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="288" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Offset Horizontal Opening Dim" dValue="0" nUnitType="0" strDesc="This Offset apply when the dim line is in the middle of the opening" nEnumIndex="-1" nLineNr="296" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Offset Header Description" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="302" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Offset Stud Dim Line" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="348" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Offset Top Text From PickPoint in VP Units" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="289" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Offset Running Dimension" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="291" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Length Running Dimension Lines" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="294" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="Offset Stud References" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="293" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="Blocking Dim Offset From Element (left side only)" dValue="101.6" nUnitType="0" strDesc="Only appliable when is on left side of element" nEnumIndex="-1" nLineNr="337" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Left Dimension List" strValue="None" strDesc="" nEnumIndex="3" nLineNr="209" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="229" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Panel Diagonal Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="262" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Diagonal for Sheets" strValue="No" strDesc="" nEnumIndex="0" nLineNr="265" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Show Sheet Outline" strValue="No" strDesc="" nEnumIndex="0" nLineNr="269" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter sheets by material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="284" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Vertical Opening Dimension " strValue="Center of Opening" strDesc="" nEnumIndex="1" nLineNr="305" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Horizontal Opening Dimension " strValue="Below Element" strDesc="" nEnumIndex="1" nLineNr="309" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Show Angle Stud Dim" strValue="Dimension" strDesc="" nEnumIndex="1" nLineNr="341" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Dimension From" strValue="Long Side" strDesc="" nEnumIndex="0" nLineNr="345" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Dim Angle Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="350" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Show Header Description" strValue="No" strDesc="" nEnumIndex="3" nLineNr="300" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show Nailing Information" strValue="No" strDesc="" nEnumIndex="0" nLineNr="353" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Show Blocking Dim" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="328" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Include Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="249" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Show Cummulative Opening Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="321" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Show Wall Information" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="359" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Exclude Rotated Studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="255" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="356" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Show Angular Dimensions" strValue="No" strDesc="Allow you to show or hide any angular dimension that is coming from the calculation of the shape of the panel base on the beams" nEnumIndex="0" nLineNr="365" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Show Blocking Length" strValue="No" strDesc="Allow you to show or hide the length og the blocking pieces" nEnumIndex="0" nLineNr="369" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="206" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Hatch Flat Studs" strValue="No" strDesc="Allow you to add a hatch pattern to the flat studs" nEnumIndex="0" nLineNr="376" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="384" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Dim Style Studs Only" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="220" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Show Flat Studs Description" strValue="No" strDesc="Allow to see the description of the flat beams" nEnumIndex="0" nLineNr="386" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Show Frame Weight" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="362" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Dimensions Include Headbinder" strValue="No" strDesc="Allow you to show or hide the length og the blocking pieces" nEnumIndex="0" nLineNr="224" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Sheet Zone" strValue="All" strDesc="" nEnumIndex="0" nLineNr="275" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Show Window/Door size" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Show as" strValue="Line and Text" strDesc="" nEnumIndex="0" nLineNr="237" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Running Dimension Orientation" strValue="Parallel" strDesc="" nEnumIndex="0" nLineNr="246" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Show Stud References" strValue="Yes" strDesc="Shows &apos;S&apos;, &apos;J&apos; etc. under each stud" nEnumIndex="1" nLineNr="380" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Show Jacks Length" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="373" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Show Window Head/Sill Heights " strValue="Head Height" strDesc="" nEnumIndex="1" nLineNr="325" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Show Window/Door Description" strValue="None" strDesc="" nEnumIndex="0" nLineNr="313" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Property set name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="316" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="Exclude Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="252" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Blocking Dimline alignment" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="334" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="Show Vertical Dim Names" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="258" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="Dimension blocking to" strValue="Top" strDesc="" nEnumIndex="2" nLineNr="331" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="Bottom Dimension From" strValue="Left Side" strDesc="" nEnumIndex="0" nLineNr="233" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="Text location" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="241" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

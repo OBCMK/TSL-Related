@@ -1,0 +1,126 @@
+<tslcodesnippet>
+  <description>Find:
+ptMinXMinY,
+ptMinXMaxY,
+
+ptMaxXMinY,
+ptMaxXMaxX,
+
+ptMinYMinX,
+ptMinYMaxX,
+
+ptMaxYMinX,
+ptMaxYMaxX</description>
+  <code>double dEps = U(0.01,"mm");
+Element el = _Element[0];
+
+Beam arBm[] = el.beam();
+Point3d arPtBm[0];	
+for( int i=0;i&lt;arBm.length();i++ ){
+	Beam bm = arBm[i];
+	Body bd = bm.realBody();
+	
+	arPtBm.append(bd.allVertices());
+}
+	
+int bDXSet = FALSE;
+double dMinX;
+double dMaxX;
+Point3d arPtMinX[0];
+Point3d arPtMaxX[0];
+	
+int bDYSet = FALSE;
+double dMinY;
+double dMaxY;
+Point3d arPtMinY[0];
+Point3d arPtMaxY[0];
+for( int j=0;j&lt;arPtBm.length();j++ ){
+	Point3d pt = arPtBm[j];
+		
+	double dDX = el.vecX().dotProduct(pt - el.ptOrg());
+	if( !bDXSet ){
+		bDXSet = TRUE;
+		dMinX = dDX;
+		dMaxX = dDX;
+		arPtMinX.append(pt);
+		arPtMaxX.append(pt);
+	}
+	else{
+		if( abs(dMinX - dDX) &lt; dEps  ){
+			arPtMinX.append(pt);
+		}
+		if( (dMinX - dDX) &gt; dEps ){
+			arPtMinX.setLength(0);
+			arPtMinX.append(pt);
+			dMinX = dDX;
+		}
+		if( abs(dDX - dMaxX) &lt; dEps ){
+			arPtMaxX.append(pt);
+		}
+		if( (dDX - dMaxX) &gt; dEps ){
+			arPtMaxX.setLength(0);
+			arPtMaxX.append(pt);
+			dMaxX = dDX;
+		}
+	}
+		
+	double dDY = el.vecY().dotProduct(pt - el.ptOrg());
+	if( !bDYSet ){
+		bDYSet = TRUE;
+		dMinY = dDY;
+		dMaxY = dDY;
+		arPtMinY.append(pt);
+		arPtMaxY.append(pt);
+	}
+	else{
+		if( abs(dMinY - dDY) &lt; dEps  ){
+			arPtMinY.append(pt);
+		}
+		if( (dMinY - dDY) &gt; dEps ){
+			arPtMinY.setLength(0);
+			arPtMinY.append(pt);
+			dMinY = dDY;
+		}
+		if( abs(dDY - dMaxY) &lt; dEps ){
+			arPtMaxY.append(pt);
+		}
+		if( (dDY - dMaxY) &gt; dEps ){
+			arPtMaxY.setLength(0);
+			arPtMaxY.append(pt);
+			dMaxY = dDY;
+		}
+	}
+}
+	
+Line lnSortX(el.ptOrg(),el.vecX());
+//MinX
+arPtMinX = lnSortX.orderPoints(arPtMinX);
+if( arPtMinX.length() == 0 )reportWarning(T("\nLET OP: geen punten aan de linkerkant gevonden"));
+	
+Point3d ptMinXMinY = arPtMinX[0];
+Point3d ptMinXMaxY = arPtMinX[arPtMinX.length() -1];
+	
+//MaxX
+arPtMaxX = lnSortX.orderPoints(arPtMaxX);
+if( arPtMaxX.length() == 0 )reportWarning(T("\nLET OP: geen punten aan de rechterkant gevonden"));
+	
+Point3d ptMaxXMinY = arPtMaxX[0];
+Point3d ptMaxXMaxY = arPtMaxX[arPtMaxX.length() -1];
+	
+Line lnSortY(el.ptOrg(),el.vecY());
+//MinY
+arPtMinY = lnSortY.orderPoints(arPtMinY);
+if( arPtMinY.length() == 0 )reportWarning(T("\nLET OP: geen punten aan de onderkant gevonden"));
+	
+Point3d ptMinYMinX = arPtMinY[0];
+Point3d ptMinYMaxX = arPtMinY[arPtMinY.length() -1];
+	
+//MaxY
+arPtMaxY = lnSortY.orderPoints(arPtMaxY);
+if( arPtMaxY.length() == 0 )reportWarning(T("\nLET OP: geen punten aan de bovenkant gevonden"));
+	
+Point3d ptMaxYMinX = arPtMaxY[0];
+Point3d ptMaxYMaxX = arPtMaxY[arPtMaxY.length() -1];
+
+</code>
+</tslcodesnippet>

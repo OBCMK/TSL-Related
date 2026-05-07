@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="50.8" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="50.8" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="0" strDesc="Defines the Color (0 = by Instance, -1 = by Entity)" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Defines the Text Height (0 = by dimstyle)" nEnumIndex="-1" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by ';' Attributes can alos be added or removed by context commands." nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="81" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

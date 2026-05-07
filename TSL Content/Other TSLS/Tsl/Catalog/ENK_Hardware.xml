@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="1/2in x 6in Screw Bolts" strDesc="" nEnumIndex="0" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="11" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="3x10 MT20 " strDesc="" nEnumIndex="3" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="11" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

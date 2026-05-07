@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification" strDesc="Defines the Setting" nEnumIndex="0" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Defines the read/write mode or erases the settings from the database of the drawing." nEnumIndex="0" nLineNr="133" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification" strDesc="Setting" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification" strDesc="Setting" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>NailLineSpecWall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification" strDesc="Setting" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_aaron.smith</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification - Floor" strDesc="Setting" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Inventory</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="Inventory" strDesc="Setting" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification - Floor" strDesc="Setting" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LUMEWPMaterial</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="InventoryTimber" strDesc="Setting" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>STRMaterial</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="InventorySTR" strDesc="Setting" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SHEMaterial</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="Inventory" strDesc="Setting" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="NailLineSpecification" strDesc="Setting" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Setting" strValue="GA" strDesc="Defines the Setting" nEnumIndex="0" nLineNr="157" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Import" strDesc="Defines the read/write mode or erases the settings from the database of the drawing." nEnumIndex="0" nLineNr="163" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

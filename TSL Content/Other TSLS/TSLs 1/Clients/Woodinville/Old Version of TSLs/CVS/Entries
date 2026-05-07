@@ -1,0 +1,63 @@
+/Applying_Nail_Spacings.mcr/1.1/Sun Jan 09 18:03:43 2005//
+/Assign Colours & hsbID to Beams.mcr/1.1/Sun Jan 09 18:03:43 2005//
+/Assign Colours to Beams.mcr/1.1/Sun Jan 09 18:03:43 2005//
+/Attach Beam to Wall - Pocket & Point Load.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_Blocking_Numbers.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_Modules.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_Numbers.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_Subassemblies.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_woodinville.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_woodinville_Blocking.mcr/1.1/Sun Jan 09 18:03:44 2005//
+/BOM_Beam_woodinville_withblocking.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/C-Vent.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/Change_Ladder.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/Copy Beams in Frame.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/Create CalHeader.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/CutSheetsAndStud.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/HSB-Dimension-Wall.mcr/1.1/Sun Jan 09 18:03:45 2005//
+/HSB-Mark-Beams.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/HSB-Topplate.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/HSB_Sheet_Text_Diagonal_Line.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/Insert Vent.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/Layout_BOM_Sheet.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/Layout_DIM_Sheathing_Oversail.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/Layout_DIM_Wall_length.mcr/1.1/Sun Jan 09 18:03:46 2005//
+/Layout_DIM_Wall_length_highwall.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Beam_Longest_length_Vertical.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Beam_Longest_length_Vertical_modules.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Element_Modules_Type1.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Element_Modules_Type1_highwall.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Elements_Type1.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Elements_Type1_HightWall.mcr/1.1/Sun Jan 09 18:03:47 2005//
+/Layout_Dim_Rough_Openings.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Dim_Sheets_Type1.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Dim_Special_shortest_length_Vertical.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Element_Text.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Horz_Beam_Lengths.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Modules_in_elevation.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Plan_section.mcr/1.1/Sun Jan 09 18:03:48 2005//
+/Layout_Plan_section_Modules.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_Plan_section_SubAssemblies.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_Plan_section_blocking labels.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_Plan_section_heightworking.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_Plan_section_with_Letters.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_ShowElemData.mcr/1.1/Sun Jan 09 18:03:49 2005//
+/Layout_Subassembly_in_elevation/1.1/Sun Jan 09 18:03:49 2005//
+/Old-Woodinville.rar/1.1/Sun Jan 09 18:03:49 2005/-kb/
+/Place Marking on Blocking Pieces.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Place Point Load on End of Wall.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Place Shear Stud in 2x4 Wall.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Places_marks_on_Blocking_for_CNC.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Set Beam Colour and ID.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Set_Nailing_centers.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Strapping for 2x4 & 2x6header.mcr/1.1/Sun Jan 09 18:03:50 2005//
+/Strapping.mcr/1.1/Sun Jan 09 18:03:51 2005//
+/WoodinVille_ShearTripleStud.mcr/1.1/Sun Jan 09 18:03:51 2005//
+/WoodinVille_ShearWall.mcr/1.1/Sun Jan 09 18:03:51 2005//
+/Woodinville-Mark-Beams.mcr/1.1/Sun Jan 09 18:03:51 2005//
+/change_grade.mcr/1.1/Sun Jan 09 18:03:52 2005//
+/headerDetect.mcr/1.1/Sun Jan 09 18:03:52 2005//
+/show only beams of a certain beamcode - CodeA.mcr/1.1/Sun Jan 09 18:03:52 2005//
+/show only beams of a certain beamcode CodeX.mcr/1.1/Sun Jan 09 18:03:52 2005//
+/show only beams of a certain beamcode.mcr/1.1/Sun Jan 09 18:03:52 2005//
+D

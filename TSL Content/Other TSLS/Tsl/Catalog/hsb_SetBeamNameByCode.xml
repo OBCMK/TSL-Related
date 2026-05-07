@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color        " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory="Standard Joist"/>
+<PROPINT nVersion="1" nIndex="1" strName="Color         " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory="Transverse Joist"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory="Code 1"/>
+<PROPINT nVersion="1" nIndex="3" strName="Color " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory="Code 2"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color  " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Code 3"/>
+<PROPINT nVersion="1" nIndex="5" strName="Color   " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory="Code 4"/>
+<PROPINT nVersion="1" nIndex="6" strName="Color    " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory="Code 5"/>
+<PROPINT nVersion="1" nIndex="7" strName="Color     " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory="Code 6"/>
+<PROPINT nVersion="1" nIndex="8" strName="Color      " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory="Code 7"/>
+<PROPINT nVersion="1" nIndex="9" strName="Color       " lValue="32" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory="Code 8"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory="Code 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory="Code 1"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="81" strCategory="Code 1"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Code 1"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Beam Code " strValue="" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Code 2"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beam Name " strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Code 2"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Material " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="87" strCategory="Code 2"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Grade " strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Code 2"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Beam Code  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Code 3"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Beam Name  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory="Code 3"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material  " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Code 3"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory="Code 3"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Beam Code   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Code 4"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Beam Name   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory="Code 4"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Material   " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="99" strCategory="Code 4"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Grade   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Code 4"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory="Code 5"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Name    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Code 5"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Material    " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="105" strCategory="Code 5"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Grade    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Code 5"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Beam Code     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory="Code 6"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Beam Name     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory="Code 6"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Material     " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="111" strCategory="Code 6"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Grade     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="112" strCategory="Code 6"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Beam Code      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="115" strCategory="Code 7"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Beam Name      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory="Code 7"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Material      " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="117" strCategory="Code 7"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Grade      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory="Code 7"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Beam Code       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="121" strCategory="Code 8"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Beam Name       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory="Code 8"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Material       " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="123" strCategory="Code 8"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Grade       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory="Code 8"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Name        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Standard Joist"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Material        " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="70" strCategory="Standard Joist"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="Grade        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory="Standard Joist"/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Name         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory="Transverse Joist"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Material         " strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="75" strCategory="Transverse Joist"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="Grade         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory="Transverse Joist"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Assign the Plates" lValue="1" strDesc="" nEnumIndex="0" nLineNr="66" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Plate Top Width" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Plate Top Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Plate Top Thickness" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="     Plate Top Offset X" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="     Plate Top Offset Y" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="     Plate Bottom Width" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="     Plate Bottom Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="     Plate Bottom Thickness" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="     Plate Bottom Offset X" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="     Plate Bottom Offset Y" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Top Plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Create Plate Top" strValue="No" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Bottom Plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Create Plate Bottom" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Assign the Plates" lValue="1" strDesc="Zone to Assign the Plates" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Top Plate" strValue="" strDesc="Top Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Create Plate Top" strValue="No" strDesc="     Create Plate Top" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Bottom Plate" strValue="" strDesc="Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Create Plate Bottom" strValue="No" strDesc="     Create Plate Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Top" dValue="0" nUnitType="0" strDesc="Offset Top" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Bottom" dValue="0" nUnitType="0" strDesc="Offset Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Plate Top Width" dValue="1500" nUnitType="0" strDesc="     Plate Top Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Plate Top Height" dValue="150" nUnitType="0" strDesc="     Plate Top Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Plate Top Thickness" dValue="250" nUnitType="0" strDesc="     Plate Top Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="     Plate Top Offset X" dValue="0" nUnitType="0" strDesc="     Plate Top Offset X" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="     Plate Top Offset Y" dValue="0" nUnitType="0" strDesc="     Plate Top Offset Y" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="     Plate Bottom Width" dValue="1500" nUnitType="0" strDesc="     Plate Bottom Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="     Plate Bottom Height" dValue="150" nUnitType="0" strDesc="     Plate Bottom Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="     Plate Bottom Thickness" dValue="250" nUnitType="0" strDesc="     Plate Bottom Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="     Plate Bottom Offset X" dValue="0" nUnitType="0" strDesc="     Plate Bottom Offset X" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="     Plate Bottom Offset Y" dValue="0" nUnitType="0" strDesc="     Plate Bottom Offset Y" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Assign the Plates" lValue="1" strDesc="" nEnumIndex="0" nLineNr="66" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset Bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Plate Top Width" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Plate Top Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Plate Top Thickness" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="     Plate Top Offset X" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="     Plate Top Offset Y" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="     Plate Bottom Width" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="     Plate Bottom Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="     Plate Bottom Thickness" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="     Plate Bottom Offset X" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="     Plate Bottom Offset Y" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Top Plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Create Plate Top" strValue="No" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Bottom Plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Create Plate Bottom" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

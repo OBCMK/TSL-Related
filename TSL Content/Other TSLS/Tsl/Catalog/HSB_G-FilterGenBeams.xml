@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Sample</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="44" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="OSB" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="1" strDesc="" nEnumIndex="-1" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="56" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Bb</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="BB" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="Any" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="1" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Trimmer</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="DF No. 2" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WindowSill</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Window Sill" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Bottomplates</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Bottomplate" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>KingStuds</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="King Stud" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Topplate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="4" strDesc="Hsb Id's" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>StrongWall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Strong Wall" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Header Cap</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Header Cap" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Packers</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Packers" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LockingStuds</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="Locking" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="12;412;413;12345" strDesc="Hsb Id's" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>HeaderUnderPlate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="77" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Critical Stud</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Critical Stud" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>KingStuds K</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="K" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Bottomplate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Bottomplate" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stud</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Topplates</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="4" strDesc="Hsb Id's" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Very Topplate</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Very Topplate" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>VTP-Flush</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="VTPFlush" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>VTP</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="VTP" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Bottomplate-Flush</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="FLUSH" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Header</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="Header" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the values to check the custom property, * can be used as wildcard and ; as delimiter)" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="Any" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="1" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>StudR</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="24" strDesc="Hsb Id's" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>StudL</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="18" strDesc="Hsb Id's" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Blocking-Seam</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="12345" strDesc="Hsb Id's" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OSB Perimeter</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Exclude" strDesc="Operation filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="Any" strDesc="Operator" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="OSB Perimeter;Perimeter OSB" strDesc="Materials" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="Hsb Id's" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="Zones" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="OSB Perimeter;Perimeter OSB" strDesc="Names" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Blocking - Seam</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Include" strDesc="Operation filter" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="All" strDesc="Operator" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="Beam codes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="Materials" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="Labels" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="Hsb Id's" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="12345" strDesc="Zones" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="Names" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Custom Property" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Custom Values" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Operation filter" strValue="Exclude" strDesc="Include or exclude entities meeting the filter criteria." nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam codes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Materials" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Labels" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hsb Id's" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Custom Property" strValue="" strDesc="Specify a custom propertie e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Custom Values" strValue="" strDesc="Specify the value to check the custom property, * can be used as wildcard and as delimiter ;" nEnumIndex="-1" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Operator" strValue="Any" strDesc="Specify whether all of the specified properties have to match or one of them." nEnumIndex="1" nLineNr="59" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

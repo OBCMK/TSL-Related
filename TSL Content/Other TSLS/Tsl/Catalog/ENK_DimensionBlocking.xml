@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>BlockingDIM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="Dimension color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="Dimension style" nEnumIndex="2" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="76.2" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.moen</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="2" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Enk_Blocking" strDesc="" nEnumIndex="7" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="2" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="2" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>All Elements</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Walls CNC Generation" strDesc="Exporter Group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADWALL</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Walls CNC Generation" strDesc="Exporter Group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ModelX_Walls</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - Output Walls ModelX" strDesc="Exporter Group" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>EL</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Timber Optismation" strDesc="Exporter Group" nEnumIndex="35" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADWALL-ALL</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Walls CNC Generation" strDesc="Exporter Group" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADWall-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Walls CNC Generation" strDesc="Exporter Group" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>hsbMake-All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Project Storage" strDesc="Exporter Group" nEnumIndex="31" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>hsbMake-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Project Storage" strDesc="Exporter Group" nEnumIndex="31" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WallMetrics</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Wall Production Metrics" strDesc="Exporter Group" nEnumIndex="36" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADWallsModelX</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - Output Walls ModelX" strDesc="Exporter Group" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODWallsModelX</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="OD - Output Walls ModelX" strDesc="Exporter Group" nEnumIndex="28" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADFloors</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Floors CNC Generation" strDesc="Exporter Group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODFloors</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="OD - !Floors CNC Generation" strDesc="Exporter Group" nEnumIndex="21" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODRoof</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="OD - Detailed Timber Direct to Hundegger" strDesc="Exporter Group" nEnumIndex="25" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADRoof</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - Detailed Timber Direct to Hundegger" strDesc="Exporter Group" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADStairs</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - Stairs CNC Generation" strDesc="Exporter Group" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODStairs</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="OD - Stairs CNC Generation" strDesc="Exporter Group" nEnumIndex="30" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODRoofPanels</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="OD - Roof Panels CNC Generation" strDesc="Exporter Group" nEnumIndex="29" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADRoofPanels</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - Roof Panels CNC Generation" strDesc="Exporter Group" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ForecastF</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Forecasting_F" strDesc="Exporter Group" nEnumIndex="18" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ForecastR</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Forecasting_R" strDesc="Exporter Group" nEnumIndex="19" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ForecastRP</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Forecasting_RP" strDesc="Exporter Group" nEnumIndex="20" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ForecastS</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Forecasting_S" strDesc="Exporter Group" nEnumIndex="21" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ForecastW</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="Forecasting_W" strDesc="Exporter Group" nEnumIndex="22" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Elements" strDesc="Entity Selection Mode" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Walls CNC Generation" strDesc="Exporter Group" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Allow XRef Selection" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Entity Selection Mode" strValue="Project" strDesc="Defines the type of selection" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter Group" strValue="AD - !Floors CNC Generation" strDesc="Defines the Exporter Group" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Allow XRef Selection" strValue="No" strDesc="Specifies wether the seection of XRef entities is allowed." nEnumIndex="0" nLineNr="104" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Multiwall run" strValue="Bundles '006-004-005', multi-walled at: '30-03-2023, 15:09:27" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Grouping format" strValue="@(HSB_MultiWall.Content.GroupingKey)" strDesc="Specifies the format for grouping the multi-elements&#xA;@(HSB_MultiWall.Content.GroupingKey)" nEnumIndex="-1" nLineNr="41" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical offset between panels" dValue="4000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal offset between panels" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

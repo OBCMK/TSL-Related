@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>StockX</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Timber as StockX" strValue="StockX" strDesc="Set Timber as StockX" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Timber as StockX" strValue="" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field" nEnumIndex="0" nLineNr="62" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

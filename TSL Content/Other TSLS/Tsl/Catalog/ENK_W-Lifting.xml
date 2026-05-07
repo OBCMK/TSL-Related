@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="4" strDesc="Specifies the color of the visualisation symbol." nEnumIndex="-1" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Filter definition for tools on GenBeams" strValue="" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Lifting Option" strValue="COG" strDesc="Specify whether to use the center of gravity to calculate the lifting positions or use manual input. For the COG the positions are determined by offsetting 1/2 distance of L2" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Change stud width" strValue="Yes" strDesc="Specify whether to use change the width of the stud to 3x" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Drilling side" strValue="Outter" strDesc="Defines the drilling side for the top plate" nEnumIndex="0" nLineNr="82" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Symbol size" dValue="40" nUnitType="0" strDesc="Specifies the size of the visualisation symbol." nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="L1 (Distance Left)" dValue="812.8" nUnitType="0" strDesc="Specifies the distance from the left." nEnumIndex="-1" nLineNr="88" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="L2 (Distance Center)" dValue="4064" nUnitType="0" strDesc="Specifies the distance from the center." nEnumIndex="-1" nLineNr="92" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="L3 (Distance Right)" dValue="812.8" nUnitType="0" strDesc="Specifies the distance from the right." nEnumIndex="-1" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="D1 (Diameter)" dValue="25.4" nUnitType="0" strDesc="Specifies the diameter for the topplate on the left." nEnumIndex="-1" nLineNr="105" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="D2 (Diameter)" dValue="25.4" nUnitType="0" strDesc="Specifies the diameter for the topplate on the right." nEnumIndex="-1" nLineNr="119" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="D3 (Diameter)" dValue="25.4" nUnitType="0" strDesc="Specifies the diameter for the stud on the left." nEnumIndex="-1" nLineNr="133" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="D4 (Diameter)" dValue="25.4" nUnitType="0" strDesc="Specifies the diameter for the stud on the right." nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="M1 (Horizontal Offset)" dValue="76.2" nUnitType="0" strDesc="Specifies the offset for the drill in the topplate on the left." nEnumIndex="-1" nLineNr="113" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="M2 (Horizontal Offset)" dValue="76.2" nUnitType="0" strDesc="Specifies the offset for the drill in the topplate on the right." nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="H1 (Horizontal Offset)" dValue="76.2" nUnitType="0" strDesc="Specifies the offset for the drill in the stud on the left." nEnumIndex="-1" nLineNr="141" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="H2 (Horizontal Offset)" dValue="76.2" nUnitType="0" strDesc="Specifies the offset for the drill in the stud on the right." nEnumIndex="-1" nLineNr="155" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="L4 (Perpendicular Offset)" dValue="0" nUnitType="0" strDesc="Specifies the offset in the element z direction for the drill in the topplate on the left." nEnumIndex="-1" nLineNr="109" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="L5 (Perpendicular Offset)" dValue="0" nUnitType="0" strDesc="Specifies the offset in the element z direction for the drill in the stud on the left." nEnumIndex="-1" nLineNr="137" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="L6 (Perpendicular Offset)" dValue="0" nUnitType="0" strDesc="Specifies the offset in the element z direction for the drill in the topplate on the right." nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="15" strName="L7 (Perpendicular Offset)" dValue="0" nUnitType="0" strDesc="Specifies the offset in the element z direction for the drill in the stud on the right." nEnumIndex="-1" nLineNr="151" />
+    <PROPDOUBLE nVersion="1" nIndex="16" strName="M3 (Minimum Distance To Opening)" dValue="406.4" nUnitType="0" strDesc="Specifies the distance to an opening, the drills will not be place when it is closer." nEnumIndex="-1" nLineNr="100" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Change stud width weight" dValue="1000" nUnitType="0" strDesc="Specify whether to use change the width of the stud to 3x on insert above this weight" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="18" strName="Min. wall length" dValue="2438.4" nUnitType="0" strDesc="Defines the min. wall length for putting 2 lifting points" nEnumIndex="-1" nLineNr="76" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

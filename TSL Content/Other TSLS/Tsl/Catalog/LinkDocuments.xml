@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>W_StandardNotes</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="W_StandardNotes" strDesc="Document Names" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>F_StandardNotes</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="F_StandardNotes" strDesc="Document Names" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>R_StandardNotes</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="R_StandardNotes" strDesc="Document Names" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>RP_StandardNotes</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="RP_StandardNotes" strDesc="Document Names" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ST_StandardNotes</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="ST_StandardNotes" strDesc="Document Names" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AttachedDocuments</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Document Names" strValue="" strDesc="" nEnumIndex="-1" nLineNr="12" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

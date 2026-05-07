@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply to" strValue="Wall Lumber" strDesc="" nEnumIndex="0" nLineNr="132" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="----" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="-------Wall Lumber-------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Grade for 2x Material" strValue="1.3E TimberStrand LSL" strDesc="" nEnumIndex="2" nLineNr="137" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Bottom Plate Grade" strValue="Versa-Lam 2.0 2800" strDesc="" nEnumIndex="7" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Grade for Rest of Lumber (3x, 4x)" strValue="2.0E Parallam PSL " strDesc="" nEnumIndex="10" nLineNr="139" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Grade for 3x Bottom Plates" strValue="TJI 210" strDesc="" nEnumIndex="13" nLineNr="140" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="----_" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="----------Headers----------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="2x Grade" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Flitch Material" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="147" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="----__" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="149" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="------------Floors-----------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Grade for Floor Joists" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Add Double Selection for LVL?" strValue="No" strDesc="" nEnumIndex="0" nLineNr="153" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply to" strValue="Wall Lumber" strDesc="" nEnumIndex="0" nLineNr="132" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="----" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="-------Wall Lumber-------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Grade for 2x Material" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="137" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Bottom Plate Grade" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Grade for Rest of Lumber (3x, 4x)" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="139" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Grade for 3x Bottom Plates" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="140" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="----_" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="----------Headers----------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="2x Grade" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="146" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Flitch Material" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="147" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="----__" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="149" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="------------Floors-----------" strValue="----" strDesc="" nEnumIndex="-1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Grade for Floor Joists" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Add Double Selection for LVL?" strValue="No" strDesc="" nEnumIndex="0" nLineNr="153" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

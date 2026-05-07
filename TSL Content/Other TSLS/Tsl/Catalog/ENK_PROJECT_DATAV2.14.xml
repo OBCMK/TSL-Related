@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Project Number" strValue="" strDesc="Only enter the project number into this Field.                                                             DO NOT include any suffix to the project number." nEnumIndex="-1" nLineNr="195" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Client" strValue="" strDesc="" nEnumIndex="0" nLineNr="199" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Lot No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="202" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="206" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Plan &amp; Elevation" strValue="" strDesc="Ensure that you enter as follows: Plan X Elev X." nEnumIndex="-1" nLineNr="208" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Address Line 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="212" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory="PROJECT TEAM"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Hardware Manufacturer" strValue="" strDesc="" nEnumIndex="0" nLineNr="222" strCategory="HARDWARE"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="BottomPlate Treatment" strValue="" strDesc="" nEnumIndex="-1" nLineNr="226" strCategory="MATERIAL"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="" nEnumIndex="0" nLineNr="230" strCategory="Design"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="" nEnumIndex="0" nLineNr="233" strCategory="Design"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Wall CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="237" strCategory="Wall Engineering"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Entekra Wall Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="242" strCategory="Wall Engineering"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Floor CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="249" strCategory="Floor Engineering"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Entekra Floor Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="253" strCategory="Floor Engineering"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stairs CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="260" strCategory="Stairs Engineering"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Entekra Stairs Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="264" strCategory="Stairs Engineering"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Roof CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="271" strCategory="Roof Engineering"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Entekra Roof Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="275" strCategory="Roof Engineering"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="R0_Date" strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="281" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="R0_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="284" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="R0_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="286" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="R0_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="288" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="RA_Date" strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="292" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="RA_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="295" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="RA_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="297" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="RA_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="299" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="RB_Date " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="303" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="RB_Description " strValue="" strDesc="" nEnumIndex="-1" nLineNr="306" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="RB_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="308" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="RB_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="310" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="RC_Date  " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="314" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="RC_Description  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="317" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="RC_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="319" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="35" strName="RC_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="321" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="RD_Date   " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="325" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="RD_Description   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="328" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="38" strName="RD_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="330" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="39" strName="RD_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="332" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="40" strName="RE_Date    " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="336" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="41" strName="RE_Description    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="339" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="42" strName="RE_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="341" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="43" strName="RE_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="343" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="44" strName="RF_Date     " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="347" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="45" strName="RF_Description     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="350" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="46" strName="RF_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="352" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="47" strName="RF_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="354" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="48" strName="RG_Date      " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="358" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="49" strName="RG_Description      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="361" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="50" strName="RG_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="363" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="51" strName="RG_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="365" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="52" strName="RH_Date       " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="369" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="53" strName="RH_Description       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="372" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="54" strName="RH_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="374" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="55" strName="RH_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="376" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="56" strName="RI_Date        " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="380" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="57" strName="RI_Description        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="383" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="58" strName="RI_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="385" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="59" strName="RI_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="387" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="60" strName="RJ_Date         " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="391" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="61" strName="RJ_Description         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="394" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="62" strName="RJ_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="396" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="63" strName="RJ_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="398" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="64" strName="RK_Date          " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="402" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="65" strName="RK_Description          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="405" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="66" strName="RK_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="407" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="67" strName="RK_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="409" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="68" strName="RL_Date           " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="413" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="69" strName="RL_Description           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="416" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="70" strName="RL_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="418" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="71" strName="RL_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="420" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="72" strName="RM_Date            " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="424" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="73" strName="RM_Description            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="427" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="74" strName="RM_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="429" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="75" strName="RM_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="431" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="76" strName="RN_Date             " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="435" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="77" strName="RN_Description             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="438" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="78" strName="RN_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="440" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="79" strName="RN_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="442" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="80" strName="RP_Date               " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="446" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="81" strName="RP_Description               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="449" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="82" strName="RP_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="451" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="83" strName="RP_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="453" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="84" strName="RQ_Date              " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="457" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="85" strName="RQ_Description              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="460" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="86" strName="RQ_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="462" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="87" strName="RQ_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="464" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="88" strName="RR_Date                  " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="468" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="89" strName="RR_Description                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="471" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="90" strName="RR_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="473" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="91" strName="RR_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="475" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="92" strName="RS_Date                " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="479" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="93" strName="RS_Description                " strValue="" strDesc="" nEnumIndex="-1" nLineNr="482" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="94" strName="RS_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="484" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="95" strName="RS_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="486" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="96" strName="RS_Date                 " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="491" strCategory="REVISIONS T"/>
+<PROPSTRING nVersion="1" nIndex="97" strName="RS_Description                 " strValue="" strDesc="" nEnumIndex="-1" nLineNr="494" strCategory="REVISIONS T"/>
+<PROPSTRING nVersion="1" nIndex="98" strName="RS_Designed by " strValue="" strDesc="" nEnumIndex="0" nLineNr="496" strCategory="REVISIONS T"/>
+<PROPSTRING nVersion="1" nIndex="99" strName="RS_Checked by " strValue="" strDesc="" nEnumIndex="0" nLineNr="498" strCategory="REVISIONS T"/>
+<PROPSTRING nVersion="1" nIndex="100" strName="RS_Date                  " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="503" strCategory="REVISIONS U"/>
+<PROPSTRING nVersion="1" nIndex="101" strName="RS_Description                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="506" strCategory="REVISIONS U"/>
+<PROPSTRING nVersion="1" nIndex="102" strName="RS_Designed by  " strValue="" strDesc="" nEnumIndex="0" nLineNr="508" strCategory="REVISIONS U"/>
+<PROPSTRING nVersion="1" nIndex="103" strName="RS_Checked by  " strValue="" strDesc="" nEnumIndex="0" nLineNr="510" strCategory="REVISIONS U"/>
+<PROPSTRING nVersion="1" nIndex="104" strName="RS_Date                   " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="514" strCategory="REVISIONS V"/>
+<PROPSTRING nVersion="1" nIndex="105" strName="RS_Description                   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="517" strCategory="REVISIONS V"/>
+<PROPSTRING nVersion="1" nIndex="106" strName="RS_Designed by   " strValue="" strDesc="" nEnumIndex="0" nLineNr="519" strCategory="REVISIONS V"/>
+<PROPSTRING nVersion="1" nIndex="107" strName="RS_Checked by   " strValue="" strDesc="" nEnumIndex="0" nLineNr="521" strCategory="REVISIONS V"/>
+<PROPSTRING nVersion="1" nIndex="108" strName="RS_Date                    " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="525" strCategory="REVISIONS W"/>
+<PROPSTRING nVersion="1" nIndex="109" strName="RS_Description                    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="528" strCategory="REVISIONS W"/>
+<PROPSTRING nVersion="1" nIndex="110" strName="RS_Designed by    " strValue="" strDesc="" nEnumIndex="0" nLineNr="530" strCategory="REVISIONS W"/>
+<PROPSTRING nVersion="1" nIndex="111" strName="RS_Checked by    " strValue="" strDesc="" nEnumIndex="0" nLineNr="532" strCategory="REVISIONS W"/>
+<PROPSTRING nVersion="1" nIndex="112" strName="RS_Date                     " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="536" strCategory="REVISIONS X"/>
+<PROPSTRING nVersion="1" nIndex="113" strName="RS_Description                     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="539" strCategory="REVISIONS X"/>
+<PROPSTRING nVersion="1" nIndex="114" strName="RS_Designed by     " strValue="" strDesc="" nEnumIndex="0" nLineNr="541" strCategory="REVISIONS X"/>
+<PROPSTRING nVersion="1" nIndex="115" strName="RS_Checked by     " strValue="" strDesc="" nEnumIndex="0" nLineNr="543" strCategory="REVISIONS X"/>
+<PROPSTRING nVersion="1" nIndex="116" strName="RS_Date                      " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="547" strCategory="REVISIONS Y"/>
+<PROPSTRING nVersion="1" nIndex="117" strName="RS_Description                      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="550" strCategory="REVISIONS Y"/>
+<PROPSTRING nVersion="1" nIndex="118" strName="RS_Designed by      " strValue="" strDesc="" nEnumIndex="0" nLineNr="552" strCategory="REVISIONS Y"/>
+<PROPSTRING nVersion="1" nIndex="119" strName="RS_Checked by      " strValue="" strDesc="" nEnumIndex="0" nLineNr="554" strCategory="REVISIONS Y"/>
+<PROPSTRING nVersion="1" nIndex="120" strName="RS_Date                       " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="558" strCategory="REVISIONS Z"/>
+<PROPSTRING nVersion="1" nIndex="121" strName="RS_Description                       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="561" strCategory="REVISIONS Z"/>
+<PROPSTRING nVersion="1" nIndex="122" strName="RS_Designed by       " strValue="" strDesc="" nEnumIndex="0" nLineNr="563" strCategory="REVISIONS Z"/>
+<PROPSTRING nVersion="1" nIndex="123" strName="RS_Checked by       " strValue="" strDesc="" nEnumIndex="0" nLineNr="565" strCategory="REVISIONS Z"/>
+<PROPSTRING nVersion="1" nIndex="124" strName="RS_Date                        " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="569" strCategory="REVISIONS AA"/>
+<PROPSTRING nVersion="1" nIndex="125" strName="RS_Description                        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="572" strCategory="REVISIONS AA"/>
+<PROPSTRING nVersion="1" nIndex="126" strName="RS_Designed by        " strValue="" strDesc="" nEnumIndex="0" nLineNr="574" strCategory="REVISIONS AA"/>
+<PROPSTRING nVersion="1" nIndex="127" strName="RS_Checked by        " strValue="" strDesc="" nEnumIndex="0" nLineNr="576" strCategory="REVISIONS AA"/>
+<PROPSTRING nVersion="1" nIndex="128" strName="RS_Date                         " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="580" strCategory="REVISIONS AB"/>
+<PROPSTRING nVersion="1" nIndex="129" strName="RS_Description                         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="583" strCategory="REVISIONS AB"/>
+<PROPSTRING nVersion="1" nIndex="130" strName="RS_Designed by         " strValue="" strDesc="" nEnumIndex="0" nLineNr="585" strCategory="REVISIONS AB"/>
+<PROPSTRING nVersion="1" nIndex="131" strName="RS_Checked by         " strValue="" strDesc="" nEnumIndex="0" nLineNr="587" strCategory="REVISIONS AB"/>
+<PROPSTRING nVersion="1" nIndex="132" strName="RS_Date                          " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="591" strCategory="REVISIONS AC"/>
+<PROPSTRING nVersion="1" nIndex="133" strName="RS_Description                          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="594" strCategory="REVISIONS AC"/>
+<PROPSTRING nVersion="1" nIndex="134" strName="RS_Designed by          " strValue="" strDesc="" nEnumIndex="0" nLineNr="596" strCategory="REVISIONS AC"/>
+<PROPSTRING nVersion="1" nIndex="135" strName="RS_Checked by          " strValue="" strDesc="" nEnumIndex="0" nLineNr="598" strCategory="REVISIONS AC"/>
+<PROPSTRING nVersion="1" nIndex="136" strName="RS_Date                           " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="602" strCategory="REVISIONS AD"/>
+<PROPSTRING nVersion="1" nIndex="137" strName="RS_Description                           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="605" strCategory="REVISIONS AD"/>
+<PROPSTRING nVersion="1" nIndex="138" strName="RS_Designed by           " strValue="" strDesc="" nEnumIndex="0" nLineNr="607" strCategory="REVISIONS AD"/>
+<PROPSTRING nVersion="1" nIndex="139" strName="RS_Checked by           " strValue="" strDesc="" nEnumIndex="0" nLineNr="609" strCategory="REVISIONS AD"/>
+<PROPSTRING nVersion="1" nIndex="140" strName="RS_Date                            " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="613" strCategory="REVISIONS AE"/>
+<PROPSTRING nVersion="1" nIndex="141" strName="RS_Description                            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="616" strCategory="REVISIONS AE"/>
+<PROPSTRING nVersion="1" nIndex="142" strName="RS_Designed by            " strValue="" strDesc="" nEnumIndex="0" nLineNr="618" strCategory="REVISIONS AE"/>
+<PROPSTRING nVersion="1" nIndex="143" strName="RS_Checked by            " strValue="" strDesc="" nEnumIndex="0" nLineNr="620" strCategory="REVISIONS AE"/>
+<PROPSTRING nVersion="1" nIndex="144" strName="Blank" strValue="" strDesc="" nEnumIndex="-1" nLineNr="625" strCategory="Spacer"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

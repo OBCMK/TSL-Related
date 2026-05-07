@@ -1,0 +1,579 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hsb_Map>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_3/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00001"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_3/8_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00002"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_3/8_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00003"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="3044.825"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00101"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_15/32_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00102"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB_15/32_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00103"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3044.825"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_3/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00011"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_3/8_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00012"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_3/8_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00013"/>
+<dbl nm="Height" ut="L" vl="9.525"/>
+<dbl nm="Length" ut="L" vl="3044.825"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00111"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_15/32_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00112"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_15/32_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00113"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3044.825"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB-Struct1_15/32_4x12"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB STRUCT"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00114"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3654.425"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="3"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB(T&G)_23/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB T&G"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00301"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="OSB(T&G)_1-1/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="OSB T&G"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00501"/>
+<dbl nm="Height" ut="L" vl="28.575"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1203.325"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="LP_FlameBlock_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="FLAME BLOCK"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00104"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="LP_FlameBlock_15/32_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="FLAME BLOCK"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00105"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3046.413"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="LP_FlameBlock-(2 SIDED)_15/32_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="FLAME BLOCK (2 SIDED)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00115"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3046.413"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="LP_FlameBlock-STRUC1_15/32_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="FLAME BLOCK STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00116"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(ACX)_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (ACX)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00912"/>
+<dbl nm="Height" ut="L" vl="0.46875"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(ACX)_1/4_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (ACX)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00910"/>
+<dbl nm="Height" ut="L" vl="6.35"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(ACX)_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (ACX)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00907"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)_1-1/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00014"/>
+<dbl nm="Height" ut="L" vl="28.575"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-PT_23/32_4x8_"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX)"/>
+<str nm="Grade" vl="PRESSURE TREATED"/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00908"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX) FIRE_23/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX)"/>
+<str nm="Grade" vl="FIRE"/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00921"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-STRUCT1_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00906"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-STRUCT1_15/32_4x12"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00916"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3654.425"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-STRUCT1_15/32_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00918"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="3044.825"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-STRUCT1_15/32_4x9"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) STRUCT1"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00919"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2740.025"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-T&G-PT_23/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) T&G"/>
+<str nm="Grade" vl="PRESSURE TREATED"/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00909"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-T&G_23/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) T&G"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00911"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-T&G_19/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) T&G"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00950"/>
+<dbl nm="Height" ut="L" vl="15.08125"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-T&G-FIRE_1-1/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) T&G"/>
+<str nm="Grade" vl="FIRE"/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00502"/>
+<dbl nm="Height" ut="L" vl="28.575"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(CDX)-T&G-FIRE-STRUCT1_23/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (CDX) T&G STRUCT1 "/>
+<str nm="Grade" vl="FIRE"/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00913"/>
+<dbl nm="Height" ut="L" vl="18.25625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(SHIPLAP4)_19/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (SHIPLAP 4)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00903"/>
+<dbl nm="Height" ut="L" vl="15.08125"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="PLYWOOD(SHIPLAP8)_19/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="PLYWOOD (SHIPLAP 8)"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00902"/>
+<dbl nm="Height" ut="L" vl="15.08125"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1216.025"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="TECHSHIELD_15/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="TECHSHIELD"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00106"/>
+<dbl nm="Height" ut="L" vl="11.90625"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1217.613"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="TECHSHIELD_19/32_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="TECHSHIELD"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00701"/>
+<dbl nm="Height" ut="L" vl="15.08125"/>
+<dbl nm="Length" ut="L" vl="2435.225"/>
+<dbl nm="Width" ut="L" vl="1217.613"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="THERMOPLY_1/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="THERMOPLY"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE00801"/>
+<dbl nm="Height" ut="L" vl="3.175"/>
+<dbl nm="Length" ut="L" vl="2432.05"/>
+<dbl nm="Width" ut="L" vl="1212.85"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="DENSGLASS_5/8_4x10"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="DENSGLASS"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE10001"/>
+<dbl nm="Height" ut="L" vl="18.875"/>
+<dbl nm="Length" ut="L" vl="3048"/>
+<dbl nm="Width" ut="L" vl="1219.2"/>
+<str nm="Color" vl="40"/>
+</lst>
+<lst nm="Inventory">
+<str nm="Name" vl="DENSGLASS_5/8_4x8"/>
+<str nm="ObjectType" vl="Sheet"/>
+<str nm="Material" vl="DENSGLASS"/>
+<str nm="Grade" vl=""/>
+<str nm="Label" vl=""/>
+<str nm="Information" vl=""/>
+<str nm="Sublabel" vl=""/>
+<str nm="Sublabel2" vl="SHE10001"/>
+<dbl nm="Height" ut="L" vl="18.875"/>
+<dbl nm="Length" ut="L" vl="2438.4"/>
+<dbl nm="Width" ut="L" vl="1219.2"/>
+<str nm="Color" vl="40"/>
+</lst>
+<unit ut="L" uv="millimeter"/>
+<unit ut="A" uv="radian"/>
+</Hsb_Map>

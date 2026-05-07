@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="New color for Joined Headers" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Look for Headers to join within this distance" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Join header when possible" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Skip flat 2x headers" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="New color for Joined Headers" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Look for Headers to join within this distance" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Join header when possible" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Skip flat 2x headers" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

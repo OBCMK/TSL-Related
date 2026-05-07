@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Maximum length" dValue="4724.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Opening module dimensions greater than" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Split distance to opening mudule" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Split distance to small mudule" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Split distance to stud" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Reset 'wall splitted' status" strValue="No" strDesc="" nEnumIndex="1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create splice blocks" strValue="Yes" strDesc="Will Create Splice blocks in the location of the splits" nEnumIndex="1" nLineNr="73" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Reset 'wall splitted' status" strValue="No" strDesc="" nEnumIndex="1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create splice blocks" strValue="No" strDesc="Will Create Splice blocks in the location of the splits" nEnumIndex="0" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Maximum length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Opening module dimensions greater than" dValue="605" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Split distance to opening mudule" dValue="269" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Split distance to small mudule" dValue="119" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Split distance to stud" dValue="119" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

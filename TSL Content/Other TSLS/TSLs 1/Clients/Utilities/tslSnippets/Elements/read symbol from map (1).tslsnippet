@@ -1,0 +1,21 @@
+<tslcodesnippet>
+  <description />
+  <code>String sPath = _kPathHsbCompany+ "\\hsbSymbolRecords.xml";
+String sArSymbol[0];
+Map mapXML;
+mapXML.readFromXmlFile(sPath);
+for (int i = 0; i &lt; mapXML.length(); i++)
+if (mapXML.hasMap(i))
+// check category
+{
+String sCat;
+Map map = mapXML.getMap(i);
+if (map.hasString("Cat"))
+sCat = map.getString("Cat");
+// append to list if it is not categorized orfor this tsl
+if (sCat == "" || sCat == scriptName()) // change conditions if you want to use categories
+sArSymbol.append(mapXML.keyAt(i)); 
+} 
+PropString sSymbol(2, sArSymbol, T("Symbol")); 
+</code>
+</tslcodesnippet>

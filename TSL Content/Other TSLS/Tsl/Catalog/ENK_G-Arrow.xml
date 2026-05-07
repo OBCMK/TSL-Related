@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Text" strValue="^" strDesc="Text" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="127" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Text" strValue="^" strDesc="Defines the Text" nEnumIndex="-1" nLineNr="21" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

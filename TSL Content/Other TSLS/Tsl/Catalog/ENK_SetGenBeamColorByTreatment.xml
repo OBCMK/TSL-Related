@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Treatment</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color 1" lValue="-1" strDesc="Color 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="3" strDesc="Color 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Color 3" lValue="-1" strDesc="Color 3" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Color 4" lValue="-1" strDesc="Color 4" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color 5" lValue="-1" strDesc="Color 5" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color 6" lValue="-1" strDesc="Color 6" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="6" strName="Color 7" lValue="-1" strDesc="Color 7" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="7" strName="Color 8" lValue="-1" strDesc="Color 8" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color 9" lValue="-1" strDesc="Color 9" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Color 10" lValue="-1" strDesc="Color 10" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="Color 11" lValue="12" strDesc="Color 11" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="11" strName="Color 12" lValue="-1" strDesc="Color 12" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="12" strName="Color 13" lValue="-1" strDesc="Color 13" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="13" strName="Color 14" lValue="-1" strDesc="Color 14" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="14" strName="Color 15" lValue="-1" strDesc="Color 15" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Treatment 1" strValue="NON TREATED" strDesc="Treatment 1" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Treatment 2" strValue="PT BOR" strDesc="Treatment 2" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Treatment 3" strValue="SMOOTH" strDesc="Treatment 3" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment 4" strValue="RESAWN" strDesc="Treatment 4" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Treatment 5" strValue="ROUGH SAWN" strDesc="Treatment 5" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Treatment 6" strValue="UNTREATED GREEN LUMBER" strDesc="Treatment 6" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Treatment 7" strValue="WHITE KD" strDesc="Treatment 7" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Treatment 8" strValue="PRIMED" strDesc="Treatment 8" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Treatment 9" strValue="PRIMED &amp; TREATED" strDesc="Treatment 9" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Treatment 10" strValue="COMBED" strDesc="Treatment 10" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Treatment 11" strValue="PT ACQ" strDesc="Treatment 11" nEnumIndex="12" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Treatment 12" strValue="TREATMENT LIST" strDesc="Treatment 12" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Treatment 13" strValue="TREATMENT LIST" strDesc="Treatment 13" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Treatment 14" strValue="TREATMENT LIST" strDesc="Treatment 14" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Treatment 15" strValue="TREATMENT LIST" strDesc="Treatment 15" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color 1" lValue="-1" strDesc="Color 1" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="3" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Color 3" lValue="-1" strDesc="Color 3" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Color 4" lValue="-1" strDesc="Color 4" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color 5" lValue="-1" strDesc="Color 5" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color 6" lValue="-1" strDesc="Color 6" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="6" strName="Color 7" lValue="-1" strDesc="Color 7" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="7" strName="Color 8" lValue="-1" strDesc="Color 8" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color 9" lValue="-1" strDesc="Color 9" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="Color 10" lValue="-1" strDesc="Color 10" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="Color 11" lValue="-1" strDesc="Color 11" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="11" strName="Color 12" lValue="-1" strDesc="Color 12" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="12" strName="Color 13" lValue="-1" strDesc="Color 13" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="13" strName="Color 14" lValue="-1" strDesc="Color 14" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="14" strName="Color 15" lValue="-1" strDesc="Color 15" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Treatment 1" strValue="NON TREATED" strDesc="Treatment 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Treatment 2" strValue="TREATED" strDesc="Treatment 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Treatment 3" strValue="SMOOTH" strDesc="Treatment 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment 4" strValue="RESAWN" strDesc="Treatment 4" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Treatment 5" strValue="ROUGH SAWN" strDesc="Treatment 5" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Treatment 6" strValue="UNTREATED GREEN LUMBER" strDesc="Treatment 6" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Treatment 7" strValue="WHITE KD" strDesc="Treatment 7" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Treatment 8" strValue="PRIMED" strDesc="Treatment 8" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Treatment 9" strValue="PRIMED &amp; TREATED" strDesc="Treatment 9" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Treatment 10" strValue="COMBED" strDesc="Treatment 10" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Treatment 11" strValue="TREATMENT LIST" strDesc="Treatment 11" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Treatment 12" strValue="TREATMENT LIST" strDesc="Treatment 12" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Treatment 13" strValue="TREATMENT LIST" strDesc="Treatment 13" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Treatment 14" strValue="TREATMENT LIST" strDesc="Treatment 14" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Treatment 15" strValue="TREATMENT LIST" strDesc="Treatment 15" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color 1" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPINT nVersion="1" nIndex="2" strName="Color 3" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPINT nVersion="1" nIndex="3" strName="Color 4" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPINT nVersion="1" nIndex="4" strName="Color 5" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPINT nVersion="1" nIndex="5" strName="Color 6" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="6" strName="Color 7" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPINT nVersion="1" nIndex="7" strName="Color 8" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPINT nVersion="1" nIndex="8" strName="Color 9" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPINT nVersion="1" nIndex="9" strName="Color 10" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPINT nVersion="1" nIndex="10" strName="Color 11" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPINT nVersion="1" nIndex="11" strName="Color 12" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPINT nVersion="1" nIndex="12" strName="Color 13" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPINT nVersion="1" nIndex="13" strName="Color 14" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="100" />
+    <PROPINT nVersion="1" nIndex="14" strName="Color 15" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Treatment 1" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Treatment 2" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Treatment 3" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment 4" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Treatment 5" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Treatment 6" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Treatment 7" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Treatment 8" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Treatment 9" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Treatment 10" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Treatment 11" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Treatment 12" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Treatment 13" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Treatment 14" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="99" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Treatment 15" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="104" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance dimension line to element" dValue="12.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance Bottom dimension line to element" dValue="863.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Diagonal dimension style" strValue="Longest" strDesc="" nEnumIndex="1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension layout" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Diagonal Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Top Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ignor VTP" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance dimension line to element" dValue="279.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance Bottom dimension line to element" dValue="279.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Diagonal dimension style" strValue="Longest" strDesc="" nEnumIndex="1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dimension layout" strValue="Enk_ShearWall" strDesc="" nEnumIndex="6" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Diagonal Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Top Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Ignor VTP" strValue="No" strDesc="" nEnumIndex="1" nLineNr="40" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

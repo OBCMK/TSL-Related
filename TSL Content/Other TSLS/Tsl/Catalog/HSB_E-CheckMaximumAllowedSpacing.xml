@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="36" strCategory="General"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="48" strCategory="Colour"/>
+<PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="51" strCategory="Colour"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="600" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams" nEnumIndex="-1" nLineNr="42" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Automatic add Studs" strValue="No" strDesc="Automaticaaly add vertical beams until the maimum spacing is not exceeded" nEnumIndex="1" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode&apos;s that can be excluded from the calculation" nEnumIndex="-1" nLineNr="39" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="36" strCategory="General"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="48" strCategory="Colour"/>
+<PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="51" strCategory="Colour"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="406.4" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams" nEnumIndex="-1" nLineNr="42" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Automatic add Studs" strValue="No" strDesc="Automaticaaly add vertical beams until the maimum spacing is not exceeded" nEnumIndex="1" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode&apos;s that can be excluded from the calculation" nEnumIndex="-1" nLineNr="39" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="36" strCategory="General"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color of the wrong beam" lValue="1" strDesc="Sets the color of all the beams that are at an incorrect spacing distance" nEnumIndex="-1" nLineNr="48" strCategory="Colour"/>
+<PROPINT nVersion="1" nIndex="5" strName="Color of the added beam" lValue="3" strDesc="Sets the color of all the beams that are added" nEnumIndex="-1" nLineNr="51" strCategory="Colour"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Maximum allowed spacing" dValue="406.4" nUnitType="0" strDesc="This is the maximum spacing allowed between vertical beams" nEnumIndex="-1" nLineNr="42" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Automatic add Studs" strValue="No" strDesc="Automaticaaly add vertical beams until the maimum spacing is not exceeded" nEnumIndex="1" nLineNr="45" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter beams with beamcode" strValue="" strDesc="Specify beamcode&apos;s that can be excluded from the calculation" nEnumIndex="-1" nLineNr="39" strCategory="General"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

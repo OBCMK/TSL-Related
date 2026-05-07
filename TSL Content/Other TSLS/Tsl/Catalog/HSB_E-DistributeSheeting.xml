@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Area color" lValue="1" strDesc="     Area color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="7" strDesc="     Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Colour" lValue="1" strDesc="     Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Area" strValue="" strDesc="Area" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Draw area" strValue="Yes" strDesc="     Draw area" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Area name" strValue="Area name" strDesc="     Area name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Dimension style" strValue="Entekra Design" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Hatch pattern" strValue="ACAD_ISO02W100" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Sheets" strValue="" strDesc="Sheets" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Assign to floorgroup" strValue="5th Floor - Wall\Structural" strDesc="     Assign to floorgroup" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Assign to element" strValue="Yes" strDesc="     Assign to element" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Distribution direction" strValue="Left to right" strDesc="     Distribution direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Start with full sheet" strValue="Yes" strDesc="     Start with full sheet" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Material" strValue="&lt;sheet material&gt;" strDesc="     Material" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Pattern scale" dValue="10" nUnitType="0" strDesc="     Pattern scale" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Angle of pattern [degrees]" dValue="762" nUnitType="0" strDesc="     Angle of pattern [degrees]" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Size in element-Y" dValue="6000" nUnitType="0" strDesc="     Size in element-Y" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Size in element-X" dValue="240" nUnitType="0" strDesc="     Size in element-X" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Thickness" dValue="12" nUnitType="0" strDesc="     Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="     Angle of sheets [degrees]" dValue="762" nUnitType="0" strDesc="     Angle of sheets [degrees]" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="     Vertical gap" dValue="0" nUnitType="0" strDesc="     Vertical gap" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="     Horizontal gap" dValue="0" nUnitType="0" strDesc="     Horizontal gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Area color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="3" strDesc="" nEnumIndex="2" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="100" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Pattern scale" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Angle of pattern [degrees]" dValue="762" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Size in element-Y" dValue="6000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Size in element-X" dValue="240" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Thickness" dValue="12" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="     Vertical gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="     Horizontal gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="     Angle of sheets [degrees]" dValue="762" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Area" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Draw area" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Area name" strValue="Area name" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Sheets" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Assign to floorgroup" strValue="None" strDesc="" nEnumIndex="0" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Start with full sheet" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Material" strValue="&lt;sheet material&gt;" strDesc="" nEnumIndex="-1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Distribution direction" strValue="Left to right" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Assign to element" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="73" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

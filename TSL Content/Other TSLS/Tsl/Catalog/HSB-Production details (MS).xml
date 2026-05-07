@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="1" strDesc="Line color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color" lValue="7" strDesc="Text color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Detail name" strValue="A" strDesc="Detail name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Detail description" strValue="" strDesc="Detail description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension style" strValue="Standard" strDesc="Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Draw section line" strValue="Yes" strDesc="Draw section line" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Apply Details to" strValue="Zone 2" strDesc="Apply Details to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zone character" strValue="'Z' for general items" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Auto insert" strValue="Yes" strDesc="Auto insert" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Top-Left" strValue="Yes" strDesc="Top-Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Default text Top-Left" strValue="TL" strDesc="Default text Top-Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Left" strValue="Yes" strDesc="Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Default text Left" strValue="L" strDesc="Default text Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Bottom-Left" strValue="Yes" strDesc="Bottom-Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Default text Bottom-Left" strValue="BL" strDesc="Default text Bottom-Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Bottom" strValue="Yes" strDesc="Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Default text Bottom" strValue="B" strDesc="Default text Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Bottom-Right" strValue="Yes" strDesc="Bottom-Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Default text Bottom-Right" strValue="BR" strDesc="Default text Bottom-Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Right" strValue="Yes" strDesc="Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Default text Right" strValue="R" strDesc="Default text Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Top-Right" strValue="Yes" strDesc="Top-Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Default text Top-Right" strValue="TR" strDesc="Default text Top-Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Top" strValue="Yes" strDesc="Top" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Default text Top" strValue="T" strDesc="Default text Top" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Opening Left" strValue="Yes" strDesc="Opening Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Default text Opening Left" strValue="OL" strDesc="Default text Opening Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Opening Bottom" strValue="Yes" strDesc="Opening Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Default text Opening Bottom" strValue="OB" strDesc="Default text Opening Bottom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Opening Right" strValue="Yes" strDesc="Opening Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="Default text Opening Right" strValue="OR" strDesc="Default text Opening Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Opening Top" strValue="Yes" strDesc="Opening Top" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Default text Opening Top" strValue="OT" strDesc="Default text Opening Top" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="500" nUnitType="0" strDesc="Size" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Depth" dValue="500" nUnitType="0" strDesc="Depth" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text offset" dValue="0" nUnitType="0" strDesc="Text offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset from center" dValue="100" nUnitType="0" strDesc="Offset from center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Depth" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset from center" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Detail name" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Detail description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Draw section line" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Apply Details to" strValue="Zone 2" strDesc="" nEnumIndex="2" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Zone character" strValue="'Z' for general items" strDesc="" nEnumIndex="1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Auto insert" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Top-Left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Default text Top-Left" strValue="TL" strDesc="" nEnumIndex="-1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Default text Left" strValue="L" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Bottom-Left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Default text Bottom-Left" strValue="BL" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Bottom" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Default text Bottom" strValue="B" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Bottom-Right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Default text Bottom-Right" strValue="BR" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Default text Right" strValue="R" strDesc="" nEnumIndex="-1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Top-Right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Default text Top-Right" strValue="TR" strDesc="" nEnumIndex="-1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Top" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="164" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Default text Top" strValue="T" strDesc="" nEnumIndex="-1" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Opening Left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Default text Opening Left" strValue="OL" strDesc="" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Opening Bottom" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Default text Opening Bottom" strValue="OB" strDesc="" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Opening Right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="173" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="Default text Opening Right" strValue="OR" strDesc="" nEnumIndex="-1" nLineNr="174" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Opening Top" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="176" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Default text Opening Top" strValue="OT" strDesc="" nEnumIndex="-1" nLineNr="177" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Display hangers from:" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Display hangers from:" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

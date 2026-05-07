@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="210302" strDesc="Project Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="_Live Test Location" strDesc="Client" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Single Residential" strDesc="Specify the type of Job this is." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="302" strDesc="Lot No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="X" strDesc="Multi-Family Building No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Plan Z Elevation ZZ" strDesc="Plan &amp; Elevation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="My Test Project" strDesc="Project Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="Address Line 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="Engineer" strDesc="Project Engineer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="Simpson" strDesc="Hardware Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="TCI" strDesc="EWP Supplier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File Number" strValue="" strDesc="Wall CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Entekra Wall Designer" strValue="" strDesc="Entekra Wall Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="BottomPlate Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File Number" strValue="400" strDesc="Floor CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Entekra Floor Designer" strValue="Asmith" strDesc="Entekra Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File Number" strValue="" strDesc="Stairs CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Entekra Stairs Designer" strValue="" strDesc="Entekra Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof CAD File Number" strValue="" strDesc="Roof CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Entekra Roof Designer" strValue="" strDesc="Entekra Roof Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="284" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="Only enter the project number into this Field.                                                             DO NOT include any suffix to the project number." nEnumIndex="-1" nLineNr="289" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="" strDesc="" nEnumIndex="0" nLineNr="293" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="299" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="307" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Ensure that you enter as follows: Plan X Elev X." nEnumIndex="-1" nLineNr="309" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="313" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="315" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="319" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="" strDesc="" nEnumIndex="0" nLineNr="323" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="" strDesc="" nEnumIndex="0" nLineNr="326" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="" nEnumIndex="0" nLineNr="330" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="" nEnumIndex="0" nLineNr="333" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="337" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Entekra Wall Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="342" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="" nEnumIndex="0" nLineNr="346" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="352" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Entekra Floor Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="356" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="365" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Entekra Stairs Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="369" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="376" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Entekra Roof Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="380" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Only select this option if you are detailing Spandrels.." nEnumIndex="0" nLineNr="384" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="" strDesc="" nEnumIndex="0" nLineNr="296" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="303" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

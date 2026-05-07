@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Hidden Line Color" lValue="9" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="X Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Y Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Z Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Scale" dValue="25.4" nUnitType="0" strDesc="Note that only positive, non-zero values are allowed" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Hidden Linetype Scale" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Default X Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Default Y Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Underline Offset" dValue="-25.4" nUnitType="0" strDesc="When less than 0 no line is drawn" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hidden LineType" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Standard Views" strValue="Custom" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Update Trigger" strValue="All Events" strDesc="" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Draw Dimensions?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Add Tags?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Stairs_I" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Title" strValue="" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Add Scale" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Hidden Line Color" lValue="9" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="X Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Y Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Z Axis Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Scale" dValue="25.4" nUnitType="0" strDesc="Note that only positive, non-zero values are allowed" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Hidden Linetype Scale" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Default X Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Default Y Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Underline Offset" dValue="-25.4" nUnitType="0" strDesc="When less than 0 no line is drawn" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hidden LineType" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Standard Views" strValue="Custom" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Update Trigger" strValue="All Events" strDesc="" nEnumIndex="0" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Draw Dimensions?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Add Tags?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Stairs_I" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Title" strValue="" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Add Scale" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="91" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

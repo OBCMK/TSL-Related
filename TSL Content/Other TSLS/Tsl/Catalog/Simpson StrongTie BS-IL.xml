@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="252" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="BSIL" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Article" strValue="BSIL90/195" strDesc="Article" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Marking" strValue="None" strDesc="Marking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flush mounted" strValue="No" strDesc="Flush mounted" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="252" strDesc="" nEnumIndex="-1" nLineNr="223" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="BSIL" strDesc="" nEnumIndex="2" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Article" strValue="Automatic" strDesc="" nEnumIndex="0" nLineNr="220" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Marking" strValue="None" strDesc="" nEnumIndex="0" nLineNr="221" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flush mounted" strValue="No" strDesc="" nEnumIndex="0" nLineNr="222" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

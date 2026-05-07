@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="3" strDesc="Number of beams" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="3" strDesc="Beam Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Placement" strValue="Front" strDesc="Placement" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="Transfer Load with Cripples" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="Split Top Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="Split Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="Create Beams as Modules" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="Apply cnc tool" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Standard" strDesc="Select Dim Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="STUD" strDesc="Name Studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No. 1" strDesc="Material Studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="C16" strDesc="Grade Studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="Beam Code Studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="SILL" strDesc="Name Pocket Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No. 1" strDesc="Material Pocket Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="C16" strDesc="Grade Pocket Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="Beam Code Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="TRANSOM" strDesc="Name Pocket Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No. 1" strDesc="Material Pocket Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="C16" strDesc="Grade Pocket Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="Beam Code Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="38.1" nUnitType="0" strDesc="Timber width, 0=auto" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Timber height, 0=autofill element" dValue="0" nUnitType="0" strDesc="Timber height, 0=autofill element" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="1500" nUnitType="0" strDesc="Pocket Base Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="Pocket Width, 0=none" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="250" nUnitType="0" strDesc="Pocket Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="Pocket Sill Width, 0=none" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="Pocket Transom Width, 0=none" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="Transom Top Gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="109" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="111" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="113" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Timber height, 0=autofill element" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="123" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="142" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="SILL" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="TRANSOM" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Placement" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="101" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

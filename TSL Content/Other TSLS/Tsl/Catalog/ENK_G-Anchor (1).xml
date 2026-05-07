@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="BlockName" strValue="Entekra Logo June 2018" strDesc="Defines the BlockName" nEnumIndex="0" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Flip X" strValue="No" strDesc="Flip in X direction" nEnumIndex="0" nLineNr="28" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Flip Y" strValue="No" strDesc="Flip in Y direction" nEnumIndex="0" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Flip Z" strValue="No" strDesc="Flip in Z direction" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Hardware catalog" strValue="3D" strDesc="" nEnumIndex="0" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hardware comment" strValue="" strDesc="" nEnumIndex="-1" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Rotate X" dValue="0" nUnitType="4" strDesc="Rotation over X- axis" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate Z" dValue="0" nUnitType="4" strDesc="Rotation over Z- axis" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

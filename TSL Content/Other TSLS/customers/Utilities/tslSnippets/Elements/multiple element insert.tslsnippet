@@ -1,0 +1,46 @@
+<tslcodesnippet>
+  <description>inserts multiple instances of the tsl to a sset of elements</description>
+  <code>// on insert
+	if (_bOnInsert){
+		// selection of element		
+		PrEntity ssEl(T("Select Element(s)"), ElementWallSF());
+		Element el[0];
+  		if (ssEl.go())
+    		el = ssEl.elementSet();
+
+
+		// declare TSL Props
+		TslInst tsl;
+		Vector3d vUcsX;
+		Vector3d vUcsY;
+		Beam lstBeams[0];
+		Element lstEnts[1];
+		Point3d lstPoints[0];
+		int lstPropInt[0];
+		double lstPropDouble[0];
+		String lstPropString[0];
+		Map mapTsl;
+		
+		// remove comments and add properties with correct enumeration
+		//lstPoints.append(ptYourPoint);
+		//lstPropInt.append(nXX);
+		//lstPropDouble.append(dXX);
+		//lstPropString.append(sXX);
+
+
+		// create tsl for every selected element
+		for (int e = 0; e &lt; el.length(); e++)
+		{
+			lstEnts[0] = el[e];
+			vUcsX = el[e].vecX();
+			vUcsY = el[e].vecY();
+			tsl.dbCreate(scriptName(), vUcsX,vUcsY,lstBeams, lstEnts, lstPoints, 
+				lstPropInt, lstPropDouble, lstPropString, _kModelSpace, mapTsl ); 		
+		}
+
+		// erase the caller instance
+		eraseInstance();
+		return;
+	}
+// end on insert____________________________________________________________________________________</code>
+</tslcodesnippet>

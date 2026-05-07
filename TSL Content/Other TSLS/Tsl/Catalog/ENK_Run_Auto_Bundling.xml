@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Auto Bundle settings" strValue="Entekra" strDesc="Auto Bundle settings" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Distance beween auto bundlers" dValue="10160" nUnitType="0" strDesc="Distance beween auto bundlers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Auto Bundle settings" strValue="Entekra" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Distance beween auto bundlers" dValue="10160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="52" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

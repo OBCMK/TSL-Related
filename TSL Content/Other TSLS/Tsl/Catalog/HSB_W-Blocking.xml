@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Beam width" dValue="45" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Beam height" dValue="170" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Minimum blocking length" dValue="40" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Rotation" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Blocking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Side" strValue="Back" strDesc="" nEnumIndex="1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Material" strValue="C14" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Reference point" strValue="Bottom (up)" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Type" strValue="Blocking" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Draw line" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Offset from reference point" strValue="0" strDesc="Multiple positions can be specified.
+Use &apos;;&apos; as a seperator" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Name" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Beam width" dValue="45" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Beam height" dValue="170" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Minimum blocking length" dValue="40" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Rotation" dValue="25" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Blocking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Side" strValue="Back" strDesc="" nEnumIndex="1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Material" strValue="C14" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Reference point" strValue="Bottom (up)" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Type" strValue="Blocking" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Draw line" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Offset from reference point" strValue="0" strDesc="Multiple positions can be specified.
+Use &apos;;&apos; as a seperator" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Name" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

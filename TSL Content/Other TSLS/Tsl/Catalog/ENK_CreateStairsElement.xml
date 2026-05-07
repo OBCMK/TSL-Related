@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Component Name" strValue="ccc" strDesc="Component Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="SubType" strValue="Stairs" strDesc="SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Component Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="SubType" strValue="" strDesc="" nEnumIndex="0" nLineNr="50" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

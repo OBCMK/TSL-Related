@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Male Wall Code" strValue="A;B;C;" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Female Wall Code" strValue="A;B;C;" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheet Material" strValue="Plasterboard" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>ATD Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Male Wall Code" strValue="NA;NB;NC;ND;NE" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Female Wall Code" strValue="EA;EB;EC;ED;EF;EG;EH;PA;PB;PC;LA;LB;LC;LD;LE;LF;LG;LH;LI;LJ;LK;LM;NA;NB;NC;NE" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheet Material" strValue="Plasterboard" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Male Wall Code" strValue="NA;NB;NC;ND;NE" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Female Wall Code" strValue="EA;EB;EC;ED;EF;EG;EH;PA;PB;PC;LA;LB;LC;LD;LE;LF;LG;LH;LI;LJ;LK;LM;NA;NB;NC;NE" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Sheet Material" strValue="Plasterboard" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

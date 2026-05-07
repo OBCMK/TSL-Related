@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Beam" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="0" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Stereotype" strValue="" strDesc="The Stereotype specifies which dimension requests are drawn. This can be a list of semicolon separated tsl names or stereotypes defined in a submap of any entity." nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Point Mode" strValue="Mid Point" strDesc="Defines the which points are considered of the dimensioning." nEnumIndex="2" nLineNr="103" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Reference" strValue="byElement" strDesc="Defines the reference of the dimension. In case the specified reference is invalid the reference will fall back to zone 0 or the element outline." nEnumIndex="1" nLineNr="122" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Alignment" strValue="Horizontal Local" strDesc="Defines the Alignment" nEnumIndex="0" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Delta/Chain Mode" strValue="parallel / parallel" strDesc="Defines the DisplayMode" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Format" strValue="@(Type)" strDesc="Defines the description at the dimline.Format expressions supported, i.e. @(Name)" nEnumIndex="-1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="0.25 inch" strDesc="Defines the Dimstyle" nEnumIndex="0" nLineNr="165" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

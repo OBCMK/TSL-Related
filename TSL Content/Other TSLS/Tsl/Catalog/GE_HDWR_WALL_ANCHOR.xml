@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ION-Test</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="3/4&quot; x 6&quot; Titen Screw Anchor" strDesc="" nEnumIndex="8" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="No" strDesc="" nEnumIndex="1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Offset Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="77" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="3/4&quot; x 6&quot; Titen Screw Anchor" strDesc="" nEnumIndex="8" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="No" strDesc="" nEnumIndex="1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Offset Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Manufacturer-Supplier" strValue="**Common**" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="93" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="15" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="1/2&quot; All Thread" strDesc="" nEnumIndex="0" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="No" strDesc="" nEnumIndex="1" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="No" strDesc="" nEnumIndex="1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Offset Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="77" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="  Automation Insert" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="21" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Hardware Type" strValue="1/2&quot; All Thread" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Embedment" strValue="Concrete" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  Drill Plates" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Coupler location" strValue="In floor" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  Force Coupler At Base" strValue="No" strDesc="" nEnumIndex="1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Force bottom plate nuts/washers" strValue="No" strDesc="" nEnumIndex="1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Top washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Bottom washer" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Placement Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Free Placement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Display Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Hide display" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Flip side" strValue="No" strDesc="" nEnumIndex="1" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Offset Properties" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Automation Insert" strValue="==================================================================" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum distance to stud" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Minimum distance to Rod" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Lateral Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

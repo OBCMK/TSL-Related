@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Condition 1" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="98" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Value condition 1" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="100" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Condition 2" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="110" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Value condition 2" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="112" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Condition 3" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="122" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Value condition 3" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="124" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Condition 4" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="134" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Value condition 4" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="136" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Condition 5" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="146" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Value condition 5" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="148" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Condition 6" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="158" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Value condition 6" strValue="" strDesc="Extrusion profile:
+0 = No extrusion profile
+1 = Extrusion profile
+
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="160" strCategory="Condition"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Set property 1" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="175" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Value property 1" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="177" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Set property 2" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="187" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Value property 2" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="189" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Set property 3" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="199" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Value property 3" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="201" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Set property 4" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="211" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Value property 4" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="213" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Set property 5" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="223" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Value property 5" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="225" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Set property 6" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="235" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Value property 6" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="237" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="Set property 7" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="247" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Value property 7" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="249" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set property 8" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="259" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Value property 8" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="261" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="Set property 9" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="271" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="Value property 9" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="273" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Set property 10" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="283" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Value property 10" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="285" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="Set property 11" strValue=" --- " strDesc="" nEnumIndex="0" nLineNr="295" strCategory="Set Properties"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="Value property 11" strValue="" strDesc="Type:
+You can use the name of the beamtype or you can use the index for the beamtype list. This list can be retrieved by using the following TSL &apos;HSB_I-ListBeamTypes&apos;.
+
+Isotropic:
+You can use the Isotropic name or use the following numbers.
+	0 = &apos;Isotropic&apos;
+	1 = &apos;NonIsotropic&apos;
+	2 = &apos;MultiPlexIsotropic&apos; " nEnumIndex="-1" nLineNr="297" strCategory="Set Properties"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

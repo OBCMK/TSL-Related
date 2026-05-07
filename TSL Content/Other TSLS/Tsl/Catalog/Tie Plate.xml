@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>LTP4 Loose</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="LTP4" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="" strDesc="Pick Phoenix Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Pick Tamlyn Model" strValue="" strDesc="Pick Tamlyn Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LPT5 Loose</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="LTP5" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="" strDesc="Pick Phoenix Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Pick Tamlyn Model" strValue="" strDesc="Pick Tamlyn Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LTP5 Factory</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="LTP5" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="" strDesc="Pick Phoenix Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Pick Tamlyn Model" strValue="" strDesc="Pick Tamlyn Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>LTP5 Loose</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="LTP5" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="" strDesc="Pick Phoenix Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Pick Tamlyn Model" strValue="" strDesc="Pick Tamlyn Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="6" strName="QTY of Fixings" lValue="6" strDesc="QTY of Fixings" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Pick Simpson Model" strValue="" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Pick USP Model" strValue="MP4F" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Pick Simpson Fixings" strValue="" strDesc="Pick Simpson Fixings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Pick USP Fixings" strValue="WS25-EXTBP SDS Screws" strDesc="Pick USP Fixings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Pick Other Fixings" strValue="" strDesc="Pick Other Fixings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="6" strName="QTY of Fixings" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="229" />
+    <PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="237" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="" nEnumIndex="0" nLineNr="212" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Pick Simpson Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="217" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Pick USP Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="219" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Pick Simpson Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="222" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Pick USP Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="224" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Pick Other Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="226" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="234" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="242" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC07</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="   Decimals" lValue="2" strDesc="   Decimals" nEnumIndex="2" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="   Decimals Area" lValue="2" strDesc="   Decimals Area" nEnumIndex="2" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="   Colour of table" lValue="143" strDesc="   Colour of table" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="   Colour" lValue="9" strDesc="   Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="   Colour " lValue="93" strDesc="   Colour " nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="   Colour  " lValue="7" strDesc="   Colour  " nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Group analysis BOM (separate Level by '\')" strValue="" strDesc="Group analysis BOM (separate Level by '\')" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="   Unit" strValue="feet" strDesc="   Unit" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="   Dimstyle" strValue="Entekra Design" strDesc="   Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="   Dimstyle Shopdrawing" strValue="Entekra Design" strDesc="   Dimstyle Shopdrawing" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Group Roofline (separate Level by '\')" strValue="" strDesc="Group Roofline (separate Level by '\')" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Group Eave Area (separate Level by '\')" strValue="" strDesc="Group Eave Area (separate Level by '\')" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="   Material" strValue="" strDesc="   Material" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="   Hatch pattern" strValue="None" strDesc="   Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Group Roof area (separate Level by '\')" strValue="" strDesc="Group Roof area (separate Level by '\')" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="   Hatch pattern " strValue="None" strDesc="   Hatch pattern " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="   Hatch scale" dValue="30" nUnitType="0" strDesc="   Hatch scale" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="   Hatch scale " dValue="30" nUnitType="0" strDesc="   Hatch scale " nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="   Decimals" lValue="2" strDesc="" nEnumIndex="2" nLineNr="148" />
+    <PROPINT nVersion="1" nIndex="1" strName="   Colour" lValue="9" strDesc="" nEnumIndex="-1" nLineNr="155" />
+    <PROPINT nVersion="1" nIndex="2" strName="   Colour " lValue="93" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPINT nVersion="1" nIndex="3" strName="   Decimals Area" lValue="2" strDesc="" nEnumIndex="2" nLineNr="149" />
+    <PROPINT nVersion="1" nIndex="4" strName="   Colour  " lValue="7" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPINT nVersion="1" nIndex="5" strName="   Colour of table" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="   Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Group Roof area (separate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="   Unit" strValue="m" strDesc="" nEnumIndex="2" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="   Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Group Roofline (separate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Group Eave Area (separate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="   Hatch pattern" strValue="None" strDesc="" nEnumIndex="0" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="   Dimstyle Shopdrawing" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="   Hatch pattern " strValue="None" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Group analysis BOM (separate Level by '\')" strValue="" strDesc="" nEnumIndex="-1" nLineNr="144" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="   Hatch scale" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="160" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="   Hatch scale " dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

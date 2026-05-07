@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="PosNum" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="" nEnumIndex="2" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="PosNum" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="" nEnumIndex="2" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="ITS2.06/11.88" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="Model..." strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

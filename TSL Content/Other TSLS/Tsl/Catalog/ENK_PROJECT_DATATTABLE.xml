@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Traineeship Example</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="210608" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="_Live Test Location" strDesc="Client" nEnumIndex="23" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Multi-Family" strDesc="Specify the type of Job this is." nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="60" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="6" strDesc="Multi-Family Building No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Plan 6 Elevation A" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Village Green" strDesc="Project Name" nEnumIndex="43" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="This is my address" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="Harris &amp; Sloan" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="Simpson" strDesc="Hardware Manufacturer" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="TCI" strDesc="EWP Supplier" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="EWard" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="16" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="Bconnolly" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="200" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="Asmith" strDesc="Wall Designer" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="Treated" strDesc="BottomPlate Treatment" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="DNU200031" strDesc="Project No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="_Live Test Location" strDesc="Client" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Single Residential" strDesc="Specify the type of Job this is." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="256" strDesc="Lot No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="" strDesc="Multi-Family Building No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Plan 5 Elevation A" strDesc="Plan &amp; Elevation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Marina Heights - Villosa" strDesc="Project Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="Address Line 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="Project Engineer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="Simpson" strDesc="Hardware Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="Supplier List" strDesc="EWP Supplier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="200" strDesc="Wall CAD File No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="SKerr" strDesc="Wall Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="Treated" strDesc="BottomPlate Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC05</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="210094" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="City Ventures" strDesc="Client" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Hideaway" strDesc="Project Name" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Multi-Family with Building No./Lot" strDesc="Specify the type of Job this is." nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="50-52" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="13 (Type 200)" strDesc="Building No. (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="" strDesc="Building Name (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="" strDesc="Group No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue=" " strDesc="Handing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="" strDesc="Hardware Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="" strDesc="EWP Supplier" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="" strDesc="Wall Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="BottomPlate Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="300" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="TDeery" strDesc="Roof Framing Designer" nEnumIndex="50" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC69</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="210034" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="Brookfield Residential" strDesc="Client" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Broadway" strDesc="Project Name" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="Dublin CA" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Multi-Family with Building No./Lot" strDesc="Specify the type of Job this is." nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="81-88" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="11" strDesc="Building No. (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="" strDesc="Building Name (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="" strDesc="Group No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="Simpson" strDesc="Hardware Manufacturer" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="Supplier List" strDesc="EWP Supplier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="CMcAleer" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="CMcAleer" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="203" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="EOBrien" strDesc="Wall Designer" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="Treated" strDesc="BottomPlate Treatment" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Unit 3 Master</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="190092" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="Beazer Homes" strDesc="Client" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Edgeview At The Cove" strDesc="Project Name" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Multi-Family with Building No./Lot" strDesc="Specify the type of Job this is." nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="Master" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="" strDesc="Building No. (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="" strDesc="Building Name (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="" strDesc="Group No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Unit 3 Master" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="Harris &amp; Sloan" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="USP" strDesc="Hardware Manufacturer" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="" strDesc="EWP Supplier" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="MSymth" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="33" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="200" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="CMoen" strDesc="Wall Designer" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="Treated" strDesc="BottomPlate Treatment" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>BEAZER EDGEVIEW</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="190098" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="Beazer Homes" strDesc="Client" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Edgeview At The Cove" strDesc="Project Name" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="CA" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Single Residential" strDesc="Specify the type of Job this is." nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="18" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="" strDesc="Building No. (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="" strDesc="Building Name (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="" strDesc="Group No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Unit 2" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="Harris &amp; Sloan" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="USP" strDesc="Hardware Manufacturer" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="BCI" strDesc="EWP Supplier" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="206" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="GMcArdle" strDesc="Wall Designer" nEnumIndex="18" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="Treated" strDesc="BottomPlate Treatment" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="210110" strDesc="Project No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="_Live Test Location" strDesc="Client" nEnumIndex="23" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="Butterfly Apartments" strDesc="Project Name" nEnumIndex="50" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="Clovis, CA" strDesc="Address Line 2" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="Multi-Family by Building Name/Group/Lot" strDesc="Specify the type of Job this is." nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="" strDesc="Lot No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="" strDesc="Building No. (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="Area 4" strDesc="Building Name (Multi-Family)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="39" strDesc="Group No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue="AD" strDesc="Handing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="Standard Elevation" strDesc="Plan &amp; Elevation" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="IDS" strDesc="Project Engineer" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="Simpson" strDesc="Hardware Manufacturer" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="TCI" strDesc="EWP Supplier" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="CMcAleer" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="CMcAleer" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="7" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="" strDesc="Wall CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="" strDesc="Wall Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="BottomPlate Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="400" strDesc="Floor CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="GBothwell" strDesc="Floor Designer" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Roof Panels CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Roof Panels Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Stairs CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Roof Framing CAD File No." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Roof Framing Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project No." strValue="" strDesc="Only enter the project number into this Field.                                                             DO NOT include any suffix to the project number." nEnumIndex="-1" nLineNr="354" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="" strDesc="" nEnumIndex="0" nLineNr="358" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="369" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="385" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Ensure that you enter as follows: Plan X Elev X." nEnumIndex="-1" nLineNr="387" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="" strDesc="" nEnumIndex="0" nLineNr="361" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="363" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="394" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="" strDesc="" nEnumIndex="0" nLineNr="398" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="Supplier List" strDesc="" nEnumIndex="0" nLineNr="401" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="" nEnumIndex="0" nLineNr="405" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="" nEnumIndex="0" nLineNr="408" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File No." strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="412" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Wall Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="417" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="" nEnumIndex="0" nLineNr="421" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File No." strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="427" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Floor Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="431" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File No." strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="451" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Stairs Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="455" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof Framing CAD File No." strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="462" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Roof Framing Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="466" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Only select this option if you are detailing Spandrels.." nEnumIndex="0" nLineNr="470" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Roof Panels CAD File No." strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="438" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Roof Panels Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="442" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Group No." strValue="" strDesc="Only enter the Group number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4." nEnumIndex="-1" nLineNr="381" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Building Name (Multi-Family)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="377" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="" strDesc="" nEnumIndex="0" nLineNr="366" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Building No. (Multi-Family)" strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="373" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="349" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

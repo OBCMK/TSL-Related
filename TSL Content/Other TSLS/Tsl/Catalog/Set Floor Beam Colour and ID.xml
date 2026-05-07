@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Select Beam Type" strValue="C16Joist" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Enter Timber Grade" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Enter Information" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Enter Beam Name" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

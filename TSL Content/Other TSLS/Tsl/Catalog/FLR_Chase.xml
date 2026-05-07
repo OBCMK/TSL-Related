@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="" nEnumIndex="1" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="" nEnumIndex="1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="254" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="254" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="All Floor Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="177.8" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="177.8" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_aaron.smith</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="No" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Entekra Design" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="190.5" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="190.5" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_eimer.mcphillips</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="All Floor Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="No" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="2133.6" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="177.8" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="304.8" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="190.5" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.leonard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="No" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="254" nUnitType="0" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="254" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="304.8" nUnitType="0" strDesc="Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="177.8" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Round" strDesc="Shape" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="Joists to use" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="Keep Perpendicular" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="152.4" nUnitType="0" strDesc="Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="228.6" nUnitType="0" strDesc="Height/Diameter" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="Offset From Center" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Shape" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="20" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Joists to use" strValue="Only Element Joists" strDesc="" nEnumIndex="1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Keep Perpendicular" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Width" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Height/Diameter" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset From Center" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

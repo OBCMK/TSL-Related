@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="130" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Enter Text Height" lValue="80" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Beam" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset btw Lines" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Set Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Disp Rep Header" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Enter Text Height" lValue="80" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Beam" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset btw Lines" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Set Rotation" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="hsbCAD Layout Wall Elevation" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Disp Rep Header" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Trimmer" strDesc="" nEnumIndex="2" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="1.3E TimberStrand LSL" strDesc="" nEnumIndex="29" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Set as EWP Timber" strValue="EWP" strDesc="Type in EWP in order to use the Engineered timber sizes in the BOM" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="RimBoard" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="STEEL" strDesc="" nEnumIndex="0" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Set as EWP Timber" strValue="" strDesc="Type in EWP in order to use the Engineered timber sizes in the BOM" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

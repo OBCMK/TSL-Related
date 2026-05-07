@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC16</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="Hanger Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="A35" strDesc="Hanger Code" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="Simpson" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shop Install" strValue="Factory Fit" strDesc="Shop Install" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="" strDesc="Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Which Element to Attach to" strValue="Joist/Beam to Support" strDesc="Which Element to Attach to" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="Posnum" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Inverted Note Text Height" dValue="2" nUnitType="0" strDesc="Inverted Note Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Hanger (H) Text Height" dValue="1" nUnitType="0" strDesc="Hanger (H) Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="Hanger Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="A35" strDesc="Hanger Code" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="Simpson" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shop Install" strValue="Factory Fit" strDesc="Shop Install" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="" strDesc="Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Which Element to Attach to" strValue="Joist/Beam to Support" strDesc="Which Element to Attach to" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="Posnum" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Inverted Note Text Height" dValue="2" nUnitType="0" strDesc="Inverted Note Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Hanger (H) Text Height" dValue="1" nUnitType="0" strDesc="Hanger (H) Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.lieghio</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="Hanger Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="LUS28" strDesc="Hanger Code" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="Simpson" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shop Install" strValue="Factory Fit" strDesc="Shop Install" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="" strDesc="Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Which Element to Attach to" strValue="Joist/Beam to Support" strDesc="Which Element to Attach to" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="Posnum" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Inverted Note Text Height" dValue="2" nUnitType="0" strDesc="Inverted Note Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Hanger (H) Text Height" dValue="1" nUnitType="0" strDesc="Hanger (H) Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Hanger Type" strValue="Face Hanger" strDesc="" nEnumIndex="2" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Hanger Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shop Install" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="" nEnumIndex="0" nLineNr="63" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Which Element to Attach to" strValue="Joist/Beam to Support" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Inverted Note Text Height" dValue="2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Hanger (H) Text Height" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

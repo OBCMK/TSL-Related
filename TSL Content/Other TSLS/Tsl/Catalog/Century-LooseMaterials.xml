@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="-1" strDesc="Line color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color: Header" lValue="-1" strDesc="Text color: Header" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text color: Groups" lValue="-1" strDesc="Text color: Groups" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Text color: Content" lValue="-1" strDesc="Text color: Content" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show article HSB" strValue="Yes" strDesc="Show article HSB" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show article number" strValue="Yes" strDesc="Show article number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show description 01" strValue="Yes" strDesc="Show description 01" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show description 02" strValue="Yes" strDesc="Show description 02" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show height" strValue="Yes" strDesc="Show height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show width" strValue="Yes" strDesc="Show width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show thickness" strValue="Yes" strDesc="Show thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show length" strValue="Yes" strDesc="Show length" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show label" strValue="Yes" strDesc="Show label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show function" strValue="Yes" strDesc="Show function" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show units" strValue="Yes" strDesc="Show units" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show quantity" strValue="Yes" strDesc="Show quantity" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Article HSB" strDesc="Sort column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sort mode" strValue="Ascending" strDesc="Sort mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Align header" strValue="Left" strDesc="Align header" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Align content" strValue="Left" strDesc="Align content" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Update bill of material" strValue="No" strDesc="Update bill of material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Floor group" strValue="2nd Floor - Floor_Corbels" strDesc="Floor group" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color: Header" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="68" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text color: Groups" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPINT nVersion="1" nIndex="3" strName="Text color: Content" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show article HSB" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show article number" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show description 01" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show description 02" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show height" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show width" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show thickness" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Show length" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show label" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show function" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show quantity" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Article HSB" strDesc="" nEnumIndex="0" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Align header" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Align content" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Update bill of material" strValue="No" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Floor group" strValue="2nd Floor - Floor_Corbels" strDesc="" nEnumIndex="-1" nLineNr="185" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Header color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="54" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Width Material Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Width Qty Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Width Width Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Height Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Width Num Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Width Zone Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Headers" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Table header" strValue="Sheeting List" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Material header" strValue="Mat." strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Qty header" strValue="Qty" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Width header" strValue="Width" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Height header" strValue="Height" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Number header" strValue="Num." strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Zone header" strValue="Zone" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Filter Material" strValue="GYP" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Header color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="54" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Width Material Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Width Qty Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Width Width Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Height Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Width Num Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Width Zone Col." dValue="101" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Headers" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Table header" strValue="Sheeting List" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Material header" strValue="Mat." strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Qty header" strValue="Qty" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="  Width header" strValue="Width" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="  Height header" strValue="Height" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="  Number header" strValue="Num." strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="  Zone header" strValue="Zone" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Zones to use" strValue="Use zone index" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Filter Material" strValue="GYP" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

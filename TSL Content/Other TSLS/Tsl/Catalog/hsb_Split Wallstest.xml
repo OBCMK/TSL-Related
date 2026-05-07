@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max. Wall Length" dValue="3600" nUnitType="0" strDesc="The Length entered here will be the max length that any wall can be." nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Min. Distance to Opening" dValue="300" nUnitType="0" strDesc="This is the min distance that any wall will split to an opening." nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min. Distance to Wall Edge" dValue="300" nUnitType="0" strDesc="This is the min distance that any wall will split to the end of a Wall." nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Frame walls after split" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="63" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max. Wall Length" dValue="9144" nUnitType="0" strDesc="The Length entered here will be the max length that any wall can be." nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Min. Distance to Opening" dValue="300" nUnitType="0" strDesc="This is the min distance that any wall will split to an opening." nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min. Distance to Wall Edge" dValue="300" nUnitType="0" strDesc="This is the min distance that any wall will split to the end of a Wall." nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Frame walls after split" strValue="No" strDesc="" nEnumIndex="0" nLineNr="63" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

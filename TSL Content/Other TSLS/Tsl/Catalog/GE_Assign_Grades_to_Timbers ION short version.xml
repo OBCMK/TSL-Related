@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="All Other Beams" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Bottom Plate" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="19" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Top Plate Grade" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Header" strValue="DF#2" strDesc="" nEnumIndex="2" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Cripple" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Window Rail" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Jack Over Ope" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Frame Rail" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Jacks under Ope" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Blocking" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Studs on Left End of Panel" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Studs on Right End of Panel" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Studs" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="All Other Beams" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Bottom Plate" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="19" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Top Plate Grade" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Header" strValue="DF#1" strDesc="" nEnumIndex="1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Cripple" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Window Rail" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Jack Over Ope" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Frame Rail" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="25" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Jacks under Ope" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Blocking" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Studs on Left End of Panel" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Studs on Right End of Panel" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Studs" strValue="DF#2" strDesc="" nEnumIndex="1" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>F-B</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="Dimension style" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line style" strValue="DASHED" strDesc="Line style" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Identifier for dimension" strValue="A" strDesc="Identifier for dimension" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Side for identifier" strValue="Left" strDesc="Side for identifier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Reference line direction" strValue="Horizontal" strDesc="Reference line direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Elements to filter" strValue="" strDesc="Elements to filter" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset dimension to the left or right in element X direction" dValue="0" nUnitType="0" strDesc="Offset dimension to the left or right in element X direction" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="127" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>L-R</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="Dimension style" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line style" strValue="DASHED" strDesc="Line style" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Identifier for dimension" strValue="A" strDesc="Identifier for dimension" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Side for identifier" strValue="Left" strDesc="Side for identifier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Reference line direction" strValue="Vertical" strDesc="Reference line direction" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Elements to filter" strValue="" strDesc="Elements to filter" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset dimension to the left or right in element X direction" dValue="0" nUnitType="0" strDesc="Offset dimension to the left or right in element X direction" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="127" nUnitType="0" strDesc="Text height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Line style" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Reference line direction" strValue="Horizontal" strDesc="Choose the direction for the reference line" nEnumIndex="0" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Elements to filter" strValue="" strDesc="Exclude elements from dimensioning" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Identifier for dimension" strValue="" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Side for identifier" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset dimension to the left or right in element X direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

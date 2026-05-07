@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="1" strDesc="     Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General" strValue="" strDesc="General" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Layer" strValue="0" strDesc="     Layer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Assign to group" strValue="1st Floor - Wall\Annotation\Key Notes (Block)" strDesc="     Assign to group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Link to objects" strValue="Yes" strDesc="     Link to objects" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Show in display representation" strValue="Model" strDesc="     Show in display representation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension" strValue="" strDesc="Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Dimension style" strValue="Entekra Design" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Dimension method" strValue="Delta perpendicular" strDesc="     Dimension method" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Text" strValue="" strDesc="Text" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Text override delta" strValue="" strDesc="     Text override delta" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Text override continuous" strValue="" strDesc="     Text override continuous" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Description" strValue="" strDesc="     Description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Side description" strValue="Left" strDesc="     Side description" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset description" dValue="100" nUnitType="0" strDesc="     Offset description" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset description" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="General" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Layer" strValue="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Dimension method" strValue="Delta perpendicular" strDesc="" nEnumIndex="0" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Text override delta" strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Text override continuous" strValue="" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Side description" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Link to objects" strValue="Yes" strDesc="Are the points taken from the objects?" nEnumIndex="0" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Assign to group" strValue="1st Floor - Wall\Annotation\Key Notes (Block)" strDesc="The dimension line is assigned exclusively to this group." nEnumIndex="0" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Show in display representation" strValue="Model" strDesc="Sets the display representation for drawing the dimension lines." nEnumIndex="0" nLineNr="81" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,355 @@
+#Version 8
+#BeginDescription
+Last modified by: 
+Alberto Jena (aj@hsb-cad.com)
+01.07.2008  -  version 1.0
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#FileState 1
+#MajorVersion 1
+#MinorVersion 0
+#KeyWords 
+#BeginContents
+/*
+*  COPYRIGHT
+*  ---------------
+*  Copyright (C) 2008 by
+*  hsbSOFT 
+*  IRELAND
+*
+*  The program may be used and/or copied only with the written
+*  permission from hsbSOFT, or in accordance with
+*  the terms and conditions stipulated in the agreement/contract
+*  under which the program has been supplied.
+*
+*  All rights reserved.
+*
+* REVISION HISTORY
+* -------------------------
+*
+* Created by: Alberto Jena (aj@hsb-cad.com)
+* date: 01.07.2008
+* version 1.0: Release Version
+*
+*/
+
+Unit (1, "mm");
+
+PropString sDimStyle(0,_DimStyles,T("Dimstyle"));
+PropInt nColor (0,7,T("Set Color"));
+PropInt nTitleColor (1,4,T("Title Color"));
+PropInt nHeaderColor (2,3,T("Header Color"));
+PropInt nLineColor(3, -1, T("|Line color|"));
+
+PropString sGrpNm1(1, "00_GF-Soleplates", T("House Level group name"));
+sGrpNm1.setDescription("");
+PropString sGrpNm2(2, "GF-Soleplates", T("Floor Level group name"));
+sGrpNm2.setDescription("");
+PropString sDispRepOp(3, "", T("Show Table Dim in Disp Rep"));
+
+
+//Tsl names
+String sTableEntryScriptName="hsb_SolePlate TableEntry";
+
+
+if( _bOnInsert ){
+	if (insertCycleCount()>1) { eraseInstance(); return; }
+	
+	showDialogOnce();
+	_Pt0=getPoint("Pick a Point");
+	return;
+}
+
+// collect from empty group
+Entity ents[] = Group().collectEntities(TRUE,TslInst(),_kModelSpace);
+//Erase tsl's
+for( int i=0;i<ents.length();i++ ){
+	TslInst tsl = (TslInst)ents[i];
+	if (!tsl.bIsValid()) continue;
+	
+	//name of this (ents[i]) tsl
+	String sName = tsl.scriptName();
+	
+	//Erase the table entry instances
+	if( sName == sTableEntryScriptName ){
+		tsl.dbErase();
+	}
+	
+	//Erase any instance with the same name as this one, but is not this one
+	//if( sName == scriptName() && tsl.handle() != _ThisInst.handle() ){
+	//	tsl.dbErase();
+	//}
+}
+
+
+
+///////////////////////////////////
+// display
+Display dp(nColor);
+dp.dimStyle(sDimStyle);
+LineSeg ls(_Pt0-_XW*U(5), _Pt0+_XW*U(5));
+LineSeg ls1(_Pt0-_YW*U(5), _Pt0+_YW*U(5));
+dp.draw(ls);
+dp.draw(ls1);
+
+//Display
+Display dpTitle(nTitleColor);
+dpTitle.dimStyle(sDimStyle);
+Display dpHeader(nHeaderColor);
+dpHeader.dimStyle(sDimStyle);
+Display dpLine(nLineColor);
+
+int nNumberOfColumns=3;
+//Create table-entries
+//Row index
+int nRowIndex = 0;
+//Row height
+double dRowHeight = 1.5 * dpHeader.textHeightForStyle("Hilma Hamma Screws (50no per Box)", sDimStyle);
+//Column width
+double dColumnWidth = 1.25 * dpHeader.textLengthForStyle("Hilma Hamma Screws (50no per Box)", sDimStyle);
+//Draw header of table
+dpLine.draw( PLine(_Pt0 + _YW * 2 * dRowHeight, _Pt0 + _XW * nNumberOfColumns * dColumnWidth + _YW * 2 * dRowHeight) );
+dpTitle.textHeight(1.5 * dRowHeight);
+dpTitle.draw( "SOLEPLATE MATERIAL TABLE", _Pt0 + _XW * .5 * nNumberOfColumns * dColumnWidth + _YW * dRowHeight, _XW, _YW, 0, 0);
+dpLine.draw( PLine(_Pt0, _Pt0 + _XW * nNumberOfColumns * dColumnWidth) );
+PLine plColumnBorder(_Pt0, _Pt0 + _YW * 2 * dRowHeight);
+dpLine.draw(plColumnBorder);
+plColumnBorder.transformBy(_XW * nNumberOfColumns * dColumnWidth);
+dpLine.draw(plColumnBorder);
+//Draw column-names of table
+Point3d ptTxt = _Pt0 - _YW * nRowIndex * dRowHeight - _YW * .5 * dRowHeight;
+dpHeader.draw("Material Description", ptTxt + _XW * .5 * dColumnWidth, _XW, _YW, 0, 0);
+dpHeader.draw("Dimension", ptTxt + _XW * 1.5 * dColumnWidth, _XW, _YW, 0, 0);
+dpHeader.draw("Qty Required", ptTxt + _XW * 2.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw("Length of Sup. Beam", ptTxt + _XW * 3.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw("Number of Packs", ptTxt + _XW * 4.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw("Description of Beam", ptTxt + _XW * 5.5 * dColumnWidth, _XW, _YW, 0, 0);
+
+plColumnBorder = PLine(_Pt0, _Pt0 - _YW * dRowHeight);
+dpLine.draw(plColumnBorder);
+for( int i=0;i<nNumberOfColumns;i++ ){
+	plColumnBorder.transformBy(_XW * dColumnWidth);
+	dpLine.draw(plColumnBorder);
+}
+
+double dTotalArea;
+double dTotalVolume;
+
+nRowIndex++;
+
+String sMaterial[0];
+String sDimension[0];
+int nQty[0];
+
+
+Map mpTable;
+if (_Map.hasMap("mpTable"))
+{
+	mpTable=_Map.getMap("mpTable");
+	for (int i=0; i<mpTable.length(); i++)
+	{
+		if (mpTable.keyAt(i)=="mpRow")
+		{
+			Map mpRow=mpTable.getMap(i);
+			if (mpRow.hasString("sMaterial"))
+			{
+				sMaterial.append(mpRow.getString("sMaterial"));
+			}
+			else
+			{
+				sMaterial.append("");
+			}
+			if (mpRow.hasString("sDimension"))
+			{
+				sDimension.append(mpRow.getString("sDimension"));
+			}
+			else
+			{
+				sDimension.append("");
+			}
+			if (mpRow.hasInt("nQty"))
+			{
+				nQty.append(mpRow.getInt("nQty"));
+			}
+			else
+			{
+				nQty.append(0);
+			}
+		}
+	}
+}
+else
+{
+	eraseInstance();
+	return;
+}
+
+
+String sScriptName = sTableEntryScriptName;
+Vector3d vecUcsX = _XW;
+Vector3d vecUcsY = _YW;
+//Entities
+Beam lstBeams[0];
+Entity lstEntity[0];
+Point3d lstPoints[0];
+//Properties
+int lstPropInt[0];
+lstPropInt.append(nColor);
+double lstPropDouble[0];
+lstPropDouble.append(dRowHeight);
+lstPropDouble.append(dColumnWidth);
+String lstPropString[0];
+lstPropString.append(sDimStyle);
+
+
+for (int i=0; i<sMaterial.length(); i++)
+{
+	
+	//String strArea;
+	//strArea.formatUnit(dArea,2,4);
+	//strArea=strArea+ " m2";
+	
+	//String strVolume;
+	//strVolume.formatUnit(dVolume,2,4);
+	//strVolume=strVolume+ " m3";
+	
+	//dp.draw ("Area:", _Pt0, vXTxt, vYTxt, 1, -1);
+	//dp.draw (strArea, _Pt0-vYTxt*dOffset, vXTxt, vYTxt, 1, -1);
+	
+	//if (dVolume!=0)
+	//{
+	//	dp.draw ("Volume:", _Pt0-vYTxt*(dOffset*2), vXTxt, vYTxt, 1, -1);
+	//	dp.draw (strVolume, _Pt0-vYTxt*(dOffset*3), vXTxt, vYTxt, 1, -1);
+	//}
+	
+	//Upper left corner of row
+	Point3d ptRow = _Pt0 - _YW * nRowIndex * dRowHeight;
+	//Create PLine to draw as border of the row
+	PLine plRowBorder(ptRow, ptRow + _XW * nNumberOfColumns * dColumnWidth);
+	
+	
+	//Row border
+	dpLine.draw(plRowBorder);
+	//Column borders
+	plColumnBorder.transformBy(-_XW * nNumberOfColumns * dColumnWidth - _YW * dRowHeight);
+	dpLine.draw(plColumnBorder);
+	for( int i=0;i<nNumberOfColumns;i++ ){
+		plColumnBorder.transformBy(_XW * dColumnWidth);
+		dpLine.draw(plColumnBorder);
+	}			
+	//Display of the arrays o ptRow	
+	Point3d ptTxt = ptRow - _YW * .5 * dRowHeight;
+	
+	//Show here the display
+	
+	//dp.draw( sMaterial[i], ptTxt + _XW * 0.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dp.draw( sDimension[i], ptTxt + _XW * 1.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dp.draw( nQty[i], ptTxt + _XW * 2.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dp.draw( dOpArea, ptTxt + _XW * 3.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dp.draw( dBmVolume, ptTxt + _XW * 4.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dpHeader.draw(nQty[i], ptTxt + _XW * 4.5 * dColumnWidth, _XW, _YW, 0, 0);
+	//dpHeader.draw(sDescription[i], ptTxt + _XW * 5.5 * dColumnWidth, _XW, _YW, 0, 0);
+	
+	//Transform row border and Increase row-index
+	plRowBorder.transformBy(-_YW * dRowHeight);
+	nRowIndex++;
+	
+	//Border of last row
+	if( nRowIndex > 0 ){
+		dpLine.draw(PLine(_Pt0 - _YW * nRowIndex * dRowHeight, _Pt0 - _YW * nRowIndex * dRowHeight + _XW * nNumberOfColumns * dColumnWidth));
+	}
+
+	Map mapRow;
+	lstEntity.append(_ThisInst);
+	mapRow.setPoint3d("ptOrg", ptRow, _kRelative);
+	Map mapThisTableObject;
+	mapThisTableObject.setString("sMaterial", sMaterial[i]);
+	mapThisTableObject.setString("sDimension", sDimension[i]);
+	mapThisTableObject.setInt("nQty", nQty[i]);
+	
+	mapRow.setMap("mapTableObject",mapThisTableObject);
+
+	//Create tsl
+	TslInst tslTableEntry;
+	tslTableEntry.dbCreate(sScriptName, vecUcsX,vecUcsY,lstBeams, lstEntity, lstPoints, lstPropInt, lstPropDouble, lstPropString, TRUE, mapRow);
+
+
+	//Map mp;
+	//mp.setString("Name", sMaterial[i]);
+	//mp.setInt("Qty", nQty[i]);
+
+	//_Map.appendMap("TSLBOM", mp);
+
+}
+
+
+String sCompareKey = scriptName();
+setCompareKey(sCompareKey);
+	
+//exportToDxi(TRUE);
+//dxaout("U_MODEL",sModel);
+//dxaout("U_QUANTITY",nQty);
+		
+
+
+
+
+//Upper left corner of row
+Point3d ptRow = _Pt0 - _YW * nRowIndex * dRowHeight;
+//Create PLine to draw as border of the row
+PLine plRowBorder(ptRow, ptRow + _XW * nNumberOfColumns * dColumnWidth);
+
+
+//Row border
+dpLine.draw(plRowBorder);
+//Column borders
+plColumnBorder.transformBy(-_XW * nNumberOfColumns * dColumnWidth - _YW * dRowHeight);
+dpLine.draw(plColumnBorder);
+for( int i=0;i<nNumberOfColumns;i++ ){
+	plColumnBorder.transformBy(_XW * dColumnWidth);
+	dpLine.draw(plColumnBorder);
+}			
+//Display of the arrays o ptRow	
+ptTxt = ptRow - _YW * .5 * dRowHeight;
+
+//Show here the display
+
+//String strTotalArea;
+//strTotalArea.formatUnit(dTotalArea,2,4);
+//strTotalArea=strTotalArea+ " m2";
+
+//String strTotalVolume;
+//strTotalVolume.formatUnit(dTotalVolume,2,4);
+//strTotalVolume=strTotalVolume+ " m3";
+
+
+
+//dpHeader.draw( "Total", ptTxt + _XW * 0.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw( strTotalArea, ptTxt + _XW * 1.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw( strTotalVolume, ptTxt + _XW * 2.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw(nQty[i], ptTxt + _XW * 4.5 * dColumnWidth, _XW, _YW, 0, 0);
+//dpHeader.draw(sDescription[i], ptTxt + _XW * 5.5 * dColumnWidth, _XW, _YW, 0, 0);
+
+//Transform row border and Increase row-index
+plRowBorder.transformBy(-_YW * dRowHeight);
+nRowIndex++;
+	
+//Border of last row
+if( nRowIndex > 0 ){
+	dpLine.draw(PLine(_Pt0 - _YW * nRowIndex * dRowHeight, _Pt0 - _YW * nRowIndex * dRowHeight + _XW * nNumberOfColumns * dColumnWidth));
+}
+
+Group grpSolePlate(sGrpNm1 + "\\" + sGrpNm2);
+grpSolePlate.addEntity(_ThisInst, TRUE);
+
+
+#End
+#BeginThumbnail
+
+
+#End

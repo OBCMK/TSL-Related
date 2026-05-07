@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="251" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Text (Embrace with || to translate)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Suffix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="44" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="XY-Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="48" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Aec_Arch_I" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Vertical" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="52" strCategory="Alignment"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="251" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Text (Embrace with || to translate)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Suffix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="44" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="XY-Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="48" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Aec_Arch_I" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Vertical" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="52" strCategory="Alignment"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

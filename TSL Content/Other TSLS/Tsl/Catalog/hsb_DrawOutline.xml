@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color External Walls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory="External Walls"/>
+<PROPINT nVersion="1" nIndex="1" strName="Color Internal Walls" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory="Internal Walls"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color other walls" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="132" strCategory="Other walls"/>
+<PROPINT nVersion="1" nIndex="3" strName="Color Party Walls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory="Party Walls"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color Load bearing wallsWalls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory="Bearing Walls"/>
+<PROPINT nVersion="1" nIndex="15" strName="Select the External Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory="External Walls"/>
+<PROPINT nVersion="1" nIndex="17" strName="Select the  Party Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory="Party Walls"/>
+<PROPINT nVersion="1" nIndex="18" strName="Select the Bearing Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory="Bearing Walls"/>
+<PROPINT nVersion="1" nIndex="19" strName="Select the  Internal Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory="Internal Walls"/>
+<PROPINT nVersion="1" nIndex="20" strName="Select the Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory="Other walls"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line Type" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="89" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Enter the required mode" strValue="Walls" strDesc="" nEnumIndex="0" nLineNr="91" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Code External Walls" strValue="A;B;" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="98" strCategory="External Walls"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Hatch for External Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="100" strCategory="External Walls"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Code Internal Walls" strValue="D;E;" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="123" strCategory="Internal Walls"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Hatch for Internal Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="125" strCategory="Internal Walls"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Hatch for Others" strValue="None" strDesc="" nEnumIndex="0" nLineNr="131" strCategory="Other walls"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dim style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="House Level group name" strValue="Ground Floor" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Floor Level group name" strValue="Wall Layout" strDesc="" nEnumIndex="-1" nLineNr="141" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Code Party Walls" strValue="" strDesc="Please type the codes of the party walls separate by ; " nEnumIndex="-1" nLineNr="107" strCategory="Party Walls"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Hatch for Party Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="109" strCategory="Party Walls"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Code Load bearing Walls" strValue="A;B;" strDesc="Please type the codes of the Load bearing walls separate by ; " nEnumIndex="-1" nLineNr="115" strCategory="Bearing Walls"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Hatch for Load bearing wallsWalls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="117" strCategory="Bearing Walls"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Show Cummulative Opening Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color External Walls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory="External Walls"/>
+<PROPINT nVersion="1" nIndex="1" strName="Color Internal Walls" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory="Internal Walls"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color other walls" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="132" strCategory="Other walls"/>
+<PROPINT nVersion="1" nIndex="3" strName="Color Party Walls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory="Party Walls"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color Load bearing wallsWalls" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory="Bearing Walls"/>
+<PROPINT nVersion="1" nIndex="15" strName="Select the External Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory="External Walls"/>
+<PROPINT nVersion="1" nIndex="17" strName="Select the  Party Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory="Party Walls"/>
+<PROPINT nVersion="1" nIndex="18" strName="Select the Bearing Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory="Bearing Walls"/>
+<PROPINT nVersion="1" nIndex="19" strName="Select the  Internal Walls Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory="Internal Walls"/>
+<PROPINT nVersion="1" nIndex="20" strName="Select the Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="133" strCategory="Other walls"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Line Type" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="89" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Enter the required mode" strValue="Walls" strDesc="" nEnumIndex="0" nLineNr="91" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Code External Walls" strValue="EA;EB" strDesc="Please type the codes of the external walls separate by ; " nEnumIndex="-1" nLineNr="98" strCategory="External Walls"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Hatch for External Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="100" strCategory="External Walls"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Code Internal Walls" strValue="NA;NB" strDesc="Please type the codes of the internal walls separate by ; " nEnumIndex="-1" nLineNr="123" strCategory="Internal Walls"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Hatch for Internal Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="125" strCategory="Internal Walls"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Hatch for Others" strValue="None" strDesc="" nEnumIndex="0" nLineNr="131" strCategory="Other walls"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dim style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="House Level group name" strValue="Ground Floor" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Floor Level group name" strValue="Wall Layout" strDesc="" nEnumIndex="-1" nLineNr="141" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Code Party Walls" strValue="" strDesc="Please type the codes of the party walls separate by ; " nEnumIndex="-1" nLineNr="107" strCategory="Party Walls"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Hatch for Party Walls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="109" strCategory="Party Walls"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Code Load bearing Walls" strValue="LA;LB" strDesc="Please type the codes of the Load bearing walls separate by ; " nEnumIndex="-1" nLineNr="115" strCategory="Bearing Walls"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Hatch for Load bearing wallsWalls" strValue="None" strDesc="" nEnumIndex="0" nLineNr="117" strCategory="Bearing Walls"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Show Cummulative Opening Dimension" strValue="No" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="General"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

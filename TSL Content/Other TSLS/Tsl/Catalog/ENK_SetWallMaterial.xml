@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Bottomplate" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment of timber" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue="" strDesc="Set as EWP in order to use the Engineered timber sizes in the BOM" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Set Blocking Subtype" strValue="" strDesc="By setting a blocking type within this option, you will be adding the subtype to the sublabel2 field" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Set Timber as Machined" strValue="" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_david.evans</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Ledger" strDesc="Beam Use" nEnumIndex="18" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="" strDesc="Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine center?" strValue="No" strDesc="Send to Machine center?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Outsourced SubComponent?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Swapped Material?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="Blocking Subtype" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="StockX Material?" strValue="No" strDesc="StockX Material?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Exclude from CNC SAWs?" strValue="No" strDesc="Exclude from CNC SAWs?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Exclude from WUP CNC?" strValue="No" strDesc="Exclude from WUP CNC?" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue=" " strDesc="" nEnumIndex="0" nLineNr="270" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="274" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="312" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="" strDesc="Set Treatment of timber" nEnumIndex="0" nLineNr="315" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="By setting a blocking type within this option, you will be adding the subtype to the sublabel2 field" nEnumIndex="0" nLineNr="342" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine center?" strValue="No" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field which sends the timber to the BeamTeq saw." nEnumIndex="0" nLineNr="319" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="330" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="335" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="StockX Material?" strValue="No" strDesc="Assign these pieces as StockX. These piece will be cut on the pack cutter" nEnumIndex="0" nLineNr="351" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Exclude from CNC SAWs?" strValue="No" strDesc="Assign these pieces as CNCX. These piece will be excluded from the CNC Saw" nEnumIndex="0" nLineNr="356" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Exclude from WUP CNC?" strValue="No" strDesc="Assign these pieces from the WUP CNc File" nEnumIndex="0" nLineNr="361" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Additional Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Drill Diameter" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hole type" strValue="Circular Hole 4" strDesc="" nEnumIndex="2" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Orientaion of Hole" strValue="Perpendicular to Joist Direction" strDesc="" nEnumIndex="1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Text Output" strValue="TEXT" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Add Drill to Joist" strValue="No" strDesc="" nEnumIndex="1" nLineNr="56" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Additional Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Drill Diameter" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hole type" strValue="Rectangle Hole 6X9" strDesc="" nEnumIndex="14" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Orientaion of Hole" strValue="Perpendicular to Joist Direction" strDesc="" nEnumIndex="1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Text Output" strValue="TEXT" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Add Drill to Joist" strValue="No" strDesc="" nEnumIndex="1" nLineNr="56" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

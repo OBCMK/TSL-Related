@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Blocking length" dValue="510" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Floor offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Mounting heights (comma-separated list)" strValue="48.3977,50.7065,57.6328" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Blocking depths (comma-separated list)" strValue="34" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Blocking heights (comma-separated list)" strValue="170" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Blocking materials (comma-separated list)" strValue="Kortling" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Information" strValue="Manual" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Blocking length" dValue="510" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Floor offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Mounting heights (comma-separated list)" strValue="48.3977,50.7065,57.6328" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Blocking depths (comma-separated list)" strValue="34" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Blocking heights (comma-separated list)" strValue="170" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Blocking materials (comma-separated list)" strValue="Kortling" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Information" strValue="Manual" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

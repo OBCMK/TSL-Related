@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="Position and Style"/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text size" dValue="-1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset from edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail name" strValue="@(VAR60)" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Extra description 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Horizontal text alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="Position and Style"/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text size" dValue="-1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset from edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail name" strValue="@(VAR60)" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Extra description 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Horizontal text alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Var60</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="Position and Style"/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text size" dValue="-1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Position and Style"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset from edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Detail name" strValue="Flush Detail @(VAR60)" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Extra description 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory="Edge Information"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Horizontal text alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="70" strCategory="Position and Style"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

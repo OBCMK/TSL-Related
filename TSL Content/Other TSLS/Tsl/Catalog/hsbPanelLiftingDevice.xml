@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Lifting System" strValue="Wall" strDesc="Defines the lifting system." nEnumIndex="0" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Lifting Direction" dValue="130" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Diameter Drill" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Range Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Nailing</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="3.175" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Default Sheathing Nailing : " strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Screws</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="3.175" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Default Sheathing Screws: " strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="3.175" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Default Sheathing Screws: " strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="127" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Cladding Nailing: " strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="127" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Cladding Nailing: " strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

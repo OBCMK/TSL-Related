@@ -1,0 +1,61 @@
+<tslcodesnippet>
+  <description />
+  <code>// // ########################################################################
+// Script			:  
+// Description	: 
+// Author		: 
+// Date			: 
+// ------------------------------------------------------------------------------------------------------------------------------------
+// Changes:
+// ---------------
+// Date		Change By		Description
+// ------------------------------------------------------------------------------------------------------------------------------------
+//
+//
+// #########################################################################
+
+
+// basics and props
+	U(1,"mm");
+	String sArNY[] = { T("No"), T("Yes")};
+	//PropInt nXX(0, 0, T("Int"));
+	//PropDouble dXX(0, 0, T("Double"));
+	//PropString sXX(0, "hsbCAD", T("String"));	
+	
+// on insert
+	if (_bOnInsert)
+	{
+		_Element.append(getElement(T("Select element")));
+		showDialog();	
+		return;	
+	}	
+//end on insert________________________________________________________________________________
+
+
+
+// declare standards
+	if (_Element.length() &lt; 1)
+	{
+		eraseInstance();
+		return;
+	}
+
+	Element el = _Element[0];
+
+	CoordSys cs;
+	Point3d ptOrg;
+	Vector3d vx,vy,vz;
+
+	cs = el.coordSys();
+	ptOrg = cs.ptOrg();	
+	_Pt0 = ptOrg;
+	vx=cs.vecX();
+	vy=cs.vecY();
+	vz=cs.vecZ();
+	
+	vx.vis(ptOrg, 1);
+	vy.vis(ptOrg, 3);
+	vz.vis(ptOrg, 150);
+
+	assignToElementGroup(el, TRUE,0, 'E');</code>
+</tslcodesnippet>

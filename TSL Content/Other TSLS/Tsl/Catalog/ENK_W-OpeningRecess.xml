@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>2x Packers with No Bevel</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Bottom detail option" lValue="0" strDesc="Bottom detail option" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Beam width" dValue="38.1" nUnitType="0" strDesc="Beam width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Beam height" dValue="88.9" nUnitType="0" strDesc="Beam height" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Sheet  thickness" dValue="9.525" nUnitType="0" strDesc="Sheet  thickness" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Sheet  tolerance" dValue="3.175" nUnitType="0" strDesc="Sheet  tolerance" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Bottom detail option" lValue="0" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Beam width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Beam height" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Sheet  thickness" dValue="9.525" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Sheet  tolerance" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

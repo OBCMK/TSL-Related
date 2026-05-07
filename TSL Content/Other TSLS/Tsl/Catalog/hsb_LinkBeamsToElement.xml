@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Assign the Beams" lValue="0" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Use Sheeting Zone Colour?" strValue="No" strDesc="|Sets the colour of the beams from the selected zone" nEnumIndex="0" nLineNr="44" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

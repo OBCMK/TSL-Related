@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Example</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Display Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Direction 1/0/-1" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Display Factor" dValue="3.81" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance in Y Dir." dValue="127" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

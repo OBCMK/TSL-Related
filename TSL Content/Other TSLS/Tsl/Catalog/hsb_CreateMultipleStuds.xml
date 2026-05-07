@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of studs" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color of studs" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="53" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of studs" lValue="2" strDesc="Number of studs" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color of studs" lValue="32" strDesc="Color of studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Beams as Modules" strValue="Yes" strDesc="Create Beams as Modules" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Number of studs" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color of studs" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="14" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

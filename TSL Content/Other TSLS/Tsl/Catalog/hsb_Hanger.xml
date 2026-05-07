@@ -1,0 +1,741 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>IFI-92-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H4" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-92-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-46-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-46-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-92-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H4" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-92-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-61-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H3" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-61-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-92-190</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-92-190" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-92-190" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-46-190</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-46-190" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-46-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-46-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-46-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-46-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-46-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-46-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-92-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H3" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-92-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-50-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-50-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-50-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-65-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-65-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-65-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-50-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-50-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-50-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-39-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-39-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-39-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-46-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-46-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-46-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-46-200</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-46-200" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-130-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-130-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-130-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-150-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-150-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-150-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-198-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-198-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-198-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-50-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-50-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-50-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-75-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-75-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-75-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-100-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-100-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-100-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-50-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-50-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-50-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-75-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-75-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-75-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHI-92-500</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHI-92-500" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHI-92-500" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>LUI-39-240</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="LUI-39-240" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="LUI-39-240" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-100-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-100-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-100-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>LUI-92-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="LUI-92-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="LUI-92-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-45-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-45-195" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-45-195" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>LUI-46-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="LUI-46-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="LUI-46-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>LUI-61-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="LUI-61-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="LUI-61-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-20" strDesc="" nEnumIndex="11" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-46-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-46-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-46-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-61-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-61-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-61-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>KH50</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="KH50" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-61-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-61-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-61-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-50-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-50-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-50-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-46-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-46-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-46-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-50-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-50-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-50-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-100-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-100-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-100-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-39-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-39-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-39-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FFI-39-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="FFI-39-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="FFI-39-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-50-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-50-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-50-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-60-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-60-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-60-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HMH-102-147</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="HMH-102-147" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HMH-102-147" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-92-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-92-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-92-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-65-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-65-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-65-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-100-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-100-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-100-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HUH-92-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHE-92-500</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHE-92-500" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHE-92-500" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-39-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H2" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-39-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-50-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-50-220" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-50-220" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-78-300</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-78-300" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-78-300" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-92-300</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-92-300" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-92-300" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-10" strDesc="" nEnumIndex="10" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>KH44</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="31"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="KH44" strDesc="" nEnumIndex="-1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>KH88</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H2" strDesc="" nEnumIndex="-1" nLineNr="31"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="KH88" strDesc="" nEnumIndex="-1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>KH92</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="KH92" strDesc="" nEnumIndex="-1" nLineNr="31"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="KH92" strDesc="" nEnumIndex="-1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-46-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="H2" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-46-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-92-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-92-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-92-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UZ-Clip 38</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UZ-Clip 38mm" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UZ-Clip 38mm" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Symbol" strDesc="" nEnumIndex="1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHE-500-135</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHE-500-135" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHE-500-135" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-39-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-39-235" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-39-235" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-46-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-46-195" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-46-195" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-92-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-92-195" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-92-195" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHI-500-135</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHI-500-135" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHI-500-135" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-61-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-61-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-61-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-100-200</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-100-200" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-100-200" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-100-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-100-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-100-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-10-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-100-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-100-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-65-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-65-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-65-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-100-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-100-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="IFI-100-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-75-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-75-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-75-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHIC490-50-220</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHIC490-50-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHIC490-50-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH 75-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-75-235" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-75-235" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>SHI-240-1</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="SHI-240-1" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="SHI-240-1" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Symbol" strDesc="" nEnumIndex="1" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHIC380-39-170</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHIC490-50-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHIC490-50-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HUH-138-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHIC620-138-241</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHIC620-138-241" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHIC620-138-241" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHIC490-39-225</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHIC490-39-225" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHIC490-39-225" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MHIC490-46-222</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="MHIC490-46-222" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="MHIC490-46-222" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>UH-78-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-46-220" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-46-220" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>IFI-150-195</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HUH-92-235" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="No" strDesc="" nEnumIndex="0" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="UH-46-235" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="UH-46-235" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Body" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

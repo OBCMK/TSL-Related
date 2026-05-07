@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Detail Element 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Detail Element 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Detail Element 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Detail Element 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

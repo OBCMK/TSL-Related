@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Bath Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="1" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Shower Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="0" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Towel Rail Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Towel Rail Blocking" strDesc="" nEnumIndex="2" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Toilet Roll Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Toilet Roll Blocking" strDesc="" nEnumIndex="3" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stair Flat Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Flat Blocking" strDesc="" nEnumIndex="4" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Stair Sloped Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="" nEnumIndex="5" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Handrail Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Handrail Blocking" strDesc="" nEnumIndex="6" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Roof Backing Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="7" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Strapping Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Strapping Blocking" strDesc="" nEnumIndex="8" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Drop Soffit Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Drop Soffit Blocking" strDesc="" nEnumIndex="9" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Other Blocking</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Other" strDesc="" nEnumIndex="10" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MK101</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Strapping Blocking" strDesc="" nEnumIndex="8" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Recessed Blocking 1-1/2" From Front</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="" nEnumIndex="5" nLineNr="14" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="0" nLineNr="14" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="7" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Roof Backing Blocking" strDesc="" nEnumIndex="7" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="" nEnumIndex="5" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Thomas.Killen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="" nEnumIndex="5" nLineNr="12" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Bath Blocking" strDesc="" nEnumIndex="1" nLineNr="14" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Handrail Blocking" strDesc="" nEnumIndex="6" nLineNr="14" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Stair Sloped Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Blocking-Seam</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Seam Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set as Seam Blocking" strValue="Yes" strDesc="Set as Seam Blocking" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Other" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Seam Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Seam Blocking to Nail" strValue="Yes" strDesc="Set Seam Blocking to Nail" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Other" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Other" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Strapping Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Towel Rail Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Seam Blocking" strDesc="Assign Blocking SubType" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Seam Blocking to Nail" strValue="Yes" strDesc="Set Seam Blocking to Nail" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.faul</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Seam Blocking to Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Assign Blocking SubType" strValue="Shower Blocking" strDesc="" nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Seam Blocking to Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="20" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

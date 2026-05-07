@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Hanger Non-Icon Side</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="6" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Hanger Icon Side</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'Z' for general items" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 6</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="6" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'Z' for general items" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 6 D</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="6" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'D' for dimension" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 1 D</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'D' for dimension" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 1 I</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 6 I</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="6" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 0 I</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="0" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 0 D</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="0" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'D' for dimension" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Zone 0</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="0" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'Z' for general items" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_david.mcguigan</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="8" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Hanger</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="8" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'I' for information" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="0" strDesc="Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="Add exclusive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'E' for element tools" strDesc="Zone character" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add exclusive" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="3" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Zone character" strValue="'E' for element tools" strDesc="" nEnumIndex="0" nLineNr="25" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

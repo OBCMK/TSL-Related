@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC38a</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="609.6" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC38</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC47</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC64</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.lieghio</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_nikita.beznihaiev</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.daly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_david.evans</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="  Apply This Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="  Apply This Rule    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Straight Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="  Max Wall Length (Angle Cut)" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="  Min Sheathing Width" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Apply This Rule" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="8" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Apply This Rule    " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="16" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Wall Length (Straight Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Wall Length (Angle Cut)" dValue="6705.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="12" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Min Sheathing Width" dValue="406.146" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

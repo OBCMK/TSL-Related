@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Packing- First Sheet /BeamName:" strValue="Name-1" strDesc="Packing- First Sheet /BeamName:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Packing- First Sheet/Beam Material:" strValue="Material-1" strDesc="Packing- First Sheet/Beam Material:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Packing- Second Sheet Name:" strValue="Name-2" strDesc="Packing- Second Sheet Name:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Packing- Second Sheet Material:" strValue="Material-2" strDesc="Packing- Second Sheet Material:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Packing- Third Sheet/Beam  Name:" strValue="Name-3" strDesc="Packing- Third Sheet/Beam  Name:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Packing- Third Sheet/Beam  Material:" strValue="Material-3" strDesc="Packing- Third Sheet/Beam  Material:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Packing- Forth Sheet/Beam  Name:" strValue="Name-4" strDesc="Packing- Forth Sheet/Beam  Name:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Packing- Forth Sheet Material:" strValue="Material-4" strDesc="Packing- Forth Sheet Material:" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Select Packers Object" strValue="Sheet" strDesc="Select Packers Object" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height of packer one:" dValue="9" nUnitType="0" strDesc="Enter the height of packer one:" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter the height of packer two:" dValue="0" nUnitType="0" strDesc="Enter the height of packer two:" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Enter the height of packer three:" dValue="0" nUnitType="0" strDesc="Enter the height of packer three:" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Enter the height of packer four:" dValue="0" nUnitType="0" strDesc="Enter the height of packer four:" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Enter the minimum JackLength:" dValue="40" nUnitType="0" strDesc="Enter the minimum JackLength:" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height of packer one:" dValue="9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter the height of packer two:" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Enter the height of packer three:" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Enter the height of packer four:" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Enter the minimum JackLength:" dValue="40" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Packing- First Sheet /BeamName:" strValue="Name-1" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Packing- First Sheet/Beam Material:" strValue="Material-1" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Packing- Second Sheet Name:" strValue="Name-2" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Packing- Second Sheet Material:" strValue="Material-2" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Packing- Third Sheet/Beam  Name:" strValue="Name-3" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Packing- Third Sheet/Beam  Material:" strValue="Material-3" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Packing- Forth Sheet/Beam  Name:" strValue="Name-4" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Packing- Forth Sheet Material:" strValue="Material-4" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Select Packers Object" strValue="Sheet" strDesc="" nEnumIndex="0" nLineNr="80" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_MyValues</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color: Header" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text color: Groups" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPINT nVersion="1" nIndex="3" strName="Text color: Content" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show article HSB" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show article number" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show description" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show material" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show height" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show width" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show length/thickness" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show label" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show function" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show quantity" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Article HSB" strDesc="" nEnumIndex="0" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="123" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Align header" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Align content" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="130" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="-1" strDesc="Line color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color: Header" lValue="-1" strDesc="Text color: Header" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text color: Groups" lValue="-1" strDesc="Text color: Groups" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Text color: Content" lValue="-1" strDesc="Text color: Content" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show article HSB" strValue="Yes" strDesc="Show article HSB" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show article number" strValue="Yes" strDesc="Show article number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show description" strValue="Yes" strDesc="Show description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show material" strValue="Yes" strDesc="Show material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show height" strValue="Yes" strDesc="Show height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show width" strValue="Yes" strDesc="Show width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show length/thickness" strValue="Yes" strDesc="Show length/thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show label" strValue="Yes" strDesc="Show label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show function" strValue="Yes" strDesc="Show function" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show units" strValue="Yes" strDesc="Show units" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show quantity" strValue="Yes" strDesc="Show quantity" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Article Number" strDesc="Sort column" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sort mode" strValue="Ascending" strDesc="Sort mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Align header" strValue="Left" strDesc="Align header" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Align content" strValue="Left" strDesc="Align content" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text color: Header" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text color: Groups" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPINT nVersion="1" nIndex="3" strName="Text color: Content" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show article HSB" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show article number" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show description" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Show material" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Show height" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show width" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show length/thickness" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Show label" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Show function" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Show units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Show quantity" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Article HSB" strDesc="" nEnumIndex="0" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="123" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Align header" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Align content" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="130" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

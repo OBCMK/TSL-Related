@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Distance between straps" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Min Distance from edge of the wall" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Centers lifting beam hooks" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="Dim Style" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="Show in Disp Rep" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Filter beams with beamcode for shear wall" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="Beamconfiguration 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="Naillineconfiguartion 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="Beamconfiguration 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="Naillineconfiguartion 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="Beamconfiguration 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="Naillineconfiguartion 3" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="Do you want to nail Zone 1?" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="Nail Model for Zone 1" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Other Nail Type Zone 1" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Edge Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="Field Nail Spacing" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="Distance end beams" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="Min Spacing for Staggered Nailing" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing override" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="217" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing override" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams override" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="220" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum field spacing override" dValue="63.5" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="224" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="215" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="227" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="230" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="211" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC84</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC69</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="63.5" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC66</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="DuoFast IN plastic coil nail 2.9x50mm smooth shank EGalv ITW312618" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="1" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="**Other Type**" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="107.95" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="82.55" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="76.2" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC38a</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="79.375" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC64</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.moen</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="2" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="88.9" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="**Other Type**" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="82.55" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC47</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_kevin.hosey</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="**Other Type**" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="82.55" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC61</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="DuoFast IN plastic coil nail 2.9x50mm smooth shank EGalv ITW312618" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="1" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="**Other Type**" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="0" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="Other Nail Type" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="0" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="212" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="101.6" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="225" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="No" strDesc="" nEnumIndex="0" nLineNr="219" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="212" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="213" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Nail Model for Zone 1" strValue="DuoFast IN plastic coil nail 2.9x50mm smooth shank EGalv ITW312618" strDesc="This is the Nail Model that will be export to the Data Base for this zone" nEnumIndex="1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Other Nail Type Zone 1" strValue="**Other Type**" strDesc="Please fill this value if you choose 'Other Nail Type' above" nEnumIndex="-1" nLineNr="234" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Filter beams with beamcode for shear wall" strValue="K;T" strDesc="Use this filter for beams to ignore the shear wall" nEnumIndex="-1" nLineNr="215" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="221" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="222" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams" dValue="19.05" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="224" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Min Spacing for Staggered Nailing" dValue="0" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="228" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

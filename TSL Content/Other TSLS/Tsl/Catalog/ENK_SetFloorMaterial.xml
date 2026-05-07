@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue=" " strDesc="" nEnumIndex="0" nLineNr="233" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="237" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="275" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="" strDesc="Set Treatment of timber" nEnumIndex="0" nLineNr="278" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="By setting a blocking type within this option, you will be adding the subtype to the sublabel2 field" nEnumIndex="0" nLineNr="306" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine Center?" strValue="No" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field" nEnumIndex="0" nLineNr="282" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="293" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="298" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

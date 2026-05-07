@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>H1 U-46-241</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="U-46-241" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="H1" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Simbol" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>H2 IFI-46-235</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="IFI-46-235" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="H2" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Simbol" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>H3 U-61-241</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="U-61-241" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="H3" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Simbol" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Code" strValue="U-61-241" strDesc="" nEnumIndex="-1" nLineNr="28"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="H3" strDesc="" nEnumIndex="-1" nLineNr="30"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Display Model" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Hanger Representation" strValue="Simbol" strDesc="" nEnumIndex="1" nLineNr="36"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dim Style" strValue="Model Dim 1-25" strDesc="" nEnumIndex="12" nLineNr="38"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="PosNum" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hanger Type" strValue="Face Hanger" strDesc="" nEnumIndex="2" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hanger Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Model" strValue="No" strDesc="" nEnumIndex="0" nLineNr="13" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimstyle" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="16" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

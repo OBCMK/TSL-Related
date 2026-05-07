@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.leighio</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Bottomplate" strDesc="Beam Use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="Bottomplate" strDesc="Beam Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="Treated" strDesc="Set Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue="EWP" strDesc="Set EWP Timber" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC16</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Stringer" strDesc="Beam Use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="Stringer" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="1.55E TimberStrand LSL" strDesc="Material" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue="EWP" strDesc="Set EWP Timber" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC46</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Stringer" strDesc="Beam Use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="Stringer" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="1.55E TimberStrand LSL" strDesc="Material" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue="EWP" strDesc="Set EWP Timber" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Stringer" strDesc="Beam Use" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="LP LSL 1.55E " strDesc="Material" nEnumIndex="30" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue="EWP" strDesc="Set EWP Timber" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.lieghio</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Beam" strDesc="Beam Use" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="Beam" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine center?" strValue="No" strDesc="Send to Machine center?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue=" " strDesc="Set EWP Timber" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Stringer" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set Treatment" strValue="" strDesc="Set Treatment of timber" nEnumIndex="0" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Set EWP Timber" strValue=" " strDesc="Set as EWP in order to use the Engineered timber sizes in the BOM" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine center?" strValue="No" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field which sends the timber to the BeamTeq saw." nEnumIndex="0" nLineNr="193" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

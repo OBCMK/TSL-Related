@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin.Campbell</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="40" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="    Material to recalculate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Sheets" strDesc="    Selection mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Sheathing</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="OSB,OSB Struct1" strDesc="    Material to recalculate" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Sheets" strDesc="    Selection mode" nEnumIndex="1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="    Material to recalculate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="    Selection mode" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC64</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_kevin.hosey</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_nikita.beznihaiev</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>MasterToSatellite</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="47" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="    Material to recalculate" strValue="" strDesc="Leave this filter empty if all selected sheets must be analysed." nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="    Selection mode" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="47" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

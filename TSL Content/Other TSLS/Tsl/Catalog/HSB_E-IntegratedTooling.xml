@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Additional width variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional width" nEnumIndex="-1" nLineNr="64" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="1" strName="Additional height variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional height" nEnumIndex="-1" nLineNr="70" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="2" strName="Additional offset X axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the X axis" nEnumIndex="-1" nLineNr="80" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="3" strName="Additional offset Y axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Y axis" nEnumIndex="-1" nLineNr="86" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="4" strName="Additional offset Z axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Z axis" nEnumIndex="-1" nLineNr="92" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="5" strName="Additional negative front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional negative front offset override" nEnumIndex="-1" nLineNr="98" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="6" strName="Additional positive front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional positive front offset override" nEnumIndex="-1" nLineNr="104" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Additional width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Additional height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset in X direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset in Y direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset in Z direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Negative front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Positive front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Justification point" strValue="Center" strDesc="Sets the justification point for the additional width/ height." nEnumIndex="0" nLineNr="74" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Modify section for CNC" strValue="No" strDesc="" nEnumIndex="1" nLineNr="108" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Convert to Dummy" strValue="No" strDesc="" nEnumIndex="1" nLineNr="111" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Filter definition for male beams" strValue="Bb" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="3" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for female beams" strValue="Stud" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="4" nLineNr="116" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Additional width variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional width" nEnumIndex="-1" nLineNr="64" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="1" strName="Additional height variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional height" nEnumIndex="-1" nLineNr="70" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="2" strName="Additional offset X axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the X axis" nEnumIndex="-1" nLineNr="80" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="3" strName="Additional offset Y axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Y axis" nEnumIndex="-1" nLineNr="86" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="4" strName="Additional offset Z axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Z axis" nEnumIndex="-1" nLineNr="92" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="5" strName="Additional negative front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional negative front offset override" nEnumIndex="-1" nLineNr="98" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="6" strName="Additional positive front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional positive front offset override" nEnumIndex="-1" nLineNr="104" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Additional width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Additional height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset in X direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset in Y direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset in Z direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Negative front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Positive front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Justification point" strValue="Center" strDesc="Sets the justification point for the additional width/ height." nEnumIndex="0" nLineNr="74" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Modify section for CNC" strValue="No" strDesc="" nEnumIndex="1" nLineNr="108" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Convert to Dummy" strValue="No" strDesc="" nEnumIndex="1" nLineNr="111" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Filter definition for male beams" strValue="" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for female beams" strValue="" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="116" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Additional width variable override" lValue="0" strDesc="Specify the variable to look up in dsp for the additional width" nEnumIndex="-1" nLineNr="64" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="1" strName="Additional height variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional height" nEnumIndex="-1" nLineNr="70" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="2" strName="Additional offset X axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the X axis" nEnumIndex="-1" nLineNr="80" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="3" strName="Additional offset Y axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Y axis" nEnumIndex="-1" nLineNr="86" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="4" strName="Additional offset Z axis variable override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional offset on the Z axis" nEnumIndex="-1" nLineNr="92" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="5" strName="Additional negative front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional negative front offset override" nEnumIndex="-1" nLineNr="98" strCategory="Geometry"/>
+<PROPINT nVersion="1" nIndex="6" strName="Additional positive front offset override" lValue="-1" strDesc="Specify the variable to look up in dsp for the additional positive front offset override" nEnumIndex="-1" nLineNr="104" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Additional width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Additional height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset in X direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset in Y direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset in Z direction" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Negative front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory="Geometry"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Positive front offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Justification point" strValue="BB" strDesc="Sets the justification point for the additional width/ height." nEnumIndex="-1" nLineNr="74" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Modify section for CNC" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Convert to Dummy" strValue="No" strDesc="" nEnumIndex="1" nLineNr="111" strCategory="Geometry"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Filter definition for male beams" strValue="Stud" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="17" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for female beams" strValue="Blocking" strDesc="Filter definition for GenBeams. (Will be combined with custom filters)
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="12" nLineNr="116" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

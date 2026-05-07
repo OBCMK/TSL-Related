@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to nail" lValue="0" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="1" strName="Zone to nail on" lValue="0" strDesc="" nEnumIndex="0" nLineNr="85" />
+    <PROPINT nVersion="1" nIndex="2" strName="Tool index" lValue="1" strDesc="Sets the tool index." nEnumIndex="-1" nLineNr="93" />
+    <PROPINT nVersion="1" nIndex="3" strName="Number of nails" lValue="2" strDesc="Sets the number of nails." nEnumIndex="1" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Filter sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Add nails to the area extreme points" strValue="No" strDesc="It will add nails to the extreme points of the valid area, ignoring the vertical and horizontal offset only when they go out of the bounderies." nEnumIndex="0" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filter definition for genbeams to nail" strValue="" strDesc="Filter definition for beams to nail.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Filter definition for genbeams to nail on" strValue="" strDesc="Filter definition for beams to nail on.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="4" strName=" Tsl identifier" strValue="Pos 1" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Vertical offset" dValue="304.8" nUnitType="0" strDesc="Set the vertical offset from the center of the nail area." nEnumIndex="-1" nLineNr="97" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Horizontal offset" dValue="228.6" nUnitType="0" strDesc="Set the horizontal offset from the center of the nail area." nEnumIndex="-1" nLineNr="101" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Minimum distance to sheet edge" dValue="127" nUnitType="0" strDesc="Set the minimum required distance to the edge of the sheets in the specified zones." nEnumIndex="-1" nLineNr="105" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum length for nail distribution" dValue="0" nUnitType="0" strDesc="Sets the minimum required length after which the nailing will be distributed, otherwise it will be based on a point." nEnumIndex="-1" nLineNr="113" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Nail Spacing" dValue="1270" nUnitType="0" strDesc="Sets the spacing for distributed nailing." nEnumIndex="-1" nLineNr="117" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

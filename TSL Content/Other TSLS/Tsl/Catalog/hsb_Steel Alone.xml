@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Holes per Side" lValue="1" strDesc="" nEnumIndex="1" nLineNr="44" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Plate Width" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Plate Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Plate Thickness" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Drill Top Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Drill Side Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Drill Diameter" dValue="16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location Top" strValue="L Shape" strDesc="" nEnumIndex="1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Plate Model" strValue="Plate" strDesc="" nEnumIndex="-1" nLineNr="51" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Holes per Side" lValue="1" strDesc="" nEnumIndex="1" nLineNr="44" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Location Top" strValue="L Shape" strDesc="" nEnumIndex="1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Plate Model" strValue="Plate" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Plate Width" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Plate Height" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Plate Thickness" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Drill Top Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Drill Side Offset" dValue="32" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Drill Diameter" dValue="16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="51" strDesc="" nEnumIndex="-1" nLineNr="187" />
+    <PROPINT nVersion="1" nIndex="1" strName="Attach Insulation to Zone" lValue="10" strDesc="" nEnumIndex="9" nLineNr="154" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Insulation Thickness" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Insulation Thickness for Connections" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Minimal width/height" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="171" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Decrease width of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall width of all insulation sheets" nEnumIndex="-1" nLineNr="177" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Decrease height of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall height of all insulation sheets" nEnumIndex="-1" nLineNr="180" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Hatch Scale" dValue="7.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="185" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Hatch Angle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="186" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Minimal Thickness" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="174" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Insulation Stock Width" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Insulation Stock Length" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Insulation Stock Width_" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Insulation Stock Length_" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Insulation Name" strValue="Crown FrameTherm Roll 40" strDesc="" nEnumIndex="0" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Insulation Type" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Insulation Name for Connections" strValue="Crown FrameTherm Roll 40" strDesc="" nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Other Insulation Type for Connections" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name for Connections then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Display Hatch Pattern" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch Pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Only In Disp Rep Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Wall types for this Insulation" strValue="EA;EB;" strDesc="Please set the wall types that you want to Insulate, use ; to insert more than 1" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Insulation Stock Units" strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Insulation Stock Units_" strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="169" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="51" strDesc="" nEnumIndex="-1" nLineNr="187" />
+    <PROPINT nVersion="1" nIndex="1" strName="Attach Insulation to Zone" lValue="10" strDesc="" nEnumIndex="9" nLineNr="154" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Insulation Thickness" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Insulation Thickness for Connections" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Minimal width/height" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="171" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Decrease width of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall width of all insulation sheets" nEnumIndex="-1" nLineNr="177" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Decrease height of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall height of all insulation sheets" nEnumIndex="-1" nLineNr="180" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Hatch Scale" dValue="7.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="185" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Hatch Angle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="186" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Minimal Thickness" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="174" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Insulation Stock Width" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Insulation Stock Length" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Insulation Stock Width_" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Insulation Stock Length_" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Insulation Name" strValue="Other Insulation Type" strDesc="" nEnumIndex="22" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Insulation Type" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Insulation Name for Connections" strValue="Crown FrameTherm Roll 40" strDesc="" nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Other Insulation Type for Connections" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name for Connections then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Display Hatch Pattern" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch Pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Only In Disp Rep Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Wall types for this Insulation" strValue="EA;EB;" strDesc="Please set the wall types that you want to Insulate, use ; to insert more than 1" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Insulation Stock Units" strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Insulation Stock Units_" strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="169" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Attach Insulation to Zone" lValue="10" strDesc="Attach Insulation to Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="3" strDesc="Hatch Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Wall types for this Insulation" strValue="" strDesc="Wall types for this Insulation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Insulation Name" strValue="Kingspan Thermawall TW70" strDesc="Insulation Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Insulation Type" strValue="Ins G" strDesc="Other Insulation Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Insulation Stock Units" strValue="Boards" strDesc="Insulation Stock Units" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Insulation Name for Connections" strValue="Crown FrameTherm Roll 40" strDesc="Insulation Name for Connections" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Other Insulation Type for Connections" strValue="" strDesc="Other Insulation Type for Connections" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Insulation Stock Units " strValue="Rolls" strDesc="Insulation Stock Units " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Display Hatch Pattern" strValue="Yes" strDesc="Display Hatch Pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch Pattern" strValue="HONEY" strDesc="Hatch Pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Shopdrawing Posnum" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Only In Disp Rep Name" strValue="" strDesc="Show Only In Disp Rep Name" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Insulation Thickness" dValue="150" nUnitType="0" strDesc="Insulation Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Insulation Stock Width" dValue="1200" nUnitType="0" strDesc="Insulation Stock Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Insulation Stock Length" dValue="8000" nUnitType="0" strDesc="Insulation Stock Length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Insulation Thickness for Connections" dValue="150" nUnitType="0" strDesc="Insulation Thickness for Connections" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Insulation Stock Width " dValue="1200" nUnitType="0" strDesc="Insulation Stock Width " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Insulation Stock Length " dValue="8000" nUnitType="0" strDesc="Insulation Stock Length " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Minimal width/height" dValue="20" nUnitType="0" strDesc="Minimal width/height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Minimal Thickness" dValue="20" nUnitType="0" strDesc="Minimal Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Decrease width of insulation" dValue="0" nUnitType="0" strDesc="Decrease width of insulation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Decrease height of insulation" dValue="0" nUnitType="0" strDesc="Decrease height of insulation" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Hatch Scale" dValue="1" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Hatch Angle" dValue="0" nUnitType="0" strDesc="Hatch Angle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="51" strDesc="" nEnumIndex="-1" nLineNr="187" />
+    <PROPINT nVersion="1" nIndex="1" strName="Attach Insulation to Zone" lValue="10" strDesc="" nEnumIndex="9" nLineNr="154" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Insulation Thickness" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Insulation Thickness for Connections" dValue="90" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Minimal width/height" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="171" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Decrease width of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall width of all insulation sheets" nEnumIndex="-1" nLineNr="177" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Decrease height of insulation" dValue="0" nUnitType="0" strDesc="Decrease overall height of all insulation sheets" nEnumIndex="-1" nLineNr="180" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Hatch Scale" dValue="7.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="185" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Hatch Angle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="186" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Minimal Thickness" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="174" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Insulation Stock Width" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Insulation Stock Length" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Insulation Stock Width " dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Insulation Stock Length " dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Insulation Name" strValue="Crown FrameTherm Roll 40" strDesc="" nEnumIndex="0" nLineNr="147" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Insulation Type" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Insulation Name for Connections" strValue="Crown FrameTherm Roll 40" strDesc="" nEnumIndex="0" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Other Insulation Type for Connections" strValue="" strDesc="If you select ''Other Insulation Type'' in the Insulation Name for Connections then the name that you type here will be set in the Insulations Sheets" nEnumIndex="-1" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Display Hatch Pattern" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch Pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Only In Disp Rep Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Wall types for this Insulation" strValue="EA;EB;" strDesc="Please set the wall types that you want to Insulate, use ; to insert more than 1" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Insulation Stock Units" strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Insulation Stock Units " strValue="Rolls" strDesc="" nEnumIndex="0" nLineNr="169" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

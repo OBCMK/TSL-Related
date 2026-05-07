@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Specified zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Milling"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Milling Depth &apos;0=Zode depth&apos;" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Milling"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset milling opening top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset milling opening bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset milling opening left" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset milling opening right" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset from hole edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="57" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Turning direction" strValue="With course" strDesc="" nEnumIndex="1" nLineNr="62" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Vacuum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="73" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Zone to mill" strValue="Specified zone" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Milling mode" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="35" strCategory="Milling"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Specified zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Milling"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Milling Depth &apos;0=Zode depth&apos;" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Milling"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset milling opening top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Offset milling opening bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset milling opening left" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset milling opening right" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Dimensions"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset from hole edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Side" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="57" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Turning direction" strValue="With course" strDesc="" nEnumIndex="1" nLineNr="62" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Vacuum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="73" strCategory="Milling"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Zone to mill" strValue="Specified zone" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Milling mode" strValue="Opening where sheets intersect" strDesc="" nEnumIndex="1" nLineNr="35" strCategory="Milling"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

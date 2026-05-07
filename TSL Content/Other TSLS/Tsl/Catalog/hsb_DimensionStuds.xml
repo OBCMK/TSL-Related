@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from element" dValue="100" nUnitType="0" strDesc="Offset between the element and the dimension line" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Include Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="46"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show as" strValue="Line and Text" strDesc="" nEnumIndex="0" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Orientation" strValue="Parallel" strDesc="" nEnumIndex="0" nLineNr="51"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from element" dValue="0" nUnitType="0" strDesc="Offset between the element and the dimension line" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="hsbCAD Layout 35" strDesc="" nEnumIndex="10" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Bottom Dimension" strValue="End" strDesc="" nEnumIndex="1" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Include Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="46"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show as" strValue="Dimension Line" strDesc="" nEnumIndex="1" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Orientation" strValue="Parallel" strDesc="" nEnumIndex="0" nLineNr="51"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>ATD Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from element" dValue="18" nUnitType="0" strDesc="Offset between the element and the dimension line" nEnumIndex="-1" nLineNr="43"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="hsbCAD Layout 35" strDesc="" nEnumIndex="10" nLineNr="37"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="40"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Include Beam With BeamCode" strValue="" strDesc="Set the code of the extra beams that you want to show int the beam dimension at the bottom of the panel. To add more than 1 use &apos;;&apos; after each code" nEnumIndex="-1" nLineNr="46"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show as" strValue="Dimension Line" strDesc="" nEnumIndex="1" nLineNr="34"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Dimension Orientation" strValue="Perpendicular" strDesc="" nEnumIndex="1" nLineNr="51"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

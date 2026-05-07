@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Run Method" strValue="Save to HMM file only" strDesc="" nEnumIndex="1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Roof Plane - Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select Beams Method" strValue="Select From Drawing for Design" strDesc="" nEnumIndex="1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Walls Method" strValue="Select From Drawing" strDesc="" nEnumIndex="2" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Select Planes Method" strValue="Select From Drawing" strDesc="" nEnumIndex="2" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Select Openings Method" strValue="Select From Drawing" strDesc="" nEnumIndex="2" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select Cassettes Method" strValue="Select From Drawing" strDesc="" nEnumIndex="2" nLineNr="13" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Highest Walls Only" strValue="No" strDesc="" nEnumIndex="1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level" strValue="0" strDesc="" nEnumIndex="1" nLineNr="15" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Run Method" strValue="Export to View directly" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Roof Plane - Code" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select Beams Method" strValue="Skip" strDesc="" nEnumIndex="0" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Walls Method" strValue="Skip" strDesc="" nEnumIndex="0" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Select Planes Method" strValue="Skip" strDesc="" nEnumIndex="0" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Select Openings Method" strValue="Skip" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select Cassettes Method" strValue="Skip" strDesc="" nEnumIndex="0" nLineNr="13" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Highest Walls Only" strValue="No" strDesc="" nEnumIndex="1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Floor Level" strValue="Use Group Level" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>MasterToSatellite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="157" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="161" />
+    <PROPINT nVersion="1" nIndex="2" strName="          Color of plate" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPINT nVersion="1" nIndex="3" strName="          Zone of plate" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Tooling" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Tooling" strValue="Drill stud and topplate" strDesc="" nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Ruleset" strValue="" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Layer" strValue="I-Layer" strDesc="" nEnumIndex="0" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Visualisation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Drill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Side cuts" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Exclude jacks" strValue="No" strDesc="" nEnumIndex="1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  General" strValue="Pos 1" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="          Offset symmetric or asymmetric" strValue="Symmetric" strDesc="Choose wheter the offset for the drills from frame center have to be symmetric or asymmetric." nEnumIndex="0" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="          Centerpoint for drills" strValue="Beam by code" strDesc="Choose from where the drills need to be placed. From element center or from a beam center point." nEnumIndex="1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="          Beamcode to center drills" strValue="" strDesc="Give the beamcode where the drills need to be centered in" nEnumIndex="-1" nLineNr="99" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Reinforcement plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="     Stud drill reinforcement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="          Material of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="          Name of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="          Beamcode of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="     Double lifting" strValue="No" strDesc="" nEnumIndex="1" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Reinforcement batten" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="     Batten Symmetry" strValue="Yes" strDesc="Defines the Batten Symmetry" nEnumIndex="1" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="     Batten Side" strValue="Outside" strDesc="Defines the Batten Symmetry" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="     Side" strValue="Top plate" strDesc="Defines the Tooling Side. If Custom is selected then the lifing points can be positioned individually by dragging their grip point" nEnumIndex="0" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="          Horizontal offset drill" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="104" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="          Diameter drill" dValue="16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="106" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Four ropes on walls longer than" dValue="7800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="148" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     One rope on walls shorter than" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Symbol size" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="162" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="          Width side cut" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="110" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="          Depth side cut" dValue="6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="111" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="          Vertical offset drill" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="          Offset from center point" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="101" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="     Four ropes on walls heavier than" dValue="39370.0393700787" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="          Width of plate" dValue="0" nUnitType="0" strDesc="If value is zero, stud with is taken" nEnumIndex="-1" nLineNr="116" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="          Height of plate" dValue="200" nUnitType="0" strDesc="If value is zero, plate will be equal to vertical drill offset" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="          Thickness of plate" dValue="12" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="     Batten Length" dValue="300" nUnitType="0" strDesc="Defines the Batten Length" nEnumIndex="-1" nLineNr="143" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="          Offset plate" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPDOUBLE nVersion="1" nIndex="18" strName="          Angle plate" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="122" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="164" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="168" />
+    <PROPINT nVersion="1" nIndex="2" strName="          Color of plate" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="134" />
+    <PROPINT nVersion="1" nIndex="3" strName="          Zone of plate" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Tooling" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Tooling" strValue="Drill stud and topplate" strDesc="" nEnumIndex="0" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Ruleset" strValue="" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="161" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Layer" strValue="I-Layer" strDesc="" nEnumIndex="0" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Visualisation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Drill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Side cuts" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Exclude jacks" strValue="No" strDesc="" nEnumIndex="1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  General" strValue="Pos 1" strDesc="Only one tsl instance, per identifier, can be attached to an element." nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="          Offset symmetric or asymmetric" strValue="Symmetric" strDesc="Choose wheter the offset for the drills from frame center have to be symmetric or asymmetric." nEnumIndex="0" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="          Centerpoint for drills" strValue="Beam by code" strDesc="Choose from where the drills need to be placed. From element center or from a beam center point." nEnumIndex="1" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="          Beamcode to center drills" strValue="" strDesc="Give the beamcode where the drills need to be centered in" nEnumIndex="-1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Reinforcement plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="     Stud drill reinforcement" strValue="No" strDesc="" nEnumIndex="1" nLineNr="120" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="          Material of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="130" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="          Name of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="          Beamcode of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="     Double lifting" strValue="No" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Reinforcement batten" strValue="" strDesc="" nEnumIndex="-1" nLineNr="138" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="     Batten Symmetry" strValue="Yes" strDesc="Defines the Batten Symmetry" nEnumIndex="1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="     Batten Side" strValue="Outside" strDesc="Defines the Batten Symmetry" nEnumIndex="0" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="     Side" strValue="Top plate" strDesc="Defines the Tooling Side. If Custom is selected then the lifing points can be positioned individually by dragging their grip point" nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="          Grade of plate" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="          Horizontal offset drill" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="109" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="          Diameter drill" dValue="16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="111" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="     Four ropes on walls longer than" dValue="7800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="155" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     One rope on walls shorter than" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="     Symbol size" dValue="30" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="169" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="          Width side cut" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="115" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="          Depth side cut" dValue="6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="          Vertical offset drill" dValue="80" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="110" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="          Offset from center point" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="106" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="     Four ropes on walls heavier than" dValue="39370.0393700787" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="157" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="          Width of plate" dValue="0" nUnitType="0" strDesc="If value is zero, stud with is taken" nEnumIndex="-1" nLineNr="121" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="          Height of plate" dValue="200" nUnitType="0" strDesc="If value is zero, plate will be equal to vertical drill offset" nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="          Thickness of plate" dValue="12" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="     Batten Length" dValue="300" nUnitType="0" strDesc="Defines the Batten Length" nEnumIndex="-1" nLineNr="150" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="          Offset plate vertical" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="18" strName="          Angle plate" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="128" />
+    <PROPDOUBLE nVersion="1" nIndex="19" strName="          Offset plate horizontal" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Test</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Element Diagonal" strDesc="" nEnumIndex="8" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Comment" strDesc="" nEnumIndex="15" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Number</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="" nEnumIndex="11" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="" nEnumIndex="11" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>projectNr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="190084_A Unit 1 Master Stairs|Standard" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>tttt</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="190084_A Unit 1 Master Stairs|Standard" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="39" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Plot Layout Info</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="190084_A Unit 1 Master Stairs|Standard" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="39" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="190084_A Unit 1 Master Stairs|Standard" strDesc="" nEnumIndex="-1" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="" nEnumIndex="30" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.daly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Element Diagonal" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="3.175" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Entekra Design - 4in" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_tadhg.deery</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="Rotation" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="What level of group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="TitileBlock" strDesc="DimStyle" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="Justification" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Project Number:" strDesc="Type of data" nEnumIndex="56" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="Side of first stud to measures to" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="Ignor Balk code A for wall height" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="Multiply output by 25.4" nEnumIndex="1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="4.7625" nUnitType="0" strDesc="Text Heigth. If 0 uses DimStyle" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="28" />
+    <PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="24" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

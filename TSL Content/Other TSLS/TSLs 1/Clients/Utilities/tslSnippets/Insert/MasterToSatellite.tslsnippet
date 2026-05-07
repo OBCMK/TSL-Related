@@ -1,0 +1,60 @@
+<tslcodesnippet>
+  <description>Insert this tsl for each selected entity with the same properties</description>
+  <code>//Insert
+if( _bOnInsert ){
+	//Erase after 1 cycle
+	if( insertCycleCount() &gt; 1 ){
+		eraseInstance();
+		return;
+	}
+	
+	//Showdialog
+	showDialog();
+	
+	
+	//Select beam(s) and insertion point
+	PrEntity ssE(T("|Select one or more beams|"), Beam());
+	if (ssE.go()) {
+		Beam arSelectedBeams[] = ssE.beamSet();
+
+		//insertion point
+		_Pt0 = getPoint(T("|Select an insertion point|"));
+		
+		String strScriptName = "Byggma-Overhang"; // name of the script
+		Vector3d vecUcsX(1,0,0);
+		Vector3d vecUcsY(0,1,0);
+		Beam lstBeams[0];
+		Element lstElements[0];
+		
+		Point3d lstPoints[1];
+		lstPoints[0] = _Pt0;
+		int lstPropInt[0];
+		double lstPropDouble[0];
+		String lstPropString[0];
+		Map mapTsl;
+		mapTsl.setInt("MasterToSatellite", TRUE);
+		setCatalogFromPropValues("MasterToSatellite");
+		
+		for( int i=0;i&lt;arSelectedBeams.length();i++ ){
+			Beam selectedBm = arSelectedBeams[i];
+			
+			lstBeams.setLength(0);
+			lstBeams.append(selectedBm);
+			
+			TslInst tsl;
+			tsl.dbCreate(strScriptName, vecUcsX,vecUcsY,lstBeams, lstElements, lstPoints, lstPropInt, lstPropDouble, lstPropString, _kModelSpace, mapTsl);
+		}
+	}
+	
+	return;
+}
+
+if( _Map.hasInt("MasterToSatellite") ){
+	int bMasterToSatellite = _Map.getInt("MasterToSatellite");
+	if( bMasterToSatellite ){
+		int bPropertiesSet = _ThisInst.setPropValuesFromCatalog("MasterToSatellite");
+		_Map.removeAt("MasterToSatellite", TRUE);
+	}
+}
+</code>
+</tslcodesnippet>

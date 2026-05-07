@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>x</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="144" />
+    <PROPINT nVersion="1" nIndex="1" strName="Transparency" lValue="0" strDesc="Enter transparency value, -1=byLayer, -2=byBlock. Enter value in range [-2, 100]" nEnumIndex="-1" nLineNr="149" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour " lValue="255" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="175" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="2.85714" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="byZone" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by a backslash '\' Attributes can also be added or removed by context commands." nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Zone" strValue="0;1;" strDesc="Defines the zone which will be collected. Empty = by current zone, else specify zones." nEnumIndex="-1" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Horizontal" strDesc="Defines the Style" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Viewport" strDesc="Defines the Placement" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Defines the Dimstyle" nEnumIndex="6" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Linetype" strValue="Continuous" strDesc="Defines the linetype of the leader or not to show any leader." nEnumIndex="3" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="TSL Names" strValue="" strDesc="Specifies a list of tsl names to be displayed. Multiple entries to be separated by a semicolon." nEnumIndex="-1" nLineNr="81" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Sheathing</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="144" />
+    <PROPINT nVersion="1" nIndex="1" strName="Transparency" lValue="90" strDesc="Enter transparency value, -1=byLayer, -2=byBlock. Enter value in range [-2, 100]" nEnumIndex="-1" nLineNr="149" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour " lValue="255" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="175" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="2.85714" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="byZone" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by a backslash '\' Attributes can also be added or removed by context commands." nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Zone" strValue="1" strDesc="Defines the zone which will be collected. Empty = by current zone, else specify zones." nEnumIndex="-1" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Horizontal+ Box with border" strDesc="Defines the Style" nEnumIndex="4" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Viewport" strDesc="Defines the Placement" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Defines the Dimstyle" nEnumIndex="6" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Linetype" strValue="&lt; Leader Disabled &gt;" strDesc="Defines the linetype of the leader or not to show any leader." nEnumIndex="0" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="TSL Names" strValue="" strDesc="Specifies a list of tsl names to be displayed. Multiple entries to be separated by a semicolon." nEnumIndex="-1" nLineNr="81" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Beams</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="144" />
+    <PROPINT nVersion="1" nIndex="1" strName="Transparency" lValue="0" strDesc="Enter transparency value, -1=byLayer, -2=byBlock. Enter value in range [-2, 100]" nEnumIndex="-1" nLineNr="149" />
+    <PROPINT nVersion="1" nIndex="2" strName="Colour " lValue="255" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="175" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="2.85714" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="byZone" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by a backslash '\' Attributes can also be added or removed by context commands." nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Zone" strValue="0" strDesc="Defines the zone which will be collected. Empty = by current zone, else specify zones." nEnumIndex="-1" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Horizontal" strDesc="Defines the Style" nEnumIndex="1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Viewport" strDesc="Defines the Placement" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Defines the Dimstyle" nEnumIndex="6" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Linetype" strValue="Continuous" strDesc="Defines the linetype of the leader or not to show any leader." nEnumIndex="3" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="TSL Names" strValue="" strDesc="Specifies a list of tsl names to be displayed. Multiple entries to be separated by a semicolon." nEnumIndex="-1" nLineNr="81" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Transparency" lValue="0" strDesc="Transparency" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Beam" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="@(ElementNumber)" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Rule" strValue="&lt;Disabled&gt;" strDesc="Rule" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Horizontal" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Viewport" strDesc="Placement" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Linetype" strValue="Continuous" strDesc="Linetype" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="2.85714" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-2" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="313" />
+    <PROPINT nVersion="1" nIndex="1" strName="Transparency" lValue="70" strDesc="Enter transparency value, -1=byLayer, -2=byBlock. Enter value in range [-2, 100]" nEnumIndex="-1" nLineNr="318" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="byZone" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="0" nLineNr="225" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by a backslash '\' Attributes can also be added or removed by context commands." nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Rule" strValue="&lt;Disabled&gt;" strDesc="Specifies a filter rule." nEnumIndex="0" nLineNr="259" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="byEntity" strDesc="Defines the Style" nEnumIndex="0" nLineNr="302" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Placement" strValue="Viewport" strDesc="Defines the Placement" nEnumIndex="0" nLineNr="308" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimstyle" strValue="Entekra Design" strDesc="Defines the Dimstyle" nEnumIndex="0" nLineNr="329" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Linetype" strValue="&lt; Leader Disabled &gt;" strDesc="Defines the linetype of the leader or not to show any leader." nEnumIndex="0" nLineNr="339" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="324" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

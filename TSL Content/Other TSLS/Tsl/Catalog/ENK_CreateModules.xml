@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Automodules</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="26" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="25" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="26" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Thomas.Killen</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="28" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Standard beam color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPINT nVersion="1" nIndex="1" strName="Module beam color" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

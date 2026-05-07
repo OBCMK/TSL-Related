@@ -1,0 +1,23 @@
+<tslcodesnippet>
+  <description />
+  <code>// declare standards
+	if (_Element.length() &lt; 1)
+	{
+		eraseInstance();
+		return;
+	}
+	
+	Element el = _Element[0];
+	Point3d ptOrg;
+	Vector3d vx,vy,vz;
+	ptOrg = el.ptOrg();	
+	vx=el.vecX();
+	vy=el.vecY();
+	vz=el.vecZ();
+	
+	vx.vis(ptOrg, 1);
+	vy.vis(ptOrg, 3);
+	vz.vis(ptOrg, 150);
+
+	assignToElementGroup(el, TRUE,0, 'E');	</code>
+</tslcodesnippet>

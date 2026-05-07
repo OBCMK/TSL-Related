@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Color of box" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color of symbol" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="162" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="          Toolindex mill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="          Toolindex drill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Number of custom boxes" lValue="1" strDesc="Sets the number of custom boxes.
+NOTE: This property only affects boxes of type &apos;Custom&apos;" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Height" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Height of box" dValue="72" nUnitType="0" strDesc="Only used for rectangular and slotted boxes." nEnumIndex="-1" nLineNr="140" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Diameter, or width of box" dValue="72" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Box overlap" dValue="4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Symbol/Text size" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Offset no nail area" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="          Extra depth mill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="          Extra depth drill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="199" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="     Hatch scale front" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="     Extend tube at top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="152" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="     Extend tube at bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="155" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="     Depth box" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="     Hatch scale back" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="     Horizontal offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="     Elevation" dValue="1250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="206" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="     Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="23" strName="     Width" dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="209" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="24" strName="     Height " dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="211" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="25" strName="Interdistance" dValue="0" nUnitType="0" strDesc="This value is used when multiple boxes are placed next to each other" nEnumIndex="-1" nLineNr="219" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type &amp; Position" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Type" strValue="Outlet" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Side" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Boxshape &amp; -size" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Shape" strValue="Circle" strDesc="" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Visualization" strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Elevation view" strValue="Symbol" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Overrule description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Tooling" strValue="" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Tool type" strValue="None" strDesc="" nEnumIndex="0" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show cut out in sheeting" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Apply no nail area" strValue="No" strDesc="" nEnumIndex="1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="          Apply vacuum for mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="          Side for mill" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="          Turning direction mill" strValue="Turn against course" strDesc="" nEnumIndex="0" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="          Overshoot mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Drill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="          Apply vacuum for drill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Hatch pattern front" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="166" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Subtype" strValue="" strDesc="Sets the subtype.
+The subtype can be used for filtering in the dimension tsl." nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Add tube to top" strValue="No" strDesc="" nEnumIndex="1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Catalog tube to top" strValue="" strDesc="" nEnumIndex="-1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Add tube to bottom" strValue="No" strDesc="" nEnumIndex="1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="     Catalog tube to bottom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="154" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Tubes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="147" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Draw box as body" strValue="No" strDesc="" nEnumIndex="1" nLineNr="160" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Apply tooling per zone" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Hatch pattern back" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="     Excluded sheeting zones (index)" strValue="" strDesc="Sheeting zone indexes to not apply tooling (separated by &apos;;&apos;)" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="207" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="     Create " strValue="No" strDesc="" nEnumIndex="0" nLineNr="205" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Noggin" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="     Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="213" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="     Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="     Beam code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="     Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="     Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="217" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="   Make area between boxes squared" strValue="No" strDesc="" nEnumIndex="1" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="          Mill direction" strValue="Forward" strDesc="" nEnumIndex="0" nLineNr="188" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Color of box" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color of symbol" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="162" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="          Toolindex mill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="          Toolindex drill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Number of custom boxes" lValue="1" strDesc="Sets the number of custom boxes.
+NOTE: This property only affects boxes of type &apos;Custom&apos;" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Height" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Height of box" dValue="72" nUnitType="0" strDesc="Only used for rectangular and slotted boxes." nEnumIndex="-1" nLineNr="140" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Diameter, or width of box" dValue="72" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Box overlap" dValue="4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Symbol/Text size" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Offset no nail area" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="          Extra depth mill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="          Extra depth drill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="199" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="     Hatch scale front" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="     Extend tube at top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="152" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="     Extend tube at bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="155" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="     Depth box" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="     Hatch scale back" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="     Horizontal offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="     Elevation" dValue="1250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="206" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="     Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="23" strName="     Width" dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="209" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="24" strName="     Height " dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="211" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="25" strName="Interdistance" dValue="0" nUnitType="0" strDesc="This value is used when multiple boxes are placed next to each other" nEnumIndex="-1" nLineNr="219" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type &amp; Position" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Type" strValue="Outlet" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Side" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Boxshape &amp; -size" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Shape" strValue="Circle" strDesc="" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Visualization" strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Elevation view" strValue="Symbol" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Overrule description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Tooling" strValue="" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Tool type" strValue="None" strDesc="" nEnumIndex="0" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show cut out in sheeting" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Apply no nail area" strValue="No" strDesc="" nEnumIndex="1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="          Apply vacuum for mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="          Side for mill" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="          Turning direction mill" strValue="Turn against course" strDesc="" nEnumIndex="0" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="          Overshoot mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Drill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="          Apply vacuum for drill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Hatch pattern front" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="166" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Subtype" strValue="" strDesc="Sets the subtype.
+The subtype can be used for filtering in the dimension tsl." nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Add tube to top" strValue="No" strDesc="" nEnumIndex="1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Catalog tube to top" strValue="" strDesc="" nEnumIndex="-1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Add tube to bottom" strValue="No" strDesc="" nEnumIndex="1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="     Catalog tube to bottom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="154" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Tubes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="147" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Draw box as body" strValue="No" strDesc="" nEnumIndex="1" nLineNr="160" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Apply tooling per zone" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Hatch pattern back" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="     Excluded sheeting zones (index)" strValue="" strDesc="Sheeting zone indexes to not apply tooling (separated by &apos;;&apos;)" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="207" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="     Create " strValue="No" strDesc="" nEnumIndex="0" nLineNr="205" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Noggin" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="     Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="213" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="     Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="     Beam code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="     Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="     Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="217" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="   Make area between boxes squared" strValue="No" strDesc="" nEnumIndex="1" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="          Mill direction" strValue="Forward" strDesc="" nEnumIndex="0" nLineNr="188" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Color of box" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="161" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color of symbol" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="162" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="          Toolindex mill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="          Toolindex drill" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Number of custom boxes" lValue="1" strDesc="Sets the number of custom boxes.
+NOTE: This property only affects boxes of type &apos;Custom&apos;" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Height" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Height of box" dValue="72" nUnitType="0" strDesc="Only used for rectangular and slotted boxes." nEnumIndex="-1" nLineNr="140" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Diameter, or width of box" dValue="72" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Box overlap" dValue="4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Symbol/Text size" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Offset no nail area" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="177" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="          Extra depth mill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="190" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="          Extra depth drill" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="199" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="     Hatch scale front" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="     Extend tube at top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="152" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="     Extend tube at bottom" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="155" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="     Depth box" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="     Hatch scale back" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="     Horizontal offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="     Elevation" dValue="1250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="206" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="     Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="208" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="23" strName="     Width" dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="209" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="24" strName="     Height " dValue="0" nUnitType="0" strDesc="Taken from element if value=0" nEnumIndex="-1" nLineNr="211" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="25" strName="Interdistance" dValue="0" nUnitType="0" strDesc="This value is used when multiple boxes are placed next to each other" nEnumIndex="-1" nLineNr="219" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type &amp; Position" strValue="" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Type" strValue="Outlet" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Side" strValue="Front" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Boxshape &amp; -size" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Shape" strValue="Circle" strDesc="" nEnumIndex="0" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Visualization" strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Elevation view" strValue="Symbol" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Overrule description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Tooling" strValue="" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Tool type" strValue="None" strDesc="" nEnumIndex="0" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show cut out in sheeting" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Apply no nail area" strValue="No" strDesc="" nEnumIndex="1" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="          Apply vacuum for mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="          Side for mill" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="          Turning direction mill" strValue="Turn against course" strDesc="" nEnumIndex="0" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="          Overshoot mill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Drill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="          Apply vacuum for drill" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Orientation" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="133" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Hatch pattern front" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="166" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Subtype" strValue="" strDesc="Sets the subtype.
+The subtype can be used for filtering in the dimension tsl." nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Add tube to top" strValue="No" strDesc="" nEnumIndex="1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Catalog tube to top" strValue="" strDesc="" nEnumIndex="-1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Add tube to bottom" strValue="No" strDesc="" nEnumIndex="1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="     Catalog tube to bottom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="154" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Tubes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="147" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Draw box as body" strValue="No" strDesc="" nEnumIndex="1" nLineNr="160" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Apply tooling per zone" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Hatch pattern back" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="168" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="     Excluded sheeting zones (index)" strValue="" strDesc="Sheeting zone indexes to not apply tooling (separated by &apos;;&apos;)" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="207" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="     Create " strValue="No" strDesc="" nEnumIndex="0" nLineNr="205" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Noggin" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="     Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="213" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="     Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="214" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="     Beam code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="     Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="     Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="217" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="   Make area between boxes squared" strValue="No" strDesc="" nEnumIndex="1" nLineNr="144" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="          Mill direction" strValue="Forward" strDesc="" nEnumIndex="0" nLineNr="188" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

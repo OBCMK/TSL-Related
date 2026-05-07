@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Model" strValue="IUS1.81/9.5" strDesc="Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Male Tolerance" dValue="0" nUnitType="0" strDesc="Male Tolerance" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Female Tolerance" dValue="0" nUnitType="0" strDesc="Female Tolerance" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Male Tolerance" dValue="0" nUnitType="0" strDesc="If beam is smallest that expected by manufacturer, a measure of tolerance can be added" nEnumIndex="-1" nLineNr="29" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Female Tolerance" dValue="0" nUnitType="0" strDesc="If beam is smallest that expected by manufacturer, a measure of tolerance can be added" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Model" strValue="IUS1.56/9.5" strDesc="" nEnumIndex="0" nLineNr="33" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

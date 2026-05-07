@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>ATD Default Model</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max weight (kg)" dValue="160" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert in:" strValue="Model" strDesc="" nEnumIndex="0" nLineNr="29"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="31"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Prefix:" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max weight (lb)" dValue="100" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert in:" strValue="Model" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Prefix:" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max weight (lb)" dValue="2000" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert in:" strValue="Viewport" strDesc="" nEnumIndex="1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Prefix:" strValue="Weight: " strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

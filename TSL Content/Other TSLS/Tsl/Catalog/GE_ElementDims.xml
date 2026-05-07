@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>test</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="178" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="179" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Fractional Ft-In" strDesc="" nEnumIndex="1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="195" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="197" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="141" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3.175" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="6.35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="178" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="179" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Fractional Ft-In" strDesc="" nEnumIndex="1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="195" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="197" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="141" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="Zone to Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="Line Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="7" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="Dimension Value Precision" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Fractional Ft-In" strDesc="Dimension Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="Global Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="Global Dimension Extent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="Dimension O.C. Beams?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="Yes" strDesc="Consider all Zones for Extents?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="Add Diagonal Dimension?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="Dimension Type Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="Dim Point Extent Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="Dimension Up To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="Up Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="Dimension Type Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="Dim Point Extent Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="Dimension Right To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="Right Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="Dimension Type Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="Dim Point Extent Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="Dimension Down To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="Down Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="Dimension Type Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="Dim Point Extent Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="Dimension Left To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="Left Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="Dimension Point Resolution" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="Dimension Offset Up" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="Dim Text Offset Up" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="Dimension Offset Right" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="Dim Text Offset Right" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="Dimension Offset Down" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="Dim Text Offset Down" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="Dimension Offset Left" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="Dim Text Offset Left" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="178" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="179" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Decimal mm" strDesc="" nEnumIndex="0" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="195" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="197" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="141" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_niall.fields</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="118" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="127" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="131" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="163" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="178" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="179" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="193" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Decimal mm" strDesc="" nEnumIndex="0" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="148" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="165" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="180" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="181" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="182" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="195" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="197" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="141" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="Zone to Dimension" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="Line Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="4" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="Dimension Value Precision" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Decimal mm" strDesc="Dimension Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="Global Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="Global Dimension Extent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="Dimension O.C. Beams?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="Consider all Zones for Extents?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="Add Diagonal Dimension?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="Dimension Type Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="Dim Point Extent Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="Dimension Up To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="Up Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="Dimension Type Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="Dim Point Extent Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="Dimension Right To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="Right Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="Dimension Type Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="Dim Point Extent Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="Dimension Down To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="Down Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="Dimension Type Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="Dim Point Extent Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="Dimension Left To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="Left Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="Dimension Point Resolution" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="Dimension Offset Up" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="Dim Text Offset Up" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="Dimension Offset Right" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="Dim Text Offset Right" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="Dimension Offset Down" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="Dim Text Offset Down" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="Dimension Offset Left" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="Dim Text Offset Left" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OUTLINE</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="Zone to Dimension" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="8" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="7" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="4" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Dimstyle" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Fractional Ft-In" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="Global Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="Global Dimension Extent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="Dimension O.C. Beams?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="Consider all Zones for Extents?" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="Add Diagonal Dimension?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="Dimension Type Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="Dim Point Extent Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="Dimension Up To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="Up Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="Dimension Type Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="Dim Point Extent Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="Dimension Right To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="Right Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="Dimension Type Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="Dim Point Extent Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="Dimension Down To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="Down Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="Dimension Type Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="Dim Point Extent Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="Dimension Left To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="Left Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="Dimension Point Resolution" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3.175" nUnitType="0" strDesc="Dimension Offset Up" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="6.35" nUnitType="0" strDesc="Dim Text Offset Up" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Down" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Down" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Left" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="Zone to Dimension" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="8" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="7" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="4" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Dimstyle" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Fractional Ft-In" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="Global Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="Global Dimension Extent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="Dimension O.C. Beams?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="Consider all Zones for Extents?" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="Add Diagonal Dimension?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="Dimension Type Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="Dim Point Extent Up" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="Dimension Up To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="Up Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="Dimension Type Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="Dim Point Extent Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="Dimension Right To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="Right Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="Dimension Type Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="Dim Point Extent Down" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="Dimension Down To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="Down Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="Dimension Type Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="Dim Point Extent Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="Dimension Left To" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="Left Dimension Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="Dimension Point Resolution" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3.175" nUnitType="0" strDesc="Dimension Offset Up" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="6.35" nUnitType="0" strDesc="Dim Text Offset Up" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Right" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Down" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Down" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="2.99999999999999" nUnitType="0" strDesc="Dimension Offset Left" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="2.99999999999999" nUnitType="0" strDesc="Dim Text Offset Left" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone to Dimension" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPINT nVersion="1" nIndex="1" strName="Line Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="123" />
+    <PROPINT nVersion="1" nIndex="2" strName="Text Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="124" />
+    <PROPINT nVersion="1" nIndex="3" strName="Dimension Value Precision" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Format" strValue="Decimal mm" strDesc="" nEnumIndex="0" nLineNr="111" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Global Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Global Dimension Extent" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="139" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Dimension O.C. Beams?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension Type Up" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dim Point Extent Up" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Dimension Up To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Up Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Dimension Type Right" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Dim Point Extent Right" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="169" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Dimension Right To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Right Dimension Reference" strValue="Up" strDesc="" nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Dimension Type Down" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Dim Point Extent Down" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="184" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Dimension Down To" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="185" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Down Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Dimension Type Left" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="198" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Dim Point Extent Left" strValue="Near Points" strDesc="" nEnumIndex="0" nLineNr="199" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Dimension Left To" strValue="Down" strDesc="" nEnumIndex="0" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Left Dimension Reference" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="201" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Consider all Zones for Extents?" strValue="No" strDesc="" nEnumIndex="1" nLineNr="142" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Add Diagonal Dimension?" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="120" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="121" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Dimension Point Resolution" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="130" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="134" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Dimension Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Dim Text Offset Up" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Dimension Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Dim Text Offset Right" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Dimension Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Dim Text Offset Down" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="182" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Dimension Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="196" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Dim Text Offset Left" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="197" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

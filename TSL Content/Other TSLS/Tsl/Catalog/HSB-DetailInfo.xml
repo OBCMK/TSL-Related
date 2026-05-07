@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Harald</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Detail name" strValue="60" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Description" strValue="Line B" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Presentation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Horizontal text alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Extra description 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Extra description 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Detail name" strValue="Line A" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Description" strValue="Line B" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Presentation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Horizontal text alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Extra description 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Extra description 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>PerimeterSheathing</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Detail name" strValue="Perimeter Sheathing" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Description" strValue="MK" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Presentation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Horizontal text alignment" strValue="Center" strDesc="" nEnumIndex="2" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Extra description" strValue="AS122" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Extra description 2" strValue="123" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Extra description 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="81" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Horizontal text offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Detail name" strValue="Perimeter Sheathing" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Description" strValue="MK" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Presentation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Horizontal text alignment" strValue="Center" strDesc="" nEnumIndex="2" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Extra description" strValue="AS122" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Assign to layer" strValue="Tooling" strDesc="" nEnumIndex="0" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Extra description 2" strValue="123" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Extra description 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Extra description 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Visible on top view only" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Extra description 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

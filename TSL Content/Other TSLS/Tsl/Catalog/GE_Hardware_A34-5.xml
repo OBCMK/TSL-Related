@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Height" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="A35" strDesc="" nEnumIndex="0" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Finish" strValue="SS" strDesc="" nEnumIndex="2" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Notes" strValue="Fit to Header" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="130" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Height" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="A35" strDesc="" nEnumIndex="0" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Finish" strValue="" strDesc="" nEnumIndex="0" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Notes" strValue="A35" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Height" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="A35" strDesc="" nEnumIndex="0" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Finish" strValue="" strDesc="" nEnumIndex="0" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Andrew.Leonard</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Text Height" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="A35" strDesc="" nEnumIndex="0" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Finish" strValue="" strDesc="" nEnumIndex="0" nLineNr="123" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Notes" strValue="(2) A35" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Shop Installed" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Display Notes" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="130" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

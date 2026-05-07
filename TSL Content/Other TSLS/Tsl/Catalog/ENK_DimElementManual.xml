@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Horizontal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="4" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Horizontal" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Delta" strDesc="Dimension Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Fractional" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Vertical</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="4" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Vertical" strDesc="Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Delta" strDesc="Dimension Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Fractional" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Aligned</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="4" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Custom" strDesc="Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Delta" strDesc="Dimension Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Fractional" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="5" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="3" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Custom" strDesc="Type" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Delta" strDesc="Dimension Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Fractional" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC72</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="7" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="4" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="1" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Horizontal" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Ordinate" strDesc="Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Decimal" strDesc="Dimension Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="7" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="4" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="1" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Horizontal" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Ordinate" strDesc="Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Decimal" strDesc="Dimension Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="50.8" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="50.8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="Zone Assignment" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="1" strDesc="Line Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="1" strDesc="Dimension Value Precision" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Vertical" strDesc="Type" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Ordinate" strDesc="Dimension Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Fractional" strDesc="Dimension Format" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="Limit Extention Lines" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="38.1" nUnitType="0" strDesc="Text Height Override" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="Text Height Padding" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="Text Offset" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="Extension Line Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Line Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPINT nVersion="1" nIndex="1" strName="Text Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPINT nVersion="1" nIndex="2" strName="Dimension Value Precision" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPINT nVersion="1" nIndex="16" strName="Zone Assignment" lValue="0" strDesc="" nEnumIndex="0" nLineNr="13" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Type" strValue="Ordinate" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Dimension Format" strValue="Decimal" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Limit Extention Lines" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="17" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Type" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="52" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height Override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height Padding" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Text Offset" dValue="8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Extension Line Offset" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

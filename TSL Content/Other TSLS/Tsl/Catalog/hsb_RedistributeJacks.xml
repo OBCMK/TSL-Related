@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Left</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Distribution" strValue="From Left" strDesc="" nEnumIndex="0" nLineNr="55"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Right</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Distribution" strValue="From Right" strDesc="" nEnumIndex="2" nLineNr="55"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Grid</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Distribution" strValue="From Right" strDesc="" nEnumIndex="2" nLineNr="55"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Distribution" strValue="From Left" strDesc="" nEnumIndex="0" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Distribution" strValue="Even" strDesc="" nEnumIndex="1" nLineNr="55" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

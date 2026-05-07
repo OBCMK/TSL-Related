@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Header color" lValue="250" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text height. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Letter size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Letter Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Hanger List" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Table direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Labels" strValue="No" strDesc="" nEnumIndex="1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Justification" strValue="Bottom" strDesc="" nEnumIndex="1" nLineNr="34" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Header color" lValue="250" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text height. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Letter size. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Letter Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Vertical Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Table header" strValue="Hanger List" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Table direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="15" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Labels" strValue="No" strDesc="" nEnumIndex="1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Justification" strValue="Bottom" strDesc="" nEnumIndex="1" nLineNr="34" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

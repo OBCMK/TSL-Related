@@ -1,0 +1,336 @@
+ï»¿<Hsb_Map>
+	<lst nm="Stahlriegel">
+		<lst nm="Verbindung0">
+			<str nm="wert1" vl="Koppelpfettenschraube WT-T-8,2x160 |7667 @1"/>
+			<str nm="wert2" vl="Koppelpfettenschraube WT-T-8,2x190 |7668 @1"/>
+			<str nm="wert3" vl="Koppelpfettenschraube WT-T-8,2x220 |7669 @1"/>
+			<str nm="wert4" vl="Koppelpfettenschraube WT-T-8,2x245 |7670 @1"/>
+			<str nm="wert5" vl="Koppelpfettenschraube WT-T-8,2x300 |7671 @1"/>
+              	</lst>
+                	<lst nm="Verbindung1">
+			<str nm="wert1" vl="SK.-Schraube M 12x150 DIN 601/555 vz. |6283 @1; 	BulldogdÃ¼bel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert2" vl="SK.-Schraube M 12x180 DIN 601/555 vz. |6288 @1; 	BulldogdÃ¼bel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert3" vl="SK.-Schraube M 12x200 DIN 601/555 vz. |6285 @1; 	BulldogdÃ¼bel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert4" vl="SK.-Schraube M 12x220 DIN 601/555 vz. |6300 @1; 	BulldogdÃ¼bel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert5" vl="SK.-Schraube M 12x240 DIN 601/555 vz. |6284 @1; 	BulldogdÃ¼bel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert6" vl="SK.-Schraube M 12x260 DIN 601/555 vz. |6289 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert7" vl="SK.-Schraube M 12x280 DIN 601/555 vz. |6299 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert8" vl="SK.-Schraube M 12x300 DIN 601/555 vz. |6297 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert9" vl="SK.-Schraube M 12x320 DIN 601/555 vz. |6294 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert10" vl="SK.-Schraube M 12x340 DIN 601/555 vz. |6296 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert11" vl="SK.-Schraube M 12x360 DIN 601/555 vz. |6295 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+ 			<str nm="wert12" vl="Gewindestange M12 x 1000 vz. |6295 @1; Bulldogdübel D 62 M 12 vz. |6337 @2; SK.-Mutter M 12 |6234 @2; Scheibe d.i. 14 DIN 1052 vz. |6237 @4"/>
+			<str nm="wert13" vl="SK.-Schraube M 16x180 DIN 601/555 vz. |6306 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert14" vl="SK.-Schraube M 16x200 DIN 601/555 vz. |6302 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert15" vl="SK.-Schraube M 16x220 DIN 601/555 vz. |6303 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert16" vl="SK.-Schraube M 16x240 DIN 601/555 vz. |6304 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert17" vl="SK.-Schraube M 16x260 DIN 601/555 vz. |6305 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert18" vl="SK.-Schraube M 16x280 DIN 601/555 vz. |6308 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert19" vl="SK.-Schraube M 16x300 DIN 601/555 vz. |6310 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert20" vl="SK.-Schraube M 16x320 DIN 601/555 vz. |6307 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert21" vl="SK.-Schraube M 16x340 DIN 601/555 vz. |6312 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert22" vl="SK.-Schraube M 16x360 DIN 601/555 vz. |6313 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert23" vl="SK.-Schraube M 16x380 DIN 601/555 vz. |6311 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert24" vl="SK.-Schraube M 16x400 DIN 601/555 vz. |6314 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert25" vl="SK.-Schraube M 16x420 DIN 601/555 vz. |6309 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	<str nm="wert26" vl="SK.-Schraube M 16x440 DIN 601/555 vz. |8924 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert27" vl="SK.-Schraube M 16x480 DIN 601/555 vz. |110134 @1; Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert28" vl="Gewindestange M16 x 1000 vz. |6233 @1; Bulldogdübel D 95 M 16 vz. |6325 @2; SK.-Mutter M 16 |6173 @2; Scheibe d.i. 18 DIN 1052 vz. |6241 @4"/>
+		</lst>
+		<lst nm="Verbindung2">
+			<str nm="wert1" vl="SK.-Holzschraube  8x80  DIN 571 vz. |6275 @1"/>
+			<str nm="wert2" vl="SK.-Holzschraube 12x80  DIN 571 vz. |6279 @1"/>
+			<str nm="wert3" vl="SK.-Holzschraube 12x120 DIN 571 vz. |6278 @1"/>
+		</lst>
+		<lst nm="Verbindung3">
+			<str nm="wert1" vl="HE-Anker Typ 135 |6680 @1; Kammnägel 4 x 50 |6161 @6"/>   
+      <str nm="wert2" vl="HE-Anker Typ 175 |6680 @1; Kammnägel 4 x 50 |6161 @10"/>
+		</lst>
+		<lst nm="Verbindung4">
+			<str nm="wert1" vl="Kammnägel 4 x 50 |6161 @1"/>
+		  <str nm="wert2" vl="(Stk) 46/160-24 Streifennagel Flachk.22° |43327 @1"/>
+		  <str nm="wert3" vl="(Stk) 38/120-24 Streifennagel Flachk.22° |43325 @1"/>
+		</lst>
+		<lst nm="Verbindung5">
+			<str nm="wert1" vl="Drahtstift Senkk. 4,2x120 blank |6453 @1"/>
+			<str nm="wert2" vl="Drahtstift Senkk. 6,0x160 blank |6451 @1"/>
+			<str nm="wert3" vl="Drahtstift Senkk. 6,0x180 blank |8269 @1"/>
+			<str nm="wert4" vl="Drahtstift Senkk. 6,0x210 blank |6454 @1"/>
+			<str nm="wert5" vl="Sparrennagel 6 x 150 |6391 @1"/> 
+			<str nm="wert6" vl="Sparrennagel 6 x 180 |6390 @1"/>
+			<str nm="wert7" vl="Sparrennagel 6 x 210 |6389 @1"/>
+			<str nm="wert8" vl="Sparrennagel 6 x 230 |6388 @1"/>
+			<str nm="wert9" vl="Sparrennagel 6 x 260 |6387 @1"/>
+			<str nm="wert10" vl="Sparrennagel 6 x 300 |6392 @1"/>
+			<str nm="wert11" vl="Sparrennagel 6 x 330 |6386 @1"/>
+		</lst>
+		<lst nm="Verbindung6">
+      <str nm="wert1" vl="Gerberverbinder 90W  2-teilig  90x140x2 |6348  @1; Kammnägel 4 x 50 |6161 @20"/>
+      <str nm="wert2" vl="Gerberverbinder 120W 2-teilig 120x180x2 |6350  @1; Kammnägel 4 x 50 |6161 @56"/>
+      <str nm="wert3" vl="Gerberverbinder 140W 2-teilig 140x180x2 |6358  @1; Kammnägel 4 x 50 |6161 @68"/>
+      <str nm="wert4" vl="Gerberverbinder 160W 2-teilig 160x180x2 |6347  @1; Kammnägel 4 x 50 |6161 @80"/>
+      <str nm="wert5" vl="Gerberverbinder 180W 2-teilig 180x180x2 |6355  @1; Kammnägel 4 x 50 |6161 @92"/>
+      <str nm="wert6" vl="Gerberverbinder 200W 2-teilig 200x180x2 |6351  @1; Kammnägel 4 x 50 |6161 @104"/>
+      <str nm="wert7" vl="Gerberverbinder 220W 2-teilig 220x180x2 |6359  @1; Kammnägel 4 x 50 |6161 @116"/>
+      <str nm="wert8" vl="Gerberverbinder 240W 2-teilig 240x180x2 |11742 @1; Kammnägel 4 x 50 |6161 @128"/>
+      <str nm="wert9" vl="Gerberverbinder 260W 2-teilig 260x180x2 |11743 @1; Kammnägel 4 x 50 |6161 @140"/>
+      <str nm="wert10" vl="Lochblech 80x200x2 vz. |6330 @1; Kammnägel 4 x 50 |6161 @20"/>
+ 	 	</lst>
+	</lst>
+<lst nm="Holzriegel">
+		<lst nm="Verbindung0">
+			<str nm="wert1" vl="Koppelpfettenschraube WT-T-8,2x160 |7667 @1"/>
+			<str nm="wert2" vl="Koppelpfettenschraube WT-T-8,2x190 |7668 @1"/>
+			<str nm="wert3" vl="Koppelpfettenschraube WT-T-8,2x220 |7669 @1"/>
+			<str nm="wert4" vl="Koppelpfettenschraube WT-T-8,2x245 |7670 @1"/>
+			<str nm="wert5" vl="Koppelpfettenschraube WT-T-8,2x300 |7671 @1"/>
+              	</lst>
+                	<lst nm="Verbindung1">
+			<str nm="wert1" vl="SK.-Schraube M 12x150 DIN 601/555 vz. |6283 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert2" vl="SK.-Schraube M 12x180 DIN 601/555 vz. |6288 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert3" vl="SK.-Schraube M 12x200 DIN 601/555 vz. |6285 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert4" vl="SK.-Schraube M 12x220 DIN 601/555 vz. |6300 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert5" vl="SK.-Schraube M 12x240 DIN 601/555 vz. |6284 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert6" vl="SK.-Schraube M 12x260 DIN 601/555 vz. |6289 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert7" vl="SK.-Schraube M 12x280 DIN 601/555 vz. |6299 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert8" vl="SK.-Schraube M 12x300 DIN 601/555 vz. |6297 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert9" vl="SK.-Schraube M 12x320 DIN 601/555 vz. |6294 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert10" vl="SK.-Schraube M 12x340 DIN 601/555 vz. |6296 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			<str nm="wert11" vl="SK.-Schraube M 12x360 DIN 601/555 vz. |6295 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+ 			<str nm="wert12" vl="Gewindestange M12 x 1000 vz. |6295 @1; Bulldogdübel D 62 M 12 vz. |6337 @2; SK.-Mutter M 12 |6234 @2; Scheibe d.i. 14 DIN 1052 vz. |6237 @4"/>
+			<str nm="wert13" vl="SK.-Schraube M 16x180 DIN 601/555 vz. |6306 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert14" vl="SK.-Schraube M 16x200 DIN 601/555 vz. |6302 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert15" vl="SK.-Schraube M 16x220 DIN 601/555 vz. |6303 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert16" vl="SK.-Schraube M 16x240 DIN 601/555 vz. |6304 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert17" vl="SK.-Schraube M 16x260 DIN 601/555 vz. |6305 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert18" vl="SK.-Schraube M 16x280 DIN 601/555 vz. |6308 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert19" vl="SK.-Schraube M 16x300 DIN 601/555 vz. |6310 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert20" vl="SK.-Schraube M 16x320 DIN 601/555 vz. |6307 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert21" vl="SK.-Schraube M 16x340 DIN 601/555 vz. |6312 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert22" vl="SK.-Schraube M 16x360 DIN 601/555 vz. |6313 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert23" vl="SK.-Schraube M 16x380 DIN 601/555 vz. |6311 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert24" vl="SK.-Schraube M 16x400 DIN 601/555 vz. |6314 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert25" vl="SK.-Schraube M 16x420 DIN 601/555 vz. |6309 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	<str nm="wert26" vl="SK.-Schraube M 16x440 DIN 601/555 vz. |8924 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert27" vl="SK.-Schraube M 16x480 DIN 601/555 vz. |110134 @1; Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			<str nm="wert28" vl="Gewindestange M16 x 1000 vz. |6233 @1; Bulldogdübel D 95 M 16 vz. |6325 @2; SK.-Mutter M 16 |6173 @2; Scheibe d.i. 18 DIN 1052 vz. |6241 @4"/>
+		</lst>
+		<lst nm="Verbindung2">
+			<str nm="wert1" vl="Winkelverbinder 105 m.R. |6659 @1; KammnÃ¤gel 4 x 50 |6161 @16"/>
+		</lst>
+		<lst nm="Verbindung3">
+			<str nm="wert1" vl="Sparrenpf.-Anker Typ 210 |6319 @1; Kammnägel 4 x 50 |6161 @40"/>
+			<str nm="wert2" vl="Sparrenpf.-Anker Typ 370 |6361 @1; Kammnägel 4 x 50 |6161 @100"/>
+		</lst>
+		<lst nm="Verbindung4">
+			<str nm="wert1" vl="Knagge Typ 90  |8769 @1; KammnÃ¤gel 4 x 50 |6161 @14"/>
+			<str nm="wert2" vl="Knagge Typ 130 |8768 @1; KammnÃ¤gel 4 x 50 |6161 @18"/>
+			<str nm="wert3" vl="Knagge Typ 170 |8767 @1; KammnÃ¤gel 4 x 50 |6161 @22"/>
+			<str nm="wert4" vl="Knagge Typ 210 |6679 @1; KammnÃ¤gel 4 x 50 |6161 @28"/>
+		</lst>
+		<lst nm="Verbindung5">
+			<str nm="wert1" vl="Kammnägel 4 x 50 |6161  @1"/>
+			<str nm="wert2" vl="(Stk) 46/160-24 Streifennagel Flachk.22° |43327 @1"/>
+		  <str nm="wert3" vl="(Stk) 38/120-24 Streifennagel Flachk.22° |43325 @1"/>
+		</lst>
+		<lst nm="Verbindung6">
+      <str nm="wert1" vl="Drahtstift Senkk. 4,2x120 blank |6453 @1"/>
+			<str nm="wert2" vl="Drahtstift Senkk. 6,0x160 blank |6451 @1"/>
+			<str nm="wert3" vl="Drahtstift Senkk. 6,0x180 blank |8269 @1"/>
+			<str nm="wert4" vl="Drahtstift Senkk. 6,0x210 blank |6454 @1"/>
+			<str nm="wert5" vl="Sparrennagel 6 x 150 |6391 @1"/> 
+			<str nm="wert6" vl="Sparrennagel 6 x 180 |6390 @1"/>
+			<str nm="wert7" vl="Sparrennagel 6 x 210 |6389 @1"/>
+			<str nm="wert8" vl="Sparrennagel 6 x 230 |6388 @1"/>
+			<str nm="wert9" vl="Sparrennagel 6 x 260 |6387 @1"/>
+			<str nm="wert10" vl="Sparrennagel 6 x 300 |6392 @1"/>
+			<str nm="wert11" vl="Sparrennagel 6 x 330 |6386 @1"/>
+ 	 	</lst>
+		<lst nm="Verbindung7">
+			<str nm="wert1" vl="SK.-Holzschraube  8x80  DIN 571 vz. |6275 @1"/>
+			<str nm="wert2" vl="SK.-Holzschraube 12x80  DIN 571 vz. |6279 @1"/>
+			<str nm="wert3" vl="SK.-Holzschraube 12x120 DIN 571 vz. |6278 @1"/>
+    </lst>
+		<lst nm="Verbindung8">
+                  <str nm="wert1" vl="Gerberverbinder 90W  2-teilig  90x140x2 |6348  @1; Kammnägel 4 x 50 |6161 @20"/>
+                  <str nm="wert2" vl="Gerberverbinder 120W 2-teilig 120x180x2 |6350  @1; Kammnägel 4 x 50 |6161 @56"/>
+                  <str nm="wert3" vl="Gerberverbinder 140W 2-teilig 140x180x2 |6358  @1; Kammnägel 4 x 50 |6161 @68"/>
+                  <str nm="wert4" vl="Gerberverbinder 160W 2-teilig 160x180x2 |6347  @1; Kammnägel 4 x 50 |6161 @80"/>
+                  <str nm="wert5" vl="Gerberverbinder 180W 2-teilig 180x180x2 |6355  @1; Kammnägel 4 x 50 |6161 @92"/>
+                  <str nm="wert6" vl="Gerberverbinder 200W 2-teilig 200x180x2 |6351  @1; Kammnägel 4 x 50 |6161 @104"/>
+                  <str nm="wert7" vl="Gerberverbinder 220W 2-teilig 220x180x2 |6359  @1; Kammnägel 4 x 50 |6161 @116"/>
+                  <str nm="wert8" vl="Gerberverbinder 240W 2-teilig 240x180x2 |11742 @1; Kammnägel 4 x 50 |6161 @128"/>
+                  <str nm="wert9" vl="Gerberverbinder 260W 2-teilig 260x180x2 |11743 @1; Kammnägel 4 x 50 |6161 @140"/>
+                  <str nm="wert10" vl="Lochblech 80x200x2 vz. |6330 @1; Kammnägel 4 x 50 |6161 @20"/>
+ 	 	</lst>
+	</lst>
+<lst nm="Mauerwerk">
+		<lst nm="Verbindung0">
+        <str nm="wert1" vl="Winkelverbinder 105 m.R. |6659 @1"/>
+        <str nm="wert2" vl="Winkelverbinder 90x116 |6671 @1"/>
+        <str nm="wert3" vl="Rahmendübel 10x120/50 |6395 @1"/>
+        <str nm="wert4" vl="Rahmendübel 14x200/130 |6163 @1"/>   
+        <str nm="wert5" vl="Durchsteckanker HST M10/10  |6168 @1"/>
+        <str nm="wert6" vl="Durchsteckanker HST M12/20 |8775 @1"/>
+        <str nm="wert7" vl="Durchsteckanker HST M12/90 |6226 @1"/>
+        <str nm="wert8" vl="Ankerstange M12x110/28 |6195  @1; Verbundankerpatrone HVU M12x110 |6196 @1"/>
+        <str nm="wert9" vl="Ankerstange M12x110/88 |6200  @1; Verbundankerpatrone HVU M12x110 |6196 @1"/>
+        <str nm="wert10" vl="Ankerstange M12x110/128 |6202  @1; Verbundankerpatrone HVU M12x110 |6196 @1"/>
+        <str nm="wert11" vl="Ankerstange M12x110/168 |11679 @1; Verbundankerpatrone HVU M12x110 |6196 @1"/>
+        <str nm="wert12" vl="Ankerstange M16x125/38 |6199  @1; Verbundankerpatrone HVU M16x125 |6204 @1"/>
+        <str nm="wert13" vl="Ankerstange M16x125/108 |6209  @1; Verbundankerpatrone HVU M16x125 |6204 @1"/>
+        <str nm="wert14" vl="Ankerstange M16x125/148 |6208  @1; Verbundankerpatrone HVU M16x125 |6204 @1"/>
+        <str nm="wert15" vl="Ankerstange M20x170/48 |6197  @1; Verbundankerpatrone HVU M20x170 |6205 @1"/>
+      </lst>
+      <lst nm="Verbindung1">
+			   <str nm="wert1" vl="Koppelpfettenschraube WT-T-8,2x160 |7667 @1"/>
+			   <str nm="wert2" vl="Koppelpfettenschraube WT-T-8,2x190 |7668 @1"/>
+			   <str nm="wert3" vl="Koppelpfettenschraube WT-T-8,2x220 |7669 @1"/>
+			   <str nm="wert4" vl="Koppelpfettenschraube WT-T-8,2x245 |7670 @1"/>
+			   <str nm="wert5" vl="Koppelpfettenschraube WT-T-8,2x300 |7671 @1"/>
+        </lst>            
+      <lst nm="Verbindung2">
+			 <str nm="wert1" vl="SK.-Schraube M 12x150 DIN 601/555 vz. |6283 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert2" vl="SK.-Schraube M 12x180 DIN 601/555 vz. |6288 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert3" vl="SK.-Schraube M 12x200 DIN 601/555 vz. |6285 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert4" vl="SK.-Schraube M 12x220 DIN 601/555 vz. |6300 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert5" vl="SK.-Schraube M 12x240 DIN 601/555 vz. |6284 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert6" vl="SK.-Schraube M 12x260 DIN 601/555 vz. |6289 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert7" vl="SK.-Schraube M 12x280 DIN 601/555 vz. |6299 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert8" vl="SK.-Schraube M 12x300 DIN 601/555 vz. |6297 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert9" vl="SK.-Schraube M 12x320 DIN 601/555 vz. |6294 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert10" vl="SK.-Schraube M 12x340 DIN 601/555 vz. |6296 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+			 <str nm="wert11" vl="SK.-Schraube M 12x360 DIN 601/555 vz. |6295 @1; 	Bulldogdübel D 62 M 12 vz. |6337 @1; Scheibe d.i. 14 DIN 1052 vz. |6237 @2"/>
+ 			 <str nm="wert12" vl="Gewindestange M12 x 1000 vz. |6295 @1; Bulldogdübel D 62 M 12 vz. |6337 @2; SK.-Mutter M 12 |6234 @2; Scheibe d.i. 14 DIN 1052 vz. |6237 @4"/>
+			 <str nm="wert13" vl="SK.-Schraube M 16x180 DIN 601/555 vz. |6306 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert14" vl="SK.-Schraube M 16x200 DIN 601/555 vz. |6302 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert15" vl="SK.-Schraube M 16x220 DIN 601/555 vz. |6303 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert16" vl="SK.-Schraube M 16x240 DIN 601/555 vz. |6304 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	 <str nm="wert17" vl="SK.-Schraube M 16x260 DIN 601/555 vz. |6305 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert18" vl="SK.-Schraube M 16x280 DIN 601/555 vz. |6308 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	 <str nm="wert19" vl="SK.-Schraube M 16x300 DIN 601/555 vz. |6310 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert20" vl="SK.-Schraube M 16x320 DIN 601/555 vz. |6307 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert21" vl="SK.-Schraube M 16x340 DIN 601/555 vz. |6312 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert22" vl="SK.-Schraube M 16x360 DIN 601/555 vz. |6313 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert23" vl="SK.-Schraube M 16x380 DIN 601/555 vz. |6311 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert24" vl="SK.-Schraube M 16x400 DIN 601/555 vz. |6314 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	 <str nm="wert25" vl="SK.-Schraube M 16x420 DIN 601/555 vz. |6309 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+		 	 <str nm="wert26" vl="SK.-Schraube M 16x440 DIN 601/555 vz. |8924 @1; 	Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+			 <str nm="wert27" vl="SK.-Schraube M 16x480 DIN 601/555 vz. |110134 @1; Bulldogdübel D 95 M 16 vz. |6325 @1; Scheibe d.i. 18 DIN 1052 vz. |6241 @2"/>
+       <str nm="wert28" vl="Gewindestange M16 x 1000 vz. |6233 @1; Bulldogdübel D 95 M 16 vz. |6325 @2; SK.-Mutter M 16 |6173 @2; Scheibe d.i. 18 DIN 1052 vz. |6241 @4"/>
+		  </lst>
+		<lst nm="Verbindung3">
+			<str nm="wert1" vl="SK.-Holzschraube  8x80  DIN 571 vz. |6275 @1"/>
+			<str nm="wert2" vl="SK.-Holzschraube 12x80  DIN 571 vz. |6279 @1"/>
+			<str nm="wert3" vl="SK.-Holzschraube 12x120 DIN 571 vz. |6278 @1"/>	
+		</lst>
+		<lst nm="Verbindung4">
+			<str nm="wert1" vl="Kammnägel 4x50 |6161 @1"/>
+		  <str nm="wert2" vl="(Stk) 46/160-24 Streifennagel Flachk. 22° |43327 @1"/>
+		  <str nm="wert3" vl="(Stk) 38/120-24 Streifennagel Flachk. 22° |43325 @1"/>
+		</lst>
+		<lst nm="Verbindung5">
+			<str nm="wert1" vl="Drahtstift Senkk. 4,2x120 blank |6453 @1"/>
+			<str nm="wert2" vl="Drahtstift Senkk. 6,0x160 blank |6451 @1"/>
+			<str nm="wert3" vl="Drahtstift Senkk. 6,0x180 blank |8269 @1"/>
+			<str nm="wert4" vl="Drahtstift Senkk. 6,0x210 blank |6454 @1"/>
+			<str nm="wert5" vl="Sparrennagel 6 x 150 |6391 @1"/>
+			<str nm="wert6" vl="Sparrennagel 6 x 180 |6390 @1"/>
+			<str nm="wert7" vl="Sparrennagel 6 x 210 |6389 @1"/>
+			<str nm="wert8" vl="Sparrennagel 6 x 230 |6388 @1"/>
+			<str nm="wert9" vl="Sparrennagel 6 x 260 |6387 @1"/>
+			<str nm="wert10" vl="Sparrennagel 6 x 300 |6392 @1"/>
+			<str nm="wert11" vl="Sparrennagel 6 x 330 |6386 @1"/>
+		</lst>
+		<lst nm="Verbindung6">
+                  <str nm="wert1" vl="Gerberverbinder 90W  2-teilig  90x140x2 |6348  @1; Kammnägel 4 x 50 |6161 @20"/>
+                  <str nm="wert2" vl="Gerberverbinder 120W 2-teilig 120x180x2 |6350  @1; Kammnägel 4 x 50 |6161 @56"/>
+                  <str nm="wert3" vl="Gerberverbinder 140W 2-teilig 140x180x2 |6358  @1; Kammnägel 4 x 50 |6161 @68"/>
+                  <str nm="wert4" vl="Gerberverbinder 160W 2-teilig 160x180x2 |6347  @1; Kammnägel 4 x 50 |6161 @80"/>
+                  <str nm="wert5" vl="Gerberverbinder 180W 2-teilig 180x180x2 |6355  @1; Kammnägel 4 x 50 |6161 @92"/>
+                  <str nm="wert6" vl="Gerberverbinder 200W 2-teilig 200x180x2 |6351  @1; Kammnägel 4 x 50 |6161 @104"/>
+                  <str nm="wert7" vl="Gerberverbinder 220W 2-teilig 220x180x2 |6359  @1; Kammnägel 4 x 50 |6161 @116"/>
+                  <str nm="wert8" vl="Gerberverbinder 240W 2-teilig 240x180x2 |11742 @1; Kammnägel 4 x 50 |6161 @128"/>
+                  <str nm="wert9" vl="Gerberverbinder 260W 2-teilig 260x180x2 |11743 @1; Kammnägel 4 x 50 |6161 @140"/>
+                 	<str nm="wert10" vl="L-Winkel, 180/90/10 120 mm, fvz., 1120 |39474 @1"/>
+			            <str nm="wert11" vl="L-Winkel, 150/75/9 205 mm, fvz., 1250 |43336 @1"/>
+			            <str nm="wert12" vl="Durchsteckanker M 16/150 vz. |49316 @1"/>	
+                  <str nm="wert13" vl="Durchsteckanker M 12/150 vz. |49313 @1"/>		
+                  <str nm="wert14" vl="Scheibe d.i. 14 DIN 1052 vz. |6237 @1"/>
+                  <str nm="wert15" vl="Scheibe d.i. 18 DIN 1052 vz. |6241 @1"/>
+ 	 	</lst>
+	</lst>
+<lst nm="Sonstiges">
+		<lst nm="Verbindung0">
+			<str nm="wert1" vl="Balkenschuh I Typ 60x100 vz. |108341 @1; Kammnägel 4 x 50 |6161 @8"/>
+			<str nm="wert2" vl="Balkenschuh I Typ 100x90 vz. |6346 @1; Kammnägel 4 x 50 |6161 @22"/>
+			<str nm="wert3" vl="Balkenschuh I Typ 120x160 vz. |73781 @1; Kammnägel 4 x 50 |6161 @40"/>
+			<str nm="wert4" vl="Balkenschuh I Typ 160x200 vz. |6323 @1; Kammnägel 4 x 50 |6161 @52"/>
+			<str nm="wert5" vl="Balkenschuh A Typ 60x130 vz. |7535 @1; Kammnägel 4 x 50 |6161 @30"/>
+			<str nm="wert6" vl="Balkenschuh A Typ 60x160 vz. |6332 @1; Kammnägel 4 x 50 |6161 @36"/>
+			<str nm="wert7" vl="Balkenschuh A Typ 61x69 vz. |6322 @1; Kammnägel 4 x 50 |6161 @10"/>
+			<str nm="wert8" vl="Balkenschuh A Typ 100x90 vz. |12249 @1; Kammnägel 4 x 50 |6161 @22"/>
+			<str nm="wert9" vl="Balkenschuh A Typ 100x140 vz. |6342 @1; Kammnägel 4 x 50 |6161 @36"/>
+			<str nm="wert10" vl="Balkenschuh A Typ 120x119 vz. |6345 @1; Kammnägel 4 x 50 |6161 @28"/>
+			<str nm="wert11" vl="Balkenschuh A Typ 120x160 vz. |6339 @1; Kammnägel 4 x 50 |6161 @40"/>
+			<str nm="wert12" vl="Balkenschuh A Typ 140x180 vz. |6343 @1; Kammnägel 4 x 50 |6161 @48"/>
+			<str nm="wert13" vl="Balkenschuh A Typ 140x200 vz. |53009 @1; Kammnägel 4 x 50 |6161 @50"/>
+			<str nm="wert14" vl="Balkenschuh A Typ 140x280 vz. |107431 @1; Kammnägel 4 x 50 |6161 @74"/>
+      <str nm="wert15" vl="Balkenschuh A Typ 140x300 vz. |12427 @1; Kammnägel 4 x 50 |6161 @60"/>
+			<str nm="wert16" vl="Balkenschuh A Typ 160x200 vz. |12250 @1; Kammnägel 4 x 50 |6161 @50"/>
+			<str nm="wert17" vl="Balkenschuh A Typ 160x220 vz. |6316 @1; Kammnägel 4 x 50 |6161 @52"/>
+			<str nm="wert18" vl="Balkenschuh A Typ 160x240 vz. |6336 @1; Kammnägel 4 x 50 |6161 @40"/>
+			<str nm="wert19" vl="Balkenschuh A Typ 160x260 vz. |6327 @1; Kammnägel 4 x 50 |6161 @62"/>
+			<str nm="wert20" vl="Balkenschuh A Typ 180x220 vz. |6321 @1; Kammnägel 4 x 50 |6161 @60"/>
+      <str nm="wert21" vl="Balkenschuh A Typ 180x240 vz. |106338 @1; Kammnägel 4 x 50 |6161 @66"/>
+			<str nm="wert22" vl="Balkenschuh A Typ 180x260 vz. |106340 @1; Kammnägel 4 x 50 |6161 @68"/>
+			<str nm="wert23" vl="Kammnägel 4 x 50 |6161 @1"/>
+			<str nm="wert24" vl="(Stk) 46/160-24 Streifennagel Flachk. 22° |43327 @1"/>
+		  <str nm="wert25" vl="(Stk) 38/120-24 Streifennagel Flachk. 22° |43325 @1"/>
+			<str nm="wert26" vl="Stabdübel M 12x120 vz. |39693 @1"/>
+			<str nm="wert27" vl="Stabdübel M 12x90 vz. |42701 @1"/>
+			<str nm="wert28" vl="Stabdübel M 12x140 vz. |104879 @1"/>
+			<str nm="wert29" vl="Stabdübel M 12x160 vz. |104887 @1"/>
+			<str nm="wert30" vl="Stabdübel M 12x220 vz. |109387 @1"/>
+	    <str nm="wert31" vl="Balkenträger 4-reihig Typ 160-4, BMF Nr. 34416, vz. |109749 @1"/>
+		  <str nm="wert32" vl="Balkenträger 4-reihig Typ 200-4, BMF Nr. 34420, vz. |110568 @1"/>
+      <str nm="wert33" vl="SK.-Schraube M 12x150 DIN 601/555 vz. |6283 @1"/>
+			<str nm="wert34" vl="SK.-Schraube M 12x180 DIN 601/555 vz. |6288 @1"/>
+			<str nm="wert35" vl="SK.-Schraube M 12x200 DIN 601/555 vz. |6285 @1"/>
+			<str nm="wert36" vl="SK.-Schraube M 12x220 DIN 601/555 vz. |6300 @1"/>
+			<str nm="wert37" vl="SK.-Schraube M 12x240 DIN 601/555 vz. |6284 @1"/>
+			<str nm="wert38" vl="SK.-Schraube M 12x260 DIN 601/555 vz. |6289 @1"/>
+			<str nm="wert39" vl="SK.-Schraube M 12x280 DIN 601/555 vz. |6299 @1"/>
+			<str nm="wert40" vl="SK.-Schraube M 12x300 DIN 601/555 vz. |6297 @1"/>
+			<str nm="wert41" vl="SK.-Schraube M 12x320 DIN 601/555 vz. |6294 @1"/>
+			<str nm="wert42" vl="SK.-Schraube M 12x340 DIN 601/555 vz. |6296 @1"/>
+			<str nm="wert43" vl="SK.-Schraube M 12x360 DIN 601/555 vz. |6295 @1"/>
+      <str nm="wert44" vl="Gewindestange M12 x 1000 vz. |6295 @1"/>
+			<str nm="wert45" vl="SK.-Schraube M 16x180 DIN 601/555 vz. |6306 @1"/>
+			<str nm="wert46" vl="SK.-Schraube M 16x200 DIN 601/555 vz. |6302 @1"/>
+			<str nm="wert47" vl="SK.-Schraube M 16x220 DIN 601/555 vz. |6303 @1"/>
+			<str nm="wert48" vl="SK.-Schraube M 16x240 DIN 601/555 vz. |6304 @1"/>
+			<str nm="wert49" vl="SK.-Schraube M 16x260 DIN 601/555 vz. |6305 @1"/>
+			<str nm="wert50" vl="SK.-Schraube M 16x280 DIN 601/555 vz. |6308 @1"/>
+			<str nm="wert51" vl="SK.-Schraube M 16x300 DIN 601/555 vz. |6310 @1"/>
+			<str nm="wert52" vl="SK.-Schraube M 16x320 DIN 601/555 vz. |6307 @1"/>
+			<str nm="wert53" vl="SK.-Schraube M 16x340 DIN 601/555 vz. |6312 @1"/>
+			<str nm="wert54" vl="SK.-Schraube M 16x360 DIN 601/555 vz. |6313 @1"/>
+			<str nm="wert55" vl="SK.-Schraube M 16x380 DIN 601/555 vz. |6311 @1"/>
+			<str nm="wert56" vl="SK.-Schraube M 16x400 DIN 601/555 vz. |6314 @1"/>
+			<str nm="wert57" vl="SK.-Schraube M 16x420 DIN 601/555 vz. |6309 @1"/>
+		  <str nm="wert58" vl="SK.-Schraube M 16x440 DIN 601/555 vz. |8924 @1"/>
+			<str nm="wert59" vl="SK.-Schraube M 16x480 DIN 601/555 vz. |110134 @1"/>
+			<str nm="wert60" vl="Gewindestange M16 x 1000 vz. |6233 @1"/>
+			<str nm="wert61" vl="Bulldogdübel D 62 M 12 vz. |6337 @1"/>
+			<str nm="wert62" vl="Bulldogdübel D 95 M 16 vz. |6325 @1"/>
+			<str nm="wert63" vl="Scheibe d.i. 14 DIN 1052 vz. |6237 @1"/>
+			<str nm="wert64" vl="Scheibe d.i. 18 DIN 1052 vz. |6241 @1"/>
+      <str nm="wert65" vl="SK.-Holzschraube  8x80  DIN 571 vz. |6275 @1"/>
+			<str nm="wert66" vl="SK.-Holzschraube 12x80  DIN 571 vz. |6279 @1"/>
+			<str nm="wert67" vl="SK.-Holzschraube 12x120 DIN 571 vz. |6278 @1"/>			
+			<str nm="wert68" vl="Lochblech 80x200x2 vz. |6330 @1; Kammnägel 4 x 50 |6161 @20"/>
+			<str nm="wert69" vl="Winkelverbinder 105 o.R. |6673 @1; Kammnägel 4 x 50 |6161 @16"/>
+    </lst>
+	</lst>
+</Hsb_Map>

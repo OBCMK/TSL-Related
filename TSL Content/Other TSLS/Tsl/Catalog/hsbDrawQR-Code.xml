@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ION Wall BTL Test</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Margin" lValue="4" strDesc="Specifies the margin, &lt;default&gt;=4" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="25" nUnitType="0" strDesc="Defines the size" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="\\iemnfs1\Shares\Tablets\@(ProjectName)-@(ProjectNumber)_@(ProjectRevision) @(ProjectComment)\3D\Walls\@(ElementNumber)" strDesc="Defines the text and/or attributes.&#xA;Syntax&#xA;	@(&lt;PropertyName&gt;)&#xA;Syntax for properties of property sets&#xA; 	&lt;PropertySetName.PropertyName&gt;&#xA;Sample: @(ProjectName) @(Delivery.TruckID) will resolve the project name and a property 'TruckID' of a property set called 'Delivery'&#xA;" nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Paperspace" strDesc="Defines the Mode" nEnumIndex="0" nLineNr="44" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ION Floorl BTL Test</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Margin" lValue="4" strDesc="Specifies the margin, &lt;default&gt;=4" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="25" nUnitType="0" strDesc="Defines the size" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="\\iemnfs1\Shares\Tablets\@(ProjectName)-@(ProjectNumber)_@(ProjectRevision) @(ProjectComment)\3D\Floors\@(ElementNumber)" strDesc="Defines the text and/or attributes.&#xA;Syntax&#xA;	@(&lt;PropertyName&gt;)&#xA;Syntax for properties of property sets&#xA; 	&lt;PropertySetName.PropertyName&gt;&#xA;Sample: @(ProjectName) @(Delivery.TruckID) will resolve the project name and a property 'TruckID' of a property set called 'Delivery'&#xA;" nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Paperspace" strDesc="Defines the Mode" nEnumIndex="0" nLineNr="44" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Margin" lValue="4" strDesc="Margin" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="T:\@(ProjectName)-@(ProjectNumber)_@(ProjectRevision) @(ProjectComment)\3D\Floors\@(ElementNumber)" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Paperspace" strDesc="Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="25" nUnitType="0" strDesc="Size" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Margin" lValue="4" strDesc="Specifies the margin, &lt;default&gt;=4" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Size" dValue="25" nUnitType="0" strDesc="Defines the size" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="EL;@(ElementNumber)" strDesc="Defines the text and/or attributes.&#xA;Syntax&#xA;	@(&lt;PropertyName&gt;)&#xA;Syntax for properties of property sets&#xA; 	&lt;PropertySetName.PropertyName&gt;&#xA;Sample: @(ProjectName) @(Delivery.TruckID) will resolve the project name and a property 'TruckID' of a property set called 'Delivery'&#xA;" nEnumIndex="-1" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Mode" strValue="Paperspace" strDesc="Defines the Mode" nEnumIndex="0" nLineNr="47" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

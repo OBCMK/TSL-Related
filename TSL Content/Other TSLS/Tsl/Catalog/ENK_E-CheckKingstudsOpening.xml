@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Entekra</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="37" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="42" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="600" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Martin</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Donal</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_stephen.kerr</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_conor.moen</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum sheet width" dValue="406.4" nUnitType="0" strDesc="Defines the minimum sheet width" nEnumIndex="-1" nLineNr="38" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="BeamCode" strValue="K" strDesc="Defines the beamCode to assign to the kingstuds" nEnumIndex="-1" nLineNr="43" strCategory="General"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

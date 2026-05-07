@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="Text Height" lValue="-1" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Factory Fit" strDesc="Supply Method" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Coil Properties" strValue=" " strDesc="Coil Properties" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Use Coil Stock" strValue="Yes" strDesc="     Use Coil Stock" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Strap Type (CS16 used if blank)" strValue="LSTA18" strDesc="Strap Type (CS16 used if blank)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Addition Note" strValue="" strDesc="Addition Note" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Create Blocking" strValue="No" strDesc="Create Blocking" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixings List" strValue="0.148 x 1-1/2 Joist Nails" strDesc="Fixings List" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Other Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Fixing QTY" strValue="14" strDesc="Fixing QTY" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Notes &amp; Dimensions" strValue="Yes" strDesc="Show Notes &amp; Dimensions" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Standard" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="MSTA Length" dValue="18" nUnitType="1" strDesc="MSTA Length" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Length if CS16" dValue="914.4" nUnitType="0" strDesc="     Length if CS16" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Blocking Width" dValue="38.1" nUnitType="0" strDesc="Blocking Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Blocking Depth" dValue="38.1" nUnitType="0" strDesc="Blocking Depth" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ben.lieghio</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="Text Height" lValue="-1" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Supply Loose" strDesc="Supply Method" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Coil Properties" strValue=" " strDesc="Coil Properties" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Use Coil Stock" strValue="No" strDesc="     Use Coil Stock" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Strap Type (CS16 used if blank)" strValue="CMSTC16" strDesc="Strap Type (CS16 used if blank)" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Addition Note" strValue="" strDesc="Addition Note" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Create Blocking" strValue="No" strDesc="Create Blocking" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixings List" strValue="" strDesc="Fixings List" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Other Fixing Type" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Fixing QTY" strValue="" strDesc="Fixing QTY" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Notes &amp; Dimensions" strValue="Yes" strDesc="Show Notes &amp; Dimensions" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Standard" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="MSTA Length" dValue="18" nUnitType="1" strDesc="MSTA Length" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Override Strap Width" dValue="76.2" nUnitType="0" strDesc="Override Strap Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Length if CS16" dValue="914.4" nUnitType="0" strDesc="     Length if CS16" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Blocking Width" dValue="38.1" nUnitType="0" strDesc="Blocking Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Blocking Depth" dValue="38.1" nUnitType="0" strDesc="Blocking Depth" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="205" />
+    <PROPINT nVersion="1" nIndex="10" strName="Text Height" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="211" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Supply Method" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Coil Properties" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="155" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Use Coil Stock" strValue="No" strDesc="" nEnumIndex="1" nLineNr="159" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Strap Type (CS16 used if blank)" strValue="" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Notes &amp; Dimensions" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="201" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Addition Note" strValue="" strDesc="" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Create Blocking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="174" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Fixings List" strValue="" strDesc="Specifies which Fixings are to be used. Leave BLANK if fixing is not listed and use the Other Fixing Type option instead." nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Other Fixing Type" strValue="" strDesc="Specifies which Fixings are to be used. if not within Fixings list" nEnumIndex="-1" nLineNr="191" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Fixing QTY" strValue="" strDesc="Specifies the QTY of Fixings required." nEnumIndex="-1" nLineNr="195" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="MSTA Length" dValue="18" nUnitType="1" strDesc="" nEnumIndex="3" nLineNr="150" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="     Length if CS16" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="161" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Blocking Width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="0" nLineNr="179" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Blocking Depth" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="0" nLineNr="183" />
+    <PROPDOUBLE nVersion="1" nIndex="17" strName="Override Strap Width" dValue="31.75" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

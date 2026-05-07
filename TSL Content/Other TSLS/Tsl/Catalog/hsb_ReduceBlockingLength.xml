@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Reduce Blocking by 3/16</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="2.38125" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Donal</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="1" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="44" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="1" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="Yes" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="1" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="1" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="44" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="1" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Reduce blocking by 1/8</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="2.38125" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Size to Reduce" dValue="2.38125" nUnitType="0" strDesc="This Size will be reduce on each side of the blocking" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Allow to reduce multiple times" strValue="No" strDesc="If this option is set to yes it will reduce the size of hte blocking/dwans even if it was done before" nEnumIndex="0" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

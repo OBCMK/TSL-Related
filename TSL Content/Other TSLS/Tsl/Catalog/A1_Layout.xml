@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sheet Color" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Number of Items per column" lValue="20" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="List Spacing" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance Between Columns" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance for List form Wall edge" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="13" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Weight coeficient (kg/m3)" dValue="800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Total Length" dValue="12000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset front View / top View" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Offset Between Elements" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName=" Y Offset Between Elements" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Left Dimension List" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="ISO-25" strDesc="" nEnumIndex="0" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Diagonal Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Diagonal for Sheets" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="External Walls Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sheet Color" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="17" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Number of Items per column" lValue="20" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="List Spacing" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance Between Columns" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance for List form Wall edge" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="13" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Weight coeficient (kg/m3)" dValue="800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Total Length" dValue="12000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset front View / top View" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Offset Between Elements" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName=" Y Offset Between Elements" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Left Dimension List" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="ISO-25" strDesc="" nEnumIndex="0" nLineNr="16" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Bottom Dimension" strValue="Start" strDesc="" nEnumIndex="0" nLineNr="20" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Diagonal Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="23" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Diagonal for Sheets" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="External Walls Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

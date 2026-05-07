@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="Simspon" strDesc="Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="Masa" strDesc="Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Supply Option" strValue="Factory Fit" strDesc="Supply Option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Notes" strValue="" strDesc="Hanger Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Manufacturer" strValue="" strDesc="Specify the Hanger Manufacturer." nEnumIndex="-1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue=" " strDesc="Specify the Catalogue Code from the Manufacturers Catalog." nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Supply Option" strValue="Factory Fit" strDesc="Controls whether the hanger is attached to an Element or not." nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Hanger Notes" strValue="" strDesc="Enter any notes that you want shown with the information of the Hanger." nEnumIndex="-1" nLineNr="46" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

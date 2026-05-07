@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color for Hanger" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Joist" dValue="12.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Model to use" strValue="IUS1.81/11.88" strDesc="" nEnumIndex="0" nLineNr="10" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color for Hanger" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="12" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset from Joist" dValue="12.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Model to use" strValue="IUS1.81/11.88" strDesc="" nEnumIndex="0" nLineNr="10" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

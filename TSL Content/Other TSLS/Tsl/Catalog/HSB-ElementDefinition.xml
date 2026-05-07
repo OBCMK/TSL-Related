@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Color header" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Header" strValue="TITLE" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Draw entry name" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Catalog name" strValue="HSB-ElementDefinitionCatalog" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Catalog" strValue="" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Definition" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Color header" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="     Dimension style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Header" strValue="TITLE" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Draw entry name" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Catalog name" strValue="HSB-ElementDefinitionCatalog" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Catalog" strValue="" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Definition" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

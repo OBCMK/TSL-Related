@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Wall Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory="DEFAULT WALL NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Wall Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory="DEFAULT WALL NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="108" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue=" " strDesc="" nEnumIndex="0" nLineNr="50" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="   New Client" strValue="**New Client**" strDesc="Please enter the New Client name if it does not already exist in the client list." nEnumIndex="-1" nLineNr="53" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Lot No." strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="59" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Plan &amp; Elevation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Address Line 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Entekra Engineering Designer" strValue=" " strDesc="" nEnumIndex="0" nLineNr="73" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   New Engineering Designer" strValue="**New Engineering Designer**" strDesc="Please enter your name if it does not already exist in the Engineering Designer list." nEnumIndex="-1" nLineNr="75" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Entekra Engineering Checker" strValue=" " strDesc="" nEnumIndex="0" nLineNr="79" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   New Engineering Checker" strValue="**New Engineering Checker**" strDesc="Please enter your name if it does not already exist in the Engineering Checker list." nEnumIndex="-1" nLineNr="81" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Hardware Manufacturer" strValue=" " strDesc="" nEnumIndex="0" nLineNr="87" strCategory="HARDWARE"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   New Hardware Manufacturer" strValue="**New Hardware Manufacturer**" strDesc="Please enter the new Hardware Manufacturer name if it does not already exist in the Hardware Manufacturer list." nEnumIndex="-1" nLineNr="89" strCategory="HARDWARE"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Wall Framing Nail Type" strValue="8d (3 1/4&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory="DEFAULT WALL NAILING"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Wall Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory="DEFAULT WALL NAILING"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Floor Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="R0_Date" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="R0_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="R0_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="120" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="R0_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="122" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="RA_Date" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="RA_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="RA_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="130" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="RA_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="132" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="RB_Date " strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="RB_Description " strValue="" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="RB_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="140" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="RB_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="142" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="RC_Date  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="146" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="RC_Description  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="RC_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="150" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="RC_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="152" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="35" strName="RD_Date   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="RD_Description   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="RD_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="160" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="38" strName="RD_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="162" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="39" strName="RE_Date    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="40" strName="RE_Description    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="41" strName="RE_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="170" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="42" strName="RE_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="172" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="43" strName="RF_Date     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="44" strName="RF_Description     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="45" strName="RF_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="180" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="46" strName="RF_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="182" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="47" strName="RG_Date      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="186" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="48" strName="RG_Description      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="49" strName="RG_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="190" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="50" strName="RG_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="192" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="51" strName="RH_Date       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="52" strName="RH_Description       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="53" strName="RH_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="200" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="54" strName="RH_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="202" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="55" strName="RI_Date        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="206" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="56" strName="RI_Description        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="208" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="57" strName="RI_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="210" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="58" strName="RI_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="212" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="59" strName="RJ_Date         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="60" strName="RJ_Description         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="61" strName="RJ_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="220" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="62" strName="RJ_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="222" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="63" strName="RK_Date          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="226" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="64" strName="RK_Description          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="228" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="65" strName="RK_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="230" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="66" strName="RK_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="232" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="67" strName="RL_Date           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="236" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="68" strName="RL_Description           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="238" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="69" strName="RL_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="240" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="70" strName="RL_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="242" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="71" strName="RM_Date            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="246" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="72" strName="RM_Description            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="248" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="73" strName="RM_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="250" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="74" strName="RM_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="252" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="75" strName="RN_Date             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="256" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="76" strName="RN_Description             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="77" strName="RN_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="260" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="78" strName="RN_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="262" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="79" strName="RP_Date               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="80" strName="RP_Description               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="268" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="81" strName="RP_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="270" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="82" strName="RP_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="272" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="83" strName="RQ_Date              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="276" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="84" strName="RQ_Description              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="278" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="85" strName="RQ_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="280" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="86" strName="RQ_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="282" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="87" strName="RR_Date                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="286" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="88" strName="RR_Description                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="288" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="89" strName="RR_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="290" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="90" strName="RR_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="292" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="91" strName="RS_Date                " strValue="" strDesc="" nEnumIndex="-1" nLineNr="296" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="92" strName="RS_Description                " strValue="" strDesc="" nEnumIndex="-1" nLineNr="298" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="93" strName="RS_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="300" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="94" strName="RS_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="302" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="95" strName="Blank" strValue="" strDesc="" nEnumIndex="-1" nLineNr="306" strCategory="Spacer"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="43" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Wall Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory="DEFAULT WALL NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Wall Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="101" strCategory="DEFAULT WALL NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Floor Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="108" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Floor Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue=" " strDesc="" nEnumIndex="0" nLineNr="50" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="   New Client" strValue="**New Client**" strDesc="Please enter the New Client name if it does not already exist in the client list." nEnumIndex="-1" nLineNr="53" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Lot No." strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="59" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Plan &amp; Elevation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Address Line 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Entekra Engineering Designer" strValue="Gerard McArdle" strDesc="" nEnumIndex="5" nLineNr="73" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   New Engineering Designer" strValue="**New Engineering Designer**" strDesc="Please enter your name if it does not already exist in the Engineering Designer list." nEnumIndex="-1" nLineNr="75" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Entekra Engineering Checker" strValue="Ian O Neill" strDesc="" nEnumIndex="6" nLineNr="79" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   New Engineering Checker" strValue="**New Engineering Checker**" strDesc="Please enter your name if it does not already exist in the Engineering Checker list." nEnumIndex="-1" nLineNr="81" strCategory="DESIGN TEAM"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Hardware Manufacturer" strValue=" " strDesc="" nEnumIndex="0" nLineNr="87" strCategory="HARDWARE"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   New Hardware Manufacturer" strValue="**New Hardware Manufacturer**" strDesc="Please enter the new Hardware Manufacturer name if it does not already exist in the Hardware Manufacturer list." nEnumIndex="-1" nLineNr="89" strCategory="HARDWARE"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Wall Framing Nail Type" strValue="8d (3 1/4&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory="DEFAULT WALL NAILING"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Wall Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory="DEFAULT WALL NAILING"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Floor Sheathing Nail Type" strValue="8d (2 1/2&quot; x 0.131)" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="DEFAULT FLOOR NAILING"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="R0_Date" strValue="" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="20" strName="R0_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="21" strName="R0_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="120" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="22" strName="R0_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="122" strCategory="ISSUE 0"/>
+<PROPSTRING nVersion="1" nIndex="23" strName="RA_Date" strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="24" strName="RA_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="25" strName="RA_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="130" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="RA_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="132" strCategory="REVISIONS A"/>
+<PROPSTRING nVersion="1" nIndex="27" strName="RB_Date " strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="28" strName="RB_Description " strValue="" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="29" strName="RB_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="140" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="30" strName="RB_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="142" strCategory="REVISIONS B"/>
+<PROPSTRING nVersion="1" nIndex="31" strName="RC_Date  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="146" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="32" strName="RC_Description  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="33" strName="RC_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="150" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="34" strName="RC_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="152" strCategory="REVISIONS C"/>
+<PROPSTRING nVersion="1" nIndex="35" strName="RD_Date   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="36" strName="RD_Description   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="37" strName="RD_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="160" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="38" strName="RD_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="162" strCategory="REVISIONS D"/>
+<PROPSTRING nVersion="1" nIndex="39" strName="RE_Date    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="40" strName="RE_Description    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="168" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="41" strName="RE_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="170" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="42" strName="RE_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="172" strCategory="REVISIONS E"/>
+<PROPSTRING nVersion="1" nIndex="43" strName="RF_Date     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="176" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="44" strName="RF_Description     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="45" strName="RF_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="180" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="46" strName="RF_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="182" strCategory="REVISIONS F"/>
+<PROPSTRING nVersion="1" nIndex="47" strName="RG_Date      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="186" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="48" strName="RG_Description      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="188" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="49" strName="RG_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="190" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="50" strName="RG_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="192" strCategory="REVISIONS G"/>
+<PROPSTRING nVersion="1" nIndex="51" strName="RH_Date       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="52" strName="RH_Description       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="53" strName="RH_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="200" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="54" strName="RH_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="202" strCategory="REVISIONS H"/>
+<PROPSTRING nVersion="1" nIndex="55" strName="RI_Date        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="206" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="56" strName="RI_Description        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="208" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="57" strName="RI_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="210" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="58" strName="RI_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="212" strCategory="REVISIONS I"/>
+<PROPSTRING nVersion="1" nIndex="59" strName="RJ_Date         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="216" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="60" strName="RJ_Description         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="218" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="61" strName="RJ_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="220" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="62" strName="RJ_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="222" strCategory="REVISIONS J"/>
+<PROPSTRING nVersion="1" nIndex="63" strName="RK_Date          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="226" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="64" strName="RK_Description          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="228" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="65" strName="RK_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="230" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="66" strName="RK_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="232" strCategory="REVISIONS K"/>
+<PROPSTRING nVersion="1" nIndex="67" strName="RL_Date           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="236" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="68" strName="RL_Description           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="238" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="69" strName="RL_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="240" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="70" strName="RL_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="242" strCategory="REVISIONS L"/>
+<PROPSTRING nVersion="1" nIndex="71" strName="RM_Date            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="246" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="72" strName="RM_Description            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="248" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="73" strName="RM_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="250" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="74" strName="RM_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="252" strCategory="REVISIONS M"/>
+<PROPSTRING nVersion="1" nIndex="75" strName="RN_Date             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="256" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="76" strName="RN_Description             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="77" strName="RN_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="260" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="78" strName="RN_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="262" strCategory="REVISIONS N"/>
+<PROPSTRING nVersion="1" nIndex="79" strName="RP_Date               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="80" strName="RP_Description               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="268" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="81" strName="RP_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="270" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="82" strName="RP_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="272" strCategory="REVISIONS P"/>
+<PROPSTRING nVersion="1" nIndex="83" strName="RQ_Date              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="276" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="84" strName="RQ_Description              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="278" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="85" strName="RQ_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="280" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="86" strName="RQ_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="282" strCategory="REVISIONS Q"/>
+<PROPSTRING nVersion="1" nIndex="87" strName="RR_Date                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="286" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="88" strName="RR_Description                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="288" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="89" strName="RR_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="290" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="90" strName="RR_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="292" strCategory="REVISIONS R"/>
+<PROPSTRING nVersion="1" nIndex="91" strName="RS_Date                " strValue="" strDesc="" nEnumIndex="-1" nLineNr="296" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="92" strName="RS_Description                " strValue="" strDesc="" nEnumIndex="-1" nLineNr="298" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="93" strName="RS_Designed by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="300" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="94" strName="RS_Checked by" strValue=" " strDesc="" nEnumIndex="0" nLineNr="302" strCategory="REVISIONS S"/>
+<PROPSTRING nVersion="1" nIndex="95" strName="Blank" strValue="" strDesc="" nEnumIndex="-1" nLineNr="306" strCategory="Spacer"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

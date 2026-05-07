@@ -1,0 +1,25 @@
+D/CNC////
+/Assign Colours & hsbID to Soleplate.mcr/1.1/Mon Jan 17 10:50:26 2005//
+/Assign Grades to Timbers.mcr/1.1/Mon Jan 17 10:50:26 2005//
+/Attach Name of Soleplate Detail.mcr/1.1/Mon Jan 17 10:50:26 2005//
+/Attach Packers to Beams.mcr/1.1/Mon Jan 17 10:50:26 2005//
+/Attach Wall Information In Plan.mcr/1.3/Thu Apr 21 12:56:40 2005//
+/Century-CreateSoleplate(s).mcr/1.1/Wed Jan 04 13:33:40 2006//
+/Century-Lintel Packing.mcr/1.4/Wed Apr 27 10:18:20 2005//
+/Century-Place Vent.mcr/1.5/Wed Dec 20 15:54:10 2006//
+/Change Header ID Automatically.mcr/1.3/Thu Apr 21 12:56:40 2005//
+/Create Gable Corner.mcr/1.1/Mon Jan 17 10:50:26 2005//
+/Delete TSL from Elements.mcr/1.1/Thu Feb 10 13:40:17 2005//
+/ElemInfoInPlanInsert_Cen.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/ElemInfoInPlan_Cen.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/Input Text onto a Wall.mcr/1.1/Mon Mar 07 18:25:18 2005//
+/Layout_WallAngleBase.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/Place Header Information in Plan.mcr/1.2/Mon Feb 14 19:01:13 2005//
+/Place Manual 3 Stud Point Load.mcr/1.1/Thu Feb 10 13:40:18 2005//
+/Place TEXT onto a Wall.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/Place Vents.mcr/1.1/Thu Feb 10 13:40:18 2005//
+/Remove Jacks under Header.mcr/1.1/Thu Feb 10 13:40:18 2005//
+/Remove Soleplates on Generation.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/Set Beam Colour and ID.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/Show_HSB_ID.mcr/1.1/Mon Jan 17 10:50:27 2005//
+/elemtextModel.mcr/1.1/Mon Jan 17 10:50:27 2005//

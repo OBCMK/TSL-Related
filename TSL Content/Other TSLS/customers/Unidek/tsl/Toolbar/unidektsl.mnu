@@ -1,0 +1,14 @@
+***MENUGROUP=UNIDEKTSL
+
+***TOOLBARS
+**TB_TSLUNIDEK
+ID_TB_TSLUNIDEK   		[_Toolbar("Unidek-TSL", _Floating, _Show, 250, 120, 1)]    
+ID_TSL_MASTER           	[_Button("UN-Master", UN-Master.BMP, UN-Master.BMP)]^c^c(hsb_scriptinsert "UN-Master" 0)
+ID_TSLHD			[_Flyout("HD-panels", UN-Combine.BMP, UN-Combine.BMP, _OtherIcon, UNIDEKTSL.TB_HDPANELS)]
+
+//Flyouts
+**TB_HDPANELS
+ID_TB_HDPANELS			[_Toolbar("HD-Panels", _Floating, _Hide, 250, 320, 1)]
+ID_TSL_COMBINE			[_Button("Combine elements", UN-Combine.BMP, UN-Combine.BMP)]^c^c(hsb_scriptinsert "UN-CombineElements" 0)
+ID_TSL_DELCOMB			[_Button("Delete combination(s)", UN-DelComb.BMP, UN-DelComb.BMP)]^c^c(hsb_scriptinsert "UN-DeleteCombinations" 0)
+ID_TSL_WRITE2CSV		[_Button("Write to CSV-file", UN-Write2CSV.BMP, UN-Write2CSV.BMP)]^c^c(hsb_scriptinsert "UN-Write2CSV-file" 0)

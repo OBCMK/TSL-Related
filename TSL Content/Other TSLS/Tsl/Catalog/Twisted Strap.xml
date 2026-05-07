@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="6" strName="QTY of Fixings" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="230" strCategory="Fixings"/>
+<PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="238" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="" nEnumIndex="0" nLineNr="213" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Pick Simpson Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="218" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Pick USP Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="220" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Pick Simpson Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="223" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Pick USP Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="225" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Pick Other Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="227" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="235" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="243" strCategory="Display Notes &amp; Dimensions"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="6" strName="QTY of Fixings" lValue="5" strDesc="" nEnumIndex="-1" nLineNr="230" strCategory="Fixings"/>
+<PROPINT nVersion="1" nIndex="8" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="238" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Supply Loose" strDesc="" nEnumIndex="0" nLineNr="213" strCategory="Installation"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Pick Simpson Model" strValue="TS22" strDesc="" nEnumIndex="1" nLineNr="218" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Pick USP Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="220" strCategory="Hardware"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Pick Simpson Fixings" strValue="SDS25600" strDesc="" nEnumIndex="1" nLineNr="223" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Pick USP Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="225" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Pick Other Fixings" strValue="" strDesc="" nEnumIndex="0" nLineNr="227" strCategory="Fixings"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="235" strCategory="Display Notes &amp; Dimensions"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="243" strCategory="Display Notes &amp; Dimensions"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

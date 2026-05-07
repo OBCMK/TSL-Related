@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Insulate zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="141" />
+    <PROPINT nVersion="1" nIndex="1" strName="Attach Insulation to Zone" lValue="10" strDesc="" nEnumIndex="10" nLineNr="142" />
+    <PROPINT nVersion="1" nIndex="2" strName="Hatch Color" lValue="51" strDesc="" nEnumIndex="-1" nLineNr="177" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Insulation Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insulation Material" strValue="Insulation" strDesc="" nEnumIndex="-1" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Insulation Name " strValue="" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Insulation Material " strValue="Insulation" strDesc="" nEnumIndex="-1" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Fillter by Wall Code" strValue="EA;EB;" strDesc="Please set the wall codes that you want to Insulate, use ; to insert more than one code" nEnumIndex="-1" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Display Hatch Pattern" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="174" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Hatch Pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Show Only In Disp Rep Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="181" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Insulation Thickness" dValue="89" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="146" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Insulation Width" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Insulation Height" dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="148" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Insulation Thickness for Connections" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="152" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Insulation Width " dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="153" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Insulation Height " dValue="8000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="154" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Tolerance width" dValue="0" nUnitType="0" strDesc="Decrease overall width of all insulation sheets" nEnumIndex="-1" nLineNr="156" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Tolerance height" dValue="0" nUnitType="0" strDesc="Decrease overall height of all insulation sheets" nEnumIndex="-1" nLineNr="159" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Minimal width/height" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="162" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Minimal Thickness" dValue="20" nUnitType="0" strDesc="Any Insulation Sheet smaler that this value wont be created" nEnumIndex="-1" nLineNr="165" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Hatch Scale" dValue="7.5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="176" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Max Insulation Height" dValue="0" nUnitType="0" strDesc="If the value is set to 0 then it will go full height" nEnumIndex="-1" nLineNr="168" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

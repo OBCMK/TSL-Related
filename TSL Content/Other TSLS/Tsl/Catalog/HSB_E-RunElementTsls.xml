@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="File name" strValue="" strDesc="Set the file name from the xml file that will be taken to get the tsls with there executekey, the file needs to be in _kPathHsbCompany + \Tsl\Settings\RunElementTsls" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

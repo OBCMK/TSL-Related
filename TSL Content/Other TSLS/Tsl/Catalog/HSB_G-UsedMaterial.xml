@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Color groups" lValue="1" strDesc="     Color groups" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="-1" strDesc="     Color content" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Color lines" lValue="-1" strDesc="     Color lines" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Selection method" strValue="Manually (cross-select" strDesc="     Selection method" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filters" strValue="" strDesc="Filters" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Filter mode" strValue="Exlude" strDesc="     Filter mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Case sensitive" strValue="No" strDesc="     Case sensitive" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Name" strValue="" strDesc="     Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Beamcode" strValue="" strDesc="     Beamcode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Material" strValue="" strDesc="     Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Label" strValue="" strDesc="     Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Hsb ID" strValue="" strDesc="     Hsb ID" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Zone" strValue="" strDesc="     Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Style" strValue="" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Dimension style groups" strValue="Entekra Design" strDesc="     Dimension style groups" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Dimension style content" strValue="Entekra Design" strDesc="     Dimension style content" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Color groups" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Color lines" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Selection method" strValue="Manually (cross-select" strDesc="" nEnumIndex="0" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Filters" strValue="" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Filter mode" strValue="Exlude" strDesc="" nEnumIndex="1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Case sensitive" strValue="No" strDesc="" nEnumIndex="1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Hsb ID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Zone" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Dimension style groups" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Dimension style content" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="57" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

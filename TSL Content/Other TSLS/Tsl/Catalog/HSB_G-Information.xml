@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Token index" lValue="0" strDesc="     Token index" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="     Zone index" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Precision" lValue="2" strDesc="     Precision" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Filter type" strValue="Include" strDesc="     Filter type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Filter beams with beamcode" strValue="" strDesc="     Filter beams with beamcode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams and sheets with name" strValue="" strDesc="     Filter beams and sheets with name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Filter beams and sheets with label" strValue="" strDesc="     Filter beams and sheets with label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with material" strValue="" strDesc="     Filter beams and sheets with material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="     Filter beams and sheets with hsbID" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="     Filter zones" strValue="" strDesc="     Filter zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Information to display" strValue="" strDesc="Information to display" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Show" strValue="Project number/Element number" strDesc="     Show" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Prefix" strValue="" strDesc="     Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Postfix" strValue="" strDesc="     Postfix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="     Custom Property" strValue="" strDesc="     Custom Property" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Token" strValue=";" strDesc="     Token" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Name tsl instance" strValue="" strDesc="     Name tsl instance" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Presentation" strValue="" strDesc="Presentation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="Shopdrawing BOM" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Rotation" dValue="0" nUnitType="4" strDesc="     Rotation" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Token index" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Zone index" lValue="0" strDesc="" nEnumIndex="0" nLineNr="120" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Precision" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="123" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Textheight" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="128" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Rotation" dValue="0" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="142" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Information to display" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Show" strValue="Number" strDesc="" nEnumIndex="0" nLineNr="111" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="112" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Postfix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Token" strValue=";" strDesc="" nEnumIndex="-1" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Presentation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="125" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="127" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Name tsl instance" strValue="" strDesc="" nEnumIndex="-1" nLineNr="122" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Filter type" strValue="Include" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams and sheets with name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="     Custom Property" strValue="" strDesc="Specify a custom property e.g. @(Material) or @(PropertySet.Property)" nEnumIndex="-1" nLineNr="114" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

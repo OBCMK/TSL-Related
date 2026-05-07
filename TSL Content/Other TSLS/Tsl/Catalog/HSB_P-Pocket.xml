@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Gap at the side" dValue="1" nUnitType="0" strDesc="Sets the gap which will be applied on each side." nEnumIndex="-1" nLineNr="25" strCategory="General settings"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Gap at the bottom" dValue="1" nUnitType="0" strDesc="Sets the gap which will be applied on bottom." nEnumIndex="-1" nLineNr="28" strCategory="General settings"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

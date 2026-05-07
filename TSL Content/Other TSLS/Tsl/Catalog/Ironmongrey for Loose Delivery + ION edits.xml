@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="FAS Framing Anchor" strDesc="" nEnumIndex="2" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design - 2.5in" strDesc="" nEnumIndex="12" nLineNr="25" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Select Item" strValue="38mm Truss Clip" strDesc="" nEnumIndex="0" nLineNr="22" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="25" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

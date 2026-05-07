@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Exporter group" strValue="" strDesc="Select the group that needs to be exported. If empty the single export is used" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Single export" strValue="" strDesc="Select the single export that needs to be exported. If empty the group export is used" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Delivery name" strValue="cB" strDesc="Sets the delivery name" nEnumIndex="-1" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Description name" strValue="Group WhateverB" strDesc="Sets the delivery description" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use unique elements" strValue="Yes" strDesc="If this is set to no, the replicated elements are checked. If set to no, or not set, the selected elements are exported" nEnumIndex="1" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Export" strValue="No" strDesc="If this is set to no, the exporter will not run, only the delivery is created" nEnumIndex="0" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Dimension style" strValue="Entekra Design" strDesc="Sets the dimension style for the content that is displayed" nEnumIndex="2" nLineNr="0" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

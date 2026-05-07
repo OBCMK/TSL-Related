@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.faul</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset between panels" dValue="91440" nUnitType="0" strDesc="Offset between panels" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="177.8" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Entekra Design" strDesc="Dimension Style" nEnumIndex="3" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset between panels" dValue="91440" nUnitType="0" strDesc="Offset between panels" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="177.8" nUnitType="0" strDesc="Text Height" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="29" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset between panels" dValue="4000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="-25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.muldrew</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Zone" lValue="1" strDesc="     Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Colour" lValue="-1" strDesc="     Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Default name color" lValue="-1" strDesc="     Default name color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="     Filter other element color" lValue="30" strDesc="     Filter other element color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="     Filter this element color" lValue="1" strDesc="     Filter this element color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="     Merge sheets" strValue="Yes" strDesc="     Merge sheets" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Filter" strValue="" strDesc="Filter" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams with beamcode" strValue="" strDesc="     Filter beams with beamcode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Filter beams and sheets with label" strValue="" strDesc="     Filter beams and sheets with label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with material" strValue="" strDesc="     Filter beams and sheets with material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="     Filter beams and sheets with hsbID" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="     Filter zones" strValue="0" strDesc="     Filter zones" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Object" strValue="" strDesc="Dimension Object" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="     Object" strValue="Openings in sheet" strDesc="     Object" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Positioning" strValue="" strDesc="Positioning" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Position" strValue="Vertical right" strDesc="     Position" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Dimension per opening" strValue="Yes" strDesc="     Dimension per opening" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Offset in paperspace units" strValue="Yes" strDesc="     Offset in paperspace units" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="Shopdrawing TSL" strDesc="     Dimension style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Name and description" strValue="" strDesc="Name and description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style name" strValue="Shopdrawing TSL" strDesc="     Dimension style name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Extra description" strValue="" strDesc="     Extra description" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Merge sheets with gap" dValue="10" nUnitType="0" strDesc="     Merge sheets with gap" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset" dValue="-3.81" nUnitType="0" strDesc="     Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="85" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPINT nVersion="1" nIndex="3" strName="     Filter other element color" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPINT nVersion="1" nIndex="4" strName="     Filter this element color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset" dValue="6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Merge sheets with gap" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="52" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="66" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="     Position" strValue="Horizontal top" strDesc="" nEnumIndex="0" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Offset in paperspace units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style name" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Dimension per opening" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="     Object" strValue="Openings in sheet" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="     Merge sheets" strValue="No" strDesc="" nEnumIndex="0" nLineNr="51" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

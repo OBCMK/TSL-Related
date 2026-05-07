@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>EDGE</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="10" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="1.016" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Vertical" strDesc="" nEnumIndex="1" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="Parallel" strDesc="" nEnumIndex="1" nLineNr="27" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ian.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="10" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="None" strDesc="" nEnumIndex="0" nLineNr="27" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="10" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="6.35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Vertical" strDesc="" nEnumIndex="1" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="Parallel" strDesc="" nEnumIndex="1" nLineNr="27" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_cavansuite</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="5" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Shopdrawing BOM" strDesc="Dimension Style" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="Side of delta dimensioning" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="Parallel" strDesc="Delta text direction" nEnumIndex="1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="6.35" nUnitType="0" strDesc="Offset From Element" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_rebecca.rainey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="Zone index" nEnumIndex="5" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Shopdrawing BOM" strDesc="Dimension Style" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="Side of delta dimensioning" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="Parallel" strDesc="Delta text direction" nEnumIndex="1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="6.35" nUnitType="0" strDesc="Offset From Element" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="10" />
+    <PROPINT nVersion="1" nIndex="1" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Side of delta dimensioning" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="None" strDesc="" nEnumIndex="0" nLineNr="27" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset From Element" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>HTT5</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="187" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="192" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="200" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="205" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="212" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="172" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HTT5" strDesc="Defines the model" nEnumIndex="0" nLineNr="358" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="217" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="223" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HTT22</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="187" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="192" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="200" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="205" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="212" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="172" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HTT22" strDesc="Defines the model" nEnumIndex="1" nLineNr="358" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="217" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="223" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD140M12G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD140M12G" strDesc="Defines the model" nEnumIndex="0" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD240M12G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD240M12G" strDesc="Defines the model" nEnumIndex="1" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD280M12G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD280M12G" strDesc="Defines the model" nEnumIndex="2" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD340M12G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD340M12G" strDesc="Defines the model" nEnumIndex="3" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD400M16G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD400M16G" strDesc="Defines the model" nEnumIndex="4" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD420M16G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD420M16G" strDesc="Defines the model" nEnumIndex="5" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD420M20G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD420M20G" strDesc="Defines the model" nEnumIndex="6" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>HD480M20G</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Axis Offset" dValue="0" nUnitType="0" strDesc="Defines the Z-Offset to the base location" nEnumIndex="-1" nLineNr="396" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Inter Distance" dValue="0" nUnitType="0" strDesc="Creates two anchors if the value is greater than the anchor width." nEnumIndex="-1" nLineNr="401" strCategory="Alignment"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Depth" dValue="0" nUnitType="0" strDesc="Specifies the milling depth" nEnumIndex="-1" nLineNr="409" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Gap" dValue="0" nUnitType="0" strDesc="Specifies the gap of the milling in length and width" nEnumIndex="-1" nLineNr="414" strCategory="Tooling"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height" dValue="625" nUnitType="0" strDesc="Defines the height of optional mounting sheets." nEnumIndex="-1" nLineNr="421" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Family" strValue="AH" strDesc="Defines the Family" nEnumIndex="1" nLineNr="381" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Model" strValue="HD480M20G" strDesc="Defines the model" nEnumIndex="7" nLineNr="623" strCategory="Model"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Coverage" strValue="" strDesc="Defines the coverage of optional mounting sheets. Separate multiple entries by a semicolon. (&apos;;&apos;)The list is counted from inside to outside, skip zones by typing a zero." nEnumIndex="-1" nLineNr="426" strCategory="Mounting Sheet"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Face" strValue="Icon Side" strDesc="Defines the side of the mounting sheet if the fastener is attached to the inside of the element (option left/right)" nEnumIndex="0" nLineNr="432" strCategory="Mounting Sheet"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

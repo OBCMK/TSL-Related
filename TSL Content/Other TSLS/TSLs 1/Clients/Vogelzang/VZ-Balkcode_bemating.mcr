@@ -1,0 +1,660 @@
+#Version 7
+#BeginDescription
+Versie 1.12 (26-04-04) as@hsb-cad.com
+Udate text alignment & update 'panlat' dimensioning
+Versie 1.11 (03-04-04) as@hsb-cad.com
+Offset text. (direction of dimline)
+Versie 1.10 (03-03-04) as@hsb-cad.com
+Panlat bematen update.
+Versie 1.09 (26-02-04) as@hsb-cad.com
+Panlat bematen
+Versie 1.08 (26-02-04) as@hsb-cad.com
+Tekst niet laten zien als de lengte v/d maatlijn 0 is.
+Versie 1.07 (26-02-04) as@hsb-cad.com
+Afstand tot aan element als property
+Versie 1.06 (24-02-04) as@hsb-cad.com
+Maatvoering muurplaat afsteunregel aanpassen
+Versie 1.05 (23-02-04) as@hsb-cad.com
+Maatvoering ruiter toevoegen.
+Versie 1.04 (20-02-04) as@hsb-cad.com
+Naam bij maatlijn geplaatst. Dialoog tijdens invoegen.
+Versie 1.03 (20-02-04) as@hsb-cad.com
+Gootkloseindregel (Beamcode = N) dimensioning optimized.
+Versie 1.02 (18-02-04) as@hsb-cad.com
+namen ipv balkcodes in pulldown menu
+versie 1.01 (16-02-04)
+aangepast door EZ
+
+
+
+
+
+
+
+
+
+
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#MajorVersion 0
+#MinorVersion 0
+#KeyWords 
+#BeginContents
+
+Unit(1,"mm"); // script uses mm
+
+PropDouble dDimOff(0,U(300),T("Distance dimensionline"));
+PropDouble dTextOff(1,U(0),T("Distance text"));
+
+String arBmNames[] = {
+      "Onderkant element", 
+      "Bovenkant element",
+	"Eindregel", // BeamCode (BC) = A
+	"Afsteunregel knieschot", // BC = B
+	"Onderslagregel", //BC = C
+	"Afsteunregel muurplaat", //BC = F
+	"Ruiter", //BC = M
+      "Gootklos eindregel",
+      "Panlat"  //BC = NULL
+};
+String arBmCodes[] = {
+      "ElemO",
+      "ElemB",
+	"A",
+	"B",
+	"C",
+	"F",
+	"M",
+      "N",
+      "Panlat"
+};
+// Start of dimensioning
+PropString bmCodeStart(0,arBmNames,T("Start bemating bij:"),2);//A = default
+String strBCStart = arBmCodes[arBmNames.find(bmCodeStart,0)];
+// End of dimensioning
+PropString bmCodeEnd(1,arBmNames,T("Eindig beamting bij:"),5);//F= default
+String strBCEnd = arBmCodes[arBmNames.find(bmCodeEnd,3)];
+
+
+String arStrSide[] = {T("Right"),T("Left")};
+int arNSide[] = {_kRight,_kLeft};
+PropString strSideStart(2,arStrSide,T("Plaats bemating start"),0);//Right= default
+int nSideStart = arNSide[arStrSide.find(strSideStart,1)];
+PropString strSideEnd(3,arStrSide,T("Plaats bemating eind"),1);//Left= default
+int nSideEnd = arNSide[arStrSide.find(strSideEnd,1)];
+
+if (_bOnInsert) {
+  
+  // _Pt0 = getPoint(); // select point
+  Viewport vp = getViewport("Select a viewport."); 
+  _Viewport.append(vp);
+
+  showDialog();
+  return;
+
+}
+
+
+// set the diameter of the 3 circles, shown during dragging
+setMarbleDiameter(U(4));
+
+Display dp(1); // use color red
+dp.dimStyle("bema layout"); // dimstyle was adjusted for display in paper space, sets textHeight
+
+//if (_bOnDebug) {
+// draw the scriptname at insert point
+//dp.draw(scriptName() ,_Pt0,_XW,_YW,1,1);
+//}
+
+// do something for the last appended viewport only
+if (_Viewport.length()==0) return; // _Viewport array has some elements
+Viewport vp = _Viewport[_Viewport.length()-1]; // take last element of array
+_Viewport[0] = vp; // make sure the connection to the first one is lost
+
+// check if the viewport has hsb data
+if (!vp.element().bIsValid()) return;
+
+CoordSys ms2ps = vp.coordSys();
+CoordSys ps2ms = ms2ps; ps2ms.invert(); // take the inverse of ms2ps
+Element el = vp.element();
+int nZoneIndex = vp.activeZoneIndex();
+
+
+Point3d ptDim = el.ptOrg() - (el.dBeamWidth()+dDimOff)*el.vecZ();
+ptDim.transformBy(ms2ps);
+DimLine lnPs; // dimline in PS (Paper Space)
+Vector3d vecDimDir; 
+lnPs = DimLine(ptDim, _YW, -_XW );
+vecDimDir = _YW;
+ 
+DimLine lnMs = lnPs; lnMs.transformBy(ps2ms); // dimline in MS (Model Space)
+Vector3d vecDDMs = vecDimDir; vecDDMs.transformBy(ps2ms);
+
+Point3d pntsMs[0]; // define array of points in MS
+
+
+GenBeam arGBms[] = el.genBeam(); // collect beams and sheeting.
+Beam arBms[] = el.beam(); // collect all beams
+Sheet arShs4[] = el.sheet(4);
+Sheet arShs5[] = el.sheet(5);
+Sheet arShs6[] = el.sheet(-1);
+if(_bOnDebug){
+  for(int i=0;i<arBms.length();i++){
+    Body bd = arBms[i].realBody();
+    bd.transformBy(ms2ps);
+    dp.color(32);
+    dp.draw(bd);
+  }
+  for(int i=0;i<arShs4.length();i++){
+    Body bdSh4 = arShs4[i].realBody();
+    bdSh4.transformBy(ms2ps);
+    dp.color(40);
+    dp.draw(bdSh4);
+  }
+  for(int i=0;i<arShs5.length();i++){
+    Body bdSh5 = arShs5[i].realBody();
+    bdSh5.transformBy(ms2ps);
+    dp.color(52);
+    dp.draw(bdSh5);
+  }
+  for(int i=0;i<arShs6.length();i++){
+    Body bdSh6 = arShs6[i].realBody();
+    bdSh6.transformBy(ms2ps);
+    dp.color(96);
+    dp.draw(bdSh6);
+  }
+  dp.color(1);
+}
+Beam arBmsDimStart[0];
+Beam arBmsDimEnd[0];
+Beam arBmsPerp[0];
+arBmsPerp.append( vecDDMs.filterBeamsPerpendicularSort(arBms) );
+Beam arBmsPar[0];
+arBmsPar.append( vecDDMs.filterBeamsParallel(arBms) );
+
+
+
+//Find the extreme points in the element-X direction.
+Point3d ptMinVerBmsX;
+Point3d ptMaxVerBmsX;
+double dMinVerBmsX;
+double dMaxVerBmsX;
+
+int nMinMaxSet = FALSE;
+double dDist;
+
+Body body;
+for(int i=0;i<arBmsPar.length();i++){
+  body = arBmsPar[i].realBody();
+  Point3d arPtsX[] = body.extremeVertices(arBmsPar[i].vecX());
+  for(int i=0;i<arPtsX.length();i++){
+    dDist = arBmsPar[i].vecX().dotProduct(arPtsX[i] - el.ptOrg());
+    if(!nMinMaxSet){
+      nMinMaxSet = TRUE;
+      dMinVerBmsX = dDist;
+      dMaxVerBmsX = dDist;
+      ptMinVerBmsX = arPtsX[i];
+      ptMaxVerBmsX = arPtsX[i];
+    }
+    else{
+      if(dDist<dMinVerBmsX){
+        dMinVerBmsX = dDist;
+        ptMinVerBmsX = arPtsX[i];
+      }
+      else if(dDist>dMaxVerBmsX){
+        dMaxVerBmsX = dDist;
+        ptMaxVerBmsX = arPtsX[i];
+      }
+      else{
+      }
+    }
+  }
+}
+//Find the extreme points in the element-Y direction.
+
+
+Point3d ptMinGenBmsY;
+Point3d ptMaxGenBmsY;
+double dMinGenBmsY;
+double dMaxGenBmsY;
+nMinMaxSet = FALSE;
+
+Point3d arPtsY[0];
+for(int i=0;i<arGBms.length();i++){
+  body = arGBms[i].realBody();
+  Point3d arPtsY[] = body.extremeVertices(el.vecY());
+  for(int i=0;i<arPtsY.length();i++){
+
+    dDist = el.vecY().dotProduct(arPtsY[i] - el.ptOrg());
+    if(!nMinMaxSet){
+      nMinMaxSet = TRUE;
+      dMinGenBmsY = dDist;
+      dMaxGenBmsY = dDist;
+      ptMinGenBmsY = arPtsY[i];
+      ptMaxGenBmsY = arPtsY[i];
+    }
+    else{
+      if(dDist<dMinGenBmsY){
+        dMinGenBmsY = dDist;
+        ptMinGenBmsY = arPtsY[i];
+      }
+      else if(dDist>dMaxGenBmsY){
+        dMaxGenBmsY = dDist;
+        ptMaxGenBmsY = arPtsY[i];
+      }
+      else{
+      }
+    }
+  }
+}
+
+if(strBCStart == "F"){
+  for (int i=0; i<arBmsPerp.length(); i++) {
+    if (arBmsPerp[i].beamCode().token(0)==strBCStart) {
+      Body bdBmF = arBmsPerp[i].realBody();
+      Point3d arPtsBmF[] = bdBmF.allVertices();
+      Point3d pntsMinY[0];
+      Point3d ptMinYMinZ;
+      Point3d ptMinYMaxZ;
+      double dMinBmF;
+      int nMinSet = FALSE;
+      for(int j=0;j<arPtsBmF.length();j++){
+        dDist = arBmsPerp[i].vecY().dotProduct(arPtsBmF[j]-arBmsPerp[i].ptCen());
+        if(!nMinSet){
+          nMinSet = TRUE;
+          dMinBmF = dDist;
+          pntsMinY.append(arPtsBmF[j]);
+        }
+        else{
+          if( (dDist-dMinBmF)<-0.05 ){
+            dMinBmF = dDist;
+            pntsMinY.setLength(0);
+            pntsMinY.append(arPtsBmF[j]);
+          }
+          else if( (dDist - dMinBmF)<=0.05 && (dDist - dMinBmF)>=-0.05 ){
+            pntsMinY.append(arPtsBmF[j]);
+          }
+          else{
+          }
+        }
+      }
+      double dMinZ;
+      double dMaxZ;
+      int nMinMaxSet = FALSE;
+      for(int k=0;k<pntsMinY.length();k++){
+        dDist = arBmsPerp[i].vecZ().dotProduct(pntsMinY[k]-arBmsPerp[i].ptCen());
+        if(!nMinMaxSet){
+          nMinMaxSet = TRUE;
+          dMinZ = dDist;
+          dMaxZ = dDist;
+          ptMinYMinZ = pntsMinY[k];
+          ptMinYMaxZ = pntsMinY[k];
+        }
+        else{
+          if( (dDist - dMinZ)<-0.05 ){
+            dMinZ = dDist;
+            ptMinYMinZ = pntsMinY[k];
+          }
+          else if( (dDist - dMaxZ)>0.05 ){
+            dMaxZ = dDist;
+            ptMinYMaxZ = pntsMinY[k];
+          }
+          else{
+          }
+        }
+      }
+      //pline.transformBy(ms2ps);pline.vis(1);
+      if(nSideStart == _kLeft){
+        pntsMs.append(ptMinYMinZ);
+      }
+      if(nSideStart == _kRight){
+        pntsMs.append(ptMinYMaxZ);
+      }
+    }
+  }
+} 
+else if(strBCStart == "ElemO"){
+  pntsMs.append(ptMinGenBmsY);
+}
+else if(strBCStart == "ElemB"){
+  pntsMs.append(ptMaxGenBmsY);
+}
+else if(strBCStart =="Panlat"){
+  Beam bmA;
+  for(int i=0;i<arBmsPerp.length();i++) {
+    if (arBmsPerp[i].beamCode().token(0)=="A"){
+      bmA = arBmsPerp[i]; 
+      break;
+    }
+  }
+  Sheet shDim;
+  double dMinSh;
+  int nSheetSet = FALSE;
+  for(int i=0;i<arShs5.length();i++){
+    dDist = el.vecY().dotProduct(arShs5[i].ptCen() - bmA.ptCen());
+    if(!nSheetSet){
+      nSheetSet = TRUE;
+      dMinSh = dDist;
+      shDim = arShs5[i];
+    }
+    else{
+      if(dDist<dMinSh && dDist>0){
+        dMinSh = dDist;
+        shDim = arShs5[i];
+      }
+    }
+  }
+  pntsMs.append(shDim.dimPoints(lnMs, nSideStart));
+}
+else{
+  for (int i=0; i<arBmsPerp.length(); i++) {
+    if (arBmsPerp[i].beamCode().token(0)==strBCStart)  {
+      arBmsDimStart.append(arBmsPerp[i]);
+      pntsMs.append(lnMs.collectDimPoints(arBmsDimStart,nSideStart));
+    }
+  }
+}
+
+if(strBCEnd == "F"){
+  for (int i=0; i<arBmsPerp.length(); i++) {
+    if (arBmsPerp[i].beamCode().token(0)==strBCEnd) {
+      Body bdBmF = arBmsPerp[i].realBody();
+      Point3d arPtsBmF[] = bdBmF.allVertices();
+      Point3d pntsMinY[0];
+      Point3d ptMinYMinZ;
+      Point3d ptMinYMaxZ;
+      double dMinBmF;
+      int nMinSet = FALSE;
+      for(int j=0;j<arPtsBmF.length();j++){
+        dDist = arBmsPerp[i].vecY().dotProduct(arPtsBmF[j]-arBmsPerp[i].ptCen());
+        if(!nMinSet){
+          nMinSet = TRUE;
+          dMinBmF = dDist;
+          pntsMinY.append(arPtsBmF[j]);
+        }
+        else{
+          if( (dDist-dMinBmF)<-0.05 ){
+            dMinBmF = dDist;
+            pntsMinY.setLength(0);
+            pntsMinY.append(arPtsBmF[j]);
+          }
+          else if( (dDist - dMinBmF)<=0.05 && (dDist - dMinBmF)>=-0.05 ){
+            pntsMinY.append(arPtsBmF[j]);
+          }
+          else{
+          }
+        }
+      }
+      double dMinZ;
+      double dMaxZ;
+      int nMinMaxSet = FALSE;
+      for(int k=0;k<pntsMinY.length();k++){
+        dDist = arBmsPerp[i].vecZ().dotProduct(pntsMinY[k]-arBmsPerp[i].ptCen());
+        if(!nMinMaxSet){
+          nMinMaxSet = TRUE;
+          dMinZ = dDist;
+          dMaxZ = dDist;
+          ptMinYMinZ = pntsMinY[k];
+          ptMinYMaxZ = pntsMinY[k];
+        }
+        else{
+          if( (dDist - dMinZ)<-0.05 ){
+            dMinZ = dDist;
+            ptMinYMinZ = pntsMinY[k];
+          }
+          else if( (dDist - dMaxZ)>0.05 ){
+            dMaxZ = dDist;
+            ptMinYMaxZ = pntsMinY[k];
+          }
+          else{
+          }
+        }
+      }
+      if(nSideEnd == _kLeft){
+        pntsMs.append(ptMinYMinZ);
+      }
+      if(nSideEnd == _kRight){
+        pntsMs.append(ptMinYMaxZ);
+      }
+    }
+  }
+}
+else if(strBCEnd == "M"){
+  pntsMs.append(ptMaxVerBmsX);
+}
+else if(strBCEnd == "N"){
+  pntsMs.append(ptMinVerBmsX);
+}
+else if(strBCEnd == "ElemO"){
+  pntsMs.append(ptMinGenBmsY);
+}
+else if(strBCEnd == "ElemB"){
+  pntsMs.append(ptMaxGenBmsY);
+}
+else if(strBCEnd =="Panlat"){
+  Beam bmA;
+  for(int i=0;i<arBmsPerp.length();i++) {
+    if (arBmsPerp[i].beamCode().token(0)=="A"){
+      bmA = arBmsPerp[i]; 
+      break;
+    }
+  }
+  Sheet shDim;
+  double dMinSh;
+  int nSheetSet = FALSE;
+  for(int i=0;i<arShs5.length();i++){
+    dDist = el.vecY().dotProduct(arShs5[i].ptCen() - bmA.ptCen());
+    if(!nSheetSet){
+      nSheetSet = TRUE;
+      dMinSh = dDist;
+      shDim = arShs5[i];
+    }
+    else{
+      if(dDist<dMinSh && dDist>0){
+        dMinSh = dDist;
+        shDim = arShs5[i];
+      }
+    }
+  }
+  pntsMs.append(shDim.dimPoints(lnMs, nSideEnd));
+}
+else{
+  for (int i=0; i<arBmsPerp.length(); i++) {
+    if (arBmsPerp[i].beamCode().token(0)==strBCEnd)  {
+      arBmsDimEnd.append(arBmsPerp[i]);
+      pntsMs.append(lnMs.collectDimPoints(arBmsDimEnd,nSideEnd));
+    }
+  }
+}
+
+Dim dim(lnMs,pntsMs,"<>","<>",_kDimDelta); // def in MS
+dim.transformBy(ms2ps); // transfrom the dim from MS to PS
+dp.draw(dim); 
+
+//place text at bottom of dimline
+ptDim.transformBy(ps2ms);
+Point3d ptTxt =	ptMinGenBmsY  +
+					el.vecZ()*el.vecZ().dotProduct(ptDim - ptMinGenBmsY) -
+					dTextOff*el.vecY();
+ptTxt.transformBy(ms2ps);
+if( (pntsMs[0]-pntsMs[pntsMs.length()-1]).length()>0 ){
+  dp.draw(bmCodeEnd,ptTxt,_YW,-_XW,-1,0);
+}
+
+
+
+
+
+
+
+
+
+#End
+#BeginThumbnail
+M_]C_X``02D9)1@`!`0```0`!``#__@`N26YT96PH4BD@2E!%1R!,:6)R87)Y
+M+"!V97)S:6]N(%LQ+C4Q+C$R+C0T70#_VP!#`%`W/$8\,E!&049:55!?>,B"
+M>&YN>/6ON9'(________________________________________________
+M____VP!#`55:6GAI>.N"@NO_____________________________________
+M____________________________________Q`&B```!!0$!`0$!`0``````
+M`````0(#!`4&!P@)"@L0``(!`P,"!`,%!00$```!?0$"`P`$$042(3%!!A-1
+M80<B<10R@9&A""-"L<$54M'P)#-B<H()"A87&!D:)28G*"DJ-#4V-S@Y.D-$
+M149'2$E*4U155E=865IC9&5F9VAI:G-T=79W>'EZ@X2%AH>(B8J2DY25EI>8
+MF9JBHZ2EIJ>HJ:JRL[2UMK>XN;K"P\3%QL?(R<K2T]35UM?8V=KAXN/DY>;G
+MZ.GJ\?+S]/7V]_CY^@$``P$!`0$!`0$!`0````````$"`P0%!@<("0H+$0`"
+M`0($!`,$!P4$!``!`G<``0(#$00%(3$&$D%1!V%Q$R(R@0@40I&AL<$)(S-2
+M\!5B<M$*%B0TX27Q%Q@9&B8G*"DJ-38W.#DZ0T1%1D=(24I35%565UA96F-D
+M969G:&EJ<W1U=G=X>7J"@X2%AH>(B8J2DY25EI>8F9JBHZ2EIJ>HJ:JRL[2U
+MMK>XN;K"P\3%QL?(R<K2T]35UM?8V=KBX^3EYN?HZ>KR\_3U]O?X^?K_P``1
+M"`&3`6@#`1$``A$!`Q$!_]H`#`,!``(1`Q$`/P"XW3\10-"T""@`H`*`"@`H
+M`*`$;[I^E*6S&MQ*R`8O0_4_SIC%H`*`"@`H`*`"@`H`*`"@`H`9)_!]?Z&F
+MB9;#H?X_][^@JT)$M,84`%`!0`4`%`!0`4`%`!0`4`%`!0`4`%`!0`4`%`!0
+M`4`%`!0`C=/Q%`T+0(*`"@`H`*`"@`H`1ONGZ4I;,:W$K(!B]#]3_.F,6@`H
+M`*`"@`H`*`"@`H`*`"@!DG\'U_H::)EL.A_C_P![^@JT)$M,84`%`!0`4`%`
+M!0`4`%`!0`4`%`!0`4`%`!0`4`%`!0`4`%`!0`C=/Q%`T+0(*`"@`H`*`"@`
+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
+86D5T^_\`0?3)"@`H`*`"@`H`*`"@`/_9
+`
+
+
+#End

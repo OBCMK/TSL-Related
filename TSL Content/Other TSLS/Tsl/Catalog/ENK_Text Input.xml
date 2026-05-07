@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="7" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Text height" dValue="114.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Text Line 1" strValue="" strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Text Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Text Line 3" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Text Line 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Text Line 5" strValue="" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="8" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="7" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Text height" dValue="114.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Text Line 1" strValue="Text Line1" strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Text Line 2" strValue="Text Line 2" strDesc="" nEnumIndex="-1" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Text Line 3" strValue="Text Line 3" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Text Line 4" strValue="Text Line 4" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Text Line 5" strValue="Text Line 5" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="8" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

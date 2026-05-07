@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>ATD Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Wall 1 Codes" strValue="EA;EB;EC;ED;EF;EG;EH;PA;PB;PC;PD;" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Zones to Remove for Wall 1" strValue="6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall 2 Codes" strValue="LA;LC;LE;LG;LM;NA;NB;NC;ND;NE" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zones to Remove for  Wall 2" strValue="1;6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Wall 3 Codes" strValue="LB;LD;LF;LH;LI;LJ;LN;LK;" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Zones to Remove for  Wall 3" strValue="2;6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Wall 4 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Zones to Remove for  Wall 4" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Wall 1 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Zones to Remove for Wall 1" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall 2 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zones to Remove for  Wall 2" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Wall 3 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Zones to Remove for  Wall 3" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Wall 4 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Zones to Remove for  Wall 4" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Wall 1 Codes" strValue="EA;EB;EC;ED;EF;EG;EH;PA;PB" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Zones to Remove for Wall 1" strValue="6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall 2 Codes" strValue="LA;LC;LE;LG;NA;NB;NC;ND" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zones to Remove for  Wall 2" strValue="1;6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Wall 3 Codes" strValue="LB;LD;LF;LH;LI" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Zones to Remove for  Wall 3" strValue="2;6" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Wall 4 Codes" strValue="" strDesc="Please type the Wall codes to use seperated by ;" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Zones to Remove for  Wall 4" strValue="" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

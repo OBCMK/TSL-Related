@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hanger Color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Execution Mode" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="General notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Web Stiffener" strValue="No" strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Backer Block" strValue="None" strDesc="" nEnumIndex="0" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Manufacturer" strValue="Simpson" strDesc="" nEnumIndex="0" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Shop Installed" strValue="No" strDesc="" nEnumIndex="0" nLineNr="115" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hanger Color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Posnum" dValue="-1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Execution Mode" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="General notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Web Stiffener" strValue="No" strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Backer Block" strValue="None" strDesc="" nEnumIndex="0" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Manufacturer" strValue="USP" strDesc="" nEnumIndex="1" nLineNr="44" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Shop Installed" strValue="No" strDesc="" nEnumIndex="0" nLineNr="115" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

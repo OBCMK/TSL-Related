@@ -1,0 +1,1631 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hsb_Map>
+<lst nm="SheetConfiguration[]">
+<str nm="Name" vl="Default"/>
+<str nm="Filter" vl="_Default"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="SheetConfiguration">
+<dbl nm="MinimumThickness" ut="L" vl="10"/>
+<dbl nm="MaximumThickness" ut="L" vl="13"/>
+<dbl nm="SpacingEdge" ut="L" vl="152.4"/>
+<dbl nm="SpacingCenter" ut="L" vl="304.8"/>
+<dbl nm="LoadBearingSpacingEdge" ut="L" vl="152.4"/>
+<dbl nm="LoadBearingSpacingCenter" ut="L" vl="304.8"/>
+<dbl nm="MinimumSpacing" ut="L" vl="100"/>
+<dbl nm="OffsetFromBeamEnd" ut="L" vl="19.05"/>
+<dbl nm="MinimumNailLineLength" ut="L" vl="25.4"/>
+<int nm="ToolIndex" vl="10"/>
+<str nm="Nailtype" vl="0.148x3in Nails or See Shear Wall Spec"/>
+</lst>
+<lst nm="SheetConfiguration">
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="10"/>
+<dbl nm="SpacingEdge" ut="L" vl="152.4"/>
+<dbl nm="SpacingCenter" ut="L" vl="304.8"/>
+<dbl nm="LoadBearingSpacingEdge" ut="L" vl="152.4"/>
+<dbl nm="LoadBearingSpacingCenter" ut="L" vl="304.8"/>
+<dbl nm="MinimumSpacing" ut="L" vl="100"/>
+<dbl nm="OffsetFromBeamEnd" ut="L" vl="19.05"/>
+<dbl nm="MinimumNailLineLength" ut="L" vl="25.4"/>
+<int nm="ToolIndex" vl="20"/>
+<str nm="Nailtype" vl="0.131x2.5in Nails or See Shear Wall Spec"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Header"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Header-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Header"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Header-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Header-LessThanMin"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="HeaderUnderPlate"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderUnderPlate-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="HeaderUnderplate-MoreThanMin"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderUnderplate-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="HeaderUnderPlate-LessThanMin"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="KingStuds K"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Secondary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Secondary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-3Xand4X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="88"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-3Xand4X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="88"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-GreaterThan4X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-GreaterThan4X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="VTP"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Very Topplate-2X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Very Topplate-2X-Default"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Very Topplate-2X-LessthanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Very Topplate-2X-Default"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="KingStuds"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Secondary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="KingStuds-Primary-Stagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Secondary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-3Xand4X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="88"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-3Xand4X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="88"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-GreaterThan4X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="KingStuds-Primary-GreaterThan4X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Trimmer"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Primary-GreaterThan3X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Primary-GreaterThan3X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="600"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Primary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineField"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Secondary-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Primary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineField"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-Secondary-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Trimmer-PrimaryJoint-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Bottomplate-Flush"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-2X-MorethanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-2X-MoreThanMin-SheathEdgeShy"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-2X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-2X-MoreThanMin-SheathEdgeShy"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-3X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="100"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-3X-MoreThanMin-SheathEdgeFlush"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-3X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="100"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-3X-LessThanMin-SheathEdgeFlush"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Bottomplates"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-2X-MorethanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-2X-MoreThanMin-SheathEdgeShy"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-2X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-2X-MoreThanMin-SheathEdgeShy"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-3X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="100"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-3X-MoreThanMin-SheathEdgeShy"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="BottomPlate-3X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="100"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="BottomPlate-3X-LessThanMin-SheathEdgeShy"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="WindowSill"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Window Sill-Primary-2X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Window Sill-Secondary-2X-MoreThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Window Sill-Primary-2X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdgeStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Window Sill-Secondary-2X-LessThanMin"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Header Cap"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderCap_2X_Secondary-MoreThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderCap_2X_Secondary-LessThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderCap_2X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdgeStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="HeaderCap_2X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-CentreLineEdge"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Packers"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Primary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="PackersLessthan2X-Secondary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="35"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="LockingStuds"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Primary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="LockingStuds-Secondary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Blocking"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Primary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-MoreThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-LessThanMin-Centered"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-MoreThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-LessThanMin-Edge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-MoreThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="Blocking-Secondary-LessThanMin-Joint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="500"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-NoNail"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="Critical Stud"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-MoreThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-Post"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-LessThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-StaggerPost"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Secondary-LessThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-StaggerPost"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdgeStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Secondary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Secondary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Secondary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Secondary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-MoreThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-MoreThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="191"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint3Xto8X"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="4X-8X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="65"/>
+<dbl nm="MaximumThickness" ut="L" vl="191"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJointStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="70"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="3X_Primary-LessThanMin-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X_Secondary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="70"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="3X_Primary-LessThanMin-SheathJoint"/>
+</lst>
+</lst>
+<lst nm="BeamConfiguration[]">
+<str nm="Filter" vl="_Default"/> <!--use HSB_G-FilterGenBeams to create catalogentries-->
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-MoreThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Secondary-MoreThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdge"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Secondary-MoreThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdge2"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathEdgeStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-MoreThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="2X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="0"/>
+<dbl nm="MaximumThickness" ut="L" vl="38.2"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-MoreThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="38.2"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-Post"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-LessThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-StaggerPost"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Secondary-LessThanMin-SheathCenter"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="350"/>
+<int nm="EdgeType" vl="0"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-StaggerPost"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-4X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="40"/>
+<dbl nm="MaximumThickness" ut="L" vl="91"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det07A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Primary-MoreThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="6X-8X_Primary-LessThanMin-SheathEdge"/>
+<dbl nm="MinimumThickness" ut="L" vl="91"/>
+<dbl nm="MaximumThickness" ut="L" vl="300"/>
+<int nm="EdgeType" vl="1"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Det08A"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X-8X_Primary-MoreThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="191"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="0"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJoint3Xto8X"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="4X-8X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="65"/>
+<dbl nm="MaximumThickness" ut="L" vl="191"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="Default-SheathJointStagger"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X_Primary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="70"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="0"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="3X_Primary-LessThanMin-SheathJoint"/>
+</lst>
+<lst nm="BeamConfiguration">
+<str nm="Name" vl="3X_Secondary-LessThanMin-SheathJoint"/>
+<dbl nm="MinimumThickness" ut="L" vl="39"/>
+<dbl nm="MaximumThickness" ut="L" vl="70"/>
+<int nm="EdgeType" vl="2"/> <!--0= center 1= edge 2= joint-->
+<int nm="IsSubsequent" vl="1"/> <!--0= false 1= true-->
+<int nm="CentersLessThenMinimum" vl="1"/> <!--0= false 1= true-->
+<str nm="NailLineConfiguration" vl="3X_Primary-LessThanMin-SheathJoint"/>
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Very Topplate-2X-Default"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="15.875"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det01"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="10"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det02"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-Stagger"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="6.35"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-Post"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-StaggerPost"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="9.525"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathEdge"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="5"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathEdge2"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathEdgeStagger"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det07"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.050"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det07A"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.050"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det08"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="3"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Det08A"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.050"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="3"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathEdgeInner"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="8"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="29.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathJoint"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="5"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathJoint3Xto8X"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="17.4625"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-SheathJointStagger"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="6"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="6"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="3X_Primary-LessThanMin-SheathJoint"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= center between sheath edge and beamedge-->
+<dbl nm="Offset" ut="L" vl="9.525"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-CentreLineEdge"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Default-CentreLineField"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="4"/>
+<int nm="OffsetFrom" vl="1"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="0"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="KingStuds-Primary-Stagger"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="0"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.07"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.07"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="BottomPlate-2X-MoreThanMin-SheathEdgeShy"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="5"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="0"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="BottomPlate-3X-MoreThanMin-SheathEdgeShy"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="BottomPlate-3X-LessThanMin-SheathEdgeShy"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="BottomPlate-3X-MoreThanMin-SheathEdgeFlush"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="BottomPlate-3X-LessThanMin-SheathEdgeFlush"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Header"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="6"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="7"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="Header-LessThanMin"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="6"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="3"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="3"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="7"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="4"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="4"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="4"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="2"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="12.7"/>
+<int nm="Stagger" vl="2"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<lst nm="NailLineConfiguration[]">
+<str nm="Name" vl="HeaderUnderPlate-MoreThanMin"/>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="6"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="1"/>
+<int nm="OffsetFrom" vl="7"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+<lst nm="NailLineConfiguration">
+<int nm="NailLineColor" vl="3"/>
+<int nm="OffsetFrom" vl="5"/> <!--0= beamedge 1= center 2= previous 3= opposite beamedge 4= sheetedge 5= combined center 6= right 7=left-->
+<dbl nm="Offset" ut="L" vl="19.05"/>
+<int nm="Stagger" vl="-1"/> <!--same index will group the nails for staggering, -1 is no stagger-->
+<int nm="SpacingType" vl="1"/> <!--0= field 1= edge-->
+<int nm="ToolIndex" vl="-1"/> <!-- -1 will take the sheetconfiguration toolindex-->
+</lst>
+</lst>
+<unit ut="L" uv="millimeter"/>
+<unit ut="A" uv="radian"/>
+</Hsb_Map>

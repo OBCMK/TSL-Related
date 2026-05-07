@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="0" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Label Prefix" strValue="R" strDesc="Label Prefix" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection Mode" strValue="Auto" strDesc="Selection Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Compare Mode" strValue="multiple" strDesc="Compare Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Allow Joining" strValue="No" strDesc="Allow Joining" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Skip Components" strValue="No" strDesc="Skip Components" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="End Preview" strValue="No" strDesc="End Preview" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Tolerance in Length" dValue="50.8" nUnitType="0" strDesc="Tolerance in Length" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="0" strDesc="Sets the color of the text display" nEnumIndex="-1" nLineNr="35" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Tolerance in Length" dValue="2000" nUnitType="0" strDesc="Sets the tolerance in length of which the cloned beams may be shorter than the parent beam selection" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="Sets the dimstyle of the text display" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Selection Mode" strValue="Auto" strDesc="Mode 'Auto' will take all beams of the group to find matching beams. Mode 'User' will prompt the user to select beams" nEnumIndex="0" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Label Prefix" strValue="" strDesc="Defines the prefix of the labeling." nEnumIndex="-1" nLineNr="4" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Compare Mode" strValue="single" strDesc="Sets the mode to find matching beams. 'Single' will allow only  one beam on the axis, while 'Multiple' allows also multiple (splitted) beams on the same axis" nEnumIndex="0" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Allow Joining" strValue="No" strDesc="Allows multiple beams to be virtual joined to receive same labeling." nEnumIndex="0" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Skip Components" strValue="No" strDesc="Skips componnents on labeling Beams marked as 'components' in Information will be skipped if option 'Skip Components' is enabled" nEnumIndex="0" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="End Preview" strValue="No" strDesc="Ends preview mode. Beams marked in preview will receive the final index label." nEnumIndex="0" nLineNr="27" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

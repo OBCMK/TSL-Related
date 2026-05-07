@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Start at 01" lValue="0" strDesc="     Start at 01" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Start at 02" lValue="0" strDesc="     Start at 02" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Elements to export" strValue="Select all elements in drawing" strDesc="     Elements to export" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     |Floorgroup|" strValue="" strDesc="     |Floorgroup|" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Numbering" strValue="" strDesc="Numbering" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Keep existing numbers" strValue="Yes" strDesc="     Keep existing numbers" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Label 01" strValue="" strDesc="     Label 01" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Label 02" strValue="" strDesc="     Label 02" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Start at 01" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Start at 02" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="29" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Elements to export" strValue="Select all elements in drawing" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     |Floorgroup|" strValue="" strDesc="" nEnumIndex="0" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Numbering" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Keep existing numbers" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Label 01" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="     Label 02" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="hsb-Bom" strValue="Standard" strDesc="|Select dimstyle with proper viewport scaling and dimension format|" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="|Type of data|" strValue="Description" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show data name" strValue="No" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

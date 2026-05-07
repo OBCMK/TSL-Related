@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>OSB 3_8 4x8</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="40" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="3/8" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="8'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="40" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB Struct1" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="9'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="40" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB Struct1" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="9'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="40" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="10'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB Struct1" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="" nEnumIndex="3" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="9'" strDesc="" nEnumIndex="1" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="3/8" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="9'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="3" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB Struct1" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="8'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="Colour" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="Plywood (CDX)" strDesc="Select Material Type" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="1/2" strDesc="Thickness" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="10'" strDesc="Height" nEnumIndex="2" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="40" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB Struct1" strDesc="Select Material Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="15/32" strDesc="Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="Width" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="9'" strDesc="Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Select Material Type" strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Thickness" strValue="1/8" strDesc="" nEnumIndex="0" nLineNr="38" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Width" strValue="4'" strDesc="" nEnumIndex="0" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Height" strValue="8'" strDesc="" nEnumIndex="0" nLineNr="49" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

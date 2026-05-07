@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Set Beam to No Nail</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="CNC Operation" strValue="Include" strDesc="" nEnumIndex="1" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Allow Nailing" strValue="No" strDesc="" nEnumIndex="0" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="MEP Operation" strValue="Exclude" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Exclusion Type" strValue="Code" strDesc="" nEnumIndex="0" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Allow Gluing" strValue="No" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="-1" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="CNC Operation" strValue="Exclude" strDesc="CNC Operation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Exclusion Type" strValue="Code" strDesc="Exclusion Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Allow Nailing" strValue="No" strDesc="Allow Nailing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Allow Gluing" strValue="No" strDesc="Allow Gluing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="MEP Operation" strValue="Exclude" strDesc="MEP Operation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="Information" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="CNC Operation" strValue="Exclude" strDesc="" nEnumIndex="0" nLineNr="31" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Allow Nailing" strValue="No" strDesc="" nEnumIndex="0" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="MEP Operation" strValue="Exclude" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Exclusion Type" strValue="Code" strDesc="" nEnumIndex="0" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Allow Gluing" strValue="No" strDesc="" nEnumIndex="0" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

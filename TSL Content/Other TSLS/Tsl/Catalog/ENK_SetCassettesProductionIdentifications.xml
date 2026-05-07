@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Floor Panels</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette Element SubType" strValue="Floor Panels" strDesc="Specify Cassette Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Floor</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette Element SubType" strValue="Loose Material Floor Panels" strDesc="Specify Cassette Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Roof Panels</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette Element SubType" strValue="Roof Panels" strDesc="Specify Cassette Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Loose Roof</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette Element SubType" strValue="Loose Material Roof Panels" strDesc="Specify Cassette Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Color 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette Element SubType" strValue="Loose Material Roof Panels" strDesc="Specify Cassette Element SubType" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="Set the Colour for all Timbers" nEnumIndex="-1" nLineNr="49" strCategory="Cassette Element Subtpes"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Specify Cassette  Element SubType" strValue="" strDesc="Select the SubType to be assigned to the element for production routing." nEnumIndex="0" nLineNr="45" strCategory="Cassette Element Subtpes"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

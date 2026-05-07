@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Element-Section" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Section Id" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Dimension style error" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style name" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     No-plot layer name" strValue="G-Anno-View" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Line type" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams and sheets with hsbId" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Show opening information" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Filter beams and sheets with grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Filter beams and sheets with name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="     Display representation beams" strValue="hsbcad Model" strDesc="" nEnumIndex="0" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Display representation sheets" strValue="hsbcad Model" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Draw beams and sheets using display representations" strValue="No" strDesc="" nEnumIndex="1" nLineNr="67" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Element-Section" strValue="" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Section Id" strValue="A" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Dimension style error" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style name" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     No-plot layer name" strValue="G-Anno-View" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Line type" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     Filter beams and sheets with hsbId" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="     Show opening information" strValue="No" strDesc="" nEnumIndex="1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Filter beams and sheets with sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Filter beams and sheets with sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Filter beams and sheets with grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Filter beams and sheets with name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="     Display representation beams" strValue="hsbcad Model" strDesc="" nEnumIndex="0" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Display representation sheets" strValue="hsbcad Model" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Draw beams and sheets using display representations" strValue="No" strDesc="" nEnumIndex="1" nLineNr="67" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

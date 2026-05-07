@@ -1,0 +1,579 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hsb_Map>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX15x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX-15x8"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX15x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX15x9"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX15x78"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX15x78"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX18x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX18x8"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX18x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX-18x9"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX18x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX18x10"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX18x78"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX18x78"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX21x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX21x9"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX24x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX24x9"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="HFX24x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="HFX24x10"/>
+<str nm="STRName" vl="HARDY FRAME"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x7.4"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x7.4"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW12x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW12x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x7.4"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x7.4"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW15x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW15x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x7.4"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x7.4"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW18x13"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW18x13"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x7.4"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x7.4"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW21x13"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW21x13"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x7.4"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x7.4"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="SSW24x13"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="SSW24x13"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x7.5"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x7.5"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW12x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW12x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x7.5"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x7.5"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x13"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x13"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW18x20"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW18x20"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x11"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x11"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x12"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x12"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x13"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x13"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x14"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x14"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x16"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x16"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSW24x20"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSW24x20"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH12x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH12x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH12x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH12x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH12x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH12x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH18x7"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH18x7"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH18x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH18x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH18x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH18x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH18x10"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH18x10"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH24x8"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH24x8"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<lst nm="InventorySTR">
+<str nm="Name" vl="WSWH24x9"/>
+<str nm="ObjectType" vl="STR"/>
+<str nm="Material" vl="WSWH24x9"/>
+<str nm="STRName" vl="STRONG WALL"/>
+<str nm="Information" vl="EWP"/>
+</lst>
+<unit ut="L" uv="millimeter"/>
+<unit ut="A" uv="radian"/>
+</Hsb_Map>

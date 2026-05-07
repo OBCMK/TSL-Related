@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="Set the Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="" strValue="Simpon" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="Installation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="VTCR" strDesc="Pick Simpson Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="Pick USP Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="" strDesc="Pick Phoenix Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Pick Tamlyn Model" strValue="" strDesc="Pick Tamlyn Model" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="Select the DimStyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="Notes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="4" strName="Set the Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Installation" strValue="Factory Fit" strDesc="" nEnumIndex="0" nLineNr="131" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Simpon" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Select the DimStyle" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="150" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Pick Simpson Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="142" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Pick USP Model" strValue="" strDesc="" nEnumIndex="0" nLineNr="144" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Pick Phoenix Model" strValue="ValleyTrussClipPH List" strDesc="" nEnumIndex="0" nLineNr="146" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

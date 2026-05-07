@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="Hatch Angle" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="Yes" strDesc="Create left stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="2x" strDesc="Left stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="Yes" strDesc="Create right stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="2x" strDesc="Right stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="No" strDesc="Use the wall stud spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="Hatch pattern" nEnumIndex="15" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="No Stud Zone Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC47</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="Hatch Angle" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="No" strDesc="Create left stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="2x" strDesc="Left stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="No" strDesc="Create right stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="2x" strDesc="Right stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="Yes" strDesc="Use the wall stud spacing" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="Hatch pattern" nEnumIndex="15" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="254" nUnitType="0" strDesc="No Stud Zone Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC17</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="Hatch Angle" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="Yes" strDesc="Create left stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="2x" strDesc="Left stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="Yes" strDesc="Create right stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="2x" strDesc="Right stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="No" strDesc="Use the wall stud spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="Hatch pattern" nEnumIndex="15" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="558.8" nUnitType="0" strDesc="No Stud Zone Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC40</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="Hatch Angle" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="No" strDesc="Create left stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="Stud Size" strDesc="Left stud size" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="No" strDesc="Create right stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="Stud Size" strDesc="Right stud size" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="No" strDesc="Use the wall stud spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="Hatch pattern" nEnumIndex="15" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="304.8" nUnitType="0" strDesc="No Stud Zone Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="Hatch Angle" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="Yes" strDesc="Create left stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="2x" strDesc="Left stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="Yes" strDesc="Create right stud" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="2x" strDesc="Right stud size" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="No" strDesc="Use the wall stud spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="Hatch pattern" nEnumIndex="15" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="406.4" nUnitType="0" strDesc="No Stud Zone Width" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="Hatch Scale" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create left stud" strValue="Yes" strDesc="Choose wheter to create a new left stud. Only possible when using option 2 in the insert, choosing a custom midpoint for the area." nEnumIndex="1" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Left stud size" strValue="Stud Size" strDesc="Choose left stud size" nEnumIndex="0" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Create right stud" strValue="Yes" strDesc="Choose wheter to create a new right stud. Only possible when using option 2 in the insert, choosing a custom midpoint for the area." nEnumIndex="1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Right stud size" strValue="Stud Size" strDesc="Choose right stud size" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Use the wall stud spacing" strValue="Yes" strDesc="Choose wheter you want to use the stud spacing as used in the wall" nEnumIndex="1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="102" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="98" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="105" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

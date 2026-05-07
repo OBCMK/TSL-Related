@@ -1,0 +1,27 @@
+<tslcodesnippet>
+  <description>Select multiple elements usually from within the OnInsert block.</description>
+  <code>	// the constructor of PrEntity requires a type of entity. Here we use Element()
+	PrEntity ssE("\nSelect elements",Element());
+	if (ssE.go()) { // let the prompt class do its job, only one run
+
+		Entity ents[0]; // the PrEntity will return a list of entities, and not elements
+		// copy the list of selected entities to a local array: for performance and readability	
+		ents = ssE.set(); 
+
+		// turn the selected set into an array of elements
+		for (int i=0; i&lt;ents.length(); i++) {
+			Element el = (Element)ents[i]; // cast the entity to a element    
+			_Element.append(el);
+		}
+		
+		// Make the insertion point the origin of the first element selected.
+		if (_Element.length() == 0) {
+			// No elements selected then blow this instance away!
+			eraseInstance();
+		}
+		
+		// Allow user to change property values.
+		showDialog();
+	}
+</code>
+</tslcodesnippet>

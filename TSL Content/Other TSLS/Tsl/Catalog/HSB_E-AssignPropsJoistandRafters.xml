@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Sequence number" lValue="0" strDesc="The sequence number is used to sort the list of tsl&apos;s during generate construction" nEnumIndex="-1" nLineNr="28" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Name Joists" strValue="" strDesc="Specify the Name of joists in a floor element" nEnumIndex="-1" nLineNr="31" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name Rafters" strValue="" strDesc="Specify the Name of rafters in a roof element" nEnumIndex="-1" nLineNr="34" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material Joists" strValue="" strDesc="Specify the Material of joists in a floor element" nEnumIndex="-1" nLineNr="37" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Material Rafters" strValue="" strDesc="Specify the Material of rafters in a roof element" nEnumIndex="-1" nLineNr="40" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Grade Joists" strValue="" strDesc="Specify the Grade of joists in a floor element" nEnumIndex="-1" nLineNr="43" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Grade Rafters" strValue="" strDesc="Specify the Grade of rafters in a roof element" nEnumIndex="-1" nLineNr="46" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Information Joists" strValue="" strDesc="Specify the Information of joists in a floor element" nEnumIndex="-1" nLineNr="49" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Information Rafters" strValue="" strDesc="Specify the Information of rafters in a roof element" nEnumIndex="-1" nLineNr="52" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Label Joists" strValue="" strDesc="Specify the Label of joists in a floor element" nEnumIndex="-1" nLineNr="55" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Label Rafters" strValue="" strDesc="Specify the Label of rafters in a roof element" nEnumIndex="-1" nLineNr="58" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="SubLabel Joists" strValue="" strDesc="Specify the SubLabel of joists in a floor element" nEnumIndex="-1" nLineNr="61" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="SubLabel Rafters" strValue="" strDesc="Specify the SubLabel of rafters in a roof element" nEnumIndex="-1" nLineNr="64" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="SubLabel2 Joists" strValue="" strDesc="Specify the SubLabel2 of joists in a floor element" nEnumIndex="-1" nLineNr="67" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="SubLabel2 Rafters" strValue="" strDesc="Specify the SubLabel2 of rafters in a roof element" nEnumIndex="-1" nLineNr="70" strCategory="Rafters"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beamcode Joists" strValue="" strDesc="Specify the Beamcode of joists in a floor element" nEnumIndex="-1" nLineNr="73" strCategory="Joists"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beamcode Rafters" strValue="" strDesc="Specify the Beamcode of rafters in a roof element" nEnumIndex="-1" nLineNr="76" strCategory="Rafters"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

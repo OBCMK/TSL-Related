@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="BSIL" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="Gap" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="154" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="BSN" strDesc="" nEnumIndex="0" nLineNr="153" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

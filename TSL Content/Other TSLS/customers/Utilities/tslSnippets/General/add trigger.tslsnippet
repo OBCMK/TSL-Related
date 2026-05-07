@@ -1,0 +1,7 @@
+<tslcodesnippet>
+  <description>adds recalc triggers</description>
+  <code>// add triggers
+	String sTrigger[] = {T("Add Point"), T("Remove Point")};
+	for (int i = 0; i &lt; sTrigger.length(); i++)
+		addRecalcTrigger(_kContext, sTrigger[i]);</code>
+</tslcodesnippet>

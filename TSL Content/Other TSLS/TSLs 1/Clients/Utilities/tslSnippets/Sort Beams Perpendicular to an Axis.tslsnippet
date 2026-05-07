@@ -1,0 +1,13 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DRT</author>
+    <description />
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>// Find beam closest to the insertion point.
+Beam arBm[] = el.beam();
+Beam arVBeams[] = vx.filterBeamsPerpendicularSort(arBm);
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

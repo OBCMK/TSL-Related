@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="(A) - Quantity" lValue="4" strDesc="" nEnumIndex="1" nLineNr="51" strCategory="Distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="(B) - Lifting Belt Length" dValue="2000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="(C) - Distance Lifting points" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Distribution"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="(D) - Apply Weinmann Tools" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" strCategory="Tooling"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="(A) - Quantity" lValue="4" strDesc="" nEnumIndex="1" nLineNr="51" strCategory="Distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="(B) - Lifting Belt Length" dValue="2000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Distribution"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="(C) - Distance Lifting points" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory="Distribution"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="(D) - Apply Weinmann Tools" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" strCategory="Tooling"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

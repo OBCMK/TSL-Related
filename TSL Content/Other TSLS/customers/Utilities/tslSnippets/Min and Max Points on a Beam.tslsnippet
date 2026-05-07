@@ -1,0 +1,12 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DT</author>
+    <description>Find the min and max points on a beam in the length ways direction.</description>
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>Point3d ptMinBm = arBmVer[i].ptRef() + arBmVer[i].dLMin()*arBmVer[i].vecX();
+Point3d ptMaxBm = arBmVer[i].ptRef() + arBmVer[i].dLMax()*arBmVer[i].vecX();
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

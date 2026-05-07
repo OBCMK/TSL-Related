@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stretch Top and Bottom Plate" strValue="No" strDesc="Stretch Top and Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Create a Full Solid Beam" strValue="No" strDesc="Create a Full Solid Beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Set Fillets as NO Nail" strValue="Yes" strDesc="Set Fillets as NO Nail" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="Angle Fillet" strDesc="Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="Information" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="Machined" strDesc="Label" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sublabel" strValue="" strDesc="Sublabel" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sublabel2" strValue="" strDesc="Sublabel2" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="112" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stretch Top and Bottom Plate" strValue="No" strDesc="If YES then the top and bottom plate will be stretch creating a miter connection, otherwise the Angle Fillets will be the full heigth of the wall" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Create a Full Solid Beam" strValue="No" strDesc="If YES then a full solid beam will be created and will be attach to one of the elements, otherwise 2 half beams will be put in place" nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="Angle Fillet" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="99" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="103" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="Machined" strDesc="" nEnumIndex="-1" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sublabel2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Set Fillets as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="94" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

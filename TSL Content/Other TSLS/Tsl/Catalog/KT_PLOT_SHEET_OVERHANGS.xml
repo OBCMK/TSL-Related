@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="13" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Side of wall" lValue="1" strDesc="" nEnumIndex="0" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset from Wall" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Scale output" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="View Type" strValue="Elevation" strDesc="" nEnumIndex="0" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="None" strDesc="" nEnumIndex="0" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cumm text direction" strValue="Parallel" strDesc="" nEnumIndex="1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="DimStyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Display Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Display Text" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Shy Text" strValue="Shy Left - " strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="OverSail Text" strValue="OverSail Left - " strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone index" lValue="1" strDesc="" nEnumIndex="5" nLineNr="13" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Side of wall" lValue="1" strDesc="" nEnumIndex="0" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset from Wall" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Scale output" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="View Type" strValue="Elevation" strDesc="" nEnumIndex="0" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Delta text direction" strValue="None" strDesc="" nEnumIndex="0" nLineNr="18" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Cumm text direction" strValue="Parallel" strDesc="" nEnumIndex="1" nLineNr="21" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="24" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Display Dim" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="33" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Display Text" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="34" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Shy Text" strValue="Shy Left - " strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="OverSail Text" strValue="OverSail Left - " strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

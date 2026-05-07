@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>SW4_Jameson_Way</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="41" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type" strValue="AB" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Holddown Centers" strValue="22&quot;" strDesc="" nEnumIndex="-1" nLineNr="43" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="45" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW3_Jameson_Way</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="LTP5 @ 8&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW1_Jameson_Way</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @ 4&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW3_Jameson_Way_Level1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 28&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="X" strValue="28&quot;" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW12_Jameson_Way_ Level1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="X" strValue="22&quot;" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW1_Jameson_Way_Level1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 48&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="X" strValue="48&quot;" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SWA 2nd Floor</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SWA" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @ 6&quot;o.c or Simpson SDS @ 21&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SWA</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="47" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="49" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SWA" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 54&quot; oc" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="43" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>UC Livermore - SW4 - FF</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4 - 1/2&quot; Sheathing" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 48&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>UC Livermore - SW4 - 2F</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4 - 1/2&quot; Sheathing" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW12 Lennar Plan 1 Elevation B Lot 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW4 Lennar Plan 1 Elevation B Lot 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW3 Lennar Plan 1 Elevation B Lot 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 28&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW1 - GF</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW4 - GF</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW3 - FF Beam</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW4 - FF Rim</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @4&quot; OC &amp; LTP4's @  20&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW3 - FF Rim</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @4&quot; OC &amp; LTP4's @  36&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Sw 1 Lanner Homes</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1 Lanner Homes" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @4&quot; OC &amp; LTP4's @  48&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>sw1 Lennar Homes</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1 Lennar Homes" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @4&quot; OC &amp; LTP4's @  48&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>s6 Castaway</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="S6" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 32 o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>S2 Van Daele</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="S2" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 16 o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>S6 VanDaele</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="S6" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 32 o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>S4 Van Daele</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="S4" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 24o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>SW12_Jameson_way</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="LTP4 @ 8&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW3 - GF</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 28&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW12 - GF</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="45" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 22&quot; o.c" strDesc="" nEnumIndex="-1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="49" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Lennar SW12 - FF Rim</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @ 4&quot; OC &amp; LTP5's @  12&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW1_Level 2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="16d @ 4&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW3_Level 2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="MP4F Clips (Horizontal) @ 12&quot; OC W/8d Common" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW4_Level 2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="MP4F Clips (Horizontal) @ 8&quot; OC W/8d Common" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW12_Level 2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="MP4F Clips (Horizontal) @ 8&quot; OC W/8d Common" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW1_Level 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW1" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 40&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW3_Level 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 20&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW4_Level 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 16&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Artisan Cove_SW12_Level 1</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="AB @ 14&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW3 - RIM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="LTP4's W/ 8d Nails @ 12&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW4 - RIM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="LTP4's W/ 8d Nails @ 8&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW12 - RIM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="LTP4's W/ 8d Nails @ 8&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW12 - BEAM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="SDS 1/4&quot; x 4 1/2&quot; @ 3&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW4 - BEAM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="SDS 1/4&quot; x 4 1/2&quot; @ 3&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW3 - BEAM</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="55" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="57" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="SDS 1/4&quot; x 4 1/2&quot; @ 4&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="50" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW12 - SLAB</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW12" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="6 1/2&quot; AB @ 22&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="54" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW4 - SLAB</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW4" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="6&quot; AB @ 22&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="54" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Baker Rd SW3 - SLAB</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Shear Wall Label" strValue="SW3" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Holddown Type &amp; Centres" strValue="6&quot; AB @ 28&quot; OC" strDesc="" nEnumIndex="-1" nLineNr="54" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="" strDesc="" nEnumIndex="0" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Tack on sheet</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="" strDesc="" nEnumIndex="1" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW3" strDesc="" nEnumIndex="0" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12 - 2F" strDesc="" nEnumIndex="11" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="1" strDesc="" nEnumIndex="0" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW3 BASE" strDesc="" nEnumIndex="2" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW4 Base" strDesc="" nEnumIndex="1" nLineNr="68" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW-3 Slab" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="E - Base AB" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="F - Base AB" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Thomas.Killen</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW2 Sill Connection" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12 Anchor Bolts" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12 Anchor Bolts" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW2 Rim" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW1 Base" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW1 Nails" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="S6 to beam" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW4 Rim" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW5W - Base" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW10 RIM" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW5A Slab" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_tadhg.deery</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW1 Rim/Beam" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12 Base" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW1 Rim" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="1" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW1 FA4 Anchors" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.campbell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW2 Sill Connection" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SWC Titan Bolts" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mark.stirrat</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW11 - Slab" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC72</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW7 to foundation" strDesc="Shear Wall Reference" nEnumIndex="12" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12" strDesc="Shear Wall Reference" nEnumIndex="6" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC69</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW12 DBL RIM" strDesc="Shear Wall Reference" nEnumIndex="6" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC82</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="S3 - Floor" strDesc="Shear Wall Reference" nEnumIndex="8" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC75</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="Text Color" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="Sheet Color Overwrite" nEnumIndex="-1" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="Nailing Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SWC Rim" strDesc="Shear Wall Reference" nEnumIndex="12" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="Offset" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Text Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="99" />
+    <PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="100" />
+    <PROPINT nVersion="1" nIndex="2" strName="Sheet Color Overwrite" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Shear Wall Reference" strValue="SW5A - Slab" strDesc="" nEnumIndex="0" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="177.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="98" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

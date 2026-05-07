@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Area of Zone" lValue="10" strDesc="Please select the zone that is going to be used to calculate the Area of the Element" nEnumIndex="0" nLineNr="77" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Table Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Title Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Header Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="Line Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Description" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Height" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Length" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Weight" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Area" strValue="No" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Table Title" strValue="SP PANEL SCHEDULE" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Primary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Secondary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Tertiary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Area of Zone" lValue="0" strDesc="Please select the zone that is going to be used to calculate the Area of the Element" nEnumIndex="5" nLineNr="77" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Table Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Title Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Header Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="Line Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Description" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Height" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Length" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Weight" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Area" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Table Title" strValue="Panel Schedule" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Primary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Secondary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Tertiary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show Thickness" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Area of Zone" lValue="0" strDesc="Please select the zone that is going to be used to calculate the Area of the Element" nEnumIndex="5" nLineNr="77" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Table Text Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="90" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Title Color" lValue="4" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Header Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="Line Color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Show Description" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Height" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Length" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show Weight" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Show Area" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Table Title" strValue="Panel Schedule" strDesc="" nEnumIndex="-1" nLineNr="87" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="89" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Primary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Secondary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Tertiary sortkey" strValue="Wall" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Show Thickness" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="83" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

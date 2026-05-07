@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="30" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="39" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

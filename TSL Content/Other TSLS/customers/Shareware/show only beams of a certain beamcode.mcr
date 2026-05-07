@@ -1,0 +1,203 @@
+#Version 7
+#BeginDescription
+mk:13-10-04: added dialog box selection
+KR: 20-9-04: changed the hsbId to first stirng in beamcode 
+MK:13-8-04: all blocking shows label up or down. Up/DN
+MK 10-8-04: - this tsl will show the plan and section studs using different symbols. This is all based upon hsbID values.
+
+
+
+
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#MajorVersion 0
+#MinorVersion 0
+#KeyWords 
+#BeginContents
+String arDir[]={"Horizontal","Vertical"};
+PropString strDir(2,arDir,"Direction");
+String YourCode[]={"A","B","C"};PropString Beamcode(1,YourCode,T("Select Beamcode to be shown:"));
+//String arTransSTUDR[]={"Stud","Grounds"};PropString StudR(3,arTransSTUDR,T("Studs on Right End of Panel"));
+
+
+// symbols :  '/'  
+//                   'O'   : letter O (not number zero)
+//                   '\\'     need to have a double backslash
+//                   'X'
+//                   ' '      need blank (not empty otherwise TSL doesn't work)
+
+String arHsbBC[]={Beamcode};
+// String arHsbId[]={"18","114","412","130"};
+char arCross[]={' '};
+
+
+ if (strDir==arDir[1]) { // vertical
+	String arHsbBCVer[]={"A","B","C","DD"};
+ 	// String arHsbIdVer[]={"32","4","83","78","12","86","94","71","114","3","5"};
+	char arCrossVer[]={'X','X','X','X','/','X','X','X',' ',' ',' '};
+	arHsbBC=arHsbBCVer;
+	//arHsbId=arHsbIdVer;
+	arCross=arCrossVer;
+ }
+
+
+if (_bOnInsert) {
+showDialog();
+  Viewport vp = getViewport("Select the viewport from which the element is taken"); // select viewport
+  _Viewport.append(vp);
+
+  return;
+
+}
+
+Display dp(-1); // use color of entity for frame
+dp.dimStyle("HSB-vp"); // dimstyle was adjusted for display in paper space, sets textHeight
+
+
+
+// do something for the last appended viewport only
+if (_Viewport.length()==0) return; // _Viewport array has some elements
+Viewport vp = _Viewport[_Viewport.length()-1]; // take last element of array
+_Viewport[0] = vp; // make sure the connection to the first one is lost
+
+// check if the viewport has hsb data
+if (!vp.element().bIsValid()) return;
+	
+/////////////////////////
+
+Element el = vp.element();
+
+CoordSys csVp = _Viewport[0].coordSys();
+
+
+
+  Beam arBeam[0]; 
+  arBeam  = el.beam();
+
+for (int i=0; i<arBeam.length(); i++) {
+    // loop over list items
+    int bOK = false;
+    Beam bm = arBeam[i];
+
+
+    // int iHsbId = arHsbId.find(bm.name("hsbId"));	
+
+    String strBeamCodeToken = bm.beamCode().token(0); // the ; is the token separator ?
+    int iHsbId = arHsbBC.find(strBeamCodeToken);	
+
+	if (iHsbId>-1){
+
+		double dHL = bm.dL()/2;
+		double dHH = bm.dH()/2;
+		double dHW = bm.dW()/2;
+
+    		Point3d ptM = bm.ptCen();
+   		Point3d pta = bm.ptCen()+bm.vecX()*dHL+bm.vecY()*dHW+bm.vecZ()*dHH;
+   		Point3d ptb = bm.ptCen()-bm.vecX()*dHL-bm.vecY()*dHW-bm.vecZ()*dHH;
+
+   		Point3d ptc = bm.ptCen()+bm.vecX()*dHL-bm.vecY()*dHW+bm.vecZ()*dHH;
+   		Point3d ptd = bm.ptCen()-bm.vecX()*dHL+bm.vecY()*dHW-bm.vecZ()*dHH;
+
+
+            ptM.transformBy(csVp);
+		pta.transformBy(csVp);
+		ptb.transformBy(csVp);
+		PLine L1(pta,ptb);
+
+ 		ptc.transformBy(csVp);
+		ptd.transformBy(csVp);
+		PLine L2(ptc,ptd);
+
+		double dStr = dHW*.8;
+		if (dHH<dHW){
+			dStr = dHH*.8;
+		}
+		PLine Plcir; Plcir.createCircle(ptM,bm.vecX(),dStr);
+
+		Body bdBeam = bm.realBody();
+		bdBeam.transformBy(csVp);
+		dp.draw(bdBeam);
+
+    		char Cross = arCross[iHsbId];
+   	
+    		if (Cross=='X') {
+			dp.draw(L1);
+			dp.draw(L2);
+    		}	   	
+
+   	
+    		if (Cross=='/') {
+			dp.draw(L1);
+    		}	   	
+
+   	
+    		if (Cross=='\\') {
+			dp.draw(L2);
+    		}	   	
+
+
+    		if (Cross=='O') {
+			Plcir.transformBy(csVp);
+			dp.draw(Plcir);
+    		}	   
+
+	if (Cross=='U') {
+			//Plcir.transformBy(csVp);
+			//dp.draw(Plcir);
+
+String strU = "Up";
+dp.draw(strU,ptM,_XW,_YW,0,0);
+
+
+   		}	 	
+
+	if (Cross=='D') {
+			//Plcir.transformBy(csVp);
+			//dp.draw(Plcir);
+
+String strD = "Dn";
+dp.draw(strD,ptM,_XW,_YW,0,0);
+
+}
+
+	if (Cross=='S') {
+			//Plcir.transformBy(csVp);
+			//dp.draw(Plcir);
+
+String strS = "S";
+dp.draw(strS,ptM,_XW,_YW,0,0);
+
+
+   		}	
+
+
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#BeginThumbnail
+
+
+
+#End

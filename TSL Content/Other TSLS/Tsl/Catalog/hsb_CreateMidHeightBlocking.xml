@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Mid Height</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height of blockings" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="" nEnumIndex="0" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Thirds</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="60" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height of blockings" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Two rows at one thirds" strDesc="" nEnumIndex="2" nLineNr="47" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="54" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="1381.13" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking height" dValue="139.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Selected height" strDesc="" nEnumIndex="1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="" nEnumIndex="1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="" nEnumIndex="0" nLineNr="92" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking height" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking width" dValue="140" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="" nEnumIndex="0" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="" nEnumIndex="1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="" nEnumIndex="0" nLineNr="92" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="565.15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking height" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking width" dValue="184.15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="" nEnumIndex="0" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="" nEnumIndex="1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="" nEnumIndex="0" nLineNr="92" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking height" dValue="139.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking width" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="80" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="82" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Selected height" strDesc="" nEnumIndex="1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Front" strDesc="" nEnumIndex="2" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="" nEnumIndex="0" nLineNr="92" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Blocking_Mid</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="Beam Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Type of blocking" strValue="Between studs" strDesc="Type of blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="Height of Blockings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="Cut the blocking flush to flat studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="Rotate the blocking to flat studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="Stager the Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="Yes" strDesc="Set Blocking as NO Nail" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="Rotate all blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="Size option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Length of blocking depends on" strValue="Element length" strDesc="Length of blocking depends on" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="609.6" nUnitType="0" strDesc="Enter the height for blockings" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="15" nUnitType="0" strDesc="Minimum blocking length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="Cut tolerance" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking width" dValue="139.7" nUnitType="0" strDesc="Blocking width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking height" dValue="38.1" nUnitType="0" strDesc="Blocking height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="Beam Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Type of blocking" strValue="Between studs" strDesc="Type of blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="Height of Blockings" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="Cut the blocking flush to flat studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="Rotate the blocking to flat studs" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="Stager the Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="Yes" strDesc="Set Blocking as NO Nail" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="Rotate all blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="Size option" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Length of blocking depends on" strValue="Element length" strDesc="Length of blocking depends on" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="609.6" nUnitType="0" strDesc="Enter the height for blockings" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="15" nUnitType="0" strDesc="Minimum blocking length" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="Cut tolerance" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking width" dValue="139.7" nUnitType="0" strDesc="Blocking width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking height" dValue="38.1" nUnitType="0" strDesc="Blocking height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Enter the height for blockings" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory="Location"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Minimum blocking length" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="83" strCategory="Blocking"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Cut tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Blocking"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Blocking width" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory="Size"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Blocking height" dValue="140" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="92" strCategory="Blocking"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Set Blocking as NO Nail" strValue="No" strDesc="" nEnumIndex="0" nLineNr="94" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Height of Blockings" strValue="Mid height" strDesc="" nEnumIndex="0" nLineNr="79" strCategory="Location"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Cut the blocking flush to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="88" strCategory="Blocking"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Rotate the blocking to flat studs" strValue="No" strDesc="" nEnumIndex="0" nLineNr="90" strCategory="Blocking"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Centre" strDesc="" nEnumIndex="1" nLineNr="99" strCategory="Location"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Rotate all blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Size option" strValue="Element timber size" strDesc="" nEnumIndex="0" nLineNr="104" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Type of blocking" strValue="Between studs" strDesc="" nEnumIndex="0" nLineNr="76" strCategory="Location"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Length of blocking depends on" strValue="Element length" strDesc="" nEnumIndex="0" nLineNr="109" strCategory="Size"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

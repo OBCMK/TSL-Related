@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Depth" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Minimum mill width" dValue="25" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Gap width" dValue="1" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Gap length" dValue="200" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Symbol size" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Override depth" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Extra width for adjacent connections" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter male beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Filter male beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter male beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter male beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter male beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter female beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter female beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter female beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Filter female beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Filter female beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Visualisation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Marking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Apply marking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Beamcode for override depth" strValue="" strDesc="Beams with the specified beamcodes are milled with the override depth" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Always integrate beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Minimum mill width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Gap width" dValue="0" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Gap length" dValue="0" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Symbol size" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Override depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Extra width for adjacent connections" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter male beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Filter male beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter male beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter male beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter male beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter female beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter female beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter female beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Filter female beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Filter female beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Visualisation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Marking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Apply marking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Beamcode for override depth" strValue="0" strDesc="Beams with the specified beamcodes are milled with the override depth" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Always integrate beams with beamcode" strValue="BB" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="2" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Minimum mill width" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Gap width" dValue="0" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Gap length" dValue="0" nUnitType="0" strDesc="Gap is applied on both sides" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="     Symbol size" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="     Override depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="     Extra width for adjacent connections" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter male beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Filter male beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter male beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter male beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter male beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter female beams" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter female beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter female beams with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     Filter female beams with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Filter female beams with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Mill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Visualisation" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Marking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Apply marking" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Beamcode for override depth" strValue="0" strDesc="Beams with the specified beamcodes are milled with the override depth" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Always integrate beams with beamcode" strValue="BB" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

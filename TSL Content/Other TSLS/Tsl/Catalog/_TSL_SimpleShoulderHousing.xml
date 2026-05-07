@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="housing depth" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Unflipped" strDesc="" nEnumIndex="0" nLineNr="5" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="housing depth" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="3" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Tolerance" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Direction" strValue="Unflipped" strDesc="" nEnumIndex="0" nLineNr="5" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

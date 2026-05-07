@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height Blocking Row 1" dValue="1219.2" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height Blocking Row 2" dValue="0" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height Blocking Row 3" dValue="0" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height Blocking Row 4" dValue="0" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Tolerance" dValue="0" nUnitType="0" strDesc="Blockings will be cut back by the tolerance value." nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height Blocking Row 1" dValue="600" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height Blocking Row 2" dValue="1200" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height Blocking Row 3" dValue="1800" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height Blocking Row 4" dValue="2400" nUnitType="0" strDesc="Height of the row of Blocking from the starting point to the end point. Set &apos;0&apos; to avoid this row" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Tolerance" dValue="0" nUnitType="0" strDesc="Blockings will be cut back by the tolerance value." nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Stager the Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

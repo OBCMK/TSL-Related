@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="194" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="1" strName="ColourChild Entities" lValue="10" strDesc="" nEnumIndex="-1" nLineNr="196" strCategory="Format"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="192" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="190" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Sub Report" strValue="Elements" strDesc="" nEnumIndex="0" nLineNr="173" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="176" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Direction" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="178" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Report Name" strValue="Entekra WIP" strDesc="Defines the parent report name" nEnumIndex="1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Column Widths" strValue="" strDesc="Specify width of each column. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="183" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Decimals" strValue="" strDesc="Specify the number of decimals. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="186" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Header Overrides" strValue="" strDesc="Specifies overrides for each header of the columns. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="1" strName="ColourChild Entities" lValue="10" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory="Format"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="198" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Sub Report" strValue="List - WallPanels" strDesc="" nEnumIndex="0" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="184" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Direction" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="186" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Report Name" strValue="190731_Wall Framing Reports" strDesc="Defines the parent report name" nEnumIndex="5" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Column Widths" strValue="" strDesc="Specify width of each column. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="191" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Decimals" strValue="" strDesc="Specify the number of decimals. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="194" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Header Overrides" strValue="" strDesc="Specifies overrides for each header of the columns. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory="Format"/>
+<PROPINT nVersion="1" nIndex="1" strName="ColourChild Entities" lValue="10" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory="Format"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Entekra Design" strDesc="" nEnumIndex="6" nLineNr="198" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Sub Report" strValue="Loading List - Level 1 Walls" strDesc="" nEnumIndex="14" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="184" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Direction" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="186" strCategory="Alignment"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Report Name" strValue="190731_Wall Framing Reports" strDesc="Defines the parent report name" nEnumIndex="5" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Column Widths" strValue="" strDesc="Specify width of each column. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="191" strCategory="Size"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Decimals" strValue="" strDesc="Specify the number of decimals. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="194" strCategory="Format"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Header Overrides" strValue="" strDesc="Specifies overrides for each header of the columns. Separate multiple entries by&apos; ;&apos;" nEnumIndex="-1" nLineNr="188" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

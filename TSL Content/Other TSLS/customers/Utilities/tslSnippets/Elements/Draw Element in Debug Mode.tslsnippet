@@ -1,0 +1,20 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DT</author>
+    <description>Draws the framework and sheeting of an element in the TSL debug window.</description>
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>// Draw Element in debug.
+if (_bOnDebug){
+	GenBeam arGBm[] = el.genBeam();
+	Display dpDebug(-1);
+	for(int i=0;i&lt;arGBm.length();i++){
+		GenBeam gBm = arGBm[i];
+		dpDebug.color(gBm.color());
+		dpDebug.draw(gBm.realBody());
+	}
+}
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

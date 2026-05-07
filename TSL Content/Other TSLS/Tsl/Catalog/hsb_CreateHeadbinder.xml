@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>2F - 38mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="22_SF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>2F - 20mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="22_SF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FF - 20mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="12_FF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>FF - 38mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="12_FF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>GF - 20mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="02_GF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>GF - 38mm Headbinder</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="102"/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="104"/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="119"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="90"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="91"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="122"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="65"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="66"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="67"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="68"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="02_GF Walls" strDesc="" nEnumIndex="-1" nLineNr="77"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="78"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="59"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="62"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="55"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="95"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="98"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="100"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="110"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="113"/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="73"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="4800" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="CLS" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="02_GF Walls" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="EA;EB;EC;ED;EE;EF;EG;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="PA;PB;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="76" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color Header and Lines" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Row Color" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Nails per Box" lValue="2200" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Height of Headbinder" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Max Length" dValue="3810" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Min Length" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="94" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Distance Between Nails" dValue="15240" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="119" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Extra Percent for Materials" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="Headbinder" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="House Level group name" strValue="00_GF-Headbinder" strDesc="" nEnumIndex="-1" nLineNr="80" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Floor Level group name" strValue="GF-Headbinder" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Code External Walls" strValue="A;B;" strDesc="Please type the codes of the External walls separate by ; " nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Code Party Walls" strValue="F;G;" strDesc="Please type the codes of the Party walls separate by ; " nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Headbinder Type" strValue="Loose Material" strDesc="" nEnumIndex="0" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Details of the BOM" strValue="------------------------" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Show BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="101" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Show the Metal Parts in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Insert Nails" strValue="No" strDesc="" nEnumIndex="0" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Nails Material Description" strValue="Paslode Nails 90 (Incl. Fuel Cell)" strDesc="" nEnumIndex="-1" nLineNr="116" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name (Fix)" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to fof Headbinder Fix to Element" nEnumIndex="1" nLineNr="76" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

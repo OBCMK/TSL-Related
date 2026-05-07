@@ -1,0 +1,16 @@
+<tslcodesnippet>
+  <description>set basics</description>
+  <code>// basics and props
+	U(1,"mm");
+	String sArNY[] = { T("No"), T("Yes")};
+	//PropInt nXX(0, 0, T("Int"));
+	//PropDouble dXX(0, 0, T("Double"));
+	//PropString sXX(0, "hsbCAD", T("String"));	
+	
+// on insert
+	if (_bOnInsert)
+	{
+		showDialog();		
+	}	
+//end on insert________________________________________________________________________________</code>
+</tslcodesnippet>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max Weight (Lbs)" dValue="500" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Tag offset from element" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert in" strValue="Model" strDesc="" nEnumIndex="0" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Prefix" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Erase after insertion" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Max Weight (Lbs)" dValue="500" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Tag offset from element" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Insert in" strValue="Viewport" strDesc="" nEnumIndex="1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Shopdrawing Posnum" strDesc="" nEnumIndex="4" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Prefix" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Erase after insertion" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="1x4 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="1x6 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="2x4 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="64" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="2x6 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="2x8 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="70" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="2x4  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="81" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="2x6  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="2x8  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="2x4" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="157" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="2x6" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="2x8" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="163" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="2x10" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="166" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="2x12" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="169" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="2x14" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="172" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Flitch Material" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="177" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="3x4" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="3x6" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="186" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="4x4" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="4x6" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="4x8" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="4x10" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="4x12" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="212" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="6x6" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="217" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="6x8" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="220" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="6x10" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="223" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="6x12" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="226" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="6x6 " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="6x8 " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="234" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="6x10 " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="237" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="6x12 " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="240" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="6x14" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="243" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="6x16" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="246" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="6x18" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="249" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="2x10 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="2x12 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="76" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="2x10  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="2x12  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="93" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="2x6    " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="253" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="2x8    " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="256" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="2x10    " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="259" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="2x12    " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="262" />
+    <PROPSTRING nVersion="1" nIndex="41" strName="4x4  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="265" />
+    <PROPSTRING nVersion="1" nIndex="42" strName="4x6  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="268" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="4x8  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="271" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="4x10  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="274" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="4x12  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="277" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="6x4  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="280" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="6x6  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="283" />
+    <PROPSTRING nVersion="1" nIndex="48" strName="6x8  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="286" />
+    <PROPSTRING nVersion="1" nIndex="49" strName="6x10  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="289" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="6x12  " strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="292" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="1x4" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="295" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="1x6" strValue="Ignore" strDesc="" nEnumIndex="0" nLineNr="297" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="3x4 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="3x6 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="55" strName="3x8 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="56" strName="3x10 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="3x12 " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="3x8" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="189" />
+    <PROPSTRING nVersion="1" nIndex="59" strName="3x10" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="192" />
+    <PROPSTRING nVersion="1" nIndex="60" strName="3x12" strValue="DF No.2 MC15" strDesc="" nEnumIndex="3" nLineNr="195" />
+    <PROPSTRING nVersion="1" nIndex="61" strName="2x4   " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="123" />
+    <PROPSTRING nVersion="1" nIndex="62" strName="2x6   " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="63" strName="2x8   " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="129" />
+    <PROPSTRING nVersion="1" nIndex="64" strName="2x10   " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="132" />
+    <PROPSTRING nVersion="1" nIndex="65" strName="2x12   " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="66" strName="3x4  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="67" strName="3x6  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="68" strName="3x8  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="146" />
+    <PROPSTRING nVersion="1" nIndex="69" strName="3x10  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="149" />
+    <PROPSTRING nVersion="1" nIndex="70" strName="3x12  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="152" />
+    <PROPSTRING nVersion="1" nIndex="76" strName="1x4  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="115" />
+    <PROPSTRING nVersion="1" nIndex="77" strName="1x6  " strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="118" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

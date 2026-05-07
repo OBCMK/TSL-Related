@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>11mm - 1.2 x 2.4m</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Redistribute the Sheets" lValue="1" strDesc="" nEnumIndex="0" nLineNr="39"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Sheeting Width" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Sheeting Length" dValue="2400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Sheeting Thickness" dValue="11" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum sheet length" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min sheet width for waste calculation" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="53"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Waste" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="56"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="Perpendicular to Joist" strDesc="" nEnumIndex="0" nLineNr="42"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>22mm Flooring</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Redistribute the Sheets" lValue="1" strDesc="" nEnumIndex="0" nLineNr="39"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Sheeting Width" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Sheeting Length" dValue="2400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Sheeting Thickness" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum sheet length" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min sheet width for waste calculation" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="53"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Waste" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="56"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="Perpendicular to Joist" strDesc="" nEnumIndex="0" nLineNr="42"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Redistribute the Sheets" lValue="1" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Sheeting Width" dValue="2400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Sheeting Length" dValue="1200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Sheeting Thickness" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum sheet length" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min sheet width for waste calculation" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Waste" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="Parallel to Joist" strDesc="" nEnumIndex="1" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to Redistribute the Sheets" lValue="1" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Sheeting Width" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="44" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Sheeting Length" dValue="2400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Sheeting Thickness" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum sheet length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Min sheet width for waste calculation" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Waste" strValue="No" strDesc="" nEnumIndex="0" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="Perpendicular to Joist" strDesc="" nEnumIndex="0" nLineNr="42" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

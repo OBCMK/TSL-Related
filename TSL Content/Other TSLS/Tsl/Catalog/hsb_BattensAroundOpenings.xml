@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to assign the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Batten Width" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Batten Height" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply Battens Around Doors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Corners Cleanup" strValue="Extend Vertical" strDesc="" nEnumIndex="0" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="Battens" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="Batten" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to assign the Battens" lValue="1" strDesc="" nEnumIndex="0" nLineNr="40" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Batten Width" dValue="38" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Batten Height" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Apply Battens Around Doors" strValue="No" strDesc="" nEnumIndex="0" nLineNr="28" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Corners Cleanup" strValue="Extend Horizontal" strDesc="" nEnumIndex="1" nLineNr="32" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Name" strValue="Battens" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Information" strValue="" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Label" strValue="Batten" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Sublabel" strValue="" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Sublabel 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

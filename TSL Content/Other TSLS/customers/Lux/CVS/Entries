@@ -1,0 +1,128 @@
+D/AddIns////
+/Auskl_Winkel_AWObergurt.mcr/1.4/Mon Dec 12 14:08:23 2005//
+/Ausklinkung Heizleitung.mcr/1.1/Mon Apr 04 10:10:26 2005//
+/Elektro.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/LUX Elektro DEV.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/LUX Lasthaken.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/LUX Obergurt.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/LUX-Aussparung frei.mcr/1.1/Fri Oct 29 10:48:01 2004//
+/LUX-Balkenbohrung.mcr/1.7/Mon Feb 15 17:26:32 2010//
+/LUX-Balkon.mcr/1.1/Wed Jul 16 15:30:13 2008//
+/LUX-Balkonausklinkung.mcr/1.1/Thu Aug 14 14:54:03 2008//
+/LUX-Balkonausklinkung.zip/1.1/Fri Oct 17 19:31:10 2008//
+/LUX-Check.mcr/1.1/Fri Aug 05 10:14:10 2005//
+/LUX-DE_Bohrung.mcr/1.4/Mon Feb 15 17:26:32 2010//
+/LUX-DE_DeckenSchatten.mcr/1.1/Wed Nov 18 16:12:11 2009//
+/LUX-DE_Deckenbohrung.mcr/1.5/Fri Apr 16 16:06:30 2010//
+/LUX-DE_Detail.mcr/1.7/Mon Feb 15 17:26:34 2010//
+/LUX-DE_DetailSetzen.mcr/1.4/Fri Feb 20 10:08:48 2009//
+/LUX-DE_Fräsen.mcr/1.2/Tue Aug 04 16:19:24 2009//
+/LUX-DE_Generieren.mcr/1.11/Fri Apr 16 16:06:30 2010//
+/LUX-DE_Schneiden.mcr/1.1/Thu Feb 07 13:46:17 2008//
+/LUX-DE_Sparlattung.mcr/1.6/Fri Apr 16 16:06:30 2010//
+/LUX-DE_Verlegerichtung.mcr/1.2/Sun Feb 07 21:47:43 2010//
+/LUX-DE_Verteilung.mcr/1.7/Fri Apr 16 16:06:30 2010//
+/LUX-Details.mcr/1.1/Wed Jul 05 08:38:21 2006//
+/LUX-Füllholz.mcr/1.3/Thu Apr 05 08:51:53 2007//
+/LUX-GKB.mcr/1.4/Thu Apr 05 08:51:53 2007//
+/LUX-GetWallFromPoints.mcr/1.3/Fri Apr 16 16:06:30 2010//
+/LUX-Giebel_FP1_8.mcr/1.8/Fri Feb 20 10:08:48 2009//
+/LUX-Giebelbalkon.mcr/1.13/Tue Jul 28 09:41:05 2009//
+/LUX-Giebeldefinition.mcr/1.11/Mon Jun 23 13:32:34 2008//
+/LUX-Giebelplattenverteilung.mcr/1.1/Mon Apr 04 10:10:26 2005//
+/LUX-Heizkörper.mcr/1.6/Thu Sep 10 15:25:58 2009//
+/LUX-Holzwindrispe.mcr/1.2/Thu Apr 05 08:51:53 2007//
+/LUX-Kabelschacht.mcr/1.4/Wed Mar 24 15:14:37 2004//
+/LUX-Kehlriegel.mcr/1.3/Thu Apr 05 08:51:53 2007//
+/LUX-Kehlriegel.zip/1.1/Thu Jul 27 15:18:35 2006//
+/LUX-Lasche.mcr/1.2/Thu Apr 05 08:51:53 2007//
+/LUX-LayoutDeckenBemassung.mcr/1.1/Mon Feb 15 09:18:01 2010//
+/LUX-LayoutPlattenvermassung.mcr/1.1/Mon Feb 15 09:18:01 2010//
+/LUX-LayoutProfil.mcr/1.4/Wed Oct 10 12:25:11 2007//
+/LUX-LayoutSparlattungBemassung.mcr/1.1/Mon Feb 15 09:18:01 2010//
+/LUX-Längsschnitt.mcr/1.1/Wed Jul 05 08:38:21 2006//
+/LUX-Montageplatte.mcr/1.2/Mon May 26 13:31:33 2008//
+/LUX-Nageln auf Platten.mcr/1.2/Mon Feb 06 15:25:19 2006//
+/LUX-NagelnAufPlatten.mcr/1.6/Tue Jul 28 09:41:05 2009//
+/LUX-Nagelverbindung.mcr/1.2/Thu Sep 07 09:01:30 2006//
+/LUX-Objekte vom Infolayer konvertieren.mcr/1.1/Mon Dec 12 14:08:23 2005//
+/LUX-Ortgangtafel.mcr/1.3/Fri Feb 20 10:08:48 2009//
+/LUX-Rastermaße prüfen.mcr/1.1/Wed Jul 05 08:38:21 2006//
+/LUX-Schnittbemassung.mcr/1.2/Thu Jul 27 15:17:47 2006//
+/LUX-Sockelschiene.mcr/1.4/Thu Sep 10 15:25:58 2009//
+/LUX-Stehbrett.mcr/1.3/Thu Apr 05 08:51:53 2007//
+/LUX-Stellbrett.mcr/1.4/Fri May 25 13:41:23 2007//
+/LUX-Sturzmarkierung.mcr/1.1/Fri Oct 29 10:48:00 2004//
+/LUX-Sägelinie.mcr/1.4/Tue Jul 28 09:41:05 2009//
+/LUX-T-AnschlussStahlträger.mcr/1.6/Mon Feb 15 17:26:46 2010//
+/LUX-T-LattenAnschluss.mcr/1.2/Fri Oct 17 19:31:10 2008//
+/LUX-TSL-Modellbemassung.mcr/1.3/Tue Jul 28 09:41:05 2009//
+/LUX-Traufschalung.mcr/1.3/Thu Apr 05 08:51:53 2007//
+/LUX-Verschraubung.mcr/1.3/Mon Feb 15 17:26:46 2010//
+/LUX-Vertikalschnitt.mcr/1.4/Tue Aug 04 16:19:24 2009//
+/LUX-Wandgewicht.mcr/1.1/Fri Aug 05 10:14:10 2005//
+/LUX-Wandverschraubung.mcr/1.1/Mon Dec 12 14:08:23 2005//
+/LUX-WandverschraubungVertikal.mcr/1.5/Mon Feb 15 17:26:47 2010//
+/LUX-XML_SchriftkopfDach.mcr/1.1/Wed Jul 05 08:38:21 2006//
+/LUX-XML_StammdatenDach.mcr/1.3/Thu Apr 05 08:51:53 2007//
+/LUX_Aussparung.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/LUX_Grifftasche.mcr/1.11/Fri Apr 16 16:06:31 2010//
+/LUX_Grifftasche_noDialog.mcr/1.10/Thu May 27 19:12:25 2004//
+/Layout Aussparungsbemassung.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/Layout Bemassung Typ 1.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/Layout Bemassung.mcr/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/Layout Info.mcr/1.2/Tue Feb 10 10:03:48 2004//
+/Layout Minidomain.mcr/1.2/Wed Sep 01 15:46:27 2004//
+/LayoutBemassung.mcr/1.3/Wed Sep 01 15:46:27 2004//
+/Lux-ElementInfo.mcr/1.7/Thu Oct 15 10:41:25 2009//
+/Lux-Stammdaten.mcr/1.12/Thu Apr 05 08:51:53 2007//
+/Lux_DD.mcr/1.1/Wed Jul 05 08:38:21 2006//
+/Lux_Insta.mcr/1.10/Thu Sep 10 15:25:58 2009//
+/Lux_InthermoRuecksprung.mcr/1.5/Fri Oct 17 19:31:10 2008//
+/Rastermaße_prüfen.mcr/1.1.1.1/Mon Feb 02 15:14:20 2004//
+/StandardWandTSL.mcr/1.1.1.1/Mon Feb 02 15:14:20 2004//
+/T-Stoss_schräg.mcr/1.2/Wed Sep 01 15:46:26 2004//
+/Transporthaken.mcr/1.3/Fri Sep 03 12:40:42 2004//
+/Transporthakenverteilung.mcr/1.5/Thu Sep 09 09:21:31 2004//
+/VerschraubungBrüstungswand.mcr/1.5/Mon Feb 06 15:25:19 2006//
+/WBZ-Beschriftung.mcr/1.2/Fri Nov 19 13:42:07 2004//
+/Wandschnitt frei.mcr/1.2/Wed Sep 01 15:46:26 2004//
+/Wandverschraubung90°.mcr/1.23/Tue Jul 28 09:41:05 2009//
+/WandverschraubungGehrung.mcr/1.10/Mon Feb 15 17:26:47 2010//
+/WandverschraubungLängs.mcr/1.13/Fri Apr 16 16:06:31 2010//
+/hsbArea.mcr/1.1/Mon Dec 12 14:08:23 2005//
+/hsbLUX ReleaseNotes.txt/1.12/Thu Apr 05 08:51:53 2007//
+/hsbLUX.dvb/1.12/Fri Dec 17 13:31:57 2004/-kb/
+/hsbRoomAnalysis.mcr/1.1/Thu Jul 27 15:18:35 2006//
+/luxtsl.mnu/1.1.1.1/Mon Feb 02 15:14:19 2004//
+/Auskl_Hzg_3-26.mcr/1.9/Fri Jun 11 08:39:20 2010//
+/LOP.mcr/1.51/Fri Jun 11 08:39:20 2010//
+/LUX-Bauteilstempel.mcr/1.1/Tue Jun 01 07:44:41 2010//
+/LUX-Bohrung.mcr/1.20/Fri Jun 11 08:39:20 2010//
+/LUX-DE_Balkon.mcr/1.4/Fri Jun 11 08:39:20 2010//
+/LUX-DE_DetailBlock.mcr/1.1/Tue Jun 01 07:44:41 2010//
+/LUX-DE_DetailGenBeam.mcr/1.9/Fri Jun 11 08:39:21 2010//
+/LUX-DE_Dichtband.mcr/1.1/Tue Jun 01 07:44:41 2010//
+/LUX-DE_GeschossVerschraubung.mcr/1.3/Fri Jun 11 08:39:21 2010//
+/LUX-DE_Verschraubung.mcr/1.2/Fri Jun 11 08:39:21 2010//
+/LUX-DGT.mcr/1.14/Fri Jun 11 08:39:21 2010//
+/LUX-Element-Pfette.mcr/1.8/Fri Jun 11 08:39:22 2010//
+/LUX-GKB2.mcr/1.1/Tue Jun 01 07:44:41 2010//
+/LUX-GT.mcr/1.10/Fri Jun 11 08:39:22 2010//
+/LUX-Gehrung.mcr/1.9/Fri Jun 11 08:39:22 2010//
+/LUX-IgnisPro.mcr/1.3/Fri Jun 11 08:39:22 2010//
+/LUX-Kniestock.mcr/1.8/Fri Jun 11 08:39:22 2010//
+/LUX-Pfettenkopf.mcr/1.9/Fri Jun 11 08:39:22 2010//
+/LUX-RandbalkenBohrung.mcr/1.1/Tue Jun 01 07:44:41 2010//
+/LUX-Transporthaken.mcr/1.9/Fri Jun 11 08:39:23 2010//
+/LUX-Transporthakenverteilung.mcr/1.10/Fri Jun 11 08:39:23 2010//
+/LUX-TslDistributor.mcr/1.1/Tue Jun 01 07:44:40 2010//
+/LUX-Wandverschraubung90°.mcr/1.12/Fri Jun 11 08:39:23 2010//
+/LUX-XML_Schriftkopf-DECKE.mcr/1.1/Tue Jun 01 07:44:40 2010//
+/LUX-XML_StammdatenWand.mcr/1.11/Fri Jun 11 08:39:24 2010//
+/Lux-E-Schacht.mcr/1.13/Fri Jun 11 08:39:24 2010//
+/WandverschraubungT.mcr/1.29/Fri Jun 11 08:39:24 2010//
+/LUX-Brüstungswand.mcr/1.4/Thu Sep 02 07:57:30 2010//
+/LUX-WandMarkierung.mcr/1.9/Thu Sep 02 07:57:30 2010//
+/LUX-XML_SchriftkopfWand.mcr/1.8/Thu Sep 02 07:57:30 2010//
+/LUX_Elektroinstallation.mcr/1.37/Thu Sep 02 07:57:31 2010//

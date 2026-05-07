@@ -1,0 +1,4 @@
+<tslcodesnippet>
+  <description>forces only one insert cycle</description>
+  <code>if (insertCycleCount()&gt;1) { eraseInstance(); return; }</code>
+</tslcodesnippet>

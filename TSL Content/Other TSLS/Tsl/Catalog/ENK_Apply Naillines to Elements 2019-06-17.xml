@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="165" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams override" dValue="0" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="167" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum field spacing override" dValue="0" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="170" strCategory="Zone 1"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="No" strDesc="" nEnumIndex="0" nLineNr="162" strCategory="Zone 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="148" strCategory="Standard Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="149" strCategory="Standard Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="152" strCategory="Override 1"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="153" strCategory="Override 1"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="155" strCategory="Override 2"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="156" strCategory="Override 2"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="158" strCategory="Override 3"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="159" strCategory="Override 3"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Edge Nail Spacing override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Field Nail Spacing override" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="165" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Distance end beams override" dValue="0" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="167" strCategory="Zone 1"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Minimum field spacing override" dValue="0" nUnitType="0" strDesc="When the spacing is less then this value a different configuration will be applied" nEnumIndex="-1" nLineNr="170" strCategory="Zone 1"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Do you want to nail Zone 1?" strValue="No" strDesc="" nEnumIndex="0" nLineNr="162" strCategory="Zone 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="148" strCategory="Standard Properties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show in Disp Rep" strValue="" strDesc="" nEnumIndex="-1" nLineNr="149" strCategory="Standard Properties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Beamconfiguration 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="152" strCategory="Override 1"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Naillineconfiguartion 1" strValue="" strDesc="" nEnumIndex="0" nLineNr="153" strCategory="Override 1"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Beamconfiguration 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="155" strCategory="Override 2"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Naillineconfiguartion 2" strValue="" strDesc="" nEnumIndex="0" nLineNr="156" strCategory="Override 2"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Beamconfiguration 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="158" strCategory="Override 3"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Naillineconfiguartion 3" strValue="" strDesc="" nEnumIndex="0" nLineNr="159" strCategory="Override 3"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

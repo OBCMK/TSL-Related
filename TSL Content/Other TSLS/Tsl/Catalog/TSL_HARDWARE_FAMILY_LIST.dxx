@@ -1,0 +1,34 @@
+﻿START
+WAH
+FAMILYDETAILSTXTPATH
+C:\Program Files\hsbcad\hsbcad2017\Content\NorthAmerica\Tsl\ITW BCG Hardware - WAH - Structural Connection Family.txt
+END
+WAH
+START
+SSAD
+FAMILYDETAILSTXTPATH
+C:\Program Files\hsbcad\hsbcad2017\Content\NorthAmerica\Tsl\ITW BCG Hardware - SSAD - Structural Connection Family.txt
+END
+SSAD
+START
+SPTR
+FAMILYDETAILSTXTPATH
+C:\Program Files\hsbcad\hsbcad2017\Content\NorthAmerica\Tsl\GE_HDWR_STUD_PLATE_TIE_SPTS.txt
+END
+SPTR
+START
+WA
+FAMILYDETAILSTXTPATH
+C:\Program Files\hsbcad\hsbcad2017\Content\NorthAmerica\Tsl\ITW BCG Hardware - WA - Structural Connection Family.txt
+END
+WA
+START
+ADG
+FAMILYDETAILSTXTPATH
+C:\Program Files\hsbcad\hsbcad2017\Content\NorthAmerica\Tsl\ITW BCG Hardware - ADG - Structural Connection Family.txt
+END
+ADG
+98UNIT40
+inches
+98UNIT44
+angle_degree

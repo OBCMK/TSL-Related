@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-2" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="98" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="93" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="-1" nLineNr="42" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by &apos;;&apos; Attributes can alos be added or removed by context commands." nEnumIndex="-1" nLineNr="47" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Zone" strValue="" strDesc="Defines the zone which will be collected. Empty = by current zone, else specify zones." nEnumIndex="-1" nLineNr="52" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimstyle" strValue="Standard" strDesc="Defines the Dimstyle" nEnumIndex="0" nLineNr="88" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Orientation" strValue="byEntity" strDesc="Defines the Orientation" nEnumIndex="0" nLineNr="104" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="Text only" strDesc="Defines the Style" nEnumIndex="0" nLineNr="110" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Behaviour" strValue="Automatic" strDesc="Defines the behaviour of the tool.
+Automatic will generate missing posnums and set a dependency to every beam." nEnumIndex="0" nLineNr="117" strCategory="General"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-2" strDesc="Defines the color. -2 = byEntity, -1 = byLayer, 0 = byBlock, &gt;0 = color index" nEnumIndex="-1" nLineNr="98" strCategory="Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="93" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="" strDesc="Defines the type of entity which will be collected. Empty = by current zone, else specify types. Use context commands to select." nEnumIndex="-1" nLineNr="42" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Format" strValue="" strDesc="Defines the text and/or attributes. Multiple lines are separated by &apos;;&apos; Attributes can alos be added or removed by context commands." nEnumIndex="-1" nLineNr="47" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Zone" strValue="" strDesc="Defines the zone which will be collected. Empty = by current zone, else specify zones." nEnumIndex="-1" nLineNr="52" strCategory="Content"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Dimstyle" strValue="Shopdrawing BOM" strDesc="Defines the Dimstyle" nEnumIndex="4" nLineNr="88" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Orientation" strValue="byEntity" strDesc="Defines the Orientation" nEnumIndex="0" nLineNr="104" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Style" strValue="Filled Frame+Leader" strDesc="Defines the Style" nEnumIndex="5" nLineNr="110" strCategory="Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Behaviour" strValue="Automatic PosNum" strDesc="Defines the behaviour of the tool.
+Automatic will generate missing posnums and set a dependency to every beam." nEnumIndex="1" nLineNr="117" strCategory="General"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

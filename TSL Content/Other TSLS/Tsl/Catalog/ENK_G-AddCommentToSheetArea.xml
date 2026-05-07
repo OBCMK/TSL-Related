@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>TackShear</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Comment catalog" strValue="TackShear" strDesc="Comment catalog" nEnumIndex="15" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>TackSheathing</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Comment catalog" strValue="Tack Sheathing" strDesc="Comment catalog" nEnumIndex="9" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Comment catalog" strValue="StandardNotes" strDesc="" nEnumIndex="0" nLineNr="72" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

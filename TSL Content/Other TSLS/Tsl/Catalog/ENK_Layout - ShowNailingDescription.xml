@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Entekra</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="50" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset Between Text Lines" dValue="5" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="3.175" nUnitType="0" strDesc="-1 will use default text height" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="4" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Nailing Type" strValue="No" strDesc="" nEnumIndex="0" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Nailing Description Prefix" strValue="Sheathing Nailing : " strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

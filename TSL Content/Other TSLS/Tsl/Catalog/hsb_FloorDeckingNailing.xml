@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to be Nail" lValue="1" strDesc="" nEnumIndex="0" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Nailing Tool index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   Maximum nailing spacing" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Distance from beam edge" dValue="9" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Zone Material to be Nailed" strValue="" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="   Material beams to avoid" strValue="CLS;" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to be Nail" lValue="1" strDesc="" nEnumIndex="0" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Nailing Tool index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   Maximum nailing spacing" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Distance from beam edge" dValue="9" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Zone Material to be Nailed" strValue="" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="   Material beams to avoid" strValue="CLS;" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Zone to be Nail" lValue="1" strDesc="" nEnumIndex="0" nLineNr="37" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Nailing Tool index" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="39" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   Maximum nailing spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Distance from beam edge" dValue="9" nUnitType="0" strDesc="This value is the distance between the end of the nail line to the end of the beam" nEnumIndex="-1" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Zone Material to be Nailed" strValue="" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="46" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="   Material beams to avoid" strValue="" strDesc="If any Material name is set here then only that material is going to be use to apply the nailing" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

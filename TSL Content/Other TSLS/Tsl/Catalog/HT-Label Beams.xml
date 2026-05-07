@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Label" strValue="MENIE" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="8" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Label" strValue="F03" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

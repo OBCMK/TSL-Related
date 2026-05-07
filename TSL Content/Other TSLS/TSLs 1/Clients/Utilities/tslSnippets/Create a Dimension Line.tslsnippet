@@ -1,0 +1,19 @@
+<tslcodesnippets>
+  <tslcodesnippet>
+    <author>DT</author>
+    <description>Creating a dimension line and adding a dimension to it.</description>
+    <tsltypes>
+      <tsltype />
+    </tsltypes>
+    <code>// Draw Vertical Dimension Line
+DimLine dmlv(el.ptOrg()-vx*dDimOffset,vy,-vx);
+Point3d arVPoints[] = dmlv.collectDimPoints(arHBeams,_kCenter);
+Dim dm1(dmlv,arVPoints,"&lt;&gt;","&lt;&gt;",_kDimPar,_kDimPerp);
+
+dm1.transformBy(ms2ps);
+dm1.setReadDirection(-el.vecX());
+dm1.setDeltaOnTop(FALSE);
+ds.draw(dm1);
+</code>
+  </tslcodesnippet>
+</tslcodesnippets>

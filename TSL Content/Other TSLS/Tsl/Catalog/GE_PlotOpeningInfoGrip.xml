@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Output Scale" dValue="1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory="General"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Opening Minimum Size In PS" dValue="0" nUnitType="0" strDesc="Size required in paper space to have enough room to place text directly in the opening" nEnumIndex="-1" nLineNr="34" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Placement - Horizontal"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset InLine" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Placement - Horizontal"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory="Placement - Verical"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="InLine Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="12" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Exclude Nailer and Shim Material" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="19" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Preffered Placement" strValue="Best" strDesc="" nEnumIndex="0" nLineNr="39" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Prefix Line 1" strValue="RO: " strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Text Line 1" strValue="RO" strDesc="" nEnumIndex="1" nLineNr="45" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Prefix Line 2" strValue="Head: " strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Text Line 2" strValue="Head" strDesc="" nEnumIndex="4" nLineNr="51" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Prefix Line 3" strValue="Sill: " strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Text Line 3" strValue="Sill" strDesc="" nEnumIndex="5" nLineNr="57" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Prefix Line 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Text Line 4" strValue="Blank" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Location" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="72" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Growth" strValue="Left to Right" strDesc="" nEnumIndex="0" nLineNr="76" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Relative to" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="79" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Location " strValue="Left" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Growth " strValue="Top to Bottom" strDesc="" nEnumIndex="0" nLineNr="97" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Relative to " strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="100" strCategory="Placement - Verical"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Output Scale" dValue="1" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="15" strCategory="General"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Opening Minimum Size In PS" dValue="0" nUnitType="0" strDesc="Size required in paper space to have enough room to place text directly in the opening" nEnumIndex="-1" nLineNr="34" strCategory="Data Display"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Offset" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Placement - Horizontal"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Offset InLine" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory="Placement - Horizontal"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory="Placement - Verical"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="InLine Offset " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Wall shopdrawing" strDesc="" nEnumIndex="6" nLineNr="12" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Exclude Nailer and Shim Material" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="19" strCategory="General"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Preffered Placement" strValue="Best" strDesc="" nEnumIndex="0" nLineNr="39" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Prefix Line 1" strValue="RO: " strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Text Line 1" strValue="RO" strDesc="" nEnumIndex="1" nLineNr="45" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Prefix Line 2" strValue="Head: " strDesc="" nEnumIndex="-1" nLineNr="48" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Text Line 2" strValue="Head" strDesc="" nEnumIndex="4" nLineNr="51" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Prefix Line 3" strValue="Sill: " strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Text Line 3" strValue="Sill" strDesc="" nEnumIndex="5" nLineNr="57" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Prefix Line 4" strValue="" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Text Line 4" strValue="Blank" strDesc="" nEnumIndex="0" nLineNr="63" strCategory="Data Display"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Location" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="72" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Growth" strValue="Left to Right" strDesc="" nEnumIndex="0" nLineNr="76" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Relative to" strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="79" strCategory="Placement - Horizontal"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Location " strValue="Left" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Growth " strValue="Top to Bottom" strDesc="" nEnumIndex="0" nLineNr="97" strCategory="Placement - Verical"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Relative to " strValue="Viewport" strDesc="" nEnumIndex="0" nLineNr="100" strCategory="Placement - Verical"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

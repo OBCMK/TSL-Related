@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="New stud size" dValue="76" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="New stud size" dValue="70" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="New stud size" dValue="70" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

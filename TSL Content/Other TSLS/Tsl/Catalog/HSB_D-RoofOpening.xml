@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Vertical</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color description" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="     Reference zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Filter other element color" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="201" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="     Filter this element color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="     Frame color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="-3.81" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Textsize description" dValue="3.96875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Section tsl name" strValue=" " strDesc="" nEnumIndex="0" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter openings with description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimension object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Dimension type" strValue="Opening size" strDesc="" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show description" strValue="No" strDesc="" nEnumIndex="1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     New line character" strValue=";" strDesc="The description will be split on this character.Each part will be displayed on a new line." nEnumIndex="-1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Orientation dimension line" strValue="Vertical" strDesc="" nEnumIndex="1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Side dimension line" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="162" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Dimension line per opening" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="163" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Position reference" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Offset in paperspace units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Side of delta dimension" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Dimension method" strValue="Delta parallel" strDesc="" nEnumIndex="1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Dimension side" strValue="Left &amp; Right" strDesc="" nEnumIndex="3" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Dimension style" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Dimension style description" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Line type cross" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="     Filter beams with beamcode as reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Reference object" strValue="No reference" strDesc="" nEnumIndex="0" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Reference beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Reference side" strValue="Left &amp; Right" strDesc="" nEnumIndex="2" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="     Dimension style name" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="     Dimension side closest rafter" strValue="Outside" strDesc="" nEnumIndex="2" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Show frame" strValue="No" strDesc="" nEnumIndex="1" nLineNr="152" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="     Filter type" strValue="Include" strDesc="" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Openings" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>Horz</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color description" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="     Reference zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Filter other element color" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="201" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="     Filter this element color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="     Frame color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="-6.35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Textsize description" dValue="3.96875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Section tsl name" strValue=" " strDesc="" nEnumIndex="0" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter openings with description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimension object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Dimension type" strValue="Opening size" strDesc="" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show description" strValue="No" strDesc="" nEnumIndex="1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     New line character" strValue=";" strDesc="The description will be split on this character.Each part will be displayed on a new line." nEnumIndex="-1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Orientation dimension line" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Side dimension line" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="162" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Dimension line per opening" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="163" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Position reference" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Offset in paperspace units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Side of delta dimension" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Dimension method" strValue="Delta parallel" strDesc="" nEnumIndex="1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Dimension side" strValue="Left &amp; Right" strDesc="" nEnumIndex="3" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Dimension style" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Dimension style description" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Line type cross" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="     Filter beams with beamcode as reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Reference object" strValue="Rafters" strDesc="" nEnumIndex="3" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Reference beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Reference side" strValue="Left &amp; Right" strDesc="" nEnumIndex="2" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="     Dimension style name" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="     Dimension side closest rafter" strValue="Outside" strDesc="" nEnumIndex="2" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Show frame" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="152" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="     Filter type" strValue="Include" strDesc="" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Openings" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color description" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="     Reference zone" lValue="5" strDesc="" nEnumIndex="5" nLineNr="192" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Filter other element color" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="201" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="     Filter this element color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="     Frame color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Textsize description" dValue="15" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Section tsl name" strValue=" " strDesc="" nEnumIndex="0" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter openings with description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimension object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Dimension type" strValue="Opening size" strDesc="" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show description" strValue="No" strDesc="" nEnumIndex="1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     New line character" strValue=";" strDesc="The description will be split on this character.Each part will be displayed on a new line." nEnumIndex="-1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Orientation dimension line" strValue="Horizontal" strDesc="" nEnumIndex="0" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Side dimension line" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="162" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Dimension line per opening" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="163" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Position reference" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Offset in paperspace units" strValue="No" strDesc="" nEnumIndex="1" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Side of delta dimension" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Dimension method" strValue="Delta perpendicular" strDesc="" nEnumIndex="0" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Dimension side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Dimension style description" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Line type cross" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="     Filter beams with beamcode as reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Reference object" strValue="No reference" strDesc="" nEnumIndex="0" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Reference beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Reference side" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="     Dimension style name" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="     Dimension side closest rafter" strValue="Inside" strDesc="" nEnumIndex="0" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Show frame" strValue="No" strDesc="" nEnumIndex="1" nLineNr="152" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="     Filter type" strValue="Exclude" strDesc="" nEnumIndex="1" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Openings" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="     Colour" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="178" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="     Color description" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="180" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="     Reference zone" lValue="0" strDesc="" nEnumIndex="0" nLineNr="192" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="     Default name color" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="     Filter other element color" lValue="30" strDesc="" nEnumIndex="-1" nLineNr="201" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="     Filter this element color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="202" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="     Frame color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="183" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset dimension line" dValue="-3.81" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset description" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Textsize description" dValue="3.96875" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Filter" strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="     Section tsl name" strValue=" " strDesc="" nEnumIndex="0" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Filter beams with beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="     Filter beams and sheets with label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="     Filter beams and sheets with material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="     Filter beams and sheets with hsbID" strValue="" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     Filter zones" strValue="" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     Filter openings with description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimension object" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     Dimension type" strValue="Opening size" strDesc="" nEnumIndex="0" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="     Show description" strValue="No" strDesc="" nEnumIndex="1" nLineNr="151" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="     New line character" strValue=";" strDesc="The description will be split on this character.Each part will be displayed on a new line." nEnumIndex="-1" nLineNr="153" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Positioning" strValue="" strDesc="" nEnumIndex="-1" nLineNr="159" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="     Orientation dimension line" strValue="Vertical" strDesc="" nEnumIndex="1" nLineNr="161" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="     Side dimension line" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="162" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="     Dimension line per opening" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="163" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="     Position reference" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="     Offset in paperspace units" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="165" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="172" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="     Side of delta dimension" strValue="Above" strDesc="" nEnumIndex="0" nLineNr="174" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="     Dimension method" strValue="Delta parallel" strDesc="" nEnumIndex="1" nLineNr="175" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="     Dimension side" strValue="Left &amp; Right" strDesc="" nEnumIndex="3" nLineNr="176" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="     Dimension style" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="177" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="     Dimension style description" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="179" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="     Line type cross" strValue="ByBlock" strDesc="" nEnumIndex="0" nLineNr="182" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="187" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="     Filter beams with beamcode as reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="189" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="     Reference object" strValue="No reference" strDesc="" nEnumIndex="0" nLineNr="190" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="     Reference beamcode" strValue="" strDesc="" nEnumIndex="-1" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="     Reference side" strValue="Left &amp; Right" strDesc="" nEnumIndex="2" nLineNr="193" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="Name and description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="198" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="     Dimension style name" strValue="Shopdrawing TSL" strDesc="" nEnumIndex="9" nLineNr="203" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="     Extra description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="204" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="     Dimension side closest rafter" strValue="Outside" strDesc="" nEnumIndex="2" nLineNr="194" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="     Show frame" strValue="No" strDesc="" nEnumIndex="1" nLineNr="152" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="     Filter type" strValue="Include" strDesc="" nEnumIndex="0" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="Openings" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

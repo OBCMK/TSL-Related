@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Set Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="17" />
+    <PROPINT nVersion="1" nIndex="1" strName="Truck Number" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="19" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="  Wall Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="25" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="  Automatic Behavior" strValue="Apply Justification" strDesc="" nEnumIndex="1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="  Show Dimension" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="39" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="  Show Bundle Prefix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="46" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="  Bundle Prefix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="48" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="  Cutom Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="50" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="  Info Top Left" strValue="Project Name - Number" strDesc="" nEnumIndex="3" nLineNr="86" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="  Info Top Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="87" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="  Info Top Right" strValue="Bundle/Quantity" strDesc="" nEnumIndex="6" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="  Info Bottom Left" strValue="Bundle Number" strDesc="" nEnumIndex="4" nLineNr="89" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="  Info Bottom Center" strValue=" " strDesc="" nEnumIndex="0" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="  Info Bottom Right" strValue=" " strDesc="" nEnumIndex="0" nLineNr="91" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="  Info Left Side" strValue="Custom Text" strDesc="" nEnumIndex="5" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="  Prefix Top Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="  Prefix Top Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="  Prefix Top Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="  Prefix Bottom Left" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="  Prefix Bottom Center" strValue="" strDesc="" nEnumIndex="-1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="  Prefix Bottom Right" strValue="" strDesc="" nEnumIndex="-1" nLineNr="99" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="  Prefix Left Side" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="  Max Width" dValue="16154.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="  Max Height" dValue="1016" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="  Dim Offset" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="41" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

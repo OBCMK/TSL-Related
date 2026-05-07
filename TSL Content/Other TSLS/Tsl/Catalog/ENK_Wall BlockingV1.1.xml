@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Elevation of block 1" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Elevation of block 2" dValue="2133.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Elevation of block 3" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Elevation of block 4" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="- - - - Pick the required Blocking size - - - -" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="133" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="  Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="111" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="  Elevation of block 1" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="  Elevation of block 2" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="  Elevation of block 3" dValue="914.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="123" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="  Elevation of block 4" dValue="1219.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="126" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="SPECIFY BLOCKING SIZES" strValue="- - - - Pick the required Blocking size - - - -" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="  Blocking 1" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="  Blocking 2" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="  Blocking 3" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="108" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="  Blocking 4" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="SET BLOCKING ELEVATION" strValue="- - - - Enter 0 for no Blocking - - - -" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="     On Flat or On Edge 1" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="118" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="     On Flat or On Edge 2" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="     On Flat or On Edge 3" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="     On Flat or On Edge 4" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="DISPLAY" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="130" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="  DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="133" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

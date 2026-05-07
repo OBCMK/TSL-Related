@@ -1,0 +1,263 @@
+#Version 8
+#BeginDescription
+Last modified by: Chirag Sawjani (csawjani@itw-industry.com)
+15.02.2011  -  version 1.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#FileState 1
+#MajorVersion 1
+#MinorVersion 1
+#KeyWords 
+#BeginContents
+/*
+*  COPYRIGHT
+*  ---------------
+*  Copyright (C) 2009 by
+*  hsbSOFT 
+*  IRELAND
+*
+*  The program may be used and/or copied only with the written
+*  permission from hsbSOFT, or in accordance with
+*  the terms and conditions stipulated in the agreement/contract
+*  under which the program has been supplied.
+*
+*  All rights reserved.
+*
+* REVISION HISTORY
+* -------------------------
+*
+* Created by: Chirag Sawjani (csawjani@itw-industry.com)
+* date: 10.02.2011
+* version 1.0: Release Version
+*
+* date: 15.02.2011
+* version 1.1: Remove Packer if it's below the header
+*/
+
+_ThisInst.setSequenceNumber(-90);
+
+Unit(1,"mm"); // script uses mm
+
+String sArYesNo[]={T("|No|"),T("|Yes|")};
+
+PropString sYesNoBlocking (0,sArYesNo,T("Show Report of Ripped Headers"),1);
+int nYesNoBlocking = sArYesNo.find(sYesNoBlocking, 0);
+
+
+if (_bOnDbCreated) setPropValuesFromCatalog(_kExecuteKey);
+
+if(_bOnInsert)
+{
+
+	if (insertCycleCount()>1) { eraseInstance(); return; }
+	
+	if (_kExecuteKey=="")
+		showDialogOnce();
+	
+	PrEntity ssE("\n"+T("Select a set of elements"),Element());
+	
+	if( ssE.go() ){
+		_Element.append(ssE.elementSet());
+	}
+	
+	return;
+}
+
+if (_Element.length()==0)
+{
+	eraseInstance();
+	return;
+}
+
+
+// transform filter tsl property into array
+String sBeamFilter[0];
+
+int nErase=FALSE;
+
+for (int e=0; e<_Element.length(); e++)
+{
+	Element el=_Element[e];
+			
+	CoordSys csEl = el.coordSys();
+	Vector3d vx = csEl.vecX();
+	Vector3d vy = csEl.vecY();
+	Vector3d vz = csEl.vecZ();
+	_Pt0=csEl.ptOrg();
+	
+	Beam bmAll[]=el.beam();
+	Opening opAll[]=el.opening();
+	Beam bmHeader[0];
+	Beam bmSupporting[0];
+	Beam bmPacker[0];
+	PlaneProfile ppAboveOpening;
+	Plane pnOpening;
+	if (bmAll.length()<1)	
+	{
+		continue;
+	}
+	else
+	{
+		nErase=TRUE;
+	}
+	
+	//Find all beams which are headers
+	for(int i=0;i<bmAll.length();i++)
+	{
+		Beam bm=bmAll[i];
+		String sBeamCode=bm.beamCode();
+		if(bm.type()==_kHeader)
+		{
+				bmHeader.append(bm);
+		}
+		else if(bm.type()==_kBeam)
+		{
+				bmPacker.append(bm);
+		}
+	}
+	
+	for(int i=0;i<opAll.length();i++)
+	{
+		Beam bmHeadersAboveOpening[0];
+		PlaneProfile ppHeadersAboveOpening[0];
+		Opening op=opAll[i];
+		PLine plOpening=op.plShape();
+		PlaneProfile ppOpening(csEl);
+		ppOpening.joinRing(plOpening,false);
+		ppOpening.vis(1);
+		LineSeg lsOpening=ppOpening.extentInDir(vy);
+		lsOpening.vis();
+		Point3d ptOpeSegmentStart=lsOpening.ptStart();
+		Point3d ptOpeSegmentEnd=lsOpening.ptEnd();
+			
+		//Extend end point of Line segment to create a bigger plane profile in the Y Vector of the wall
+		Point3d ptNewEndPoint=ptOpeSegmentEnd+U(15000)*vy;
+		LineSeg lnNewSegment(ptOpeSegmentStart,ptNewEndPoint);
+		
+		//Create Rectangle covering the opening and the beams above the opening
+		PLine plAboveOpening;
+		plAboveOpening.createRectangle(lnNewSegment,vx,vy);
+		ppAboveOpening=PlaneProfile(plAboveOpening);
+		
+		//Create a Plane that can be used for the shadow profile
+		pnOpening=Plane(ptOpeSegmentStart,vz);
+		
+		//Check if any blocking pieces are above the opening, if so delete them.
+		for(int i=0;i<bmHeader.length();i++)
+		{
+			Beam bm=bmHeader[i];
+			Body bd=bm.realBody();
+			PlaneProfile ppBeam=bd.shadowProfile(pnOpening);
+			ppBeam.intersectWith(ppAboveOpening);
+			ppBeam.vis();
+		  
+			if(ppBeam.area()>U(10))
+			{
+				bmHeadersAboveOpening.append(bm);
+				ppHeadersAboveOpening.append(ppBeam);
+			}
+		}
+		
+		//Check the distance from the top of the opening to the underside of the header (assuming all headers are same depth)
+		if(ppHeadersAboveOpening.length()>0)
+		{
+			PlaneProfile ppHeader=ppHeadersAboveOpening[0];
+			LineSeg lsHeader=ppHeader.extentInDir(vy);
+			lsOpening.vis();
+			Point3d ptHeaderLSStart=lsHeader.ptStart();
+			Point3d ptHeaderLSEnd=lsHeader.ptEnd();
+
+			
+			//Get Vertical Distance
+			ptHeaderLSStart.vis();
+			ptOpeSegmentEnd.vis();
+			Vector3d vecUndersideHeader=ptHeaderLSStart-ptOpeSegmentEnd;
+			double dDistanceToUndersideOfHeader=vecUndersideHeader.dotProduct(vy);
+			
+			//If the distance is less than zero then the header is crossing into the opening so we can rip the headers
+			if(dDistanceToUndersideOfHeader<0)
+			{
+				double dNewBeamDepth;
+				for(int j=0;j<bmHeadersAboveOpening.length();j++)
+				{
+					Beam bm=bmHeadersAboveOpening[j];
+					double dOriginalBeamDepth=bm.dD(vy);
+					dNewBeamDepth=dOriginalBeamDepth+dDistanceToUndersideOfHeader;
+					bm.setD(-vy,dNewBeamDepth);
+					bm.transformBy(vy*abs(dDistanceToUndersideOfHeader/2));
+				}
+				
+				//Check if there is a packer under the opening
+				for(int i=0;i<bmPacker.length();i++)
+				{
+					Beam bm=bmPacker[i];
+					Body bd=bm.realBody();
+					PlaneProfile ppBeam=bd.shadowProfile(pnOpening);
+					PlaneProfile ppOp=op.plShape();
+					ppOp.shrink(U(1));
+					ppBeam.intersectWith(ppOp);
+					ppBeam.vis();
+				
+					if(ppBeam.area()>U(10))
+					{
+						bm.dbErase();
+					}
+				}
+				
+				if(nYesNoBlocking)
+				{
+					reportNotice("\n"+"Header of Wall "+el.number()+" has been ripped to "+dNewBeamDepth+"mm");
+				}
+			}
+		}
+		else
+		{
+			reportMessage("Error in finding distance to underside of header");
+		}
+	}
+}
+
+if (_bOnElementConstructed || nErase)
+{
+	eraseInstance();
+	return;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#BeginThumbnail
+
+
+#End

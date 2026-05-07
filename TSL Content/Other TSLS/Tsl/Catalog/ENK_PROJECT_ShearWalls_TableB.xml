@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="Dim Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Shear Wall Level Reference" strValue="Shear13 X" strDesc="Shear Wall Level Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Reference" strValue="SW13" strDesc="Shear Wall Reference" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hold Down Type &amp; Centers" strValue="sagasgg" strDesc="Hold Down Type &amp; Centers" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Material" strValue="OSB" strDesc="Sheathing Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Sheathing Thickness" strValue="3/8" strDesc="Sheathing Thickness" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Shear Wall Level Reference " strValue="" strDesc="Shear Wall Level Reference " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Shear Wall Reference " strValue="" strDesc="Shear Wall Reference " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="HoldDown Type &amp; Centers" strValue="" strDesc="HoldDown Type &amp; Centers" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sheathing Material " strValue="OSB" strDesc="Sheathing Material " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Sheathing Thickness " strValue="Default" strDesc="Sheathing Thickness " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Shear Wall Level Reference  " strValue="" strDesc="Shear Wall Level Reference  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Shear Wall Reference  " strValue="" strDesc="Shear Wall Reference  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="HoldDown Type &amp; Centers " strValue="" strDesc="HoldDown Type &amp; Centers " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Sheathing Material  " strValue="OSB" strDesc="Sheathing Material  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Sheathing Thickness  " strValue="Default" strDesc="Sheathing Thickness  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Shear Wall Level Reference   " strValue="" strDesc="Shear Wall Level Reference   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Shear Wall Reference   " strValue="" strDesc="Shear Wall Reference   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="HoldDown Type &amp; Centers  " strValue="" strDesc="HoldDown Type &amp; Centers  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Sheathing Material   " strValue="OSB" strDesc="Sheathing Material   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Sheathing Thickness   " strValue="Default" strDesc="Sheathing Thickness   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Shear Wall Level Reference    " strValue="" strDesc="Shear Wall Level Reference    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="Shear Wall Reference    " strValue="" strDesc="Shear Wall Reference    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="HoldDown Type &amp; Centers   " strValue="" strDesc="HoldDown Type &amp; Centers   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="Sheathing Material    " strValue="OSB" strDesc="Sheathing Material    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="Sheathing Thickness    " strValue="Default" strDesc="Sheathing Thickness    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="Shear Wall Level Reference     " strValue="" strDesc="Shear Wall Level Reference     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="Shear Wall Reference     " strValue="" strDesc="Shear Wall Reference     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="HoldDown Type &amp; Centers    " strValue="" strDesc="HoldDown Type &amp; Centers    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="Sheathing Material     " strValue="OSB" strDesc="Sheathing Material     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="Sheathing Thickness     " strValue="Default" strDesc="Sheathing Thickness     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="Shear Wall Level Reference      " strValue="" strDesc="Shear Wall Level Reference      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="Shear Wall Reference      " strValue="" strDesc="Shear Wall Reference      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="HoldDown Type &amp; Centers     " strValue="" strDesc="HoldDown Type &amp; Centers     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="Sheathing Material      " strValue="OSB" strDesc="Sheathing Material      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="Sheathing Thickness      " strValue="Default" strDesc="Sheathing Thickness      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="Shear Wall Level Reference       " strValue="" strDesc="Shear Wall Level Reference       " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="Shear Wall Reference       " strValue="" strDesc="Shear Wall Reference       " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="HoldDown Type &amp; Centers      " strValue="" strDesc="HoldDown Type &amp; Centers      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="Sheathing Material       " strValue="OSB" strDesc="Sheathing Material       " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="Sheathing Thickness       " strValue="Default" strDesc="Sheathing Thickness       " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Edge Nail Spacing" dValue="76.2" nUnitType="0" strDesc="Edge Nail Spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Field Nail Spacing" dValue="304.8" nUnitType="0" strDesc="Field Nail Spacing" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="Edge Nail Spacing " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="Field Nail Spacing " dValue="0" nUnitType="0" strDesc="Field Nail Spacing " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="20" strName="Edge Nail Spacing  " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing  " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="21" strName="Field Nail Spacing  " dValue="0" nUnitType="0" strDesc="Field Nail Spacing  " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="27" strName="Edge Nail Spacing   " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing   " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="28" strName="Field Nail Spacing   " dValue="0" nUnitType="0" strDesc="Field Nail Spacing   " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="34" strName="Edge Nail Spacing    " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="35" strName="Field Nail Spacing    " dValue="0" nUnitType="0" strDesc="Field Nail Spacing    " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="41" strName="Edge Nail Spacing     " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing     " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="42" strName="Field Nail Spacing     " dValue="0" nUnitType="0" strDesc="Field Nail Spacing     " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="48" strName="Edge Nail Spacing      " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing      " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="49" strName="Field Nail Spacing      " dValue="0" nUnitType="0" strDesc="Field Nail Spacing      " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="55" strName="Edge Nail Spacing       " dValue="0" nUnitType="0" strDesc="Edge Nail Spacing       " nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="56" strName="Field Nail Spacing       " dValue="0" nUnitType="0" strDesc="Field Nail Spacing       " nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Edge Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Field Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="Edge Nail Spacing " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="Field Nail Spacing " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="98" />
+    <PROPDOUBLE nVersion="1" nIndex="20" strName="Edge Nail Spacing  " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="113" />
+    <PROPDOUBLE nVersion="1" nIndex="21" strName="Field Nail Spacing  " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="115" />
+    <PROPDOUBLE nVersion="1" nIndex="27" strName="Edge Nail Spacing   " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="130" />
+    <PROPDOUBLE nVersion="1" nIndex="28" strName="Field Nail Spacing   " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="132" />
+    <PROPDOUBLE nVersion="1" nIndex="34" strName="Edge Nail Spacing    " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="147" />
+    <PROPDOUBLE nVersion="1" nIndex="35" strName="Field Nail Spacing    " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="149" />
+    <PROPDOUBLE nVersion="1" nIndex="41" strName="Edge Nail Spacing     " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="164" />
+    <PROPDOUBLE nVersion="1" nIndex="42" strName="Field Nail Spacing     " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="166" />
+    <PROPDOUBLE nVersion="1" nIndex="48" strName="Edge Nail Spacing      " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="181" />
+    <PROPDOUBLE nVersion="1" nIndex="49" strName="Field Nail Spacing      " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="183" />
+    <PROPDOUBLE nVersion="1" nIndex="55" strName="Edge Nail Spacing       " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="198" />
+    <PROPDOUBLE nVersion="1" nIndex="56" strName="Field Nail Spacing       " dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="200" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Shear Wall Level Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Shear Wall Reference" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Hold Down Type &amp; Centers" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Sheathing Material" strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="83" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Sheathing Thickness" strValue="Default" strDesc="" nEnumIndex="0" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Shear Wall Level Reference " strValue="" strDesc="" nEnumIndex="-1" nLineNr="90" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Shear Wall Reference " strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="HoldDown Type &amp; Centers" strValue="" strDesc="" nEnumIndex="-1" nLineNr="94" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Sheathing Material " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="100" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Sheathing Thickness " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Shear Wall Level Reference  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Shear Wall Reference  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="109" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="HoldDown Type &amp; Centers " strValue="" strDesc="" nEnumIndex="-1" nLineNr="111" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Sheathing Material  " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="117" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Sheathing Thickness  " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="119" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Shear Wall Level Reference   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="124" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Shear Wall Reference   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="126" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="HoldDown Type &amp; Centers  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Sheathing Material   " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="134" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Sheathing Thickness   " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Shear Wall Level Reference    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="141" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="Shear Wall Reference    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="HoldDown Type &amp; Centers   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="145" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="Sheathing Material    " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="151" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="Sheathing Thickness    " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="153" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="Shear Wall Level Reference     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="158" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="Shear Wall Reference     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="160" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="HoldDown Type &amp; Centers    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="162" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="Sheathing Material     " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="168" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="Sheathing Thickness     " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="170" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="Shear Wall Level Reference      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="Shear Wall Reference      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="177" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="HoldDown Type &amp; Centers     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="179" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="Sheathing Material      " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="185" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="Sheathing Thickness      " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="Shear Wall Level Reference       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="192" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="Shear Wall Reference       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="HoldDown Type &amp; Centers      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="196" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="Sheathing Material       " strValue="OSB" strDesc="" nEnumIndex="0" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="Sheathing Thickness       " strValue="Default" strDesc="" nEnumIndex="0" nLineNr="204" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

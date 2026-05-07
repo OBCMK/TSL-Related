@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Face Hanger" strDesc="Specify the Hanger Type." nEnumIndex="2" nLineNr="130" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="" strDesc="Specify the Catalogue Code from the Manufacturers Catalog." nEnumIndex="0" nLineNr="134" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Manufacturer" strValue="Simpson" strDesc="Specify the Hanger Manufacturer." nEnumIndex="-1" nLineNr="124" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Supply Option" strValue="Factory Fitted" strDesc="Controls whether the hanger is attached to an Element or not." nEnumIndex="0" nLineNr="150" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Hanger Notes" strValue="" strDesc="Enter any notes that you want shown with the information of the Hanger." nEnumIndex="-1" nLineNr="170" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="If Invested is selected, this will add in a Note to indicate that the hanger is to be installed upside down." nEnumIndex="0" nLineNr="156" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="" strDesc="Specifies which Fixings are to be used." nEnumIndex="0" nLineNr="162" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Link to Beam" strValue="Joist/Beam to Support" strDesc="Specifies which Beams Element the hanger will be linked to." nEnumIndex="0" nLineNr="145" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Code" strValue="" strDesc="Specify the Hanger Code from the Manufacturers Catalog." nEnumIndex="-1" nLineNr="138" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Fixing QTY" strValue="" strDesc="Specifies which Fixings are to be used." nEnumIndex="-1" nLineNr="166" strCategory="INSTALLATION"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type" strValue="Face Hanger" strDesc="Specify the Hanger Type." nEnumIndex="2" nLineNr="130" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="IUS" strDesc="Specify the Catalogue Code from the Manufacturers Catalog." nEnumIndex="21" nLineNr="134" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Manufacturer" strValue="Other" strDesc="Specify the Hanger Manufacturer." nEnumIndex="-1" nLineNr="124" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Supply Option" strValue="Factory Fitted" strDesc="Controls whether the hanger is attached to an Element or not." nEnumIndex="0" nLineNr="150" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Hanger Notes" strValue="" strDesc="Enter any notes that you want shown with the information of the Hanger." nEnumIndex="-1" nLineNr="170" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Position" strValue="" strDesc="If Invested is selected, this will add in a Note to indicate that the hanger is to be installed upside down." nEnumIndex="0" nLineNr="156" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Fixing Type" strValue="0.148 x 1-1/2 Joist Nails" strDesc="Specifies which Fixings are to be used." nEnumIndex="1" nLineNr="162" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Link to Beam" strValue="Joist/Beam to Support" strDesc="Specifies which Beams Element the hanger will be linked to." nEnumIndex="0" nLineNr="145" strCategory="INSTALLATION"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Code" strValue="990909" strDesc="Specify the Hanger Code from the Manufacturers Catalog." nEnumIndex="-1" nLineNr="138" strCategory="HANGER DATA"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Fixing QTY" strValue="6" strDesc="Specifies which Fixings are to be used." nEnumIndex="-1" nLineNr="166" strCategory="INSTALLATION"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,2688 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>hsbGeoLib</name>
+    </assembly>
+    <members>
+        <member name="T:hsbSoft.Geometry.CoordSys">
+            <summary>
+            A coordinate system consists of an origin point, and 3 vectors. It expresses a coordinate transformation from the given system to world coordinate system. 
+            It also expresses a geometrical manipulation (rotation, translation, scaling) from world location to the given location.
+            </summary>
+            <remarks>
+            The CoordSys defines a coordinate system. A coordinate system consists of an origin point, and 3 vectors. 
+            If the coordinate system is orthogonal, the 3 vectors are perpendicular to each other. But this is not always the case.
+            Also the coordinate system is said to be normalized, if the vectors are normalized vectors. This is however not a requirement.
+            
+            A transformation can be interpreted in 2 different ways. Suppose we have a CoordSys constructed with a Point3d ptU, and
+            Vector3d XU, YU, ZU. That CoordSys acts as a local coordinate system. Is allows the straight forward calculation of the local point 
+            (a point specified with coordinates relative to ptU, XU, YU, ZU) to its world location. In that sense we could name that CoordSys
+            the coordinate transformation from local to world (from csU to csW).
+            
+            A coordinate system also expresses a transformation in 3d space. That transformation can express a translation, 
+            a rotation or a scaling, or any combination of those. Calling a TransformBy on a Point3d or a Vector3d, with this CoordSys,
+            moves, rotates and/or scales. Therefore we could see the CoordSys as geometrical manipulation from csW location to csU location.
+            </remarks>
+        </member>
+        <member name="T:hsbSoft.Geometry.ITransformable">
+            <summary>
+            ITransformable.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.ITransformable.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            Transform the object with the transformation defined by the CoordSys.
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>		
+        </member>
+        <member name="M:hsbSoft.Geometry.ITransformable.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="F:hsbSoft.Geometry.CoordSys.DefaultFormat">
+            <summary>
+            The default format to be used for displaying CoordSys values via the
+            <see cref="M:hsbSoft.Geometry.CoordSys.ToString"/> method.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initializes a new instance of the <see cref="T:CoordSys"/> class.
+            </summary>
+            <param name="origin">The origin of the coordinate system</param>
+            <param name="vecX">The vector X</param>
+            <param name="vecY">The vector Y</param>
+            <param name="vecZ">The vector Z</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.#ctor">
+            <summary>
+            The default constructor initializes the CoordSys to the WorldOrigin, WorldX, WorldY and WorldZ coordinate system.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.#ctor(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.IsInvalid">
+            <summary>
+            Readonly value that determines if either one of the vectors X, Y, Z, or the origin point is invalid.
+            </summary>
+            <returns>true if one of members is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same CoordSys as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same CoordSys as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.op_Equality(hsbSoft.Geometry.CoordSys,hsbSoft.Geometry.CoordSys)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.op_Inequality(hsbSoft.Geometry.CoordSys,hsbSoft.Geometry.CoordSys)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Determinant">
+            <summary>
+            Calculates the Determinant of the 3x3 matix composed by the 3 vectors.
+            </summary>
+            <returns>Determinant of 3x matrix.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Determinant3x3(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            private helper function that calcs the determinant of a 3x3 matrix composed of 3 vectors
+            </summary>
+            <param name="vvX"></param>
+            <param name="vvY"></param>
+            <param name="vvZ"></param>
+            <returns></returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Scale">
+            <summary>
+            Calculates the global scale factor.
+            </summary>
+            <returns>The cubic root of the Determinant.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Invert">
+            <summary>
+            Calculates the inverse transformation of this CoordSys. The inverse is stored in this instance.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Inverse">
+            <summary>
+            Build the inverse of this CoordSys, but does not change this instance.
+            </summary>
+            <returns>A new CoordSys that holds the inverse of this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.TransformPoint(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Transforms a point. The point is interpreted as a point in the local coordinate system. The returned point is given by 
+            its coordinates in the world coordinate system.
+            </summary>
+            <param name="pt">Point to transform</param>
+            <returns>Transformed point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.TransformVector(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Transforms a vector. The vector is interpreted as a vector in the local coordinate system. The returned vector is given by 
+            its coordinates in the world coordinate system. The translation part of the CoordSys is not applied.
+            </summary>
+            <param name="vec">Vector to transform</param>
+            <returns>Transformed vector</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this instance. It means that the defining origin, and vectors are transformed. 
+            At matrix level, this means that this instance is premultiplied with the csTrans.
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.ToString">
+            <summary>
+            Format this CoordSys value using the default format.
+            </summary>
+            <returns>A string representation of the CoordSys</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.ToString(System.String)">
+            <summary>
+            Format this CoordSys value using a general format string.
+            </summary>
+            <param name="format">A format string that will be used to format each of
+            the CoordSys values (see <see cref="M:System.Double.ToString"/>).</param>
+            <returns>A string representation of the CoordSys</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.CoordSys"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.CoordSys"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToWorld">
+            <summary>
+            Sets this CoordSys to the World CoordSys. 
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToIdentity">
+            <summary>
+            Sets this CoordSys to the Identity CoordSys. 
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToZero">
+            <summary>
+            Sets this CoordSys to the Zero CoordSys. 
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToInvalid">
+            <summary>
+            Sets this CoordSys to a CoordSys that will pass the IsInvalid test. 
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.AnXYOriginRotation(System.Double)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation of a rotation around the WorldZ in WorldOrigin.
+            </summary>
+            <param name="dAngle">Angle measured in radians</param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToRotation(System.Double,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that expresses the geometrical manipulation of a rotation around a line. 
+            The line is through the point ptCenter, and in the direction vecAxis. The angle is measured positive using the RHS rule.
+            </summary>
+            <param name="dAngle">Angle measured in radians</param>
+            <param name="vecAxis">Rotation axis</param>
+            <param name="ptCenter">Rotation center point of type <see cref="T:hsbSoft.Geometry.Point3d"/></param>
+            <remarks>
+            The rotation is constructed by first transforming from ptCenter to WorldOrigin, and vecAxis in WorldZ direction.
+            Then rotate in XY plane, and then transform back.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToTranslation(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that expresses the translation by the given vector. 
+            </summary>
+            <param name="vecTranslation">The vector with direction and distance to move.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToAlignCoordSys(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that moves ptOrigFrom to ptOrigTo, vecXFrom to vecXTo, and so on.
+            </summary>
+            <param name="ptOrigFrom"></param>
+            <param name="vecXFrom"></param>
+            <param name="vecYFrom"></param>
+            <param name="vecZFrom"></param>
+            <param name="ptOrigTo"></param>
+            <param name="vecXTo"></param>
+            <param name="vecYTo"></param>
+            <param name="vecZTo"></param>
+            <remarks>
+            The constructor of CoordSys can in fact been seen as a 
+            SetToAlignCoordSys(Point3d.NewWorldOrigin, Vector3d.WorldX, Vector3d.WorldY, Vector3d.WorldZ, ptOrigTo, vecXTo, vecYTo, vecZTo);
+            The SetToAlignCoordSys will invert the From CoordSys.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToMirroring(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that expresses mirroring with respect to point ptCenter.
+            </summary>
+            <param name="ptCenter">The center of the point mirroring</param>
+            <remarks>Uses the SetToAlignCoordSys internally.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToAlignPlaneToWorld(hsbSoft.Geometry.Plane)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that transforms the given plane to the world XY plane.
+            </summary>
+            <param name="plane">The plane to transform from.</param>
+            <remarks>Uses SetToAlignWorldToPlane and Invert internally.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.SetToAlignWorldToPlane(hsbSoft.Geometry.Plane)">
+            <summary>
+            Sets this CoordSys to the geometrical manipulation that transforms the world XY plane to the given plane.
+            </summary>
+            <param name="plane">The plane to transform to.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewWorld">
+            <summary>
+            Returns the world coordinate system which corresponds to the identity transformation.
+            </summary>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewIdentity">
+            <summary>
+            Returns the world coordinate system which corresponds to the identity transformation.
+            </summary>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewZero">
+            <summary>
+            Gets the the CoordSys with zero vectors and point.
+            </summary>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewInvalid">
+            <summary>
+            Returns a CoordSys variable that will pass the test IsInvalid.
+            </summary>
+            <returns>A new CoordSys.</returns>
+            <remarks>An Invalid CoordSys is one where one of the vectors or point is invalid.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewTranslation(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation of the translation by the given vector. 
+            </summary>
+            <param name="vecTranslation">The vector with direction and distance to move.</param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewRotation(System.Double,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation of a rotation around a line. 
+            The line is through the point ptCenter, and in the direction vecAxis. The angle is measured positive using the RHS rule.
+            </summary>
+            <param name="dAngle">Angle measured in radians</param>
+            <param name="vecAxis">Rotation axis</param>
+            <param name="ptCenter">Rotation center point of type <see cref="T:hsbSoft.Geometry.Point3d"/></param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewAlignCoordSys(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation that moves ptOrigFrom to ptOrigTo, vecXFrom to vecXTo, and so on. 
+            </summary>
+            <param name="ptOrigFrom"></param>
+            <param name="vecXFrom"></param>
+            <param name="vecYFrom"></param>
+            <param name="vecZFrom"></param>
+            <param name="ptOrigTo"></param>
+            <param name="vecXTo"></param>
+            <param name="vecYTo"></param>
+            <param name="vecZTo"></param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewMirroring(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Constructs a new CoordSys that expresses mirroring with respect to point ptCenter.
+            </summary>
+            <param name="ptCenter">The center of the point mirroring</param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewAlignWorldToPlane(hsbSoft.Geometry.Plane)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation that transforms the world XY plane to the given plane.
+            </summary>
+            <param name="plane">The plane to transform to.</param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.CoordSys.NewAlignPlaneToWorld(hsbSoft.Geometry.Plane)">
+            <summary>
+            Constructs a new CoordSys that expresses the geometrical manipulation that transforms the given plane to the world XY plane.
+            </summary>
+            <param name="plane">The plane to transform from.</param>
+            <returns>A new CoordSys.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.PtOrg">
+            <summary>
+            Gets or sets the origin.
+            </summary>
+            <value>The origin.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.VecZ">
+            <summary>
+            Gets or sets the Z vector.
+            </summary>
+            <value>The Z vector.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.VecY">
+            <summary>
+            Gets or sets the Y vector.
+            </summary>
+            <value>The Y vector.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.VecX">
+            <summary>
+            Gets or sets the X vector.
+            </summary>
+            <value>The X vector.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.Item(System.Int32)">
+            <summary>
+            A standard (row, column) indexer to the matrix elements
+            |  0  3  6   9  |   |  RS R  R  T  |   |  00 01 02 03  |
+            |  1  4  7  10  | = |  R  RS R  T  | = |  10 11 12 13  |
+            |  2  5  8  11  |   |  R  R  RS T  |   |  20 21 22 23  |
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.CoordSys.Item(System.Int32,System.Int32)">
+            <summary>
+            A standard (row, column) indexer to the matrix elements
+            |  0  3  6   9  |   |  RS R  R  T  |   |  00 01 02 03  |
+            |  1  4  7  10  | = |  R  RS R  T  | = |  10 11 12 13  |
+            |  2  5  8  11  |   |  R  R  RS T  |   |  20 21 22 23  |
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.DoubleCollection">
+            <summary>
+            Collection of Double. Basically a wrapper around the ArrayList which is strongly typed.
+            </summary>
+            <remarks>
+            Derive from CollectionBase in order to implement IList, ICollection, IEnumerable.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.#ctor">
+            <summary>
+            The default constructor initializes the collection to an empty list.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.#ctor(System.Double[])">
+            <summary>
+            Initializes a new instance of the collection class.
+            </summary>
+            <param name="items">Array of <see cref="T:System.Double"/> to initialize with</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.#ctor(hsbSoft.Geometry.DoubleCollection)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Add(System.Double)">
+            <summary>
+            Adds the specified <see cref="T:System.Double"/> to the collection.
+            </summary>
+            <param name="item">New <see cref="T:System.Double"/> to be added to the collection.</param>
+            <returns>Index of added item</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Insert(System.Int32,System.Double)">
+            <summary>
+            Inserts a <see cref="T:System.Double"/> at a specific location in the collection.
+            </summary>
+            <param name="index"></param>
+            <param name="item">New <see cref="T:System.Double"/> to be inserted to the collection.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Remove(System.Double)">
+            <summary>
+            Removes the first occurrence of a specific <see cref="T:System.Double"/> from the collection.
+            </summary>
+            <param name="item">The <see cref="T:System.Double"/> to remove from the collection.</param>
+            <exception cref="T:System.ArgumentException">
+            The specified <see cref="T:System.Double"/> was not found in the collection.
+            </exception>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Contains(System.Double)">
+            <summary>
+            Determines whether a given <see cref="T:System.Double"/> is in the collection.
+            </summary>
+            <param name="item">The <see cref="T:System.Double"/> to check for.</param>
+            <returns>true if item is found in the collection; otherwise, fales.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.IndexOf(System.Double)">
+            <summary>
+            Returns the zero-based index of the first occurrence of a <see cref="T:System.Double"/> in the collection.
+            </summary>
+            <param name="item">The <see cref="T:System.Double"/> to locate in the collection.</param>
+            <returns>
+            The zero-based index of the first occurrence of <paramref name="item"/> 
+            in the entire collection, if found; otherwise, -1.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.CopyTo(System.Double[],System.Int32)">
+            <summary>
+            Copies the entire collection to a one-dimensional <see cref="T:System.Double"/> array.
+            </summary>
+            <param name="array">The one-dimensional <see cref="T:System.Double"/> array to copy to.</param>
+            <param name="index">The index in <paramref name="array"/> at which copying begins.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.OnValidate(System.Object)">
+            <summary>
+            It is important to override the OnValidate method. 
+            This method should throw an Exception if the passed object does not belong in the current collection. 
+            The reason why this is important is that CollectionBase has an explicit IList implementation. 
+            This means that a user can cast to an IList and call any of the methods on the IList.
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/> EqualPoint.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same DoubleCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Equals(System.Object,System.Double)">
+            <summary>
+            Compare the argument with this instance, using the specified tolerance value.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="dTol">Double to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same DoubleCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.op_Equality(hsbSoft.Geometry.DoubleCollection,hsbSoft.Geometry.DoubleCollection)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.op_Inequality(hsbSoft.Geometry.DoubleCollection,hsbSoft.Geometry.DoubleCollection)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.ToString">
+            <summary>
+            Format this DoubleCollection value using the default format.
+            </summary>
+            <returns>A string representation of the DoubleCollection</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.DoubleCollection.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.DoubleCollection"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.DoubleCollection"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.DoubleCollection.Item(System.Int32)">
+            <summary>
+            Gets or sets the <see cref="T:System.Double"/> at the specified index in the collection.
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Line">
+            <summary>
+            The class Line represents a geometrically infinite line which is oriented, defined by a point and a vector.
+            </summary>
+            <remarks>
+            An analytical set of equations that express the relation between the coordinates of a point(x,y,z) on this line is given by the following:
+            (x-PtOrg.X)/VecX.X = (y-PtOrg.Y)/VecX.Y = (z-PtOrg.Z)/VecX.Z = s
+            The s is the parameter in the parametric representation.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Line"/> class.
+            </summary>
+            <param name="ptOnLine">A point on the line</param>
+            <param name="vecDirection">The vector pointing in the line direction, also called VecX</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.#ctor">
+            <summary>
+            The default constructor initializes the Line to the WorldOrigin, WorldX.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.#ctor(hsbSoft.Geometry.Line)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.IsInvalid">
+            <summary>
+            Member function that determines if either one of the defining members is invalid.
+            In addition to that, the length of the vector should not be 0.
+            </summary>
+            <returns>true if one of members is invalid, or if the length is zero</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same Line as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same Line as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.op_Equality(hsbSoft.Geometry.Line,hsbSoft.Geometry.Line)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.op_Inequality(hsbSoft.Geometry.Line,hsbSoft.Geometry.Line)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this instance. It means that the defining origin, and vector are transformed. 
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.ToString">
+            <summary>
+            Format this Line value using the default format.
+            </summary>
+            <returns>A string representation of the Line</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Line"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Line"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.ClosestPointTo(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Calculates the point on this line which is closest to the given point.
+            </summary>
+            <param name="ptOther"></param>
+            <returns>The closest point on this line.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.ClosestPointTo(hsbSoft.Geometry.Line)">
+            <summary>
+            Calculates the point on this line which is closest to the given line.
+            </summary>
+            <param name="lnOther">The other line</param>
+            <returns>The closest point on this line. If both lines are parallel, then PtOrg of this line is returned.</returns>
+            <remarks>To calculate the closest point to another line, first the other line is projected into the plane defined by PtOrg, and the common normal.
+            All points of this line are given by Pt = PtOrg + dParamS*VecX. The closest point has an dParamS value given by
+            s = (cxb).(axb)/|axb|^2; with a=vecX, b=lnOther.vecX, and c=ptother-ptorg.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.Intersect(hsbSoft.Geometry.Plane,System.Double)">
+            <summary>
+            Calculate the intersection point of the line and the plane parallel to the given plane. 
+            The intersection plane is moved over a distance dDistanceNormalToPlane, in the planes normal direction.
+            </summary>
+            <param name="plIntersect">Plane to move, before calculating the intersection</param>
+            <param name="dDistanceNormalToPlane">distance to move plane</param>
+            <returns>the intersection point of this line and the given plane. 
+            If there is no intersection, or if the plane is not valid, an invalid point is returned.</returns>
+            <remarks>The intersection is calculated by projecting the line into the moved plane, and then calculating the intersection bewteen the 2 lines.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Line.HasIntersection(hsbSoft.Geometry.Plane)">
+            <summary>
+            Check if the Intersect with plane returns a valid Point3d.
+            </summary>
+            <param name="plIntersect"></param>
+            <returns>True if the Intersect will return a valid Point3d.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Line.PtOrg">
+            <summary>
+            Gets or sets the origin.
+            </summary>
+            <value>The origin.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.Line.VecX">
+            <summary>
+            Gets or sets the direction vector.
+            </summary>
+            <value>The X vector.</value>
+        </member>
+        <member name="T:hsbSoft.Geometry.Plane">
+            <summary>
+            The class Plane represents a geometrically infinite plane which, defined by a point and a normal vector
+            </summary>
+            <remarks>
+            An analytical equation that express the relation between the coordinates of a point(x,y,z) on this plane is given by the following:
+            (x-PtOrg.X)*Normal.X + (y-PtOrg.Y)*Normal.Y + (z-PtOrg.Z)*Normal.Z = 0
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Plane"/> class.
+            </summary>
+            <param name="ptOnPlane">A point on the plane</param>
+            <param name="vecNormal">The normal vector to the plane</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Plane"/> class. A valid Plane is constructed if the 3 points are not colinear.
+            </summary>
+            <param name="ptOnPlane1"></param>
+            <param name="ptOnPlane2"></param>
+            <param name="ptOnPlane3"></param>
+            <remarks>
+            The normal is determined by crossproduct.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.#ctor">
+            <summary>
+            The default constructor initializes the Plane to the WorldOrigin, WorldZ.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.#ctor(hsbSoft.Geometry.Plane)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.IsInvalid">
+            <summary>
+            Member function that determines if either one of the defining members is invalid.
+            In addition to that, the length of the vector should not be 0.
+            </summary>
+            <returns>true if one of members is invalid, or if the length is zero</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same Plane as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same Plane as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.op_Equality(hsbSoft.Geometry.Plane,hsbSoft.Geometry.Plane)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.op_Inequality(hsbSoft.Geometry.Plane,hsbSoft.Geometry.Plane)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this instance. It means that the defining origin, and vector are transformed. 
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.ToString">
+            <summary>
+            Format this Plane value using the default format.
+            </summary>
+            <returns>A string</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Plane"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Plane"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.ClosestPointTo(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Calculates the point on this Plane which is closest to the given point. This is also the projection of the point onto the plane.
+            </summary>
+            <param name="ptOther"></param>
+            <returns>The closest point on this Plane. </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.Intersect(hsbSoft.Geometry.Plane)">
+            <summary>
+            Calculate the intersection of this plane with the plIntersect plane.
+            </summary>
+            <param name="plIntersect"></param>
+            <returns>Return the intersection line. If no intersection can be found, an invalid Line is returned.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Plane.HasIntersection(hsbSoft.Geometry.Plane)">
+            <summary>
+            Check if the Intersect with plane returns a valid Line.
+            </summary>
+            <param name="plIntersect"></param>
+            <returns>True if the Intersect will return a valid line.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Plane.PtOrg">
+            <summary>
+            Gets or sets the origin.
+            </summary>
+            <value>The origin.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.Plane.Normal">
+            <summary>
+            Gets or sets the normal vector.
+            </summary>
+            <value>The X vector.</value>
+        </member>
+        <member name="T:hsbSoft.Geometry.PLine">
+            <summary>
+            The class PLine describes a planar curve consisting of a list of connected segments. 
+            Each segment is either a straight line segment or an arc segment. 
+            </summary>
+            <remarks>
+            Arc segments can be specified using bulges. The bulge at a vertex is the tangent of 1/4 of the included angle 
+            for the arc between the newly added vertex and the previous vertex in the polyline's vertex list. 
+            A negative bulge value indicates that the arc goes clockwise from the previous vertex to the newly added vertex. 
+            Clockwise or counter clockwise is interpreted looking down to the polyline from the vecNormal direction.
+            In order for the bulges to make sense, the PLine must have a normal defined.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initializes a new instance of the <see cref="T:PLine"/> class.
+            </summary>
+            <param name="vecNormal">The normal vector to the PLine plane</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor">
+            <summary>
+            The default constructor.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            The constructor with 2 points.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            The constructor with 3 points.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            The constructor with 4 points.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.PLine)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Point3dCollection)">
+            <summary>
+            Construct a PLine from straight line segments defined by a list of vertex points. Bulges are all set to 0. The normal is set to zero length to force the calculation from the plane of the points.
+            </summary>
+            <param name="pointList">list of vertex points</param>
+            <remarks>For the PLine to be closed, the first point should equal the last point in the pointList.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.#ctor(hsbSoft.Geometry.Point3dCollection,hsbSoft.Geometry.DoubleCollection,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Construct a PLine from a list of points, bulges, and a normal.
+            </summary>
+            <param name="pointList"></param>
+            <param name="bulgeList"></param>
+            <param name="vecNormal"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.IsInvalid">
+            <summary>
+            Readonly value that determines if either one of the defining members is invalid.
+            </summary>
+            <returns>true if one of members is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same PLine as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same PLine as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.op_Equality(hsbSoft.Geometry.PLine,hsbSoft.Geometry.PLine)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.op_Inequality(hsbSoft.Geometry.PLine,hsbSoft.Geometry.PLine)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vector, points and bulges.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this instance. It means that the defining points and vector are transformed. 
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.ToString">
+            <summary>
+            String representation of this instance.
+            </summary>
+            <returns>A string</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.PLine"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.PLine"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AddVertex(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Add a striaght line segment to the end of the PLine definition. 
+            The start point of the segment is the endpoint of the PLine, before adding the new vertex.
+            </summary>
+            <param name="ptToAdd">The endpoint of the new line segment.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AddVertex(hsbSoft.Geometry.Point3d,System.Double)">
+            <summary>
+            Add a segment to the end of the PLine definition. If a bulge is specified that is different from zero, 
+            an arc segment is added. 
+            The start point of the segment is the endpoint of the PLine, before adding the new vertex.
+            </summary>
+            <param name="ptToAdd">The endpoint of the new segment.</param>
+            <param name="dBulge">Bulge factor of the segment to be added.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AddVertex(hsbSoft.Geometry.Point3d,System.Double,System.Boolean,System.Boolean)">
+            <summary>
+            Add a segment to the end of the PLine definition. The internal bulge is calculated from the radius. 
+            There are actually 4 possibilities: clockwise or counter clockwise, but also with a big circle or a small circle. 
+            The start point of the segment is the endpoint of the PLine, before adding the new vertex.
+            </summary>
+            <param name="ptToAdd">The endpoint of the new segment.</param>
+            <param name="dRadius">Radius of the circle</param>
+            <param name="bClockWise">if true, the clockwise arc segment is taken in the plane of the PLine</param>
+            <param name="bSmall">if true, the circle segment is taken which is smaller then half the circle. 
+            If false, then a segment which is bigger then half the circle is taken.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AddVertex(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Add a segment to the end of the PLine definition. The internal bulge is calculated from the circle segment going through the point ptOnArc.
+            </summary>
+            <param name="ptToAdd">The endpoint of the new segment.</param>
+            <param name="ptOnArc">Point somewhere on arc, in between the start point and end point of the segment</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AddVertex(System.Double)">
+            <summary>
+            Close the PLine with a bulge. 
+            Closing a PLine means that the first point is added at the end of the vertex list.
+            </summary>
+            <param name="dBulge">Bulge factor of the segment to be added.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Close">
+            <summary>
+            Close the PLine with a line segment. 
+            Closing a PLine means that the first point is added at the end of the vertex list.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Close(System.Double)">
+            <summary>
+            Close the PLine with a bulge. 
+            Closing a PLine means that the first point is added at the end of the vertex list.
+            </summary>
+            <param name="dBulge">Bulge factor of the segment to be added.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.VertexPoints(System.Boolean)">
+            <summary>
+            Return the list of vertex points as an array of points. 
+            </summary>
+            <param name="bOnlyOnce"> If the flag bOnlyOnce is TRUE or 1, the list will contain each point only once.
+            If the bOnlyOnce is FALSE or 0, the last vertex is added, independent if it is equal to the first vertex. 
+            </param>
+            <returns>A Point3dCollection</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.BulgeList">
+            <summary>
+            Return the list of bulges. The length of the array should always match the array returned by VertexPoints(FALSE).
+            </summary>
+            <returns>A DoubleCollection</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.SetNormal(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Sets the normal of the plane that contains the PLine.
+            </summary>
+            <param name="normal"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.Normal">
+            <summary>
+            Each PLine has a normal vector, either explicitely set, or calculated from the list of points.
+            </summary>
+            <returns>The normalized normal to the plane of the PLine.</returns>
+            <remarks>This routine will always return a normalized vector.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.MyCoordSys">
+            <summary>
+            The MyCoordSys computes a coordinate system with the VecX and VecY axis in the plane of the PLine. The normal is set to the Normal of this PLine.
+            The first point of the ptList is taken as origin point of the CoordSys.
+            </summary>
+            <returns>A CoordSys that allows to transform a local PLine point to its world location.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.ConvertToLineApprox(System.Double,System.Int32)">
+            <summary>
+            Substitute this PLine with a PLine that contains only straight line segments. At least all vertex points are added to the new PLine.
+            If the deviation from the straight line segment of is bigger then the allowed dMaxDeviation, then additional intermediate points are added.
+            So a segment with a bulge can be split a number of times to generate additional points.
+            2 to the power of nMaxNumberOfSplitLevelsPerSegment gives the maximum number of points that can be added per segment.
+            </summary>
+            <param name="dMaxDeviation">The maximum allowed deviation</param>
+            <param name="nMaxNumberOfSplitLevelsPerSegment">The maximum number of split levels per segment.</param>
+            <returns>true if it was possible to meet the dMaxDeviation criteria, otherwise false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.SetNormalAfterAddingPoint">
+            <summary>
+            Set if possible the vecN value, if it is not already set.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.AdjustPointsToPlane">
+            <summary>
+            Loop over the points and project them into the PLine plane.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLine.IsNormalFullySpecified(hsbSoft.Geometry.Vector3d@)">
+            <summary>
+            Check if the set of points defines a unique normal.
+            </summary>
+            <param name="vecNormal">A valid normal is always calculated in vecNormal, even if returned false.</param>
+            <returns>return true if there was no freedom in the choise of normal. 
+            Return false if eg there were too little points or if the points are colinear.</returns>
+        </member>
+        <member name="T:hsbSoft.Geometry.PLineSegment2d">
+            <summary>
+            The PLineSegment2d is a helper class for the PLine. It expresses a single segment defined by a start Point2d an end Point2d, and a bulge.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.#ctor(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d,System.Double)">
+            <summary>
+            Constructor.
+            </summary>
+            <param name="ptStart"></param>
+            <param name="ptEnd"></param>
+            <param name="dBulge"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.#ctor(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d,System.Double,System.Boolean)">
+            <summary>
+            Constructor with 2 points and a signed radius. Since there are 2 solutions, the small circle segment and the big one, an additional flag is required.
+            If the radius is to small for the distance between the 2 points, a half circle is taken, resulting in a bulge 1.
+            </summary>
+            <param name="ptStart">start point of arc</param>
+            <param name="ptEnd">end point of arc</param>
+            <param name="dRadius">Signed raduis of circle. If the radius is negative, the bulge will be negative as well, resulting in clockwise arc.</param>
+            <param name="bSmall">If bSmall is true, the arc segment is less then half the circle. If it is false, the arc segment is bigger then half the circle.</param>
+            <remarks>
+            A negative bulge value indicates that the arc goes clockwise from the start point to the end point.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.#ctor(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d)">
+            <summary>
+            There is only one circle running through 3 points, if the points are not colinear.
+            This is a constructor for a circle segment which runs from ptStart to ptEnd, with ptOn somewhere along the arc.
+            </summary>
+            <param name="ptStart">start point of arc</param>
+            <param name="ptOn">point somewhere on the circle segment</param>
+            <param name="ptEnd">end point of arc</param>
+            <remarks>
+            The calculation of the bulge is based on the sin rule of triangle 123. The length of 13 / 2* sin of angle 2 is the radius.
+            The sin is the crossproduct of the normalized vectors. The sign of the dotproduct determines if the enclosed angle 
+            is smaller of bigger then 90 degrees. The signed radius returns the correct bulge.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.#ctor(hsbSoft.Geometry.PLineSegment2d)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.IsInvalid">
+            <summary>
+            Member function that determines if either one of the defining members is invalid.
+            </summary>
+            <returns>true if one of members is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same PLineSegment2d as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same PLineSegment2d as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.op_Equality(hsbSoft.Geometry.PLineSegment2d,hsbSoft.Geometry.PLineSegment2d)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.op_Inequality(hsbSoft.Geometry.PLineSegment2d,hsbSoft.Geometry.PLineSegment2d)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining points and bulge.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.ToString">
+            <summary>
+            Format this PLineSegment2d value using the default format.
+            </summary>
+            <returns>A string</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.PLineSegment2d"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.PLineSegment2d"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.SignedCircleRadius">
+            <summary>
+            Calculate the radius from the bulge and 2 points.
+            </summary>
+            <returns>the signed circle radius if bulge is not zero. If it is zero, Double.PositiveInfinity is returned.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.CircleCenter">
+            <summary>
+            Calculates the 2D center point for a circle with segment p1,p2 and signed bulge.
+            </summary>
+            <returns>The center point of the circle if the bulge is not zero. If it is zero, Point2d.Invalid is returned.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.DeviationFromStraightLineSegment">
+            <summary>
+            Calculate the maximum deviation of the curved segment from the straight line segment. 
+            The signed deviation distance is returned. The sign of the bulge is kept.
+            </summary>
+            <returns>The signed maximum distance between the straight line segment and the curved segment.</returns>
+            <remarks>The bulge expresses this distance, scaled with half the chord length: a = b*c/2 </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.MidPointOnCurve">
+            <summary>
+            Calculates the midpoint on the curved segment.
+            </summary>
+            <returns>The mid point on the curved segment.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.AddApproxPoints(System.Double,hsbSoft.Geometry.Point2dCollection,System.Int32)">
+            <summary>
+            Add to the ptLst at least the end point of this segment. If the deviation from the straight line segment is bigger
+            then the allowed dMaxDeviation, then additional intermediate points are added. The start point of this PLineSegment2d is never added.
+            2 to the power of nMaxNumberOfSplitLevels gives the maximum number of points that will be added.
+            </summary>
+            <param name="dMaxDeviation">The maximum allowed deviation</param>
+            <param name="ptLst">Assembled point list.</param>
+            <param name="nMaxNumberOfSplitLevels">The maximum number of split levels or recursive calls.</param>
+            <returns>true if it was possible to meet the dMaxDeviation criteria, otherwise false.</returns>
+            <remarks>This routine will call itself recursively until the dMaxDeviation criterium is met, or until the nMaxNumberOfSplitLevels is met.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.BulgeFromCircleRadius(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d,System.Double,System.Boolean)">
+            <summary>
+            Calculate a bulge from a radius and 2 points. 
+            If the radius is too small for the distance between the 2 points, a half circle is taken, resulting in a bulge 1.
+            </summary>
+            <param name="p1">start point of arc</param>
+            <param name="p2">end point of arc</param>
+            <param name="dSignedRadius">Signed raduis of circle. If the radius is negative, the bulge will be negative as well, resulting in clockwise arc.</param>
+            <param name="bSmall">If bSmall is true, the arc segment is less then half the circle. If it is false, the arc segment is bigger then half the circle.</param>
+            <returns>The bulge that describes the arc.</returns>
+            <remarks>
+            The bulge at a vertex is the tangent of 1/4 of the included angle for the arc between the selected vertex and the next 
+            vertex in the polyline's vertex list. 
+            A negative bulge value indicates that the arc goes clockwise from the selected vertex to the next vertex.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.PLineSegment2d.BulgeFrom3Points(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d)">
+            <summary>
+            There is only one circle running through 3 points, if the points are not colinear.
+            Here we calculate the bulge for a circle segment which runs from p1 to p3, with p2 somewhere along the arc.
+            </summary>
+            <param name="p1">start point of circle segment</param>
+            <param name="p2">point somewhere on the circle segment</param>
+            <param name="p3">end point of circle segment</param>
+            <returns>The bulge</returns>
+            <remarks>
+            The calculation of the bulge is based on the sin rule of triangle 123. The length of 13 / 2* sin of angle 2 is the radius.
+            The sin is the crossproduct of the normalized vectors. The sign of the dotproduct determines if the enclosed angle 
+            is smaller of bigger then 90 degrees. The signed radius returns the correct bulge.
+            </remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.PLineSegment2d.PtStart">
+            <summary>
+            Gets or sets the start point.
+            </summary>
+            <value>The start point of the segment.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.PLineSegment2d.PtEnd">
+            <summary>
+            Gets or sets the end point.
+            </summary>
+            <value>The end point of the segment.</value>
+        </member>
+        <member name="P:hsbSoft.Geometry.PLineSegment2d.Bulge">
+            <summary>
+            Gets or sets the bulge.
+            </summary>
+            <value>The bulge of the segment.</value>
+        </member>
+        <member name="T:hsbSoft.Geometry.Point2d">
+            <summary>
+            A 2d Point struct. It consists of 2 coordinates.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Point2d.DefaultFormat">
+            <summary>
+            The default format to be used for displaying point values via the
+            <see cref="M:hsbSoft.Geometry.Point2d.ToString"/> method.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.#ctor(System.Double,System.Double)">
+            <summary>
+            Point Constructor.
+            </summary>
+            <param name="x">X Coordinate.</param>
+            <param name="y">Y Coordinate.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.#ctor(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Initialises a new instance of the Point2d class with an existing point.
+            </summary>
+            <param name="point">Point to initialise the new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.#ctor(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Initialises a new instance of the Point2d class with an Point3d.
+            </summary>
+            <param name="point">Point3d of which the X and Y value is taken to initialise the new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.#ctor(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Initialises a new instance of the Point2d class with an existing vector.
+            </summary>
+            <param name="vector">Vector to initialise new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.Equals(System.Object)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Point2d"/> objects for equality.  To be equal, X, Y
+            must be the same between the two objects with respect of the global available tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Point2d"/> object to be compared with.</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.Equals(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Point2d"/> objects for equality.  To be equal, X, Y
+            must be the same between the two objects with respect of the given tolerance.
+            </summary>
+            <param name="rhs"></param>
+            <param name="tol"></param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Equality(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d)">
+            <summary>
+            Value Equality.
+            </summary>
+            <param name="point1">point1</param>
+            <param name="point2">point2</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Inequality(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Point2d)">
+            <summary>
+            Value InEquality.
+            </summary>
+            <param name="point1">point1</param>
+            <param name="point2">point2</param>
+            <returns>false if the <see cref="T:hsbSoft.Geometry.Point2d"/> objects are equal, true otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from x y and z coordinate hashcodes.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Addition(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Binary + operator. It moves a point by a vector.
+            </summary>
+            <param name="pt">point to be moved</param>
+            <param name="vec">vector to add to point</param>
+            <returns>the moved point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Subtraction(hsbSoft.Geometry.Point2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Binary - operator. It moves a point by a vector.
+            </summary>
+            <param name="pt">point to be moved</param>
+            <param name="vec">vector to subtract from point</param>
+            <returns>the moved point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_UnaryNegation(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Unary - operator
+            </summary>
+            <param name="pt">Point</param>
+            <returns>returns -pt</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Multiply(hsbSoft.Geometry.Point2d,System.Double)">
+            <summary>
+            Binary * operator. Scale point by scalar.
+            </summary>
+            <param name="pt">point to be multiplied</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Multiply(System.Double,hsbSoft.Geometry.Point2d)">
+            <summary>
+            Binary * operator. Scale point by scalar.
+            </summary>
+            <param name="pt">point to be multiplied</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.op_Division(hsbSoft.Geometry.Point2d,System.Double)">
+            <summary>
+            Binary / operator. Divide each coordinate of this point by scalar.
+            </summary>
+            <param name="pt">pt point</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.IsInvalid">
+            <summary>
+            Determines if either the X, Y coordinate in this Point2d is an invalid value.
+            It is considered invalid if it is Infinity, or NaN.
+            </summary>
+            <returns>true if one of the coordinate values is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.ToString">
+            <summary>
+            Format this Point2d value using the default format.  Example:  "(12.345,-16.876)".
+            The three double values are formatted with the DefaultFormat "G" format type.
+            </summary>
+            <returns>A string representation of the Point2d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.ToString(System.String)">
+            <summary>
+            Format this Point2d value using a general format string.
+            Example:  a format string of "e2" would give "(1.23e+001,-1.69e+001)".
+            </summary>
+            <param name="format">A format string that will be used to format each of
+            the coordinate values (see <see cref="M:System.Double.ToString"/>).</param>
+            <returns>A string representation of the Point2d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2d.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Point2d"/> object.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Point2d"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point2d.Invalid">
+            <summary>
+            Return a Point2d variable that will pass the test IsInvalid.
+            </summary>
+            <remarks>An Invalid Point2d is one where the x and y values are set to double.PositiveInfinity.</remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point2d.X">
+            <summary>
+            X Cordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point2d.Y">
+            <summary>
+            Y Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point2d.Item(System.Int32)">
+            <summary>
+            A standard indexer to the coordinates
+            |  0  1  | 
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Point2dCollection">
+            <summary>
+            Collection of Point2d. Basically a wrapper around the ArrayList which is strongly typed.
+            </summary>
+            <remarks>
+            Derive from CollectionBase in order to implement IList, ICollection, IEnumerable.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.#ctor">
+            <summary>
+            The default constructor initializes the collection to an empty list.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.#ctor(hsbSoft.Geometry.Point2d[])">
+            <summary>
+            Initializes a new instance of the collection class.
+            </summary>
+            <param name="items">Array of <see cref="T:hsbSoft.Geometry.Point2d"/> to initialize with</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.#ctor(hsbSoft.Geometry.Point2dCollection)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Add(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Adds the specified <see cref="T:hsbSoft.Geometry.Point2d"/> to the collection.
+            </summary>
+            <param name="item">New <see cref="T:hsbSoft.Geometry.Point2d"/> to be added to the collection.</param>
+            <returns>Index of added item</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Insert(System.Int32,hsbSoft.Geometry.Point2d)">
+            <summary>
+            Inserts a <see cref="T:hsbSoft.Geometry.Point2d"/> at a specific location in the collection.
+            </summary>
+            <param name="index"></param>
+            <param name="item">New <see cref="T:hsbSoft.Geometry.Point2d"/> to be inserted to the collection.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Remove(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Removes the first occurrence of a specific <see cref="T:hsbSoft.Geometry.Point2d"/> from the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point2d"/> to remove from the collection.</param>
+            <exception cref="T:System.ArgumentException">
+            The specified <see cref="T:hsbSoft.Geometry.Point2d"/> was not found in the collection.
+            </exception>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Contains(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Determines whether a given <see cref="T:hsbSoft.Geometry.Point2d"/> is in the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point2d"/> to check for.</param>
+            <returns>true if item is found in the collection; otherwise, fales.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.IndexOf(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Returns the zero-based index of the first occurrence of a <see cref="T:hsbSoft.Geometry.Point2d"/> in the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point2d"/> to locate in the collection.</param>
+            <returns>
+            The zero-based index of the first occurrence of <paramref name="item"/> 
+            in the entire collection, if found; otherwise, -1.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.CopyTo(hsbSoft.Geometry.Point2d[],System.Int32)">
+            <summary>
+            Copies the entire collection to a one-dimensional <see cref="T:hsbSoft.Geometry.Point2d"/> array.
+            </summary>
+            <param name="array">The one-dimensional <see cref="T:hsbSoft.Geometry.Point2d"/> array to copy to.</param>
+            <param name="index">The index in <paramref name="array"/> at which copying begins.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.OnValidate(System.Object)">
+            <summary>
+            It is important to override the OnValidate method. 
+            This method should throw an Exception if the passed object does not belong in the current collection. 
+            The reason why this is important is that CollectionBase has an explicit IList implementation. 
+            This means that a user can cast to an IList and call any of the methods on the IList.
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same Point2dCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same Point2dCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.op_Equality(hsbSoft.Geometry.Point2dCollection,hsbSoft.Geometry.Point2dCollection)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.op_Inequality(hsbSoft.Geometry.Point2dCollection,hsbSoft.Geometry.Point2dCollection)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.ToString">
+            <summary>
+            Format this Point2dCollection value using the default format.
+            </summary>
+            <returns>A string representation of the Point2dCollection</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point2dCollection.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Point2dCollection"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Point2dCollection"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point2dCollection.Item(System.Int32)">
+            <summary>
+            Gets or sets the <see cref="T:hsbSoft.Geometry.Point2d"/> at the specified index in the collection.
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Point3d">
+            <summary>
+            A 3d Point struct. It consists of 3 coordinates.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Point3d.DefaultFormat">
+            <summary>
+            The default format to be used for displaying point values via the
+            <see cref="M:hsbSoft.Geometry.Point3d.ToString"/> method.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.#ctor(System.Double,System.Double,System.Double)">
+            <summary>
+            Point Constructor.
+            </summary>
+            <param name="x">X Coordinate.</param>
+            <param name="y">Y Coordinate.</param>
+            <param name="z">Z Coordinate.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.#ctor(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Initialises a new instance of the Point3d class with an existing point.
+            </summary>
+            <param name="point">Point to initialise the new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.#ctor(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Initialises a new instance of the Point3d class with an existing 2d point. The z component is set to 0.
+            </summary>
+            <param name="point">Point to initialise the new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.#ctor(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initialises a new instance of the Point3d class with an existing vector.
+            </summary>
+            <param name="vector">Vector to initialise new point with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.Equals(System.Object)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Point3d"/> objects for equality.  To be equal, X, Y, and Z
+            must be the same between the two objects with respect of the global available tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Point3d"/> object to be compared with.</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.Equals(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Point3d"/> objects for equality.  To be equal, X, Y, and Z
+            must be the same between the two objects with respect of the given tolerance.
+            </summary>
+            <param name="rhs"></param>
+            <param name="tol"></param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Equality(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Value Equality.
+            </summary>
+            <param name="point1">point1</param>
+            <param name="point2">point2</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Point3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Inequality(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Value InEquality.
+            </summary>
+            <param name="point1">point1</param>
+            <param name="point2">point2</param>
+            <returns>false if the <see cref="T:hsbSoft.Geometry.Point3d"/> objects are equal, true otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from x y and z coordinate hashcodes.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Addition(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Binary + operator. It moves a point by a vector.
+            </summary>
+            <param name="pt">point to be moved</param>
+            <param name="vec">vector to add to point</param>
+            <returns>the moved point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Subtraction(hsbSoft.Geometry.Point3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Binary - operator. It moves a point by a vector.
+            </summary>
+            <param name="pt">point to be moved</param>
+            <param name="vec">vector to subtract from point</param>
+            <returns>the moved point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_UnaryNegation(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Unary - operator
+            </summary>
+            <param name="pt">Point</param>
+            <returns>returns -pt</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Multiply(hsbSoft.Geometry.Point3d,System.Double)">
+            <summary>
+            Binary * operator. Scale point by scalar.
+            </summary>
+            <param name="pt">point to be multiplied</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Multiply(System.Double,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Binary * operator. Scale point by scalar.
+            </summary>
+            <param name="pt">point to be multiplied</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.op_Division(hsbSoft.Geometry.Point3d,System.Double)">
+            <summary>
+            Binary / operator. Divide each coordinate of this point by scalar.
+            </summary>
+            <param name="pt">pt point</param>
+            <param name="scalar">scalar value</param>
+            <returns>scaled point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.IsInvalid">
+            <summary>
+            Determines if either the X, Y or the Z coordinate in this Point3d is an invalid value.
+            It is considered invalid if it is Infinity, or NaN.
+            </summary>
+            <returns>true if one of the coordinate values is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.ToString">
+            <summary>
+            Format this Point3d value using the default format.  Example:  "(12.345,-16.876,0)".
+            The three double values are formatted with the DefaultFormat "G" format type.
+            </summary>
+            <returns>A string representation of the Point3d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.ToString(System.String)">
+            <summary>
+            Format this Point3d value using a general format string.
+            Example:  a format string of "e2" would give "(1.23e+001,-1.69e+001,0.00e+000)".
+            </summary>
+            <param name="format">A format string that will be used to format each of
+            the coordinate values (see <see cref="M:System.Double.ToString"/>).</param>
+            <returns>A string representation of the Point3d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Point3d"/> object.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Point3d"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this with the given transformation. 
+            </summary>
+            <param name="csTrans"></param>
+            <remarks>
+            Transforming a point means that a new point is calculated from the given point and the CoordSys csTrans.
+            The new point is the sum of the csTrans.PtOrg and this.X * csTrans.VectorX and this.Y * csTrans.VectorY and this.Z * csTrans.VectorZ.
+            Therefore it is easy to see that transforming a point is in fact applying the coordinate transformation from the csTrans to csWorld.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3d.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            TransformBy this with the translation defined by the given vector.
+            </summary>
+            <param name="vecTranslate">Vector3d that defines the translation</param>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.WorldOrigin">
+            <summary>
+            Return a Point3d variable with all coordinates set to 0.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.Zero">
+            <summary>
+            Return a Point3d variable with all coordinates set to 0.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.Invalid">
+            <summary>
+            Return a Point3d variable that will pass the test IsInvalid.
+            </summary>
+            <remarks>An Invalid Point3d is one where the x, y and z values are set to double.PositiveInfinity.</remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.X">
+            <summary>
+            X Cordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.Y">
+            <summary>
+            Y Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.Z">
+            <summary>
+            Z Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3d.Item(System.Int32)">
+            <summary>
+            A standard indexer to the coordinates
+            |  0  1  2  | 
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Point3dCollection">
+            <summary>
+            Collection of Point3d. Basically a wrapper around the ArrayList which is strongly typed.
+            </summary>
+            <remarks>
+            Derive from CollectionBase in order to implement IList, ICollection, IEnumerable.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.#ctor">
+            <summary>
+            The default constructor initializes the collection to an empty list.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.#ctor(hsbSoft.Geometry.Point3d[])">
+            <summary>
+            Initializes a new instance of the collection class.
+            </summary>
+            <param name="items">Array of <see cref="T:hsbSoft.Geometry.Point3d"/> to initialize with</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.#ctor(hsbSoft.Geometry.Point3dCollection)">
+            <summary>
+            Copy constructor.
+            </summary>
+            <param name="other"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Add(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Adds the specified <see cref="T:hsbSoft.Geometry.Point3d"/> to the collection.
+            </summary>
+            <param name="item">New <see cref="T:hsbSoft.Geometry.Point3d"/> to be added to the collection.</param>
+            <returns>Index of added item</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Insert(System.Int32,hsbSoft.Geometry.Point3d)">
+            <summary>
+            Inserts a <see cref="T:hsbSoft.Geometry.Point3d"/> at a specific location in the collection.
+            </summary>
+            <param name="index"></param>
+            <param name="item">New <see cref="T:hsbSoft.Geometry.Point3d"/> to be inserted to the collection.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Remove(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Removes the first occurrence of a specific <see cref="T:hsbSoft.Geometry.Point3d"/> from the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point3d"/> to remove from the collection.</param>
+            <exception cref="T:System.ArgumentException">
+            The specified <see cref="T:hsbSoft.Geometry.Point3d"/> was not found in the collection.
+            </exception>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Contains(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Determines whether a given <see cref="T:hsbSoft.Geometry.Point3d"/> is in the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point3d"/> to check for.</param>
+            <returns>true if item is found in the collection; otherwise, fales.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.IndexOf(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Returns the zero-based index of the first occurrence of a <see cref="T:hsbSoft.Geometry.Point3d"/> in the collection.
+            </summary>
+            <param name="item">The <see cref="T:hsbSoft.Geometry.Point3d"/> to locate in the collection.</param>
+            <returns>
+            The zero-based index of the first occurrence of <paramref name="item"/> 
+            in the entire collection, if found; otherwise, -1.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.CopyTo(hsbSoft.Geometry.Point3d[],System.Int32)">
+            <summary>
+            Copies the entire collection to a one-dimensional <see cref="T:hsbSoft.Geometry.Point3d"/> array.
+            </summary>
+            <param name="array">The one-dimensional <see cref="T:hsbSoft.Geometry.Point3d"/> array to copy to.</param>
+            <param name="index">The index in <paramref name="array"/> at which copying begins.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.OnValidate(System.Object)">
+            <summary>
+            It is important to override the OnValidate method. 
+            This method should throw an Exception if the passed object does not belong in the current collection. 
+            The reason why this is important is that CollectionBase has an explicit IList implementation. 
+            This means that a user can cast to an IList and call any of the methods on the IList.
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Equals(System.Object)">
+            <summary>
+            Compare the argument with this instance, using the global set <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj"></param>
+            <returns>true, if the contents obj expresses the same Point3dCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Equals(System.Object,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare the argument with this instance, using the specified <see cref="T:hsbSoft.Geometry.Tolerance"/>.
+            </summary>
+            <param name="obj">object to compare</param>
+            <param name="tol"><see cref="T:hsbSoft.Geometry.Tolerance"/> to be used in the comparison</param>
+            <returns>true, if the contents obj expresses the same Point3dCollection as this.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.op_Equality(hsbSoft.Geometry.Point3dCollection,hsbSoft.Geometry.Point3dCollection)">
+            <summary>
+            Is equal to operator checks if both arguments are equal. 
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>If both arguments are null references, true is returned. If only one is null, false is returned.
+            If both are not null, then the Equals function is called on the first one, with the second as argument.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.op_Inequality(hsbSoft.Geometry.Point3dCollection,hsbSoft.Geometry.Point3dCollection)">
+            <summary>
+            Returns the negation of the == operator.
+            </summary>
+            <param name="entry1"></param>
+            <param name="entry2"></param>
+            <returns>True is both arguments are not the same.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from the defining vectors and point.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this instance. It means that all items are transformed. 
+            </summary>
+            <param name="csTrans">The CoordSys defining the transformation.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            The TransformBy with a Vector3d means a translation.
+            </summary>
+            <param name="vecTranslate"></param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.ToString">
+            <summary>
+            Format this Point3dCollection value using the default format.
+            </summary>
+            <returns>A string representation of the Point3dCollection</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Point3dCollection.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Point3dCollection"/> object. It is implemented using the copy constructor.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Point3dCollection"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Point3dCollection.Item(System.Int32)">
+            <summary>
+            Gets or sets the <see cref="T:hsbSoft.Geometry.Point3d"/> at the specified index in the collection.
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Tolerance">
+            <summary>
+            A Tolerance class contains a number of tolerance values, and a set of methods to compare doubles, Point3d and Vector3d values. 
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.#cctor">
+            <summary>
+            Constructor to create the singlton instance
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.#ctor">
+            <summary>
+            Default constructor.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqualPoint(System.Double,System.Double)">
+            <summary>
+            Used to compare 2 doubles using the Point tolerance of this.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqualVector(System.Double,System.Double)">
+            <summary>
+            Used to compare 2 doubles using the Vector tolerance of this.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqual(System.Double,System.Double,System.Double)">
+            <summary>
+            Used to compare 2 doubles using the tolerance value dTol.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <param name="dTol">Tolerance used in inequality</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqual(System.Double,System.Double,hsbSoft.Geometry.Tolerance,hsbSoft.Geometry.Tolerance.ComparisonType)">
+            <summary>
+            Used to compare 2 doubles using the tolerance value from the given Tolerance, and given type.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <param name="tol">Tolerance to be used.</param>
+            <param name="type">defines what value from tol is taken</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqual(System.Double,System.Double,hsbSoft.Geometry.Tolerance.ComparisonType)">
+            <summary>
+            Used to compare 2 doubles using the tolerance value from the singleton Tolerance, and given type.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <param name="type">defines what value from singleton tolerance is taken</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.AreValuesEqual(System.Double,System.Double)">
+            <summary>
+            Used to compare 2 doubles using the tolerance value from the singleton Tolerance.
+            </summary>
+            <param name="value1">First value in comparison</param>
+            <param name="value2">Second value in comparison</param>
+            <returns>True if the absolute value of the difference of the 2 values is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.IsValueZero(System.Double,hsbSoft.Geometry.Tolerance.ComparisonType)">
+            <summary>
+            Calculates of a double value is equal to zero, using the singleton tolerance.
+            </summary>
+            <param name="value1"></param>
+            <param name="type">defines what value from singleton tolerance is taken</param>
+            <returns>True if the absolute value is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.IsValueZero(System.Double)">
+            <summary>
+            Calculates of a double value is equal to zero, using the singleton tolerance.
+            </summary>
+            <param name="value1"></param>
+            <returns>True if the absolute value is less then or equal to the tolerance. Return false otherwise.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.IsValueInvalid(System.Double)">
+            <summary>
+            static method to determine if the specified double value is invalid.
+            </summary>
+            <param name="value">The value to be checked for validity.</param>
+            <returns>true if the value is invalid, false otherwise</returns>
+            <remarks>The value is considered invalid if it is
+            <see cref="M:System.Double.IsInfinity(System.Double)"/> or <see cref="F:System.Double.NaN"/>.</remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Tolerance.InvalidValue">
+            <summary>
+            Just a value that will pass the test IsValueInvalid.
+            </summary>
+            <returns>double.PositiveInfinity, which passes the IsValueInvalid test.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Tolerance.TheGlobal">
+            <summary>
+            TheGlobal is a singleton, and contains the system default values.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Tolerance.EqualPoint">
+            <summary>
+            Tolerance value used in point coordinate comparison.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Tolerance.EqualVector">
+            <summary>
+            Tolerance value used in vector coordinate comparison.
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Tolerance.ComparisonType">
+            <summary>
+            The ComparisonType is used to descide what tolerance value is used in the actual comparison of double values.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Tolerance.ComparisonType.Point">
+            <summary>
+            Use Point when comparing coordinate values of Point3d. This is the default comparison type.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Tolerance.ComparisonType.Vector">
+            <summary>
+            Use Vector when comparing coordinate values of Vector3d. 
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Vector2d">
+            <summary>
+            A two dimentional Vector struct. Consists of 2 coordinates.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Vector2d.DefaultFormat">
+            <summary>
+            The default format to be used for displaying vector values via the
+            <see cref="M:hsbSoft.Geometry.Vector2d.ToString"/> method.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.#ctor(System.Double,System.Double)">
+            <summary>
+            Vector2d Constructor.
+            </summary>
+            <param name="x">X Coordinate.</param>
+            <param name="y">Y Coordinate.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.#ctor(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Initialises a new instance of the Vector2d class using an existing vector.
+            </summary>
+            <param name="vector">Existing vector to base new vector on.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.#ctor(hsbSoft.Geometry.Point2d)">
+            <summary>
+            Initialises a new instance of the Vector2d class with an existing point.
+            </summary>
+            <param name="pt">Point to initialise new vector with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.Equals(System.Object)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Vector2d"/> objects for equality.  To be equal, X and Y
+            must be the same between the two objects with respect of the global available tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Vector2d"/> object to be compared with.</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.Equals(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Vector2d"/> objects for equality.  To be equal, X and Y
+            must be the same between the two objects with respect of the given tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Vector2d"/> object to be compared with.</param>
+            <param name="tol"></param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Equality(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Value Equality.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector2d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Inequality(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Value Inequality.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>false if the <see cref="T:hsbSoft.Geometry.Vector2d"/> objects are equal, true otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from x y and z coordinate hashcodes.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Implicit(hsbSoft.Geometry.Point2d)~hsbSoft.Geometry.Vector2d">
+            <summary>
+            Implicit conversion between Point2d and Vector2d
+            </summary>
+            <param name="point">Point2d being casted.</param>
+            <returns>a vector with the same coordinates as the point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Addition(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Binary + operator. Adds vector1 and vector2.
+            </summary>
+            <param name="vector1">Vector 1</param>
+            <param name="vector2">Vector 2</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_UnaryNegation(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Unary - operator. Returns -vec.
+            </summary>
+            <param name="vec">Vector</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Subtraction(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Binary - operator. Subtract 2 vectors.
+            </summary>
+            <param name="vector1">Vector 1</param>
+            <param name="vector2">Vector 2</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Multiply(hsbSoft.Geometry.Vector2d,System.Double)">
+            <summary>
+            Binary * operator. 
+            Scale this vector by scalar.
+            </summary>
+            <param name="vec">vec vector.</param>
+            <param name="scalar">scalar value.</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Multiply(System.Double,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Binary * operator. 
+            Scale this vector by scalar.
+            </summary>
+            <param name="scalar">scalar value</param>
+            <param name="vec">vec vector</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.op_Division(hsbSoft.Geometry.Vector2d,System.Double)">
+            <summary>
+            Binary / operator. Divide by scalar.
+            </summary>
+            <param name="vec">vec vector</param>
+            <param name="scalar">scalar value</param>
+            <returns>
+            Returns a vector with the same direction as this vector but
+            with a length that equals the length of this vector divided by scalar.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.DotProduct(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Calculates the dot product.
+            </summary>
+            <param name="vector">The other vector to make the dot product with.</param>
+            <returns>The length of the projection of one vector onto the other, scaled with the length of the other vector.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.Length">
+            <summary>
+            Calculates the length of a Vector.
+            </summary>
+            <returns>Returns the length.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.Normalize">
+            <summary>
+            Sets this vector to the unit vector codirectional to this vector. 
+            This vector is not normalized if its length is less than tol.equalVector(), in which case it remains unchanged.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.IsZeroLength">
+            <summary>
+            Check if vector has zero length.
+            </summary>
+            <returns>return true if length is zero, using hsb tolerance value </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.IsPerpendicularTo(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Checks if this vector is perpendicular to the vector vecOther. Namely, it checks if after normalization the dot product 
+            of this vector with the normalization of the vector vecOther is less than tol.equalVector() in absolute value.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is perpendicular to this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.IsParallelTo(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Checks if this vector is parallel to the vector vecOther. 
+            Namely, it checks if after normalization (and negation in case of negative dot product with the vector vecOther) this vector 
+            is within the distance tol.equalVector() from the normalization of the vector vecOther.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is parallel to this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.IsCoDirectionalTo(hsbSoft.Geometry.Vector2d)">
+            <summary>
+            This function checks if this vector is codirectional to the vector vecOther. 
+            Namely, it checks if after normalization this vector is within the distance tol.equalVector() 
+            from the normalization of the vector vecOther.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is parallel and has the same direction as this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.APerpendicularOne">
+            <summary>
+            Calculates a perpendicular vector to this one.
+            </summary>
+            <returns>a perpendicular vector to this one. The vector is also normalized, if possible.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.DotProduct(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Computes the dot product between two Vector2d.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>The length of the projection of one vector onto the other, scaled with the length of the other vector.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.CrossProduct(hsbSoft.Geometry.Vector2d,hsbSoft.Geometry.Vector2d)">
+            <summary>
+            Computes de length of the cross product of the two Vector2d. The signed length is returned by taking the dotproduct on worldZ.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>The length of the crossproduct.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.IsInvalid">
+            <summary>
+            Check if either the X or the Y coordinate in this Vector2d is an invalid value.
+            It is considered invalid if it is Infinity, or NaN.
+            </summary>
+            <returns>true if one of the coordinate values is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.ToString">
+            <summary>
+            Format this Vector2d value using the default format.  Example:  "(12.345,-16.876)".
+            The three double values are formatted with the DefaultFormat "G" format type.
+            </summary>
+            <returns>A string representation of the Vector2d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.ToString(System.String)">
+            <summary>
+            Format this Vector2d value using a general format string.
+            Example:  a format string of "e2" would give "(1.23e+001,-1.69e+001)".
+            </summary>
+            <param name="format">A format string that will be used to format each of
+            the coordinate values (see <see cref="M:System.Double.ToString"/>).</param>
+            <returns>A string representation of the Vector2d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector2d.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Vector2d"/> object.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Vector2d"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector2d.Invalid">
+            <summary>
+            Return a Vector2d variable that will pass the test IsInvalid.
+            </summary>
+            <remarks>An Invalid Vector2d is one where the x and y values are set to double.PositiveInfinity.</remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector2d.X">
+            <summary>
+            X Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector2d.Y">
+            <summary>
+            Y Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector2d.Item(System.Int32)">
+            <summary>
+            A standard indexer to the coordinates
+            |  0  1  | 
+            </summary>
+        </member>
+        <member name="T:hsbSoft.Geometry.Vector3d">
+            <summary>
+            A three dimentional Vector struct. Consists of 3 coordinates.
+            </summary>
+        </member>
+        <member name="F:hsbSoft.Geometry.Vector3d.DefaultFormat">
+            <summary>
+            The default format to be used for displaying vector values via the
+            <see cref="M:hsbSoft.Geometry.Vector3d.ToString"/> method.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.#ctor(System.Double,System.Double,System.Double)">
+            <summary>
+            Vector3d Constructor.
+            </summary>
+            <param name="x">X Coordinate.</param>
+            <param name="y">Y Coordinate.</param>
+            <param name="z">Z Coordinate.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.#ctor(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Initialises a new instance of the Vector3d class using an existing vector.
+            </summary>
+            <param name="vector">Existing vector to base new vector on.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.#ctor(hsbSoft.Geometry.Point3d)">
+            <summary>
+            Initialises a new instance of the Vector3d class with an existing point.
+            </summary>
+            <param name="pt">Point to initialise new vector with.</param>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.Equals(System.Object)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Vector3d"/> objects for equality.  To be equal, X, Y, and Z
+            must be the same between the two objects with respect of the global available tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Vector3d"/> object to be compared with.</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.Equals(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Tolerance)">
+            <summary>
+            Compare two <see cref="T:hsbSoft.Geometry.Vector3d"/> objects for equality.  To be equal, X, Y, and Z
+            must be the same between the two objects with respect of the given tolerance.
+            </summary>
+            <param name="obj">The <see cref="T:hsbSoft.Geometry.Vector3d"/> object to be compared with.</param>
+            <param name="tol"></param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Equality(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Value Equality.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>true if the <see cref="T:hsbSoft.Geometry.Vector3d"/> objects are equal, false otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Inequality(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Value Inequality.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>false if the <see cref="T:hsbSoft.Geometry.Vector3d"/> objects are equal, true otherwise</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.GetHashCode">
+            <summary>
+            Return the HashCode, calculated from x y and z coordinate hashcodes.
+            </summary>
+            <returns>hash code.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Implicit(hsbSoft.Geometry.Point3d)~hsbSoft.Geometry.Vector3d">
+            <summary>
+            Implicit conversion between Point3d and Vector3d
+            </summary>
+            <param name="point">Point3d being casted.</param>
+            <returns>a vector with the same coordinates as the point</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Addition(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Binary + operator. Adds vector1 and vector2.
+            </summary>
+            <param name="vector1">Vector 1</param>
+            <param name="vector2">Vector 2</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_UnaryNegation(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Unary - operator. Returns -vec.
+            </summary>
+            <param name="vec">Vector</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Subtraction(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Binary - operator. Subtract 2 vectors.
+            </summary>
+            <param name="vector1">Vector 1</param>
+            <param name="vector2">Vector 2</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Multiply(hsbSoft.Geometry.Vector3d,System.Double)">
+            <summary>
+            Binary * operator. 
+            Scale this vector by scalar.
+            </summary>
+            <param name="vec">vec vector.</param>
+            <param name="scalar">scalar value.</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Multiply(System.Double,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Binary * operator. 
+            Scale this vector by scalar.
+            </summary>
+            <param name="scalar">scalar value</param>
+            <param name="vec">vec vector</param>
+            <returns>A new vector holding the result of the operation.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.op_Division(hsbSoft.Geometry.Vector3d,System.Double)">
+            <summary>
+            Binary / operator. Divide by scalar.
+            </summary>
+            <param name="vec">vec vector</param>
+            <param name="scalar">scalar value</param>
+            <returns>
+            Returns a vector with the same direction as this vector but
+            with a length that equals the length of this vector divided by scalar.
+            </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.DotProduct(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Calculates the dot product.
+            </summary>
+            <param name="vector">The other vector to make the dot product with.</param>
+            <returns>The length of the projection of one vector onto the other, scaled with the length of the other vector.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.CrossProduct(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Computes the cross product between this and vector.
+            </summary>
+            <param name="vector">vector</param>
+            <returns>A Vector3d which is normal to both, and has the area of the spanned rectangle.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.Length">
+            <summary>
+            Calculates the length of a Vector.
+            </summary>
+            <returns>Returns the length.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.Normalize">
+            <summary>
+            Sets this vector to the unit vector codirectional to this vector. 
+            This vector is not normalized if its length is less than tol.equalVector(), in which case it remains unchanged.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.IsZeroLength">
+            <summary>
+            Check if vector has zero length.
+            </summary>
+            <returns>return true if length is zero, using hsb tolerance value </returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.IsPerpendicularTo(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Checks if this vector is perpendicular to the vector vecOther. Namely, it checks if after normalization the dot product 
+            of this vector with the normalization of the vector vecOther is less than tol.equalVector() in absolute value.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is perpendicular to this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.IsParallelTo(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Checks if this vector is parallel to the vector vecOther. 
+            Namely, it checks if after normalization (and negation in case of negative dot product with the vector vecOther) this vector 
+            is within the distance tol.equalVector() from the normalization of the vector vecOther.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is parallel to this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.IsCoDirectionalTo(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            This function checks if this vector is codirectional to the vector vecOther. 
+            Namely, it checks if after normalization this vector is within the distance tol.equalVector() 
+            from the normalization of the vector vecOther.
+            </summary>
+            <param name="vecOther"></param>
+            <returns>True if the vecOther is parallel and has the same direction as this one. Otherwise return false.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.AngleTo(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Calculates the angle between this vector and the vector vec in the range [0, Pi].
+            </summary>
+            <param name="vecOther"></param>
+            <returns>The angle in radians.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.AngleTo(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Calculates the angle between this vector and the vector vec in the range [0, 2 x Pi].
+            If (vecRef.dotProduct(crossProduct(vec)) >= 0.0), then the return value coincides with the return value of the 
+            function angleTo(vec). Otherwise the return value is 2 x Pi minus the return value of the function angleTo(vec).
+            </summary>
+            <param name="vecOther"></param>
+            <param name="vecRef"></param>
+            <returns>The angle in radians.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.APerpendicularOne">
+            <summary>
+            Calculates a perpendicular vector to this one.
+            </summary>
+            <returns>a perpendicular vector to this one. The vector is also normalized, if possible.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.RotateBy(System.Double,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Returns a vector which is the result of rotation of this vector around the line with 
+            axis passing through the origin. Rotation angle is given by the argument ang, 
+            where positive direction of rotation is defined by the right-hand rule.
+            </summary>
+            <param name="dAngle"></param>
+            <param name="vecAxis"></param>
+            <returns>The rotated vector</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.ProjectVector(hsbSoft.Geometry.Plane)">
+            <summary>
+            Returns a vector which is the result of the projection of this vector on the plane plProjectionPlane.
+            </summary>
+            <param name="plProjectionPlane">The plane to project on</param>
+            <returns>The projected vector</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.CrossProduct(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Computes de cross product between two Vector3d.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>A Vector3d which is normal to both, and has the area of the spanned rectangle.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.DotProduct(hsbSoft.Geometry.Vector3d,hsbSoft.Geometry.Vector3d)">
+            <summary>
+            Computes the dot product between two Vector3d.
+            </summary>
+            <param name="vector1">vector1</param>
+            <param name="vector2">vector2</param>
+            <returns>The length of the projection of one vector onto the other, scaled with the length of the other vector.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.IsInvalid">
+            <summary>
+            Check if either the X, Y or the Z coordinate in this Vector3d is an invalid value.
+            It is considered invalid if it is Infinity, or NaN.
+            </summary>
+            <returns>true if one of the coordinate values is invalid</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.ToString">
+            <summary>
+            Format this Vector3d value using the default format.  Example:  "(12.345,-16.876,1)".
+            The three double values are formatted with the DefaultFormat "G" format type.
+            </summary>
+            <returns>A string representation of the Vector3d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.ToString(System.String)">
+            <summary>
+            Format this Vector3d value using a general format string.
+            Example:  a format string of "e2" would give "(1.23e+001,-1.69e+001,0.00e+000)".
+            </summary>
+            <param name="format">A format string that will be used to format each of
+            the coordinate values (see <see cref="M:System.Double.ToString"/>).</param>
+            <returns>A string representation of the Vector3d</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.Clone">
+            <summary>
+            Creates an exact copy of this <see cref="T:hsbSoft.Geometry.Vector3d"/> object.
+            </summary>
+            <returns>The <see cref="T:hsbSoft.Geometry.Vector3d"/> object this method creates, cast as an object.</returns>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.TransformBy(hsbSoft.Geometry.CoordSys)">
+            <summary>
+            TransformBy this with the given transformation. 
+            </summary>
+            <param name="csTrans"></param>
+            <remarks>
+            Transforming a vector means that a new vector is calculated from the given vector and the CoordSys csTrans.
+            The new vector is the sum of this.X * csTrans.VectorX and this.Y * csTrans.VectorY and this.Z * csTrans.VectorZ.
+            Therefore it is easy to see that transforming a vector is in fact applying the coordinate transformation from the csTrans to csWorld.
+            </remarks>
+        </member>
+        <member name="M:hsbSoft.Geometry.Vector3d.TransformBy(hsbSoft.Geometry.Vector3d)">
+            <summary>
+            TransformBy this with the translation defined by the given vector.
+            </summary>
+            <param name="vecTranslate">Vector3d that defines the translation</param>
+            <remarks>Moving a vector is a do nothing operation.</remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.Zero">
+            <summary>
+            Returns a 0 length vector.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.WorldX">
+            <summary>
+            Returns a world X vector.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.WorldY">
+            <summary>
+            Returns a world Y vector.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.WorldZ">
+            <summary>
+            Returns a world Z vector.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.Invalid">
+            <summary>
+            Return a Vector3d variable that will pass the test IsInvalid.
+            </summary>
+            <remarks>An Invalid Vector3d is one where the x,y and z values are set to double.PositiveInfinity.</remarks>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.X">
+            <summary>
+            X Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.Y">
+            <summary>
+            Y Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.Z">
+            <summary>
+            Z Coordinate.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.Geometry.Vector3d.Item(System.Int32)">
+            <summary>
+            A standard indexer to the coordinates
+            |  0  1  2  | 
+            </summary>
+        </member>
+        <member name="T:hsbSoft.VersioningAttribute">
+            <summary>
+            VersioningAttribute helps keep track of changes in the source code.
+            </summary>
+        </member>
+        <member name="M:hsbSoft.VersioningAttribute.#ctor(System.String,System.String)">
+            <summary>
+            Constructor.
+            </summary>
+            <param name="author">author of the source code.</param>
+            <param name="version">version of the source code.</param>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Author">
+            <summary>
+            Author of the source code.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Version">
+            <summary>
+            Version of the target.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Tested">
+            <summary>
+            if the target has been tested.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Working">
+            <summary>
+            if the target is working.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.LastModified">
+            <summary>
+            Date when the target was last modified;
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Url">
+            <summary>
+            Link of resource.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Contact">
+            <summary>
+            Link of resource.
+            </summary>
+        </member>
+        <member name="P:hsbSoft.VersioningAttribute.Remarks">
+            <summary>
+            Aditional Info.
+            </summary>
+        </member>
+    </members>
+</doc>

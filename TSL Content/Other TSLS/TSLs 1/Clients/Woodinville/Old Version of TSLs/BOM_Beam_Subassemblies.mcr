@@ -1,0 +1,520 @@
+#Version 7
+#BeginDescription
+mk:31-8-04:Now only showing timbers included in a subassembly
+mk:25-8-04:Now only showing timbers included in a module
+mk:13-8-04:Blocking is removed from this BOM
+KR: 25-11-2003: fourth sample of BOM in PS layout
+Uses a dimstyle to be set as property in the OPM, default: HSB-BOM
+Uses beam + sort on posnum + added color prop.
+The lunit and precision value of the length of the beams is set to 4 and 1, see first script lines.
+Added the hsbId, translated or not.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#Type O
+#NumBeamsReq 0
+#NumPointsGrip 0
+#DxaOut 1
+#ImplInsert 1
+#MajorVersion 0
+#MinorVersion 0
+#KeyWords 
+#BeginContents
+ int nLunit = 4; // architectural (only used for beam length, others depend on hsb_settings)
+int nPrec = 2; // precision (only used for beam length, others depend on hsb_settings)
+
+
+String arHsbIdExclude[]={"94","78","18","12","130","24","81","82","131","133","79","80","30","87","89","95","99","138","76","74","96","75","73","95","139","140"};
+
+
+
+
+// modify the next 2 arrays, which hsbId should be translated into which code
+String arHsbId[]={"18"          ,"32"               ,"4"             ,"3"              ,"5"             ,"71"        ,"77"       ,"78"   ,"94"      ,"83"          ,"86"        ,"73"   ,"74"   ,"79"    ,"80" ,"95"                     ,"86"        ,     '"99"     ,"139"   ,"140","10002","10003"    ,"130"           ,"105"         ,"214"                    ,"84"             ,"85"                 ,"88"               ,"90"                     ,"66"            ,"67"                ,"68"                ,"69"                   ,"12"                 ,"81"            ,"82"              ,"131"        ,"133"     ,"70"             ,"412"           ,"93"        ,"102"    ,"96"           ,"138"                            };                                                                      
+String arCode[]={"Stud","Bottom Plate","Top Plate","Top Plate","Top Plate","Header","Header","Header","Sill","HDR Sill","HDR Sill","Jack","Jack","Jack","Jack","Sill Cripple","Sill Cripple","Sill Cripple","Vent"   ,"Vent" ,"Vent"  ,"Vent"    ,"Jack"     ,"HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","HDR Cripple","Blocking Down","King Stud","King Stud","King Stud","King Stud","Header","Blocking Up","Packer","Packer","Sill Cripple"   ,"Stud"};
+String arSortId[]={"7"    ,"1"                            ,"1"           ,"1"            ,"1"             ,"2"             ,"2"          ,"2"    ,"3"     ,"3"              ,"3"         ,"4"      ,"4"    ,"4"     ,"4"     ,"5"                        ,"5"             ,"5"            ,"9"      ,"9"    ,"9"        ,"9"          ,"4"              ,"6"                     ,"6"                     ,"6"            ,"6"                       ,"6"                 ,"6"                  ,"6"                   ,"6"                   ,"6"                ,"6"              ,"8"                     ,"7"              ,"7"              ,"7"            ,"7"              ,"2"                ,"9"           ,"9"          ,"9"       ,"4"                 ,"7"};
+String strAlfabet = "ABCDEFGHJKLMNOPQRSTUVWXYZ";
+//////////////////////////////////////////////////////////////////////////////////////String strAlfabet = "ABCDEFGHJKLMNOPQRSTUVWXYZ";
+//////////////////////////////////////////////////////////////////////////////////////
+
+Unit(1,"mm"); // script uses mm
+
+PropString strDimStyle(0,"HSB-bom","Dim style");
+PropString propHeader(1,"Text can be changed in the OPM","Table header");
+PropInt nColorIndex(0,3,"Header color");
+
+String arTranslateId[]={"Yes","No"};
+PropString strTranslateId(3,arTranslateId,"Translate hsbId");
+
+if (_bOnInsert) {
+  
+   _Pt0 = getPoint("Select upper left point of rectangle"); // select point
+  Viewport vp = getViewport("Select the viewport from which the element is taken"); // select viewport
+  _Viewport.append(vp);
+
+  return;
+
+}
+
+// set the diameter of the 3 circles, shown during dragging
+setMarbleDiameter(U(4));
+
+Display dp(-1); // use color of entity for frame
+dp.dimStyle(strDimStyle); // dimstyle was adjusted for display in paper space, sets textHeight
+
+double dCH = dp.textHeightForStyle("OK",strDimStyle); // character height
+double dCW =  dp.textLengthForStyle("OK",strDimStyle)/2; // character width
+
+if (_bOnDebug) {
+// draw the scriptname at insert point
+dp.draw(scriptName() ,_Pt0,_XW,_YW,1,1);
+}
+
+// do something for the last appended viewport only
+if (_Viewport.length()==0) return; // _Viewport array has some elements
+Viewport vp = _Viewport[_Viewport.length()-1]; // take last element of array
+_Viewport[0] = vp; // make sure the connection to the first one is lost
+
+// check if the viewport has hsb data
+if (!vp.element().bIsValid()) return;
+
+/////////////////////////
+
+CoordSys ms2ps = vp.coordSys();
+CoordSys ps2ms = ms2ps; ps2ms.invert(); // take the inverse of ms2ps
+Element el = vp.element();
+int nZoneIndex = vp.activeZoneIndex();
+
+
+
+
+
+// build lists of items to display
+int nNum = 0; // number of different items; make sure nNum is always the size of the arrays
+int arCount[0]; // counter of equal
+String arW[0]; // width
+String arL[0]; // length or height
+String arSL[0];//shortest length
+String arPos[0]; // posnum
+String arH[0]; // height
+String arM[0]; // hsbId
+String arS[0]; // sortId
+String arGrade[0]; // sortId
+String arLabelList[0];//
+int j;
+Point3d test;
+Point3d arPtOrg[0];
+Point3d arPtOrgA[0];
+Point3d arPtOrgB[0];
+Point3d arPtDraw[0];
+int intPtDraw = 0;
+String arLabel[0];
+String	arCN[0];
+String  arCP[0];
+
+// collect the items
+// beams
+{
+  Beam arBeam[0]; 
+  arBeam  = el.beam();
+  for (int i=0; i<arBeam.length(); i++) {
+    // loop over list items
+    int bNew = TRUE;
+    Beam bm = arBeam[i];
+
+    String strTim = bm.name("hsbId");
+
+    String strHsbIdOfBeamI = arBeam[i].name("hsbId");
+    int nIndexInExcludelistOfId = arHsbIdExclude.find(strHsbIdOfBeamI);//when we use the int, then we arelooking to return a integner number 0, 1, 2 or-1.
+  //in this particular sample we arelooking for a particular idin the exclusion list and then if the idof beam i(the current beam being seached) is not in the list, it will return a value -1. If it is in the list, it returns 0 and this makes the statement false and hence it will  continue.
+
+  if (nIndexInExcludelistOfId == -1) { //  found in list
+      continue; // continue with the next beam, stop body loop for this beam i
+    }
+
+int iHsbId = arHsbId.find(bm.name("hsbId"));	
+	TslInst subAss = bm.subAssembly();
+if ( (iHsbId>-1) && (subAss.bIsValid())){
+
+
+	
+
+      String strPos = String(bm.posnum());
+	if (strPos=="-1") strPos = "";
+  if (strTranslateId==arTranslateId[0]) { // yes translate the id
+        strTim = arCode[ arHsbId.find(strTim,0) ];
+    
+      }
+      String strLength; strLength.formatUnit(bm.solidLength(),nLunit,nPrec);
+      String strWidth; strWidth.formatUnit(bm.dW(),strDimStyle);
+      String strHeight; strHeight.formatUnit(bm.dH(),strDimStyle);
+
+    for (int l=0; l<nNum; l++) {
+
+      if ( (strHeight==arH[l])
+           && (strPos==arPos[l])
+           && (strWidth==arW[l])
+           && (strLength==arL[l])
+           && (String(strTim)==arM[l])
+           ) {
+        bNew = FALSE;
+        arCount[l]++;
+         j = l;
+        break; // out of inner for loop, we have found the equal one
+      }
+    }
+    if (bNew) { // a new item for the list is found
+
+      String strPos = String(bm.posnum());
+	if (strPos=="-1") strPos = "";
+
+      String strTim = String(bm.name("hsbId"));
+      if (strTranslateId==arTranslateId[0]) { // yes translate the id
+        strTim = arCode[ arHsbId.find(strTim,0) ];
+      }
+
+      j = nNum;
+
+      String strLength; strLength.formatUnit(bm.solidLength(),nLunit,nPrec);
+      String strWidth; strWidth.formatUnit(bm.dW(),strDimStyle);
+      String strHeight; strHeight.formatUnit(bm.dH(),strDimStyle);
+      arCount.append(1);
+      arW.append(strWidth);
+      arL.append(strLength);
+      arPos.append(strPos);
+      arH.append(strHeight);
+      arM.append(strTim);
+	arGrade.append(bm.name("grade"));
+	arCN.append(bm.strCutN());
+	arCP.append(bm.strCutP());
+
+
+ //get the angle of the beam on the positive side of the beam Add a ">" sign to it (this is the token).
+  String sCutAngle = bm.strCutP() + ">";
+  //filter the angle out of sCutAngle (0.00>30.00>). Get index 1 of the string use ">" as seperation sign.
+  String sAngle = sCutAngle.token(1,">");
+  //Convert angle to double
+  double dAngle = sAngle.atof();
+
+  String sCutAngleN = bm.strCutN() + ">";
+  //filter the angle out of sCutAngle (0.00>30.00>). Get index 1 of the string use ">" as seperation sign.
+  String sAngleN = sCutAngleN.token(1,">");
+  //Convert angle to double
+  double dAngleN = sAngleN.atof();
+
+  // Calculate new length of beam
+  double dBmLength = bm.solidLength() - abs( bm.dW()*tan(dAngle) )- abs( bm.dW()*tan(dAngleN) );
+  // Convert to int.
+  dBmLength = dBmLength + 0.5;
+  dBmLength = (int)dBmLength;
+
+ 	
+ // if (1== abs(bm.vecX().dotProduct(el.vecY()))){
+    arSL.append(dBmLength);
+//	}
+//	else{
+//     arSL.append("---");
+
+//  }	
+
+
+  
+
+
+	
+
+
+	String strSId = arSortId[ arCode.find(strTim,0) ] ;
+	arS.append(arSortId[ arCode.find(strTim,0) ] );
+	
+	String strLabel =  strAlfabet.getAt(j);
+	if (j>24){
+		strLabel = "A" + strAlfabet.getAt(j-25);
+	}
+      arLabelList.append(strLabel);
+
+  //   arLabelList.append(strAlfabet.getAt(j));
+      nNum++;
+    }
+    arPtOrg.append(bm.ptCen());
+    arPtOrgA.append(bm.ptCen()+bm.dL()/4 *bm.vecX());
+    arPtOrgB.append(bm.ptCen()-bm.dL()/4 *bm.vecX());
+	
+	String strLabel =  strAlfabet.getAt(j);
+	if (j>24){
+		strLabel = "A" + strAlfabet.getAt(j-25);
+	}
+ 
+    arLabel.append(strLabel);
+  }
+}
+
+
+// here is the time to sort
+// bubble sort on posnum
+int nD;
+String sD;
+for (int b1=1; b1<nNum; b1++) {
+  int lb1 = b1;
+  for (int b2 = b1-1; b2>=0; b2--) {
+    if (arS[lb1]<arS[b2]) {
+      sD = arPos[b2]; arPos[b2] = arPos[lb1];  arPos[lb1] = sD;
+      nD = arCount[b2]; arCount[b2] = arCount[lb1];  arCount[lb1] = nD;
+      sD = arW[b2]; arW[b2] = arW[lb1];  arW[lb1] = sD;
+      sD = arH[b2]; arH[b2] = arH[lb1];  arH[lb1] = sD;
+      sD = arL[b2]; arL[b2] = arL[lb1];  arL[lb1] = sD;
+      sD = arSL[b2]; arSL[b2] = arSL[lb1];  arSL[lb1] = sD;
+      sD = arM[b2]; arM[b2] = arM[lb1];  arM[lb1] = sD;
+	sD = arS[b2]; arS[b2] = arS[lb1];  arS[lb1] = sD;
+	sD = arGrade[b2]; arGrade[b2] = arGrade[lb1];  arGrade[lb1] = sD;
+	sD = arLabelList[b2]; arLabelList[b2] = arLabelList[lb1];  arLabelList[lb1] = sD;
+	sD = arCN[b2]; arCN[b2] = arCN[lb1];  arCN[lb1] = sD;
+	sD = arCP[b2]; arCP[b2] = arCP[lb1];  arCP[lb1] = sD;
+      lb1=b2;
+    }
+  }
+}
+
+
+// make lists to display
+String arL0[] = {"HsbId"};
+if (strTranslateId==arTranslateId[0]) { // yes translate the id
+      arL0[0] = "Name";}
+String arL1[] = {"La."};
+String arL2[] = {"Qt"};
+String arL3[] = {"W"};
+String arL4[] = {"H"};
+String arL5[] = {"L"};
+String arL6[] = {"CN"};
+String arL7[] = {"CP"};
+String arL8[] = {"Grade"};
+
+
+
+for (int l=0; l<nNum; l++) {
+/*
+  int nD = arPos[l];
+  if (nD<0)  arL0.append("");
+  else if (nD<10) arL0.append("00" + String(nD));
+  else if (nD<100) arL0.append("0" + String(nD));
+  else arL0.append(String(nD));
+*/
+  arL0.append(arM[l]);
+  arL2.append(String(arCount[l]));
+  arL3.append(arW[l]);
+  arL4.append(arH[l]);
+  arL5.append(arL[l]);
+  arL1.append(arLabelList[l]);
+  arL6.append(arCN[l]);
+  arL7.append(arCP[l]);
+  arL8.append(arGrade[l]);
+}
+nNum++; // added the labels
+
+// find out colomn widths
+int nW0 = 0,nW1 = 0,nW2 = 0,nW3 = 0,nW4 = 0,nW5 = 0,nW6=0,nW7=0,nW8=0;
+for (int l=0; l<nNum; l++) {
+  if (nW0<arL0[l].length()) nW0 = arL0[l].length();
+  if (nW1<arL1[l].length()) nW1 = arL1[l].length();
+  if (nW2<arL2[l].length()) nW2 = arL2[l].length();
+  if (nW3<arL3[l].length()) nW3 = arL3[l].length();
+  if (nW4<arL4[l].length()) nW4 = arL4[l].length();
+  if (nW5<arL5[l].length()) nW5 = arL5[l].length();
+  if (nW6<arL6[l].length()) nW6 = arL6[l].length();
+  if (nW7<arL7[l].length()) nW7 = arL7[l].length();
+  if (nW8<arL8[l].length()) nW8 = arL8[l].length();
+}
+
+if (_bOnDebug) {
+  reportMessage("\n");
+  for (int l=0; l<nNum; l++) {
+    reportMessage("\n");
+    reportMessage(arL0[l] + " " );
+    reportMessage(arL1[l] + " " );
+    reportMessage(arL2[l] + " " );
+    reportMessage(arL3[l] + " " );
+    reportMessage(arL4[l] + " " );
+    reportMessage(arL5[l] + " " );
+  }
+  reportMessage("\n");
+}
+
+// ------- Draw outher border -------------
+// calculate the total border width and height
+int nWH = propHeader.length() + 2; // header width in number of characters
+int nWC = (nW0 + nW1 + nW2 + nW3 + nW4 + nW5 + nW6 + nW7 + nW8 + 20); // coloms width in number of characters
+int nWT = (nWH<nWC)?nWC:nWH; // total table width
+double dWT = nWT*dCW;
+double dHT = 2*nNum*dCH + 4*dCH; // 4 is the height of the header
+Point3d ptLL = _Pt0 - dHT*_YW;
+Point3d ptUR = _Pt0 + dWT*_XW;
+Point3d ptLR( ptUR.X(), ptLL.Y(), 0 );
+Point3d ptUL( ptLL.X(), ptUR.Y(), 0 );
+PLine plBorder(ptLL,ptLR,ptUR,ptUL);
+plBorder.addVertex(ptLL);
+dp.draw(plBorder);
+
+// ------- Draw header -------------
+Point3d ptL0 = ptUL; // start from upper left
+Point3d pt = ptL0 + dCW*_XW - dCH*_YW; 	
+pt.vis(); 
+dp.color(nColorIndex);
+dp.draw(propHeader,pt,_XW,_YW,1,-1);
+dp.color(-1);
+Point3d ptHL = ptL0 - 3*dCH*_YW;
+PLine plHeaderLine(ptHL, ptHL + dWT*_XW ); 
+dp.draw(plHeaderLine);
+
+// ------- Draw inner vertical lines -------------
+// calculate the total border width and height
+Point3d ptT = ptHL;
+Point3d ptB = ptLL;
+PLine plLineV(ptT,ptB);
+Vector3d vecMove(0,0,0);
+vecMove = 2*dCW*_XW + nW0*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW1*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW2*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW3*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW4*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW5*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW6*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+vecMove = 2*dCW*_XW + nW7*dCW*_XW; plLineV.transformBy(vecMove); dp.draw(plLineV);
+
+
+// ------- Draw text -------------
+ptL0 = ptUL - 4*dCH*_YW; // start from upper left, subtract header
+for (int l=0; l<nNum; l++) { // loop over each line.
+  if (l==0) dp.color(nColorIndex);
+  else dp.color(-1);
+
+  Point3d ptL = ptL0 - 2*dCH*l*_YW;
+  Point3d pt = ptL;
+
+  /* 
+  // right alignment
+  pt = pt + 1*dCW*_XW + nW0*dCW*_XW; 	pt.vis(); dp.draw(arL0[l],pt,_XW,_YW,-1,-1);
+  pt = pt + 2*dCW*_XW + nW1*dCW*_XW; 	pt.vis(); dp.draw(arL1[l],pt,_XW,_YW,-1,-1);
+  pt = pt + 2*dCW*_XW + nW2*dCW*_XW; 	pt.vis(); dp.draw(arL2[l],pt,_XW,_YW,-1,-1);
+  pt = pt + 2*dCW*_XW + nW3*dCW*_XW; 	pt.vis(); dp.draw(arL3[l],pt,_XW,_YW,-1,-1);
+  pt = pt + 2*dCW*_XW + nW4*dCW*_XW; 	pt.vis(); dp.draw(arL4[l],pt,_XW,_YW,-1,-1); 
+  pt = pt + 2*dCW*_XW + nW5*dCW*_XW; 	pt.vis(); dp.draw(arL5[l],pt,_XW,_YW,-1,-1); 
+  */
+
+  // horizontal line.
+  if (l!=0) {
+    Point3d ptLn = ptL + 0.4*dCH*_YW;
+    PLine plLineH(ptLn, ptLn + dWT*_XW ); 
+    dp.draw(plLineH);
+  }
+
+  // left alignment
+    pt = pt + 1*dCW*_XW + nW0*dCW*_XW; 	pt.vis(); dp.draw(arL0[l],pt,_XW,_YW,-1,-1); // right
+    pt = pt + 2*dCW*_XW ; 	pt.vis(); dp.draw(arL1[l],pt,_XW,_YW,1,-1); // left
+    pt = pt + 2*dCW*_XW + nW1*dCW*_XW; 	pt.vis(); dp.draw(arL2[l],pt,_XW,_YW,1,-1);
+    pt = pt + 2*dCW*_XW + nW2*dCW*_XW; 	pt.vis(); dp.draw(arL3[l],pt,_XW,_YW,1,-1);
+  pt = pt + 2*dCW*_XW + nW3*dCW*_XW; 	pt.vis(); dp.draw(arL4[l],pt,_XW,_YW,1,-1); 
+  pt = pt + 2*dCW*_XW + nW4*dCW*_XW; 	pt.vis(); dp.draw(arL5[l],pt,_XW,_YW,1,-1); 
+  pt = pt + 2*dCW*_XW + nW5*dCW*_XW; 	pt.vis(); dp.draw(arL6[l],pt,_XW,_YW,1,-1); 
+  pt = pt + 2*dCW*_XW + nW6*dCW*_XW; 	pt.vis(); dp.draw(arL7[l],pt,_XW,_YW,1,-1); 
+  pt = pt + 2*dCW*_XW + nW7*dCW*_XW; 	pt.vis(); dp.draw(arL8[l],pt,_XW,_YW,1,-1); 
+}
+
+CoordSys csVp = _Viewport[0].coordSys();
+
+
+for (int i=0; i<arPtOrg.length(); i++) {
+
+    test = arPtOrg[i];
+    test.transformBy(csVp);	
+    
+    int OK = 1;
+    for (j=0;j<arPtDraw.length();j++) {
+		Vector3d dAfstand(arPtDraw[j]-test);
+		if (dAfstand.length() < dCH*3) {
+			OK =0;
+            }
+    }
+	
+    if (OK==0){
+	   test = arPtOrgA[i]; 
+  	   test.transformBy(csVp);	
+    		int OK = 1;
+            for (j=0;j<arPtDraw.length();j++) {
+		    Vector3d dAfstand(arPtDraw[j]-test);
+	      	if (dAfstand.length() < dCH*3) {
+			     OK =0;
+                  }
+            }
+		if (OK==0){
+
+	  		 test = arPtOrgB[i]; 
+  			   test.transformBy(csVp);	
+
+		}
+  }	
+
+    arPtDraw.append(test);
+
+    dp.draw(arLabel[i],test,_XW,_YW,0,1   );	
+
+    double dHa= dCH ;
+    ptLL = test - dHa *_YW - dHa*_XW;
+    ptUR =  test + dHa*_YW + dHa*_XW;
+    ptLR = test + dHa*_YW - dHa*_XW;
+    ptUL = test - dHa*_YW + dHa*_XW;
+
+    //PLine plBorder(ptLL,ptLR,ptUR,ptUL);
+   // plBorder.addVertex(ptLL);
+   // dp.draw(plBorder);
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#End
+#BeginThumbnail
+
+#End

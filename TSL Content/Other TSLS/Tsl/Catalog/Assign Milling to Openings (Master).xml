@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="5" nLineNr="54" />
+    <PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Milling Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset milling around opening" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset milling panel top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset milling panel sides" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset from hole edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Side" strValue="Right" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Turning direction" strValue="With course" strDesc="" nEnumIndex="1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Vacuum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Milling on top" strValue="No" strDesc="" nEnumIndex="1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Milling on top-left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Milling on left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Milling on bottom-left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Milling on bottom" strValue="No" strDesc="" nEnumIndex="1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Milling on bottom-right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Milling on right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Milling on top-right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Milling mode" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="48" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="5" nLineNr="54" />
+    <PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="50" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Milling Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset milling around opening" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset milling panel top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset milling panel sides" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset from hole edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Side" strValue="Right" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Turning direction" strValue="With course" strDesc="" nEnumIndex="1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Vacuum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Milling on top" strValue="No" strDesc="" nEnumIndex="1" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Milling on top-left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Milling on left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Milling on bottom-left" strValue="No" strDesc="" nEnumIndex="1" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Milling on bottom" strValue="No" strDesc="" nEnumIndex="1" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Milling on bottom-right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Milling on right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Milling on top-right" strValue="No" strDesc="" nEnumIndex="1" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Milling mode" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="48" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="5" nLineNr="54" />
+    <PROPINT nVersion="1" nIndex="1" strName="Tooling index" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="57" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Side" strValue="Right" strDesc="" nEnumIndex="0" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Turning direction" strValue="With course" strDesc="" nEnumIndex="1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Overshoot" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Vacuum" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Milling on top" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="92" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Milling on top-left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Milling on left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="98" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Milling on bottom-left" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="101" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Milling on bottom" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="104" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Milling on bottom-right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Milling on right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="110" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Milling on top-right" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="113" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Milling mode" strValue="Openings" strDesc="" nEnumIndex="0" nLineNr="48" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Milling Depth" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="78" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset milling around opening" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Offset milling panel top" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Offset milling panel sides" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Offset from hole edge" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="116" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="-1" strDesc="Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Set Module Beam with Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Set Information Field" strValue="No" strDesc="Set Information Field" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set subLabel with Group Name" strValue="No" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append Wall Type to subLabel" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Use detail beam properties (if any)" strValue="No" strDesc="Use detail beam properties (if any)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Exclude Color on Beams with Code" strValue="X" strDesc="Exclude Color on Beams with Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Jack Over Opening" strValue="Header Cripples" strDesc="Jack Over Opening" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Jack Under Opening" strValue="Sill Cripples" strDesc="Jack Under Opening" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Cripple Stud" strValue="Trimmer" strDesc="Cripple Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Transom" strValue="Header Cap" strDesc="Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="King Stud" strValue="King Stud" strDesc="King Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Sill" strValue="Window Sill" strDesc="Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Angled TopPlate Left" strValue="Topplate" strDesc="Angled TopPlate Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Angled TopPlate Right" strValue="Topplate" strDesc="Angled TopPlate Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="TopPlate" strValue="Topplate" strDesc="TopPlate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Bottom Plate" strValue="Bottomplate" strDesc="Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Blocking - Full Depth" strValue="Blocking" strDesc="Blocking - Full Depth" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Blocking - Front" strValue="Blocking" strDesc="Blocking - Front" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Blocking - Back" strValue="Blocking" strDesc="Blocking - Back" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Supporting Beam" strValue="Trimmer" strDesc="Supporting Beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Stud" strValue="Stud" strDesc="Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Stud Left" strValue="Stud" strDesc="Stud Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Stud Right" strValue="Stud" strDesc="Stud Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Header" strValue="Header" strDesc="Header" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Brace" strValue="Brace" strDesc="Brace" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Locating Plate" strValue="Locating Plate" strDesc="Locating Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Packer" strValue="Packer" strDesc="Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="SolePlate" strValue="Soleplate" strDesc="SolePlate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="HeadBinder/Very Top Plate" strValue="Very Topplate" strDesc="HeadBinder/Very Top Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Vent" strValue="Vent" strDesc="Vent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Angle Fillet" strValue="Angle Fillet" strDesc="Angle Fillet" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="Critical Stud" strValue="Critical Stud" strDesc="Critical Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="Real Post" strValue="Real Post" strDesc="Real Post" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="-1" strDesc="Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Set Module Beam with Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Set Information Field" strValue="No" strDesc="Set Information Field" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set subLabel with Group Name" strValue="No" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append Wall Type to subLabel" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Use detail beam properties (if any)" strValue="No" strDesc="Use detail beam properties (if any)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Exclude Color on Beams with Code" strValue="X" strDesc="Exclude Color on Beams with Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Jack Over Opening" strValue="Header Cripples" strDesc="Jack Over Opening" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Jack Under Opening" strValue="Sill Cripples" strDesc="Jack Under Opening" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Cripple Stud" strValue="Trimmer" strDesc="Cripple Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Transom" strValue="Header Cap" strDesc="Transom" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="King Stud" strValue="King Stud" strDesc="King Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Sill" strValue="Window Sill" strDesc="Sill" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Angled TopPlate Left" strValue="Topplate" strDesc="Angled TopPlate Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Angled TopPlate Right" strValue="Topplate" strDesc="Angled TopPlate Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="TopPlate" strValue="Topplate" strDesc="TopPlate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Bottom Plate" strValue="Bottomplate" strDesc="Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Blocking - Full Depth" strValue="Blocking" strDesc="Blocking - Full Depth" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Blocking - Front" strValue="Blocking" strDesc="Blocking - Front" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Blocking - Back" strValue="Blocking" strDesc="Blocking - Back" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Supporting Beam" strValue="Trimmer" strDesc="Supporting Beam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Stud" strValue="Stud" strDesc="Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Stud Left" strValue="Stud" strDesc="Stud Left" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Stud Right" strValue="Stud" strDesc="Stud Right" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Header" strValue="Header" strDesc="Header" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Brace" strValue="Brace" strDesc="Brace" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Locating Plate" strValue="Locating Plate" strDesc="Locating Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Packer" strValue="Packer" strDesc="Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="SolePlate" strValue="Soleplate" strDesc="SolePlate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="HeadBinder/Very Top Plate" strValue="Very Topplate" strDesc="HeadBinder/Very Top Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Vent" strValue="Vent" strDesc="Vent" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Angle Fillet" strValue="Angle Fillet" strDesc="Angle Fillet" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="Critical Stud" strValue="Critical Stud" strDesc="Critical Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="Real Post" strValue="Real Post" strDesc="Real Post" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Set Information Field" strValue="Yes" strDesc="Set the information field if it doesnt have any" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="1" nLineNr="179" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Append Wall Type to subLabel" strValue="Yes" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="187" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Exclude Color on Beams with Code" strValue="X;" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="191" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Jack Over Opening" strValue="Header Cripples" strDesc="" nEnumIndex="-1" nLineNr="201" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Jack Under Opening" strValue="Sill Cripples" strDesc="" nEnumIndex="-1" nLineNr="202" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Cripple Stud" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Transom" strValue="Header Cap" strDesc="" nEnumIndex="-1" nLineNr="204" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="King Stud" strValue="King Stud" strDesc="" nEnumIndex="-1" nLineNr="205" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Sill" strValue="Window Sill" strDesc="" nEnumIndex="-1" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Angled TopPlate Left" strValue="Topplate" strDesc="" nEnumIndex="-1" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Angled TopPlate Right" strValue="Topplate" strDesc="" nEnumIndex="-1" nLineNr="208" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="TopPlate" strValue="Topplate" strDesc="" nEnumIndex="-1" nLineNr="209" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Bottom Plate" strValue="Bottomplate" strDesc="" nEnumIndex="-1" nLineNr="210" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Blocking - Full Depth" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="212" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Blocking - Front" strValue="Blocking Front" strDesc="" nEnumIndex="-1" nLineNr="213" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Blocking - Back" strValue="Blocking Back" strDesc="" nEnumIndex="-1" nLineNr="214" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Supporting Beam" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="215" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Stud" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Stud Left" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="217" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Stud Right" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="218" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="Header" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="Brace" strValue="Brace" strDesc="" nEnumIndex="-1" nLineNr="222" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Locating Plate" strValue="Locating Plate" strDesc="" nEnumIndex="-1" nLineNr="223" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Packer" strValue="Packer" strDesc="" nEnumIndex="-1" nLineNr="224" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="SolePlate" strValue="Soleplate" strDesc="" nEnumIndex="-1" nLineNr="225" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="HeadBinder/Very Top Plate" strValue="Very Topplate" strDesc="" nEnumIndex="-1" nLineNr="227" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="Vent" strValue="Vent" strDesc="" nEnumIndex="-1" nLineNr="228" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Angle Fillet" strValue="Angle Fillet" strDesc="" nEnumIndex="-1" nLineNr="229" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="Critical Stud" strValue="Critical Stud" strDesc="" nEnumIndex="-1" nLineNr="230" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="Real Post" strValue="Real Post" strDesc="" nEnumIndex="-1" nLineNr="231" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="233" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="234" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Marking side" strValue="Intersection Face" strDesc="" nEnumIndex="0" nLineNr="31" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Marking side" strValue="Front Face" strDesc="" nEnumIndex="1" nLineNr="31" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

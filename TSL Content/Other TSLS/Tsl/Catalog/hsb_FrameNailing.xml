@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD Walls</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="20" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="60" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 200 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="177" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 220 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="110" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="197" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 240 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="122" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="222" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 300 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="277" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 360 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="180" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="337" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 400 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="200" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="377" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ATD 460 Floors</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="230" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="437" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="31" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="View Direction" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="22" nUnitType="0" strDesc="Index 1 Position" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="100" nUnitType="0" strDesc="Index 2 Position" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="177" nUnitType="0" strDesc="Index 3 Position" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="0" nUnitType="0" strDesc="Index 4 Position" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="0" nUnitType="0" strDesc="Header/Brace Nail Spacing" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Index 1 Position" dValue="508" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Index 2 Position" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="63" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Index 3 Position" dValue="1524" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Index 4 Position" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Header/Brace Nail Spacing" dValue="15240" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="69" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="View Direction" strValue="Outside" strDesc="" nEnumIndex="0" nLineNr="58" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

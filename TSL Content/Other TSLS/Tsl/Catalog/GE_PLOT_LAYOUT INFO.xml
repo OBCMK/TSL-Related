@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Information" strDesc="" nEnumIndex="0" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="11" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Rotation" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="What level of group" lValue="0" strDesc="" nEnumIndex="0" nLineNr="103" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Text Heigth. If 0 uses DimStyle" dValue="9.525" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="DimStyle" strValue="Shopdrawing BOM" strDesc="" nEnumIndex="2" nLineNr="4" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Type of data" strValue="Stud Length" strDesc="" nEnumIndex="6" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Side of first stud to measures to" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Ignor Balk code A for wall height" strValue="No" strDesc="" nEnumIndex="1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Multiply output by 25.4" strValue="No" strDesc="" nEnumIndex="1" nLineNr="110" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Justification" strValue="Right" strDesc="" nEnumIndex="1" nLineNr="11" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

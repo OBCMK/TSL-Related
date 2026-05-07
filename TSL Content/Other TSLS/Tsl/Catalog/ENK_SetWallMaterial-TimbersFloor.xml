@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue=" " strDesc="" nEnumIndex="0" nLineNr="216" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="219" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Inventory Item" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="222" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Send to Machine center?" strValue="No" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field which sends the timber to the BeamTeq saw." nEnumIndex="0" nLineNr="227" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="234" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="239" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Blocking Subtype" strValue="" strDesc="By setting a blocking type within this option, you will be adding the subtype to the sublabel2 field" nEnumIndex="0" nLineNr="246" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="StockX Material?" strValue="No" strDesc="Assign these pieces as StockX. These piece will be cut on the pack cutter" nEnumIndex="0" nLineNr="250" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Exclude from CNC SAWs?" strValue="No" strDesc="Assign these pieces as CNCX. These piece will be excluded from the CNC Saw" nEnumIndex="0" nLineNr="255" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Exclude from WUP CNC?" strValue="No" strDesc="Assign these pieces from the WUP CNc File" nEnumIndex="0" nLineNr="260" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

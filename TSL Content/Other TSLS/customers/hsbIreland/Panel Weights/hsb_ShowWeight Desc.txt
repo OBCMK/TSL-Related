@@ -1,0 +1,16 @@
+This TSL is working in the following way, you need to fill into the code of the TSL the name of the sheeting and the weight factor per cubic meter in the case of the sheeting and in the case of the beams the weight is going to be done using the extrusion profile name and the length of the beam.
+
+
+
+
+////// THIS VALUES CAN BE CHANGE OR EXTEND TO ALLOW MORE NAMES AND WEIGHTS, ALWAYS THE STRING NEEDS TO HAVE
+////// THE SAME NUMBER OF ITEMS THAN THE DOUBLE
+////// IMPORTANT!!! ALL THE STRINGS NEEDS TO BE IN CAPITAL LETTER
+//Sheets
+String sSheetName[]={"A1", "A2", "OSB"};  //Name of the Sheet
+double dWeightFactorSheet[]={ 1.5, 3.2, 5.3 };  // This Factor is the weight(kg) per cubic meter
+//Beams
+String sBeamProfile[]={"200MM STUD A", "RECTANGULAR", "ROUND", "150MM STUD"};  //Name of the Extrusion Profiles of the beams
+double dWeightFactorBeam[]={ 1.4, 3.2, 5.3, 1 };  // This Factor is the weight(kg) per linear meter
+
+//////

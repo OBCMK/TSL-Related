@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Parent GenBeam" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Drill Beams" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Manufacturer" strValue="Not Set" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Model" strValue="N/A" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Type" strValue="N/A" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Material" strValue="Steel" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Finish" strValue="None" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Comments" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Assembly Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>ENK_Settings</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="    Joist Color" lValue="32" strDesc="    Joist Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="    Edge Binder Color" lValue="6" strDesc="    Edge Binder Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="  Rimboard Color" lValue="6" strDesc="  Rimboard Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="    Facing Joist Color" lValue="6" strDesc="    Facing Joist Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="    Trimmer Color" lValue="6" strDesc="    Trimmer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="    Blocking Color" lValue="1" strDesc="    Blocking Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="6" strName="    RimJoistColor" lValue="6" strDesc="    RimJoistColor" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="7" strName="    Kerto Color" lValue="3" strDesc="    Kerto Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="    Parellam Color" lValue="6" strDesc="    Parellam Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="    Backer Blocks Color" lValue="6" strDesc="    Backer Blocks Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="    Web Packer Color" lValue="6" strDesc="    Web Packer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="11" strName="    Cantilever Closer Color" lValue="6" strDesc="    Cantilever Closer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="12" strName="    Batten Color" lValue="40" strDesc="    Batten Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="13" strName="    Ledger Color" lValue="7" strDesc="    Ledger Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Joist Material" strValue="Other Material" strDesc="Joist Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Material" strValue="**Other Type**" strDesc="Other Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Name Joist" strValue="Joist" strDesc="Name Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="    Material Joist" strValue="" strDesc="    Material Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="    Grade Joist" strValue="" strDesc="    Grade Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="    Information Joist" strValue="" strDesc="    Information Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Name Edge Binder" strValue="Rimboard" strDesc="Name Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="    Material Edge Binder" strValue="" strDesc="    Material Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="    Grade Edge Binder" strValue="" strDesc="    Grade Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="    Information Edge Binder" strValue="" strDesc="    Information Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Name Rimboard" strValue="Rimboard" strDesc="Name Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="    Material Rimboard" strValue="" strDesc="    Material Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="    Grade Rimboard" strValue="" strDesc="    Grade Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="    Information Rimboard" strValue="" strDesc="    Information Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Name Facing Joist" strValue="Rimboard" strDesc="Name Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="    Material Facing Joist" strValue="" strDesc="    Material Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="    Grade Facing Joist" strValue="" strDesc="    Grade Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="    Information Facing Joist" strValue="" strDesc="    Information Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Name Trimmer" strValue="Trimmer" strDesc="Name Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="    Material Trimmer" strValue="" strDesc="    Material Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="    Grade Trimmer" strValue="" strDesc="    Grade Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="    Information Trimmer" strValue="" strDesc="    Information Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Name Blocking" strValue="Blocking" strDesc="Name Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="    Material Blocking" strValue="" strDesc="    Material Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="    Grade Blocking" strValue="" strDesc="    Grade Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="    Information Blocking" strValue="" strDesc="    Information Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Name RimJoist" strValue="Rimboard" strDesc="Name RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="    Material RimJoist" strValue="" strDesc="    Material RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="    Grade RimJoist" strValue="" strDesc="    Grade RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="    Information RimJoist" strValue="" strDesc="    Information RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Name Kerto" strValue="Kerto" strDesc="Name Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="    Material Kerto" strValue="" strDesc="    Material Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="    Grade Kerto" strValue="" strDesc="    Grade Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="    Information Kerto" strValue="" strDesc="    Information Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="Name Parellam" strValue="Parellam" strDesc="Name Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="    Material Parellam" strValue="" strDesc="    Material Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="    Grade Parellam" strValue="" strDesc="    Grade Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="    Information Parellam" strValue="" strDesc="    Information Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="Name Backer Block" strValue="Backer Blocks" strDesc="Name Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="    Material Backer Block" strValue="" strDesc="    Material Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="41" strName="    Grade Backer Block" strValue="" strDesc="    Grade Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="42" strName="    Information Backer Block" strValue="" strDesc="    Information Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="Name Web Packer" strValue="Web Packer" strDesc="Name Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="    Material Web Packer" strValue="" strDesc="    Material Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="    Grade Web Packer" strValue="" strDesc="    Grade Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="    Information Web Packer" strValue="" strDesc="    Information Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="Name Catilever Closer" strValue="Cantilever Closer" strDesc="Name Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="48" strName="    Material Catilever Closer" strValue="" strDesc="    Material Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="49" strName="    Grade Catilever Closer" strValue="" strDesc="    Grade Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="    Information Catilever Closer" strValue="" strDesc="    Information Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="Name Batten" strValue="Batten" strDesc="Name Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="    Material Batten" strValue="" strDesc="    Material Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="    Grade Batten" strValue="" strDesc="    Grade Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="    Information Batten" strValue="" strDesc="    Information Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="55" strName="Name Ledger" strValue="Ledger" strDesc="Name Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="56" strName="    Material Ledger" strValue="" strDesc="    Material Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="    Grade Ledger" strValue="" strDesc="    Grade Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="    Information Ledger" strValue="" strDesc="    Information Ledger" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="    Joist Color" lValue="32" strDesc="    Joist Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="    Edge Binder Color" lValue="6" strDesc="    Edge Binder Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="  Rimboard Color" lValue="6" strDesc="  Rimboard Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="3" strName="    Facing Joist Color" lValue="6" strDesc="    Facing Joist Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="4" strName="    Trimmer Color" lValue="6" strDesc="    Trimmer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="5" strName="    Blocking Color" lValue="1" strDesc="    Blocking Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="6" strName="    RimJoistColor" lValue="6" strDesc="    RimJoistColor" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="7" strName="    Kerto Color" lValue="3" strDesc="    Kerto Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="8" strName="    Parellam Color" lValue="6" strDesc="    Parellam Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="9" strName="    Backer Blocks Color" lValue="6" strDesc="    Backer Blocks Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="10" strName="    Web Packer Color" lValue="6" strDesc="    Web Packer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="11" strName="    Cantilever Closer Color" lValue="6" strDesc="    Cantilever Closer Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="12" strName="    Batten Color" lValue="40" strDesc="    Batten Color" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="13" strName="    Ledger Color" lValue="7" strDesc="    Ledger Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Joist Material" strValue="Other Material" strDesc="Joist Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Other Material" strValue="**Other Type**" strDesc="Other Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Name Joist" strValue="Joist" strDesc="Name Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="    Material Joist" strValue="" strDesc="    Material Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="    Grade Joist" strValue="" strDesc="    Grade Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="    Information Joist" strValue="" strDesc="    Information Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Name Edge Binder" strValue="Rimboard" strDesc="Name Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="    Material Edge Binder" strValue="" strDesc="    Material Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="    Grade Edge Binder" strValue="" strDesc="    Grade Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="    Information Edge Binder" strValue="" strDesc="    Information Edge Binder" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Name Rimboard" strValue="Rimboard" strDesc="Name Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="    Material Rimboard" strValue="" strDesc="    Material Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="    Grade Rimboard" strValue="" strDesc="    Grade Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="    Information Rimboard" strValue="" strDesc="    Information Rimboard" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="Name Facing Joist" strValue="Rimboard" strDesc="Name Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="    Material Facing Joist" strValue="" strDesc="    Material Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="    Grade Facing Joist" strValue="" strDesc="    Grade Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="    Information Facing Joist" strValue="" strDesc="    Information Facing Joist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Name Trimmer" strValue="Trimmer" strDesc="Name Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="    Material Trimmer" strValue="" strDesc="    Material Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="    Grade Trimmer" strValue="" strDesc="    Grade Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="    Information Trimmer" strValue="" strDesc="    Information Trimmer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Name Blocking" strValue="Blocking" strDesc="Name Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="    Material Blocking" strValue="" strDesc="    Material Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="    Grade Blocking" strValue="" strDesc="    Grade Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="    Information Blocking" strValue="" strDesc="    Information Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Name RimJoist" strValue="Rimboard" strDesc="Name RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="    Material RimJoist" strValue="" strDesc="    Material RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="    Grade RimJoist" strValue="" strDesc="    Grade RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="    Information RimJoist" strValue="" strDesc="    Information RimJoist" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Name Kerto" strValue="Kerto" strDesc="Name Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="    Material Kerto" strValue="" strDesc="    Material Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="    Grade Kerto" strValue="" strDesc="    Grade Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="    Information Kerto" strValue="" strDesc="    Information Kerto" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="Name Parellam" strValue="Parellam" strDesc="Name Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="    Material Parellam" strValue="" strDesc="    Material Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="    Grade Parellam" strValue="" strDesc="    Grade Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="    Information Parellam" strValue="" strDesc="    Information Parellam" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="Name Backer Block" strValue="Backer Blocks" strDesc="Name Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="    Material Backer Block" strValue="" strDesc="    Material Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="41" strName="    Grade Backer Block" strValue="" strDesc="    Grade Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="42" strName="    Information Backer Block" strValue="" strDesc="    Information Backer Block" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="Name Web Packer" strValue="Web Packer" strDesc="Name Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="    Material Web Packer" strValue="" strDesc="    Material Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="    Grade Web Packer" strValue="" strDesc="    Grade Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="    Information Web Packer" strValue="" strDesc="    Information Web Packer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="Name Catilever Closer" strValue="Cantilever Closer" strDesc="Name Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="48" strName="    Material Catilever Closer" strValue="" strDesc="    Material Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="49" strName="    Grade Catilever Closer" strValue="" strDesc="    Grade Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="    Information Catilever Closer" strValue="" strDesc="    Information Catilever Closer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="Name Batten" strValue="Batten" strDesc="Name Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="    Material Batten" strValue="" strDesc="    Material Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="    Grade Batten" strValue="" strDesc="    Grade Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="    Information Batten" strValue="" strDesc="    Information Batten" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="55" strName="Name Ledger" strValue="Ledger" strDesc="Name Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="56" strName="    Material Ledger" strValue="" strDesc="    Material Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="    Grade Ledger" strValue="" strDesc="    Grade Ledger" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="    Information Ledger" strValue="" strDesc="    Information Ledger" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="    Joist Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="75" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="    Edge Binder Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="  Rimboard Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="89" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="    Facing Joist Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="96" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="    Trimmer Color" lValue="6" strDesc="" nEnumIndex="-1" nLineNr="103" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="    Blocking Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="110" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="    RimJoistColor" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="118" strCategory=""/>
+<PROPINT nVersion="1" nIndex="7" strName="    Kerto Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="125" strCategory=""/>
+<PROPINT nVersion="1" nIndex="8" strName="    Parellam Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="132" strCategory=""/>
+<PROPINT nVersion="1" nIndex="9" strName="    Backer Blocks Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="139" strCategory=""/>
+<PROPINT nVersion="1" nIndex="10" strName="    Web Packer Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="146" strCategory=""/>
+<PROPINT nVersion="1" nIndex="11" strName="    Cantilever Closer Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="153" strCategory=""/>
+<PROPINT nVersion="1" nIndex="12" strName="    Batten Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="160" strCategory=""/>
+<PROPINT nVersion="1" nIndex="13" strName="    Ledger Color" lValue="40" strDesc="" nEnumIndex="-1" nLineNr="167" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Joist Material" strValue="Other Material" strDesc="This option will set the Material of Joist and beams with code J" nEnumIndex="0" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Other Material" strValue="**Other Type**" strDesc="Please fill this value if you choose &apos;Other Material&apos; above" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="1" nLineNr="70" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Name Joist" strValue="Joist" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="    Material Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="    Grade Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="78" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="    Information Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Name Edge Binder" strValue="Edge Binder" strDesc="" nEnumIndex="-1" nLineNr="81" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="    Material Edge Binder" strValue="" strDesc="" nEnumIndex="-1" nLineNr="84" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="    Grade Edge Binder" strValue="" strDesc="" nEnumIndex="-1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="    Information Edge Binder" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Name Rimboard" strValue="Rim Board" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="    Material Rimboard" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="    Grade Rimboard" strValue="" strDesc="" nEnumIndex="-1" nLineNr="92" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="    Information Rimboard" strValue="" strDesc="" nEnumIndex="-1" nLineNr="93" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Name Facing Joist" strValue="Facing Joist" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="    Material Facing Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="98" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="    Grade Facing Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="99" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="    Information Facing Joist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Name Trimmer" strValue="Trimmer" strDesc="" nEnumIndex="-1" nLineNr="102" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="    Material Trimmer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="105" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="    Grade Trimmer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="    Information Trimmer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="107" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="Name Blocking" strValue="Blocking" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="    Material Blocking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="112" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="    Grade Blocking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="113" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="26" strName="    Information Blocking" strValue="" strDesc="" nEnumIndex="-1" nLineNr="114" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="27" strName="Name RimJoist" strValue="RimJoist" strDesc="" nEnumIndex="-1" nLineNr="117" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="28" strName="    Material RimJoist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="120" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="29" strName="    Grade RimJoist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="121" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="30" strName="    Information RimJoist" strValue="" strDesc="" nEnumIndex="-1" nLineNr="122" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="31" strName="Name Kerto" strValue="Kerto" strDesc="" nEnumIndex="-1" nLineNr="124" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="32" strName="    Material Kerto" strValue="" strDesc="" nEnumIndex="-1" nLineNr="127" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="33" strName="    Grade Kerto" strValue="" strDesc="" nEnumIndex="-1" nLineNr="128" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="34" strName="    Information Kerto" strValue="" strDesc="" nEnumIndex="-1" nLineNr="129" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="35" strName="Name Parellam" strValue="Parellam" strDesc="" nEnumIndex="-1" nLineNr="131" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="36" strName="    Material Parellam" strValue="" strDesc="" nEnumIndex="-1" nLineNr="134" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="37" strName="    Grade Parellam" strValue="" strDesc="" nEnumIndex="-1" nLineNr="135" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="38" strName="    Information Parellam" strValue="" strDesc="" nEnumIndex="-1" nLineNr="136" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="39" strName="Name Backer Block" strValue="Backer Blocks" strDesc="" nEnumIndex="-1" nLineNr="138" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="40" strName="    Material Backer Block" strValue="" strDesc="" nEnumIndex="-1" nLineNr="141" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="41" strName="    Grade Backer Block" strValue="" strDesc="" nEnumIndex="-1" nLineNr="142" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="42" strName="    Information Backer Block" strValue="" strDesc="" nEnumIndex="-1" nLineNr="143" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="43" strName="Name Web Packer" strValue="Web Packer" strDesc="" nEnumIndex="-1" nLineNr="145" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="44" strName="    Material Web Packer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="148" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="45" strName="    Grade Web Packer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="149" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="46" strName="    Information Web Packer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="150" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="47" strName="Name Catilever Closer" strValue="Cantilever Closer" strDesc="" nEnumIndex="-1" nLineNr="152" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="48" strName="    Material Catilever Closer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="155" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="49" strName="    Grade Catilever Closer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="156" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="50" strName="    Information Catilever Closer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="157" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="51" strName="Name Batten" strValue="Batten" strDesc="" nEnumIndex="-1" nLineNr="159" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="52" strName="    Material Batten" strValue="" strDesc="" nEnumIndex="-1" nLineNr="162" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="53" strName="    Grade Batten" strValue="" strDesc="" nEnumIndex="-1" nLineNr="163" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="54" strName="    Information Batten" strValue="" strDesc="" nEnumIndex="-1" nLineNr="164" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="55" strName="Name Ledger" strValue="Ledger" strDesc="" nEnumIndex="-1" nLineNr="166" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="56" strName="    Material Ledger" strValue="" strDesc="" nEnumIndex="-1" nLineNr="169" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="57" strName="    Grade Ledger" strValue="" strDesc="" nEnumIndex="-1" nLineNr="170" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="58" strName="    Information Ledger" strValue="" strDesc="" nEnumIndex="-1" nLineNr="171" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

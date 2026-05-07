@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nr of blocks" lValue="2" strDesc="" nEnumIndex="1" nLineNr="5" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height: A" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height: B" dValue="812.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height: C" dValue="1219.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height: D" dValue="1625.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Side" strValue="Inside" strDesc="" nEnumIndex="1" nLineNr="19" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Nr of blocks" lValue="2" strDesc="" nEnumIndex="1" nLineNr="5" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Height: A" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="8" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Height: B" dValue="812.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height: C" dValue="1219.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Height: D" dValue="1625.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="11" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Side" strValue="Inside" strDesc="" nEnumIndex="1" nLineNr="19" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

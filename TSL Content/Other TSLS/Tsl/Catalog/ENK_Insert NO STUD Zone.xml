@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>1'-2-1/2</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>1'-3</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="381" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Padraig</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="51" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="53" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="57" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="609.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_BrendanEarly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="152.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_sarune.budre</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="62" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="59" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="54" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="56" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="60" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin.Campbell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="228.6" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="569.9125" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="50.8" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Thomas.Killen</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="177.8" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="368.3" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kane</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ryan.caulfield</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="622.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_ruairi.oneill</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_james.mccarron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="304.8" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="254" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="228.6" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.naughton</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="127" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.kerr</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_enya.obrien</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="152.4" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.mawdsley</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="228.6" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="571.5" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_donal.morgan</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="152.4" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_jonathan.lyster</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="304.8" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_tadhg.deery</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="355.6" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="No" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_conor.faul</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="     Hatch Angle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="Create Edge Stud" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="NO STUD ZONE PROPERTIES" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="     Hatch pattern" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="     No Stud Zone Width" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="     Hatch Scale" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Hatch Angle" lValue="0" strDesc="" nEnumIndex="-1" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Create Edge Stud" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="59" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="NO STUD ZONE PROPERTIES" strValue="- - - - - - - - - - - - - - - -" strDesc="" nEnumIndex="-1" nLineNr="61" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Hatch pattern" strValue="ANSI31" strDesc="" nEnumIndex="15" nLineNr="65" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="     No Stud Zone Width" dValue="368.3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="64" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="     Hatch Scale" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="66" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

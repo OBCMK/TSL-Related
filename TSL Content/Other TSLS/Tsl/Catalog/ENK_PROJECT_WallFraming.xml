@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="1st Floor Wall Heights" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="2nd Floor Wall Heights" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Stud Spacing" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Wall Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Wall Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="WALL DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Wall Framing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="WALL DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Sheathing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="WALL DETAILS"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory="GENERAL"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="1st Floor Wall Heights" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="2nd Floor Wall Heights" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Stud Spacing" dValue="406.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Wall Edge Nail Spacing" dValue="6" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="WALL DETAILS"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Wall Field Nail Spacing" dValue="12" nUnitType="1" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="WALL DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Wall Framing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory="WALL DETAILS"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Sheathing Nail Type" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="WALL DETAILS"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

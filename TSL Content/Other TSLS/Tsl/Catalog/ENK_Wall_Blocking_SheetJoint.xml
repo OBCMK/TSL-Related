@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>3x4</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x4 " strDesc="Name" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>3X6</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x6" strDesc="Name" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>3X8</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x8" strDesc="Name" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>6xWall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x6" strDesc="Name" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>4xWall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x4 " strDesc="Name" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>8xWall</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="3x8" strDesc="Name" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="On Flat or On Edge" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Center" strDesc="Alignment" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Seam Blocking" strDesc="Blocking SubType" nEnumIndex="11" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="Minimum block length" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="Gap between blocking" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Name" strValue="2x4 " strDesc="" nEnumIndex="0" nLineNr="103" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="On Flat or On Edge" strValue="Flat" strDesc="" nEnumIndex="0" nLineNr="105" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Alignment" strValue="Bottom" strDesc="" nEnumIndex="0" nLineNr="107" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Blocking SubType" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="109" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Minimum block length" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Gap between blocking" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="98" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

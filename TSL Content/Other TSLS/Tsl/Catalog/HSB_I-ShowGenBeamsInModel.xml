@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Colour" strValue="Yellow" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Envelope" strValue="Yes" strDesc="Show Envelope" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show Pointer" strValue="Yes" strDesc="Show Pointer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show All GenBeams Selected" strValue="No" strDesc="Show All GenBeams Selected" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for GenBeams" strValue="Bottomplates" strDesc="Filter definition for GenBeams" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Colour" strValue="Yellow" strDesc="" nEnumIndex="3" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Show Envelope" strValue="Yes" strDesc="Show filtered GenBeams" nEnumIndex="1" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Show Pointer" strValue="Yes" strDesc="Show all GenBeams selected (no filter applied)" nEnumIndex="1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Show All GenBeams Selected" strValue="No" strDesc="" nEnumIndex="0" nLineNr="68" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for GenBeams" strValue="" strDesc="Filter definition for GenBeams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="72" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="0" strName="Colour" strValue="Yellow" strDesc="" nEnumIndex="3" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Show Envelope" strValue="Yes" strDesc="Show filtered GenBeams" nEnumIndex="1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Show Pointer" strValue="Yes" strDesc="Show all GenBeams selected (no filter applied)" nEnumIndex="1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Show All GenBeams Selected" strValue="No" strDesc="" nEnumIndex="0" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Filter definition for GenBeams" strValue="Bottomplates" strDesc="Filter definition for GenBeams.
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="5" nLineNr="72" strCategory="Filter GenBeams"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,28 @@
+<tslcodesnippet>
+  <description>checks if an instance of this tsl is attached to the element. to be used on _bOnInsert or similar events</description>
+  <code>	// check if this script is already attached to the element
+		TslInst tslList[] = el[0].tslInstAttached();
+		int bOk = true;
+		String sScriptName, sInstName;
+		sScriptName = scriptName();
+		sScriptName.makeUpper();
+		for (int t = 0; t &lt; tslList.length(); t++)
+		{
+			sInstName = tslList[t].scriptName();
+			sInstName.makeUpper();
+			if (sInstName == sScriptName)
+			bOk = false;
+		}// next t
+			
+		if (!bOk)
+		{
+			reportNotice("\n*****************************************************************\n" + 
+			scriptName() + ": " + T("Incorrect user input.") + "\n" + 
+			T("An instance of this tsl is already attached to this element.") + "\n" + 
+			T("Tsl will be deleted.") + "\n" +
+			"*****************************************************************");
+			eraseInstance();
+			return;
+		}
+	// end already attached</code>
+</tslcodesnippet>

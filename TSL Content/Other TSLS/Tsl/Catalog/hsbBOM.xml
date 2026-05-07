@@ -1,0 +1,346 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>Soleplates/Headbinders Table</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="   Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="320"/>
+<PROPINT nVersion="1" nIndex="1" strName="   Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="311"/>
+<PROPINT nVersion="1" nIndex="3" strName="Column No. Pos" lValue="1" strDesc="" nEnumIndex="1" nLineNr="281"/>
+<PROPINT nVersion="1" nIndex="4" strName="   Column No. Name" lValue="2" strDesc="" nEnumIndex="2" nLineNr="282"/>
+<PROPINT nVersion="1" nIndex="5" strName="   Column No. Pcs" lValue="3" strDesc="" nEnumIndex="3" nLineNr="283"/>
+<PROPINT nVersion="1" nIndex="6" strName="   Column No. Length" lValue="4" strDesc="" nEnumIndex="4" nLineNr="284"/>
+<PROPINT nVersion="1" nIndex="7" strName="   Column No. Width" lValue="5" strDesc="" nEnumIndex="5" nLineNr="285"/>
+<PROPINT nVersion="1" nIndex="8" strName="   Column No. Height" lValue="6" strDesc="" nEnumIndex="6" nLineNr="286"/>
+<PROPINT nVersion="1" nIndex="9" strName="   Column No. Material" lValue="7" strDesc="" nEnumIndex="7" nLineNr="287"/>
+<PROPINT nVersion="1" nIndex="10" strName="   Column No. Grade" lValue="8" strDesc="" nEnumIndex="8" nLineNr="288"/>
+<PROPINT nVersion="1" nIndex="11" strName="   Column No. Info" lValue="0" strDesc="" nEnumIndex="0" nLineNr="289"/>
+<PROPINT nVersion="1" nIndex="12" strName="   Column No. Weight" lValue="0" strDesc="" nEnumIndex="0" nLineNr="290"/>
+<PROPINT nVersion="1" nIndex="13" strName="   Column No. Beam Profile (Enter Name of Profile to use)" lValue="0" strDesc="" nEnumIndex="0" nLineNr="291"/>
+<PROPINT nVersion="1" nIndex="14" strName="   Column No. Label" lValue="0" strDesc="" nEnumIndex="0" nLineNr="292"/>
+<PROPINT nVersion="1" nIndex="15" strName="   Column No. Sublabel" lValue="0" strDesc="" nEnumIndex="0" nLineNr="293"/>
+<PROPINT nVersion="1" nIndex="16" strName="   Column No. Type" lValue="0" strDesc="" nEnumIndex="0" nLineNr="294"/>
+<PROPINT nVersion="1" nIndex="17" strName="   Column No. Angle1" lValue="0" strDesc="" nEnumIndex="0" nLineNr="295"/>
+<PROPINT nVersion="1" nIndex="18" strName="   Column No. Angle2" lValue="0" strDesc="" nEnumIndex="0" nLineNr="296"/>
+<PROPINT nVersion="1" nIndex="19" strName="   Column No. Angle1C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="297"/>
+<PROPINT nVersion="1" nIndex="20" strName="Color TSL PosNum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="322"/>
+<PROPINT nVersion="1" nIndex="21" strName="   Column No. Angle2C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="298"/>
+<PROPINT nVersion="1" nIndex="22" strName="   Column No. NetArea" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="299"/>
+<PROPINT nVersion="1" nIndex="23" strName="   Decimals Area" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="316"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   character size" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="307"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="306"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Pos" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="249"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="   Width Name" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="250"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="   Width Pcs" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="251"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="   Width Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="252"/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="   Width Width" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="253"/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="   Width Height" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="254"/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="   Width Material" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="255"/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="   Width Grade" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="256"/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="   Width Info" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="257"/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="   Width Weight" dValue="5000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="258"/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="   Width Beam Profile (Enter Name of Profile to use)" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="259"/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="   Width Label" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260"/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="   Width Sublabel" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="261"/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="   Width Type" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="262"/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="   Width Angle1" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="263"/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="   Width Angle2" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="264"/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="   Width Angle1C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="265"/>
+<PROPDOUBLE nVersion="1" nIndex="20" strName="   Width Angle2C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="266"/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="Offset Factor" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="332"/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="   Width NetArea" dValue="1000" nUnitType="0" strDesc="Sheets only" nEnumIndex="-1" nLineNr="267"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="305"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Unit" strValue="mm" strDesc="" nEnumIndex="0" nLineNr="309"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="model space" strDesc="" nEnumIndex="0" nLineNr="187"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zone selection" strValue="BOM of complete Element" strDesc="" nEnumIndex="0" nLineNr="191"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="220"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="326"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="327"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="   Show PosNum Beams" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="227"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimstyle PosNum" strValue="Model Dim 1-50" strDesc="" nEnumIndex="3" nLineNr="321"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="   Show PosNum Sheets" strValue="Do not show" strDesc="" nEnumIndex="0" nLineNr="231"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="   Show PosNum TSL&apos;s" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="235"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   PosNum Background" strValue="Nothing" strDesc="" nEnumIndex="0" nLineNr="239"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Multiple Zones Separate multiple entries by&apos; ;&apos;" strValue="" strDesc="One can set multiple zones to generate a bill of material by entering the zone index (-5...+5). To use this option you must enable the option: BOM of multiple zones" nEnumIndex="-1" nLineNr="192"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   Unit Area" strValue="mm²" strDesc="Sheets only" nEnumIndex="0" nLineNr="314"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Pos" strDesc="" nEnumIndex="0" nLineNr="210"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="214"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="   PosNum Alignment" strValue="Parallel X-World" strDesc="" nEnumIndex="0" nLineNr="243"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Filter TSL" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="324"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="339"/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Exclude Material" strValue="" strDesc="Separate multiple entries by&apos;;&apos;" nEnumIndex="-1" nLineNr="329"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>ION Test</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="   Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="324" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="315" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Column No. Pos" lValue="1" strDesc="" nEnumIndex="1" nLineNr="285" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="   Column No. Name" lValue="2" strDesc="" nEnumIndex="2" nLineNr="286" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="   Column No. Pcs" lValue="3" strDesc="" nEnumIndex="3" nLineNr="287" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="   Column No. Length" lValue="4" strDesc="" nEnumIndex="4" nLineNr="288" strCategory=""/>
+<PROPINT nVersion="1" nIndex="7" strName="   Column No. Width" lValue="5" strDesc="" nEnumIndex="5" nLineNr="289" strCategory=""/>
+<PROPINT nVersion="1" nIndex="8" strName="   Column No. Height" lValue="6" strDesc="" nEnumIndex="6" nLineNr="290" strCategory=""/>
+<PROPINT nVersion="1" nIndex="9" strName="   Column No. Material" lValue="7" strDesc="" nEnumIndex="7" nLineNr="291" strCategory=""/>
+<PROPINT nVersion="1" nIndex="10" strName="   Column No. Grade" lValue="8" strDesc="" nEnumIndex="8" nLineNr="292" strCategory=""/>
+<PROPINT nVersion="1" nIndex="11" strName="   Column No. Info" lValue="9" strDesc="" nEnumIndex="9" nLineNr="293" strCategory=""/>
+<PROPINT nVersion="1" nIndex="12" strName="   Column No. Weight" lValue="10" strDesc="" nEnumIndex="10" nLineNr="294" strCategory=""/>
+<PROPINT nVersion="1" nIndex="13" strName="   Column No. Profile" lValue="11" strDesc="" nEnumIndex="11" nLineNr="295" strCategory=""/>
+<PROPINT nVersion="1" nIndex="14" strName="   Column No. Label" lValue="12" strDesc="" nEnumIndex="12" nLineNr="296" strCategory=""/>
+<PROPINT nVersion="1" nIndex="15" strName="   Column No. Sublabel" lValue="13" strDesc="" nEnumIndex="13" nLineNr="297" strCategory=""/>
+<PROPINT nVersion="1" nIndex="16" strName="   Column No. Type" lValue="14" strDesc="" nEnumIndex="14" nLineNr="298" strCategory=""/>
+<PROPINT nVersion="1" nIndex="17" strName="   Column No. Angle1" lValue="0" strDesc="" nEnumIndex="0" nLineNr="299" strCategory=""/>
+<PROPINT nVersion="1" nIndex="18" strName="   Column No. Angle2" lValue="0" strDesc="" nEnumIndex="0" nLineNr="300" strCategory=""/>
+<PROPINT nVersion="1" nIndex="19" strName="   Column No. Angle1C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="20" strName="Color TSL PosNum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="326" strCategory=""/>
+<PROPINT nVersion="1" nIndex="21" strName="   Column No. Angle2C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="302" strCategory=""/>
+<PROPINT nVersion="1" nIndex="22" strName="   Column No. NetArea" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="303" strCategory=""/>
+<PROPINT nVersion="1" nIndex="23" strName="   Decimals Area" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="320" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   character size" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="311" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="310" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Pos" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="253" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="   Width Name" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="254" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="   Width Pcs" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="255" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="   Width Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="256" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="   Width Width" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="257" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="   Width Height" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="   Width Material" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="259" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="   Width Grade" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="   Width Info" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="261" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="   Width Weight" dValue="5000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="262" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="   Width Profile" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="263" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="   Width Label" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="264" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="   Width Sublabel" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="   Width Type" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="   Width Angle1" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="   Width Angle2" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="268" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="   Width Angle1C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="269" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="20" strName="   Width Angle2C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="270" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="Offset Factor" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="336" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="   Width NetArea" dValue="1000" nUnitType="0" strDesc="Sheets only" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="309" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Unit" strValue="inch" strDesc="" nEnumIndex="3" nLineNr="313" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="1" nLineNr="191" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zone selection" strValue="BOM of complete Element" strDesc="" nEnumIndex="0" nLineNr="195" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="224" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="330" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="331" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="   Show PosNum Beams" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="231" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimstyle PosNum" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="8" nLineNr="325" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="   Show PosNum Sheets" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="235" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="   Show PosNum TSL&apos;s" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   PosNum Background" strValue="Nothing" strDesc="" nEnumIndex="0" nLineNr="243" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Multiple Zones Separate multiple entries by&apos; ;&apos;" strValue="" strDesc="One can set multiple zones to generate a bill of material by entering the zone index (-5...+5). To use this option you must enable the option: BOM of multiple zones" nEnumIndex="-1" nLineNr="196" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   Unit Area" strValue="feet²" strDesc="Sheets only" nEnumIndex="4" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Pos" strDesc="" nEnumIndex="0" nLineNr="214" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="   PosNum Alignment" strValue="Parallel X-World" strDesc="" nEnumIndex="0" nLineNr="247" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Filter TSL" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="328" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="343" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Exclude Material" strValue="" strDesc="Separate multiple entries by&apos;;&apos;" nEnumIndex="-1" nLineNr="333" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="   Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="329" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="320" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Column No. Pos" lValue="1" strDesc="" nEnumIndex="1" nLineNr="290" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="   Column No. Name" lValue="2" strDesc="" nEnumIndex="2" nLineNr="291" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="   Column No. Pcs" lValue="3" strDesc="" nEnumIndex="3" nLineNr="292" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="   Column No. Length" lValue="4" strDesc="" nEnumIndex="4" nLineNr="293" strCategory=""/>
+<PROPINT nVersion="1" nIndex="7" strName="   Column No. Width" lValue="5" strDesc="" nEnumIndex="5" nLineNr="294" strCategory=""/>
+<PROPINT nVersion="1" nIndex="8" strName="   Column No. Height" lValue="6" strDesc="" nEnumIndex="6" nLineNr="295" strCategory=""/>
+<PROPINT nVersion="1" nIndex="9" strName="   Column No. Material" lValue="7" strDesc="" nEnumIndex="7" nLineNr="296" strCategory=""/>
+<PROPINT nVersion="1" nIndex="10" strName="   Column No. Grade" lValue="8" strDesc="" nEnumIndex="8" nLineNr="297" strCategory=""/>
+<PROPINT nVersion="1" nIndex="11" strName="   Column No. Info" lValue="9" strDesc="" nEnumIndex="9" nLineNr="298" strCategory=""/>
+<PROPINT nVersion="1" nIndex="12" strName="   Column No. Weight" lValue="10" strDesc="" nEnumIndex="10" nLineNr="299" strCategory=""/>
+<PROPINT nVersion="1" nIndex="13" strName="   Column No. Profile" lValue="11" strDesc="" nEnumIndex="11" nLineNr="300" strCategory=""/>
+<PROPINT nVersion="1" nIndex="14" strName="   Column No. Label" lValue="12" strDesc="" nEnumIndex="12" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="15" strName="   Column No. Sublabel" lValue="13" strDesc="" nEnumIndex="13" nLineNr="302" strCategory=""/>
+<PROPINT nVersion="1" nIndex="16" strName="   Column No. Type" lValue="14" strDesc="" nEnumIndex="14" nLineNr="303" strCategory=""/>
+<PROPINT nVersion="1" nIndex="17" strName="   Column No. Angle1" lValue="0" strDesc="" nEnumIndex="0" nLineNr="304" strCategory=""/>
+<PROPINT nVersion="1" nIndex="18" strName="   Column No. Angle2" lValue="0" strDesc="" nEnumIndex="0" nLineNr="305" strCategory=""/>
+<PROPINT nVersion="1" nIndex="19" strName="   Column No. Angle1C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="306" strCategory=""/>
+<PROPINT nVersion="1" nIndex="20" strName="Color TSL PosNum" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="331" strCategory=""/>
+<PROPINT nVersion="1" nIndex="21" strName="   Column No. Angle2C" lValue="0" strDesc="" nEnumIndex="0" nLineNr="307" strCategory=""/>
+<PROPINT nVersion="1" nIndex="22" strName="   Column No. NetArea" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="308" strCategory=""/>
+<PROPINT nVersion="1" nIndex="23" strName="   Decimals Area" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="325" strCategory=""/>
+<PROPINT nVersion="1" nIndex="24" strName="   ColorBackground" lValue="254" strDesc="" nEnumIndex="-1" nLineNr="249" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   character size" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="316" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="315" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Pos" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="   Width Name" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="259" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="   Width Pcs" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="   Width Length" dValue="600" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="261" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="   Width Width" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="262" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="   Width Height" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="263" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="   Width Material" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="264" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="   Width Grade" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="   Width Info" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="   Width Weight" dValue="5000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="   Width Profile" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="268" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="   Width Label" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="269" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="   Width Sublabel" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="270" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="   Width Type" dValue="1000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="   Width Angle1" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="272" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="   Width Angle2" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="273" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="   Width Angle1C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="274" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="20" strName="   Width Angle2C" dValue="1000" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="275" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="Offset Factor" dValue="3" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="341" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="   Width NetArea" dValue="1000" nUnitType="0" strDesc="Sheets only" nEnumIndex="-1" nLineNr="276" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="-1" nLineNr="314" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Unit" strValue="inch" strDesc="" nEnumIndex="3" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="model space" strDesc="" nEnumIndex="0" nLineNr="195" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zone selection" strValue="BOM of complete Element" strDesc="" nEnumIndex="0" nLineNr="199" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display BOM" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="335" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="336" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="   Show PosNum Beams" strValue="Do not show" strDesc="" nEnumIndex="0" nLineNr="235" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimstyle PosNum" strValue="Wall shopdrawing BOM" strDesc="" nEnumIndex="-1" nLineNr="330" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="   Show PosNum Sheets" strValue="Do not show" strDesc="" nEnumIndex="0" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="   Show PosNum TSL&apos;s" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="243" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   PosNum Background" strValue="Nothing" strDesc="" nEnumIndex="0" nLineNr="247" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Multiple Zones Separate multiple entries by&apos; ;&apos;" strValue="" strDesc="One can set multiple zones to generate a bill of material by entering the zone index (-5...+5). To use this option you must enable the option: BOM of multiple zones" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   Unit Area" strValue="feet²" strDesc="Sheets only" nEnumIndex="4" nLineNr="323" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Pos" strDesc="" nEnumIndex="0" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="222" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="   PosNum Alignment" strValue="Parallel X-World" strDesc="" nEnumIndex="0" nLineNr="252" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Filter TSL" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="333" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="348" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Exclude Material" strValue="" strDesc="Separate multiple entries by&apos;;&apos;" nEnumIndex="-1" nLineNr="338" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="   Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="329" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="320" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Column No. Pos" lValue="1" strDesc="" nEnumIndex="1" nLineNr="290" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="   Column No. Name" lValue="2" strDesc="" nEnumIndex="2" nLineNr="291" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="   Column No. Pcs" lValue="3" strDesc="" nEnumIndex="3" nLineNr="292" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="   Column No. Length" lValue="4" strDesc="" nEnumIndex="4" nLineNr="293" strCategory=""/>
+<PROPINT nVersion="1" nIndex="7" strName="   Column No. Width" lValue="5" strDesc="" nEnumIndex="5" nLineNr="294" strCategory=""/>
+<PROPINT nVersion="1" nIndex="8" strName="   Column No. Height" lValue="6" strDesc="" nEnumIndex="6" nLineNr="295" strCategory=""/>
+<PROPINT nVersion="1" nIndex="9" strName="   Column No. Material" lValue="7" strDesc="" nEnumIndex="7" nLineNr="296" strCategory=""/>
+<PROPINT nVersion="1" nIndex="10" strName="   Column No. Grade" lValue="8" strDesc="" nEnumIndex="8" nLineNr="297" strCategory=""/>
+<PROPINT nVersion="1" nIndex="11" strName="   Column No. Info" lValue="9" strDesc="" nEnumIndex="9" nLineNr="298" strCategory=""/>
+<PROPINT nVersion="1" nIndex="12" strName="   Column No. Weight" lValue="10" strDesc="" nEnumIndex="10" nLineNr="299" strCategory=""/>
+<PROPINT nVersion="1" nIndex="13" strName="   Column No. Profile" lValue="11" strDesc="" nEnumIndex="11" nLineNr="300" strCategory=""/>
+<PROPINT nVersion="1" nIndex="14" strName="   Column No. Label" lValue="12" strDesc="" nEnumIndex="12" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="15" strName="   Column No. Sublabel" lValue="13" strDesc="" nEnumIndex="13" nLineNr="302" strCategory=""/>
+<PROPINT nVersion="1" nIndex="16" strName="   Column No. Type" lValue="14" strDesc="" nEnumIndex="14" nLineNr="303" strCategory=""/>
+<PROPINT nVersion="1" nIndex="17" strName="   Column No. Angle1" lValue="15" strDesc="" nEnumIndex="15" nLineNr="304" strCategory=""/>
+<PROPINT nVersion="1" nIndex="18" strName="   Column No. Angle2" lValue="16" strDesc="" nEnumIndex="16" nLineNr="305" strCategory=""/>
+<PROPINT nVersion="1" nIndex="19" strName="   Column No. Angle1C" lValue="17" strDesc="" nEnumIndex="17" nLineNr="306" strCategory=""/>
+<PROPINT nVersion="1" nIndex="20" strName="Color TSL PosNum" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="331" strCategory=""/>
+<PROPINT nVersion="1" nIndex="21" strName="   Column No. Angle2C" lValue="18" strDesc="" nEnumIndex="18" nLineNr="307" strCategory=""/>
+<PROPINT nVersion="1" nIndex="22" strName="   Column No. NetArea" lValue="19" strDesc="Sheets only" nEnumIndex="19" nLineNr="308" strCategory=""/>
+<PROPINT nVersion="1" nIndex="23" strName="   Decimals Area" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="325" strCategory=""/>
+<PROPINT nVersion="1" nIndex="24" strName="   ColorBackground" lValue="254" strDesc="" nEnumIndex="-1" nLineNr="249" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   character size" dValue="17" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="316" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Scale" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="315" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Pos" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="   Width Name" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="259" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="   Width Pcs" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="   Width Length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="261" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="   Width Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="262" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="   Width Height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="263" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="   Width Material" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="264" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="   Width Grade" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="   Width Info" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="   Width Weight" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="   Width Profile" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="268" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="   Width Label" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="269" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="   Width Sublabel" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="270" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="   Width Type" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="   Width Angle1" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="272" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="   Width Angle2" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="273" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="   Width Angle1C" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="274" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="20" strName="   Width Angle2C" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="275" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="Offset Factor" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="341" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="   Width NetArea" dValue="100" nUnitType="0" strDesc="Sheets only" nEnumIndex="-1" nLineNr="276" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="314" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Unit" strValue="mm" strDesc="" nEnumIndex="0" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="model space" strDesc="" nEnumIndex="0" nLineNr="195" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zone selection" strValue="BOM of complete Element" strDesc="" nEnumIndex="0" nLineNr="199" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="335" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="336" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="   Show PosNum Beams" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="235" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimstyle PosNum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="330" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="   Show PosNum Sheets" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="   Show PosNum TSL&apos;s" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="243" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   PosNum Background" strValue="Nothing" strDesc="" nEnumIndex="0" nLineNr="247" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Multiple Zones Separate multiple entries by&apos; ;&apos;" strValue="" strDesc="One can set multiple zones to generate a bill of material by entering the zone index (-5...+5). To use this option you must enable the option: BOM of multiple zones" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   Unit Area" strValue="mm²" strDesc="Sheets only" nEnumIndex="0" nLineNr="323" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Pos" strDesc="" nEnumIndex="0" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="222" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="   PosNum Alignment" strValue="Parallel X-World" strDesc="" nEnumIndex="0" nLineNr="252" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Filter TSL" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="333" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="348" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Exclude Material" strValue="" strDesc="Separate multiple entries by&apos;;&apos;" nEnumIndex="-1" nLineNr="338" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Corey</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="   Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="329" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="   Decimals" lValue="0" strDesc="" nEnumIndex="0" nLineNr="320" strCategory=""/>
+<PROPINT nVersion="1" nIndex="3" strName="Column No. Pos" lValue="1" strDesc="" nEnumIndex="1" nLineNr="290" strCategory=""/>
+<PROPINT nVersion="1" nIndex="4" strName="   Column No. Name" lValue="2" strDesc="" nEnumIndex="2" nLineNr="291" strCategory=""/>
+<PROPINT nVersion="1" nIndex="5" strName="   Column No. Pcs" lValue="3" strDesc="" nEnumIndex="3" nLineNr="292" strCategory=""/>
+<PROPINT nVersion="1" nIndex="6" strName="   Column No. Length" lValue="4" strDesc="" nEnumIndex="4" nLineNr="293" strCategory=""/>
+<PROPINT nVersion="1" nIndex="7" strName="   Column No. Width" lValue="5" strDesc="" nEnumIndex="5" nLineNr="294" strCategory=""/>
+<PROPINT nVersion="1" nIndex="8" strName="   Column No. Height" lValue="6" strDesc="" nEnumIndex="6" nLineNr="295" strCategory=""/>
+<PROPINT nVersion="1" nIndex="9" strName="   Column No. Material" lValue="7" strDesc="" nEnumIndex="7" nLineNr="296" strCategory=""/>
+<PROPINT nVersion="1" nIndex="10" strName="   Column No. Grade" lValue="8" strDesc="" nEnumIndex="8" nLineNr="297" strCategory=""/>
+<PROPINT nVersion="1" nIndex="11" strName="   Column No. Info" lValue="9" strDesc="" nEnumIndex="9" nLineNr="298" strCategory=""/>
+<PROPINT nVersion="1" nIndex="12" strName="   Column No. Weight" lValue="10" strDesc="" nEnumIndex="10" nLineNr="299" strCategory=""/>
+<PROPINT nVersion="1" nIndex="13" strName="   Column No. Profile" lValue="11" strDesc="" nEnumIndex="11" nLineNr="300" strCategory=""/>
+<PROPINT nVersion="1" nIndex="14" strName="   Column No. Label" lValue="12" strDesc="" nEnumIndex="12" nLineNr="301" strCategory=""/>
+<PROPINT nVersion="1" nIndex="15" strName="   Column No. Sublabel" lValue="13" strDesc="" nEnumIndex="13" nLineNr="302" strCategory=""/>
+<PROPINT nVersion="1" nIndex="16" strName="   Column No. Type" lValue="14" strDesc="" nEnumIndex="14" nLineNr="303" strCategory=""/>
+<PROPINT nVersion="1" nIndex="17" strName="   Column No. Angle1" lValue="15" strDesc="" nEnumIndex="15" nLineNr="304" strCategory=""/>
+<PROPINT nVersion="1" nIndex="18" strName="   Column No. Angle2" lValue="16" strDesc="" nEnumIndex="16" nLineNr="305" strCategory=""/>
+<PROPINT nVersion="1" nIndex="19" strName="   Column No. Angle1C" lValue="17" strDesc="" nEnumIndex="17" nLineNr="306" strCategory=""/>
+<PROPINT nVersion="1" nIndex="20" strName="Color TSL PosNum" lValue="143" strDesc="" nEnumIndex="-1" nLineNr="331" strCategory=""/>
+<PROPINT nVersion="1" nIndex="21" strName="   Column No. Angle2C" lValue="18" strDesc="" nEnumIndex="18" nLineNr="307" strCategory=""/>
+<PROPINT nVersion="1" nIndex="22" strName="   Column No. NetArea" lValue="19" strDesc="Sheets only" nEnumIndex="19" nLineNr="308" strCategory=""/>
+<PROPINT nVersion="1" nIndex="23" strName="   Decimals Area" lValue="0" strDesc="Sheets only" nEnumIndex="0" nLineNr="325" strCategory=""/>
+<PROPINT nVersion="1" nIndex="24" strName="   ColorBackground" lValue="254" strDesc="" nEnumIndex="-1" nLineNr="249" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="   character size" dValue="17" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="316" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="   Scale" dValue="25.4" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="315" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Width Pos" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="258" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="   Width Name" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="259" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="   Width Pcs" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="260" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="   Width Length" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="261" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="   Width Width" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="262" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="   Width Height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="263" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="   Width Material" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="264" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="   Width Grade" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="265" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="   Width Info" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="266" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="   Width Weight" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="267" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="   Width Profile" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="268" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="   Width Label" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="269" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="   Width Sublabel" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="270" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="   Width Type" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="271" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="   Width Angle1" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="272" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="   Width Angle2" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="273" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="   Width Angle1C" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="274" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="20" strName="   Width Angle2C" dValue="100" nUnitType="0" strDesc="A string representation of the angle (in degrees) of the straight cut at the end of the beam. In positive direction Angle 2(C), and in negative direction Angle 1(C). The C and the end indicates the complementary angle." nEnumIndex="-1" nLineNr="275" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="21" strName="Offset Factor" dValue="76.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="341" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="22" strName="   Width NetArea" dValue="100" nUnitType="0" strDesc="Sheets only" nEnumIndex="-1" nLineNr="276" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="314" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="   Unit" strValue="mm" strDesc="" nEnumIndex="0" nLineNr="318" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Drawing space" strValue="model space" strDesc="" nEnumIndex="0" nLineNr="195" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Zone selection" strValue="BOM of complete Element" strDesc="" nEnumIndex="0" nLineNr="199" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Display BOM" strValue="No" strDesc="" nEnumIndex="0" nLineNr="228" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Filter Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="335" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Filter Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="336" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="   Show PosNum Beams" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="235" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Dimstyle PosNum" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="330" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="   Show PosNum Sheets" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="239" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="   Show PosNum TSL&apos;s" strValue="Show PosNum" strDesc="" nEnumIndex="1" nLineNr="243" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="   PosNum Background" strValue="Nothing" strDesc="" nEnumIndex="0" nLineNr="247" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Multiple Zones Separate multiple entries by&apos; ;&apos;" strValue="" strDesc="One can set multiple zones to generate a bill of material by entering the zone index (-5...+5). To use this option you must enable the option: BOM of multiple zones" nEnumIndex="-1" nLineNr="200" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="   Unit Area" strValue="mm²" strDesc="Sheets only" nEnumIndex="0" nLineNr="323" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Sort column" strValue="Pos" strDesc="" nEnumIndex="0" nLineNr="218" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="   Sort mode" strValue="Ascending" strDesc="" nEnumIndex="0" nLineNr="222" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="   PosNum Alignment" strValue="Parallel X-World" strDesc="" nEnumIndex="0" nLineNr="252" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Filter TSL" strValue="" strDesc="Separate multiple entries by &apos;;&apos;" nEnumIndex="-1" nLineNr="333" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Switch to Complementary Angle" strValue="No" strDesc="" nEnumIndex="0" nLineNr="348" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Exclude Material" strValue="" strDesc="Separate multiple entries by&apos;;&apos;" nEnumIndex="-1" nLineNr="338" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

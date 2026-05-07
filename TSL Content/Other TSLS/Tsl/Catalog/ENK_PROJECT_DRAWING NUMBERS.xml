@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="hsb Wall CAD File" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="59" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="1st Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="63" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="1st Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="67" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="2nd Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="71" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="2nd Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="75" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="3rd Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="79" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="3rd Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="83" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="hsb Floor CAD File" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="89" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="1st Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="93" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="1st Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="97" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="2nd Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="101" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="2nd Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="105" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="3rd Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="109" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="3rd Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="113" strCategory="FLOOR FRAMING"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="-1" nLineNr="45" strCategory="GENERAL"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="181818" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory="PROJECT DATA"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="hsb Wall CAD File" strValue="18" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="59" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="1st Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="63" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="1st Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="67" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="5" strName="2nd Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="71" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="6" strName="2nd Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="75" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="3rd Fl Wall Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="79" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="3rd Fl Wall Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="83" strCategory="WALL FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="hsb Floor CAD File" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="89" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="1st Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="93" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="1st Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="97" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="2nd Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="101" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="2nd Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="105" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="3rd Fl Floor Layout" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="109" strCategory="FLOOR FRAMING"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="3rd Fl Floor Manufacture Details" strValue="" strDesc="Only enter the Document number excluding the project Number" nEnumIndex="-1" nLineNr="113" strCategory="FLOOR FRAMING"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="The color of the symbol" nEnumIndex="-1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Standard" strDesc="The dimstyle controls the size of the symbol" nEnumIndex="0" nLineNr="14" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Text 1" strValue="None" strDesc="" nEnumIndex="0" nLineNr="5" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Text 2" strValue="None" strDesc="" nEnumIndex="0" nLineNr="6" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Text 3" strValue="None" strDesc="" nEnumIndex="0" nLineNr="7" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Text 4" strValue="None" strDesc="" nEnumIndex="0" nLineNr="8" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Free Text" strValue="" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Show Guideline" strValue="No" strDesc="" nEnumIndex="0" nLineNr="13" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Radius" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

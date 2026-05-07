@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color 1" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory="Material 1"/>
+<PROPINT nVersion="1" nIndex="1" strName="Color 2" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory="Material 2"/>
+<PROPINT nVersion="1" nIndex="2" strName="Color 3" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory="Material 3"/>
+<PROPINT nVersion="1" nIndex="3" strName="Color 4" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="47" strCategory="Material 4"/>
+<PROPINT nVersion="1" nIndex="4" strName="Color 5" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory="Material 5"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Material 1" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Material 1"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Material 2" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="36" strCategory="Material 2"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Material 3" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="41" strCategory="Material 3"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Material 4" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="46" strCategory="Material 4"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Material 5" strValue="TREATMENT LIST" strDesc="" nEnumIndex="0" nLineNr="51" strCategory="Material 5"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

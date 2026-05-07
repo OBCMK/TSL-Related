@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Drill Soleplate 4-12 &amp; 36 OC</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Drill soleplate as indicated on plan view - Between 4 - 12&quot; in from each end. 36&quot; O.C. thereafter." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Drill Soleplate 4-12 &amp; 48 OC</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Drill soleplate as indicated on plan view - Between 4 - 12&quot; in from each end. 48&quot; O.C. thereafter." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>UC - Livermore Party Wall Note</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="5/8&quot; Plasterboard fitted to Party Wall - 1/8&quot; x 1-1/4&quot; Bugle Head Drywall Screws @ 8&quot; o.c to Edge &amp; Field" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Balloon Wall Top Plate Note</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: Only single Top Plate on this Wall. Ply 1-1/4&quot; Oversails at top." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>3x Soleplate</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x Solplate" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>3x Soleplate &amp; 1/2" OSB</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x Soleplate &amp; 1/2&quot; OSB Sheathing" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="127" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Ben.McCaughey</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue=" Note: This wall has a 3x bottom plate &amp; 1/2&quot; sheathing" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IanONeill</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Drill soleplate as indicated on plan view - Between 4 - 12&quot; in from each end. 48&quot; O.C. thereafter." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_John.Naughton</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: Staggered Nailing to be applied to this wall." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin.Campbell</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue=" NOTE: This Wall to have a 3x Bottom Plate" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Niall.Toal</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall Has A 3x Bottomplate" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenKerr</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x bottom plate." strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Shear wall F</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Double / Triple studs to this shear wall to be face nailed with 16d 0.162x3.5&quot; nails @ 3&quot;o.c staggered. Nail lines to be 1&quot; in from timbers edge" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Shear Wall E</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Double / Triple studs to this shear wall to be face nailed with 16d 0.162x3.5&quot; nails @ 4&quot;o.c staggered. Nail lines to be 1&quot; in from timbers edge" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Conor.Moen</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Double / Triple studs to this shear wall to be face nailed with 16d 0.162x3.5&quot; nails @ 3&quot;o.c staggered. Nail lines to be 1&quot; in from timbers edge" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_James.McCarron</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: Staggered edge nailing on this wall" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: Stagger Nailing at Shear Wall" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Gerard</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Double / Triple studs to this shear wall to be face nailed with 16d 0.162x3.5&quot; nails @ 4&quot;o.c staggered. Nail lines to be 1&quot; in from timbers edge" strDesc="" nEnumIndex="-1" nLineNr="10" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Donal</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="Double / Triple studs to this shear wall to be face nailed with 16d 0.162x3.5&quot; nails @ 4&quot; o.c staggered. Nail lines to be 1&quot; from timbers edge" strDesc="StandOut Information" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_gerard.mcardle</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x Soleplate &amp; 1/2&quot; STRUCT #1 Sheathing" strDesc="StandOut Information" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_oisin.cooney</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x Soleplate" strDesc="StandOut Information" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_slawek.blazkow</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="3x Bottom plate required" strDesc="StandOut Information" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="76.2" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_martin.kieran</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue="NOTE: This Wall has a 3x Solplate - Staggered Nailing" strDesc="StandOut Information" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="38.1" nUnitType="0" strDesc="Set Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="StandOut Information" strValue=" " strDesc="" nEnumIndex="-1" nLineNr="10" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Set Text Height" dValue="645.16" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="9" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

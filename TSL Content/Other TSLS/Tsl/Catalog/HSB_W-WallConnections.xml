@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="     Offset from bottom" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="     Offset from top" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="     Maximum spacing" dValue="300" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="     Diameter" dValue="10" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Drill pattern" strValue="" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drills" strValue="" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="     Fixing" strValue="Fix90" strDesc="" nEnumIndex="0" nLineNr="39" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,70 @@
+D/Beam Marking////
+D/Cullen////
+D/Dimensions////
+D/Headbinder////
+D/Layouts////
+D/Milling////
+D/Panel Weights////
+D/Pockets and Point Loads////
+D/Pockets_Point Loads////
+D/Soleplate////
+D/Weights////
+D/Working with Groups////
+/Apply Birdsmouth onto Wall Frame.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/Applying_Nail_Spacings.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Assign Milling to Openings (Master).mcr/1.2/Wed Jul 02 21:17:07 2008//
+/Assign Milling to Openings (Slave).mcr/1.2/Wed Jul 02 21:17:07 2008//
+/Attach Beam Markings.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Attach Beam to Wall - Pocket & Point Load.mcr/1.2/Wed Jul 02 21:17:07 2008//
+/Attach Wall Information In Plan.mcr/1.2/Wed Jul 02 21:17:07 2008//
+/BlockSplint.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/Change Header ID Automatically.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Delete TSL from Elements.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Element_Text_Code_Subcode.mcr/1.1/Fri Oct 28 15:28:03 2005//
+/Elementarea.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/HSB-CopyGroupStructure.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/HSB-CreateElement.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/HSB-Move-Header.mcr/1.1/Fri Oct 28 15:28:03 2005//
+/HSB-MultiPointLoad.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/HSB-PointLoad.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Input Text onto a Wall.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Link Elements of Beam.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Link Timber for ShopDrawings.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Mark-Beams.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Numbers on Panels.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/Place Header Information in Plan.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/Place Text on Floor Panels.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/Place Vent.mcr/1.1/Wed Nov 09 15:55:33 2005//
+/Position Vent in Wall.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/PostOnCorners.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/SingleText.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/WindowSign.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsb CreateComponent.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbBOM Framing.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbBOM Sheathing.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbBOM for TSL.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbBOM.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbBirdsMouth.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbBirdsmouthCUT(slave).mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbBridging.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbCAD_Create Soleplate.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCAD_Insert Block.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCAD_Insert Insulation.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCAD_Show Wall Frame Height.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCAD_Split Soleplate.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCreateComponent.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbCreateElement.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbCreateSoleplate(s).mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbElementDetails.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbInsulation.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbIronmongrey for Elements.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbIronmongrey for Loose Delivery.mcr/1.1/Mon Aug 14 21:20:47 2006//
+/hsbLayoutDetails.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbLiveSection Dimensioning.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbLiveSection R12.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsbLiveSection.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsb_CreateElement.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsb_DrawOutline.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsb_Panel Schedule Weight.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/hsb_SetBeamName.mcr/1.1/Wed Jul 02 21:17:07 2008//
+/plot.log/1.1/Wed Jul 02 21:17:07 2008//

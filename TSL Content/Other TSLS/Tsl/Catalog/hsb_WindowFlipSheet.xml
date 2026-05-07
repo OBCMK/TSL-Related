@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Flip Sheets</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Zones to Redistribute the Sheets" strValue="1;6;" strDesc="Zones to Redistribute the Sheets" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter a minimum width of sheeting for horizontal distribution" dValue="152.4" nUnitType="0" strDesc="Enter a minimum width of sheeting for horizontal distribution" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter a minimum width of sheeting for vertical distribution" dValue="152.4" nUnitType="0" strDesc="Enter a minimum width of sheeting for vertical distribution" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Zones to Redistribute the Sheets" strValue="1;2" strDesc="Please type the number of the zones separate by ; (1-10)" nEnumIndex="-1" nLineNr="92" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Enter a minimum width of sheeting for horizontal distribution" dValue="2540" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="95" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Enter a minimum width of sheeting for vertical distribution" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="96" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

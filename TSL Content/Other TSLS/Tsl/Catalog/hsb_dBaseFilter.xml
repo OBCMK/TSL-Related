@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>dBaseFilter</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Special if wall is higher than:" dValue="0" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Special if wall is lower than:" dValue="2200" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Special if wall is shorter than:" dValue="0" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Special Rules" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="43" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Special if wall is higher than:" dValue="3175" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Special if wall is lower than:" dValue="1524" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Special if wall is shorter than:" dValue="1524" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Special Rules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Special if wall is higher than:" dValue="3067.05" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="45" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Special if wall is lower than:" dValue="2762.25" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Special if wall is shorter than:" dValue="0" nUnitType="0" strDesc="Deactivated if set to 0" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Set Special Rules" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="43" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Major - Minor group" strValue="Boards-Sheet" strDesc="Major - Minor group" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Article" strValue="" strDesc="Article" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Major - Minor group" strValue="Boards-Sheet" strDesc="Defines a Major - Minor group" nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Article" strValue="" strDesc="Define Article&#xA;Properties:&#xA;Area	=	0m2&#xA;NetArea	=	0m2&#xA;Perimeter =	0" nEnumIndex="-1" nLineNr="140" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

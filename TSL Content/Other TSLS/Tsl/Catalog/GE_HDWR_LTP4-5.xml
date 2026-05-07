@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="609.6" nUnitType="0" strDesc="Set to 0 or below to do single instance" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate" dValue="0" nUnitType="0" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="|Model|" strValue="LTP4" strDesc="" nEnumIndex="0" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Flip Face" strValue="No" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Spacing Option" strValue="Exact" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Option" strValue="Linework" strDesc="" nEnumIndex="0" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_Mick.Kelly</HSB_NAME>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Spacing" dValue="0" nUnitType="0" strDesc="Set to 0 or below to do single instance" nEnumIndex="-1" nLineNr="47" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Rotate" dValue="2286" nUnitType="0" strDesc="" nEnumIndex="1" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="|Model|" strValue="LTP4" strDesc="" nEnumIndex="0" nLineNr="41" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Flip Face" strValue="No" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Spacing Option" strValue="Exact" strDesc="" nEnumIndex="0" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Display Option" strValue="Solid" strDesc="" nEnumIndex="1" nLineNr="54" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

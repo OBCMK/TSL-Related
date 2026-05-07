@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="36" strCategory="Nailing"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Perimeter Nail Spacing" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Nailing"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Intermediate Nail Spacing" dValue="203.2" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory="Nailing"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Nailing Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="36" strCategory="Nailing"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Offset" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Perimeter Nail Spacing" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory="Nailing"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Intermediate Nail Spacing" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory="Nailing"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="30" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

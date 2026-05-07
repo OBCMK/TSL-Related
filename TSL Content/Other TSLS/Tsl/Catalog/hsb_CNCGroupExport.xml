@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Walls All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - !Walls CNC Generation" strDesc="Exporter group" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Walls - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - !Walls CNC Generation" strDesc="Exporter group" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Walls - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - !Walls CNC Generation" strDesc="Exporter group" nEnumIndex="29" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Walls All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - !Walls CNC Generation" strDesc="Exporter group" nEnumIndex="29" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Floors - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - !Floors CNC Generation" strDesc="Exporter group" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Floors - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - !Floors CNC Generation" strDesc="Exporter group" nEnumIndex="27" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Floors All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - !Floors CNC Generation" strDesc="Exporter group" nEnumIndex="27" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Floors All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - !Floors CNC Generation" strDesc="Exporter group" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Stairs - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Stairs CNC Generation" strDesc="Exporter group" nEnumIndex="36" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Stairs - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Stairs CNC Generation" strDesc="Exporter group" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Stairs All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Stairs CNC Generation" strDesc="Exporter group" nEnumIndex="10" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Stairs All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Stairs CNC Generation" strDesc="Exporter group" nEnumIndex="36" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Detail Timbers Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Detailed Timber Direct to Hundegger" strDesc="Exporter group" nEnumIndex="5" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Detail Timbers Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Detailed Timber Direct to Hundegger" strDesc="Exporter group" nEnumIndex="31" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage" strDesc="Exporter group" nEnumIndex="37" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage" strDesc="Exporter group" nEnumIndex="37" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage" strDesc="Exporter group" nEnumIndex="37" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>FloorPanelsExcel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Excel - Floor Panels" strDesc="Exporter group" nEnumIndex="13" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>RoofPanelsExcel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Excel - Roof Panels" strDesc="Exporter group" nEnumIndex="15" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WallMaterialExcel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Excel - Wall Material" strDesc="Exporter group" nEnumIndex="17" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>StairsMaterialExcel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Excel - Stairs Material" strDesc="Exporter group" nEnumIndex="16" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Roof Panels All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Roof Panels CNC Generation" strDesc="Exporter group" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD - Roof Panels - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Roof Panels CNC Generation" strDesc="Exporter group" nEnumIndex="9" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Roof Panels All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Roof Panels CNC Generation" strDesc="Exporter group" nEnumIndex="35" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD - Roof Panels - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Roof Panels CNC Generation" strDesc="Exporter group" nEnumIndex="35" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>RoofMaterialExcel</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Excel - Roof Material" strDesc="Exporter group" nEnumIndex="14" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Andrew.Leonard</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all entities in drawing" strDesc="" nEnumIndex="0" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Cnc Group" strValue="Excel - Roof Panels" strDesc="" nEnumIndex="23" nLineNr="36" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WallMetrics-All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Wall Production Metrics" strDesc="Exporter group" nEnumIndex="41" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>WallMetrics-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Wall Production Metrics" strDesc="Exporter group" nEnumIndex="41" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>DaluxAD</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Dalux Export" strDesc="Exporter group" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>DaluxOD</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Dalux Export" strDesc="Exporter group" nEnumIndex="30" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage OD</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage OD" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage OD - All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage OD" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage OD - Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage OD" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ModelX_Walls</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Output Walls ModelX" strDesc="Exporter group" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD_ModelX_Walls_All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Output Walls ModelX" strDesc="Exporter group" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>AD_ModelX_Walls_Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - Output Walls ModelX" strDesc="Exporter group" nEnumIndex="8" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD_ModelX_Walls_Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Output Walls ModelX" strDesc="Exporter group" nEnumIndex="34" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>OD_ModelX_Walls_All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - Output Walls ModelX" strDesc="Exporter group" nEnumIndex="34" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Forecasting_F</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Forecasting_F" strDesc="Exporter group" nEnumIndex="19" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Forecasting_R</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Forecasting_R" strDesc="Exporter group" nEnumIndex="20" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Forecasting_RP</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Forecasting_RP" strDesc="Exporter group" nEnumIndex="21" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Forecasting_S</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Forecasting_S" strDesc="Exporter group" nEnumIndex="22" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Forecasting_W</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Forecasting_W" strDesc="Exporter group" nEnumIndex="23" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ADWUP</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="AD - !WALL WUP ONLY" strDesc="Exporter group" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>ODWUP</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="OD - !Wall WUP ONLY" strDesc="Exporter group" nEnumIndex="28" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC07</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all entities in drawing" strDesc="Elements to export" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Cnc Group" strValue="AD - !Walls CNC Generation" strDesc="Cnc Group" nEnumIndex="41" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Floor All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Floor" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Floor Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Floor" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Roof Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Roof" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Roof All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Roof" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Stairs All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Stairs" strDesc="Exporter group" nEnumIndex="40" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Project Storage - Stairs Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage - Stairs" strDesc="Exporter group" nEnumIndex="40" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metrics-W-All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - W" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metrics-W-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - W" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metric-FRP-All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - FRP" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metric-FRP-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - FRP" strDesc="Exporter group" nEnumIndex="38" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metric-ST-Select</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select elements in drawing" strDesc="Elements to export" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - ST" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>Metric-ST-All</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select all elements in drawing" strDesc="Elements to export" nEnumIndex="2" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Production Metrics - ST" strDesc="Exporter group" nEnumIndex="39" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select current delivery" strDesc="Elements to export" nEnumIndex="4" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Timber Optismation" strDesc="Exporter group" nEnumIndex="44" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Single export" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Elements to export" strValue="Select current delivery" strDesc="" nEnumIndex="4" nLineNr="49" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Exporter group" strValue="Project Storage" strDesc="Select the group that needs to be exported. If empty the single export is used" nEnumIndex="43" nLineNr="62" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Single export" strValue="" strDesc="Select the single export that needs to be exported. If empty the group export is used" nEnumIndex="0" nLineNr="77" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

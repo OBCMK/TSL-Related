@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="1" strDesc="" nEnumIndex="0" nLineNr="34" strCategory="Type Propeties"/>
+<PROPINT nVersion="1" nIndex="1" strName="Start number (3 digits)" lValue="100" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="Numbering Properties"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Labeling Mode" strValue="Apply Type" strDesc="" nEnumIndex="0" nLineNr="21" strCategory="Labeling"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Wing or Building ID" strValue="1" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Type Propeties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Type" strValue="Exterior" strDesc="" nEnumIndex="0" nLineNr="37" strCategory="Type Propeties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Apply Suffix" strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="46" strCategory="Numbering Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Suffix" strValue="Test" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Numbering Properties"/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Level" lValue="1" strDesc="" nEnumIndex="0" nLineNr="34" strCategory="Type Propeties"/>
+<PROPINT nVersion="1" nIndex="1" strName="Start number (3 digits)" lValue="100" strDesc="" nEnumIndex="-1" nLineNr="41" strCategory="Numbering Properties"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Labeling Mode" strValue="Apply Type" strDesc="" nEnumIndex="0" nLineNr="21" strCategory="Labeling"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Wing or Building ID" strValue="1" strDesc="" nEnumIndex="0" nLineNr="31" strCategory="Type Propeties"/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Wall Type" strValue="Exterior" strDesc="" nEnumIndex="0" nLineNr="37" strCategory="Type Propeties"/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Apply Suffix" strValue="No" strDesc="" nEnumIndex="1" nLineNr="46" strCategory="Numbering Properties"/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Suffix" strValue="" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory="Numbering Properties"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

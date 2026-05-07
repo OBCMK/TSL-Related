@@ -1,0 +1,27 @@
+***MENUGROUP=SYNWOODTSL
+
+***TOOLBARS
+**TB_StandaardTSL
+ID_TBTSL             [_Toolbar("Standaard TSL", _Floating, _Show, 250, 120, 1)]
+ID_TSLSTANDAARD      [_Flyout("Standaard", Lood.BMP, Lood.BMP, _OtherIcon, SYNWOODTSL.TB_TSLSTANDAARD)]
+ID_TSLWANDEN         [_Flyout("Wanden", Mark1.BMP, Mark1.BMP, _OtherIcon, SYNWOODTSL.TB_TSLWANDEN)]
+ID_TSLDAKEN          [_Flyout("Daken", bmf1.BMP, bmf1.BMP, _OtherIcon, SYNWOODTSL.TB_TSLDAKEN)]
+
+//Flyouts
+**TB_TSLSTANDAARD 
+ID_TB_TSLSTANDAARD   [_Toolbar(Standaard", _Floating, _Hide, 250, 320, 1)]    
+ID_TSL_Mark1         [_Button("Markierung an T-Stoss", Mark1.BMP, Mark1.BMP)]^c^c(hsb_scriptinsert "Markierung an T-Stoss" 0)
+ID_TSL_Mark2         [_Button("Markierung mit Stäben", Mark2.BMP, Mark2.BMP)]^c^c(hsb_scriptinsert "Markierung mit Stäben" 0)
+ID_TSL_Mark3         [_Button("Markierung frei", Mark3.BMP, Mark3.BMP)]^c^c(hsb_scriptinsert "Markierung frei" 0)
+ID_TSL_Mark4         [_Button("Markierung auf kreuzenden Bauteilen", Mark4.BMP, Mark4.BMP)]^c^c(hsb_scriptinsert "Markierung auf kreuzenden Bauteilen" 0)
+
+**TB_TSLWANDEN
+ID_TB_TSLWANDEN      [_Toolbar("Wanden", _Floating, _Hide, 250, 320, 1)]    
+ID_TSL_bmf1          [_Button("BMF Balkenschuh", bmf1.BMP, bmf1.BMP)]^c^c(hsb_scriptinsert "BMF Balkenschuh" 0)
+ID_TSL_bmfwinkelverb [_Button("BMF Winkelverbinder", bmf_winkelverbinder.BMP, bmf_winkelverbinder.BMP)]^c^c(hsb_scriptinsert "_bmfwinkelverbinder" 0)
+ID_TSL_nht           [_Button("NHT-Verbinder Typ H", nht.BMP, nht.BMP)]^c^c(hsb_scriptinsert "NHT-Verbinder Typ H" 0)
+
+**TB_TSLDAKEN
+ID_TB_TSLDAKEN       [_Toolbar("Daken", _Floating, _Hide, 250, 320, 1)]    
+ID_TSL_bmf1          [_Button("Merk Stützenfuss", merkfuss.BMP, merkfuss.BMP)]^c^c(hsb_scriptinsert "Merk Stützenfuss" 0)
+

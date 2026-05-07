@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="@(Posnum) @(SolidLength)" strDesc="Format" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="byEntity" strDesc="Orientation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Text only" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="0" nUnitType="0" strDesc="Defines the Text Height 0 = byDimstyle" nEnumIndex="-1" nLineNr="65" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Format" strValue="@(Posnum) @(SolidLength)" strDesc="Defines the format of the composed value.&#xA;Samples&#xA;   @(Label)@(SubLabel)&#xA;   @(Label:L2) the first two characters of Label&#xA;   @(Label:T1; the second part of Label if value is separated by blanks, i.e. 'EG AW 2' will return AW')&#xA;   @(Width:RL1) the rounded value of width with one decimal.&#xA;R Right: Takes the specified number of characters from the right of the string.&#xA;L Left: Takes the specified number of characters from the left of the string.&#xA;S SubString: Given one number will take all characters starting at the position (zero based). Given two numbers will start at the first number and take the second number of characters.&#xA;T ​Tokeniser: Returns the member of a delimited list using the specified index (zero based). A delimiter can be specified as an optional parameter with the default delimiter being the semcolon character..&#xA;# Rounds a number. Specify the number of decimals to round to. Trailing zero's are removed.&#xA;RL ​Round Local: Rounds a number using the local regional settings.." nEnumIndex="-1" nLineNr="40" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Dimstyle" strValue="Enk_Blocking" strDesc="Defines the Dimstyle" nEnumIndex="0" nLineNr="60" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Orientation" strValue="byEntity" strDesc="Defines the Orientation" nEnumIndex="0" nLineNr="71" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Style" strValue="Text only" strDesc="Defines the Style" nEnumIndex="0" nLineNr="77" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

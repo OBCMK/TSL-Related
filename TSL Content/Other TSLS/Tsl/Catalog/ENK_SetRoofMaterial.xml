@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Gallows" strDesc="Beam Use" nEnumIndex="3" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="" strDesc="Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Notched?" strValue="No" strDesc="Notched?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Ripped?" strValue="No" strDesc="Ripped?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Outsourced SubComponent?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Swapped Material?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="Blocking Subtype" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_IEMNPC07</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue="Rafter" strDesc="Beam Use" nEnumIndex="11" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="Beam Name" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="Untreated Green Lumber" strDesc="Treatment" nEnumIndex="6" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine Center?" strValue="No" strDesc="Send to Machine Center?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Outsourced SubComponent?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Swapped Material?" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="Blocking Subtype" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beam Use" strValue=" " strDesc="" nEnumIndex="0" nLineNr="249" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Beam Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="253" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="291" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Treatment" strValue="" strDesc="Set Treatment of timber" nEnumIndex="0" nLineNr="294" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Blocking Subtype" strValue="" strDesc="By setting a blocking type within this option, you will be adding the subtype to the sublabel2 field" nEnumIndex="0" nLineNr="322" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Send to Machine Center?" strValue="No" strDesc="By setting a label type within this option, you will be adding the Machined value to the Label field" nEnumIndex="0" nLineNr="298" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Outsourced SubComponent?" strValue="No" strDesc="Only select this option is the timber is part of a element being produced inhouse but the piece is required from an external source?" nEnumIndex="0" nLineNr="310" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Swapped Material?" strValue="No" strDesc="Is this material different to what is specified due to the specified timber not being in stock?" nEnumIndex="0" nLineNr="315" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

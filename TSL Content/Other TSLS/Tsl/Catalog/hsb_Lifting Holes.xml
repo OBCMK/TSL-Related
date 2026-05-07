@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Wall Types To Filter" strValue="AA;AB;AC;AD;AG;BH;BG;DH;EA;EB" strDesc="Please set the wall types that you want to be Mill, use ; to insert more than 1" nEnumIndex="-1" nLineNr="76" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Min Distance from Panel Edge" dValue="150" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="70" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Min Distance between Holes" dValue="300" nUnitType="0" strDesc="If the Lifting Holes are in a distance less that this one then only one Hole is going to be aplly" nEnumIndex="-1" nLineNr="71" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Max Distance between Holes" dValue="3000" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPDOUBLE nVersion="1" nIndex="3" strName="Diameter Drill" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPDOUBLE nVersion="1" nIndex="4" strName="Timber Weight (Kg/m3)" dValue="9398" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPDOUBLE nVersion="1" nIndex="5" strName="Sheeting Zone 1 (kg/m3)" dValue="15240" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="80" />
+    <PROPDOUBLE nVersion="1" nIndex="6" strName="Sheeting Zone 2 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="81" />
+    <PROPDOUBLE nVersion="1" nIndex="7" strName="Sheeting Zone 3 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="82" />
+    <PROPDOUBLE nVersion="1" nIndex="8" strName="Sheeting Zone 4 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="83" />
+    <PROPDOUBLE nVersion="1" nIndex="9" strName="Sheeting Zone 5 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="84" />
+    <PROPDOUBLE nVersion="1" nIndex="10" strName="Sheeting Zone 6 (kg/m3)" dValue="15240" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="85" />
+    <PROPDOUBLE nVersion="1" nIndex="11" strName="Sheeting Zone 7 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="86" />
+    <PROPDOUBLE nVersion="1" nIndex="12" strName="Sheeting Zone 8 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="87" />
+    <PROPDOUBLE nVersion="1" nIndex="13" strName="Sheeting Zone 9 (kg/m3)" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="88" />
+    <PROPDOUBLE nVersion="1" nIndex="14" strName="Sheeting Zone 10 (kg/m3)" dValue="1524" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="89" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

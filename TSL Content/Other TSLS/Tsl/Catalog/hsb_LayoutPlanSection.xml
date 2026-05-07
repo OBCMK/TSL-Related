@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>Layout_Plan</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Over Opening" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Jack Under Opening" strValue="\" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Cripple Stud" strValue="/" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Transom" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="King Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Sill" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Left" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Angled TopPlate Right" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="TopPlate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Bottom Plate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Blocking" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Supporting Beam" strValue="/" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Stud Left" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Stud Right" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Header" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Brace" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Locating Plate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Packer" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="SolePlate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Beam" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Over Opening" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Jack Under Opening" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Cripple Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Transom" strValue="-" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="King Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Sill" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Left" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Angled TopPlate Right" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="TopPlate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Bottom Plate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Blocking" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Supporting Beam" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Stud Left" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Stud Right" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Header" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Brace" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Locating Plate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Packer" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="SolePlate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Beam" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPSTRING nVersion="1" nIndex="1" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="47" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Jack Over Opening" strValue="/" strDesc="" nEnumIndex="-1" nLineNr="49" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Jack Under Opening" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="50" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Cripple Stud" strValue="\" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Transom" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="52" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="King Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Sill" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="54" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Angled TopPlate Left" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Angled TopPlate Right" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="56" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="11" strName="TopPlate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="57" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Bottom Plate" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Blocking" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="59" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Supporting Beam" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Stud" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="61" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Stud Left" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Stud Right" strValue="X" strDesc="" nEnumIndex="-1" nLineNr="63" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="19" strName="Header" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="64" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="20" strName="Brace" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="21" strName="Locating Plate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="66" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="22" strName="Packer" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="23" strName="SolePlate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="68" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="24" strName="HeadBinder/Very Top Plate" strValue="N" strDesc="" nEnumIndex="-1" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="25" strName="Beam" strValue="S" strDesc="" nEnumIndex="-1" nLineNr="72" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Hatch Color SPline" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Zone to hatch" lValue="0" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch Angle" dValue="45" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Hatch Angle Spline" dValue="45" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Hatch Scale Spline" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hatch pattern" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern Spline" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hatch Only Beams with Code" strValue="TP;BP;" strDesc="Separate multiple entries by &apos;;&apos; Leave blank for all" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Default colour should be beam colour " strValue="Yes" strDesc="" nEnumIndex="0" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Hatch Only Beams with Name" strValue="" strDesc="Separate multiple entries by &apos;;&apos; Leave blank for all" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Location in zone" strValue="All" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Filter definition for beams to hatch" strValue="" strDesc="Filter definition for beams to hatch.
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="59" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Hatch Color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="71" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Hatch Color SPline" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="77" strCategory=""/>
+<PROPINT nVersion="1" nIndex="2" strName="Zone to hatch" lValue="0" strDesc="" nEnumIndex="0" nLineNr="43" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Hatch Angle" dValue="315" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="65" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Hatch Scale" dValue="381" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="67" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Hatch Angle Spline" dValue="45" nUnitType="4" strDesc="" nEnumIndex="-1" nLineNr="74" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Hatch Scale Spline" dValue="1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="76" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Hatch pattern" strValue="LINE" strDesc="" nEnumIndex="68" nLineNr="62" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Hatch pattern Spline" strValue="ACAD_ISO02W100" strDesc="" nEnumIndex="0" nLineNr="73" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Hatch Only Beams with Code" strValue="BB" strDesc="Separate multiple entries by &apos;;&apos; Leave blank for all" nEnumIndex="-1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Drawing space" strValue="paper space" strDesc="" nEnumIndex="0" nLineNr="83" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Default colour should be beam colour " strValue="No" strDesc="" nEnumIndex="1" nLineNr="85" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Hatch Only Beams with Name" strValue="" strDesc="Separate multiple entries by &apos;;&apos; Leave blank for all" nEnumIndex="-1" nLineNr="51" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Location in zone" strValue="All" strDesc="" nEnumIndex="0" nLineNr="45" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Filter definition for beams to hatch" strValue="" strDesc="Filter definition for beams to hatch.
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="59" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

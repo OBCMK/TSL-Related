@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG >
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance from Top" dValue="120" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance from Bottom" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Width Batten" dValue="75" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height Batten" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Width Tiling Batten" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Height Tiling Batten" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Outside Rail" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Height Outside Rail" dValue="97" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Width Outside Rail Packer" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Height Outside Rail Packer" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Width Soffit Support Batten A" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Height Soffit Support Batten A" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Width Soffit Support Batten B" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="Height Soffit Support Batten B" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="Width Firestop" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="Height Firestop" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="External Leaf Thickness" dValue="106" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="Height Frontcut" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="Width Inside Rail" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="Height Inside Rail" dValue="97" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Component Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Treated/White" strValue="White" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Color" lValue="171" strDesc="" nEnumIndex="-1" nLineNr="14" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Distance from Top" dValue="120" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="18" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Distance from Bottom" dValue="500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="19" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Width Batten" dValue="75" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="21" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Height Batten" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="22" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Width Tiling Batten" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="24" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Height Tiling Batten" dValue="22" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="25" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Width Outside Rail" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="28" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="7" strName="Height Outside Rail" dValue="97" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="29" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="8" strName="Width Outside Rail Packer" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="9" strName="Height Outside Rail Packer" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="10" strName="Width Soffit Support Batten A" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="11" strName="Height Soffit Support Batten A" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="12" strName="Width Soffit Support Batten B" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="34" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="13" strName="Height Soffit Support Batten B" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="35" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="14" strName="Width Firestop" dValue="50" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="37" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="15" strName="Height Firestop" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="38" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="16" strName="External Leaf Thickness" dValue="106" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="17" strName="Height Frontcut" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="16" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="18" strName="Width Inside Rail" dValue="35" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="26" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="19" strName="Height Inside Rail" dValue="97" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="27" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimstyle" strValue="Aec_Stair_M" strDesc="" nEnumIndex="0" nLineNr="7" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Component Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="5" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Notes" strValue="" strDesc="" nEnumIndex="-1" nLineNr="6" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Treated/White" strValue="White" strDesc="" nEnumIndex="0" nLineNr="12" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,24 @@
+
+//Load the properties for the arguments
+String sStartOffset;
+if (_Map.hasString("StartOffset"))
+{
+	sStartOffset= _Map.getString("StartOffset");
+	dStartOffset.set(sStartOffset.atof());
+}
+
+String sEndOffset;
+if (_Map.hasString("EndOffset"))
+{
+	sEndOffset= _Map.getString("EndOffset");
+	dEndOffset.set(sEndOffset.atof());
+}
+
+String sSpacing;
+if (_Map.hasString("Spacing"))
+{
+	sEndOffset= _Map.getString("Spacing");
+	dSpacing.set(sEndOffset.atof());
+}
+
+StartOffset;500;EndOffset;200;Spacing;100;Length;200;

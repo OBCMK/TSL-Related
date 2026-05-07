@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Entekra</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add Hash" strValue="No" strDesc="Add Hash" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add Hash" strValue="No" strDesc="Defines the addHash" nEnumIndex="0" nLineNr="15" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="0" strName="Add Hash" strValue="No" strDesc="Defines the addHash" nEnumIndex="0" nLineNr="17" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

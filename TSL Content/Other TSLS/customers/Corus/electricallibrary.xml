@@ -1,0 +1,32 @@
+<Hsb_Map>
+<str nm="CODE0" vl="Socket1"/>
+<str nm="DESCRIPTION0" vl="Double Socket"/>
+<str nm="TYPE0" vl="Double Socket"/>
+<str nm="CODE1" vl="Socket2"/>
+<str nm="DESCRIPTION1" vl="Single Socket"/>
+<str nm="TYPE1" vl="Single Socket"/>
+<str nm="CODE2" vl="Junction1"/>
+<str nm="DESCRIPTION2" vl="Ceiling Junction"/>
+<str nm="TYPE2" vl="Junction"/>
+<str nm="CODE3" vl="Point 1"/>
+<str nm="DESCRIPTION3" vl="Telephone Point"/>
+<str nm="TYPE3" vl="Telephone/Data Point"/>
+<str nm="CODE4" vl="Switch 1"/>
+<str nm="DESCRIPTION4" vl="Single Light Switch"/>
+<str nm="TYPE4" vl="Single Light Switch"/>
+<str nm="CODE5" vl="Switch 2"/>
+<str nm="DESCRIPTION5" vl="Double Light Switch"/>
+<str nm="TYPE5" vl="Double Light Switch"/>
+<str nm="CODE6" vl="Socket3"/>
+<str nm="DESCRIPTION6" vl="David's Socket"/>
+<str nm="TYPE6" vl="Double Socket"/>
+<str nm="CODE7" vl="Socket4"/>
+<str nm="DESCRIPTION7" vl="David's Switch"/>
+<str nm="TYPE7" vl="Single Light Switch"/>
+<str nm="CODE8" vl="TV1"/>
+<str nm="DESCRIPTION8" vl="TV Aerial Point"/>
+<str nm="TYPE8" vl="TV Aerial Point"/>
+<str nm="CODE9" vl="Light1"/>
+<str nm="DESCRIPTION9" vl="Wall Light"/>
+<str nm="TYPE9" vl="Wall Light"/>
+</Hsb_Map>

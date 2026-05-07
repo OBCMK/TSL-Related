@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Martin</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="139.7" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="" nEnumIndex="0" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="" nEnumIndex="0" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="" nEnumIndex="1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_James.McCarron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="304.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="" nEnumIndex="0" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="" nEnumIndex="0" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="" nEnumIndex="1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_Aaron</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="88.9" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="" nEnumIndex="0" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="" nEnumIndex="0" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="" nEnumIndex="1" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="No" strDesc="" nEnumIndex="0" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_StephenDaly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Extrusion Profile" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="406.4" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_grant.bothwell</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="Bottom Blocking" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Bottom" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Entekra Design" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="No" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="139.7" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_chris.friel</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Bottom" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Right" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="No" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="139.7" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="Blocking" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Bottom" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="406.4" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_andrew.leonard</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Center" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="88.9" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_john.muldrew</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="Blocking" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_eimer.mcphillips</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Draw Line" strDesc="Insertion Mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="Extrusion profile name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="Blocking" strDesc="Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 2" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="Label" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="Beam Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="Vertical Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Center" strDesc="Horizontal Justification" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="Double Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="Dimstyle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="Insert Metal Part" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="Connector" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="Hanger Model" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="88.9" nUnitType="0" strDesc="Width of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="38.1" nUnitType="0" strDesc="Height of Blocking" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="0" nUnitType="0" strDesc="Blocking Centers" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_stephen.daly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="222" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Select Walls" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="97" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Noggin/Dwang/Blocking" strDesc="" nEnumIndex="0" nLineNr="23" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Insertion Mode" strValue="Select Walls" strDesc="" nEnumIndex="1" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Extrusion profile name" strValue="Rectangular" strDesc="" nEnumIndex="0" nLineNr="33" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Material" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="72" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="73" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Vertical Justification" strValue="Top" strDesc="" nEnumIndex="0" nLineNr="78" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Double Blocking" strValue="No" strDesc="" nEnumIndex="0" nLineNr="88" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Dimstyle" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="95" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Insert Metal Part" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="102" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Connector" strValue="UZ38" strDesc="" nEnumIndex="0" nLineNr="106" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="Hanger Model" strValue="" strDesc="" nEnumIndex="-1" nLineNr="108" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Horizontal Justification" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Name" strValue="" strDesc="" nEnumIndex="-1" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Label" strValue="" strDesc="" nEnumIndex="-1" nLineNr="74" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Beam Code" strValue="" strDesc="" nEnumIndex="-1" nLineNr="75" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Width of Blocking" dValue="44" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Height of Blocking" dValue="222" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="31" />
+    <PROPDOUBLE nVersion="1" nIndex="2" strName="Blocking Centers" dValue="400" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="32" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

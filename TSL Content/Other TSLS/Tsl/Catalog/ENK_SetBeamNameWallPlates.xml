@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>Plates</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="-1" strDesc="Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Set Module Beam with Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="No" strDesc="Set Information Field" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="No" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append Wall Type to subLabel" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Use detail beam properties (if any)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="" strDesc="Exclude Color on Beams with Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottomplate" strDesc="Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="-1" strDesc="Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Set Module Beam with Default Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="No" strDesc="Set Information Field" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="No" strDesc="Set subLabel with Group Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="No" strDesc="Append Wall Type to subLabel" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Use detail beam properties (if any)" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="" strDesc="Exclude Color on Beams with Code" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottomplate" strDesc="Bottom Plate" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="" strDesc="Material" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="Grade" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Default Color" lValue="7" strDesc="" nEnumIndex="-1" nLineNr="194" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Set Default Color" strValue="No" strDesc="Set All the beam with Default Color" nEnumIndex="0" nLineNr="167" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Set Module Beam with Default Color" strValue="No" strDesc="Overwrite the Module Beam Color" nEnumIndex="0" nLineNr="171" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Bottom Plate" strValue="Bottomplate" strDesc="" nEnumIndex="-1" nLineNr="203" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Grade" strValue="" strDesc="" nEnumIndex="-1" nLineNr="207" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="Set Information Field" strValue="Yes" strDesc="Set the information field if it doesnt have any" nEnumIndex="1" nLineNr="175" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="Set subLabel with Group Name" strValue="Yes" strDesc="Set the sublabel field with the name of the group that the wall belongs to" nEnumIndex="1" nLineNr="179" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="Append Wall Type to subLabel" strValue="Yes" strDesc="Append the wall type after the group to the sublabel field of every beam" nEnumIndex="1" nLineNr="183" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="Exclude Color on Beams with Code" strValue="X;" strDesc="Separate multiple entries by ';'" nEnumIndex="-1" nLineNr="191" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="Material" strValue="" strDesc="" nEnumIndex="-1" nLineNr="206" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="Use detail beam properties (if any)" strValue="No" strDesc="Uses the properties of a beam defined in details if any" nEnumIndex="0" nLineNr="187" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,282 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+<HSB_ENTRY>
+<HSB_NAME>1 No. Stud_Center</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF2_Center</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF2_Left</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF2_Right</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Right" strDesc="" nEnumIndex="2" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.2" strDesc="" nEnumIndex="1" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF1_Right</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Right" strDesc="" nEnumIndex="2" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF1_Left</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Left" strDesc="" nEnumIndex="0" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>1 No Stud DF1_Center</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="4" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No.1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="32" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="Stud" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_Default</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Number of beams" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="40" strCategory=""/>
+<PROPINT nVersion="1" nIndex="1" strName="Beam Color" lValue="3" strDesc="" nEnumIndex="-1" nLineNr="109" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Timber width, 0=auto" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="42" strCategory=""/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Pocket Sill Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="58" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="2" strName="Pocket Transom Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="60" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="3" strName="Transom Top Gap" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="62" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="4" strName="Pocket Base Height" dValue="1500" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="51" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="5" strName="Pocket Width, 0=none" dValue="0" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="53" strCategory="Pocket Options"/>
+<PROPDOUBLE nVersion="1" nIndex="6" strName="Pocket Height" dValue="250" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="55" strCategory="Pocket Options"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Alignment" strValue="Center" strDesc="" nEnumIndex="1" nLineNr="48" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Transfer Load with Cripples" strValue="No" strDesc="" nEnumIndex="0" nLineNr="65" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="2" strName="Split Top Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="67" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="3" strName="Split Bottom Plate" strValue="No" strDesc="" nEnumIndex="0" nLineNr="69" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="4" strName="Select Dim Style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="79" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="5" strName="Create Beams as Modules" strValue="No" strDesc="" nEnumIndex="0" nLineNr="71" strCategory=""/>
+<PROPSTRING nVersion="1" nIndex="6" strName="Name Studs" strValue="STUD" strDesc="" nEnumIndex="-1" nLineNr="82" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="7" strName="Material Studs" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="84" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="8" strName="Grade Studs" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="86" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="9" strName="Name Pocket Sill" strValue="SILL" strDesc="" nEnumIndex="-1" nLineNr="91" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="10" strName="Material Pocket Sill" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="93" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="11" strName="Grade Pocket Sill" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="95" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="12" strName="Name Pocket Transom" strValue="TRANSOM" strDesc="" nEnumIndex="-1" nLineNr="100" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="13" strName="Material Pocket Transom" strValue="DF No. 1" strDesc="" nEnumIndex="0" nLineNr="102" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="14" strName="Grade Pocket Transom" strValue="C16" strDesc="" nEnumIndex="-1" nLineNr="104" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="15" strName="Beam Code Studs" strValue="" strDesc="" nEnumIndex="-1" nLineNr="88" strCategory="Beam Properties Studs"/>
+<PROPSTRING nVersion="1" nIndex="16" strName="Beam Code Sill" strValue="" strDesc="" nEnumIndex="-1" nLineNr="97" strCategory="Beam Properties Pocket Sill"/>
+<PROPSTRING nVersion="1" nIndex="17" strName="Beam Code Transom" strValue="" strDesc="" nEnumIndex="-1" nLineNr="106" strCategory="Beam Properties Pocket Transom"/>
+<PROPSTRING nVersion="1" nIndex="18" strName="Apply cnc tool" strValue="None" strDesc="" nEnumIndex="0" nLineNr="77" strCategory=""/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

@@ -1,0 +1,28 @@
+<tslcodesnippet>
+  <description>draws text with a box and a guideline in plan view</description>
+  <code>// draw information with a box and a guideline in plan view
+	// requires declarations of
+	//    String sDimStyle; // the dimstyle
+	//    String sDesc; 	// the text to be displayed
+	//    int nColor; 		// the text color be displayed	
+	//    bShowPlan;			// flag if info to be shown
+	// if multiple grip points are in use change index of _PtG[...]
+	if (bShowPlan)
+	{
+		Display dpPlan(nColor);
+		dpPlan.dimStyle(sDimStyle);
+		dpPlan.addViewDirection(_ZW);
+		if (_PtG.length() &lt; 1)
+			_PtG.append(_Pt0 + (_Y0 + _Z0) * U(300));
+		dpPlan.draw(sDesc,_PtG[0],  _XW, _YW, 1, 0, _kDevice);
+		
+		PLine plBox;
+		double dBoxLength, dBoxHeight;
+		dBoxLength = dpPlan.textLengthForStyle(sDesc,sDimStyle) * 1.2;
+		dBoxHeight= dpPlan.textHeightForStyle(sDesc,sDimStyle) * 1.2;		
+		plBox.createRectangle(LineSeg (_PtG[0] - (_XW * 0.1 * dBoxLength + _YW * dBoxHeight), _PtG[0] + (_XW  * dBoxLength/1.2*1.1 +_YW * dBoxHeight)), _XW, _YW);
+		PLine plGuide(_Pt0, plBox.closestPointTo(_Pt0));
+		dpPlan.draw(plBox);
+		dpPlan.draw(plGuide);		
+	}</code>
+</tslcodesnippet>

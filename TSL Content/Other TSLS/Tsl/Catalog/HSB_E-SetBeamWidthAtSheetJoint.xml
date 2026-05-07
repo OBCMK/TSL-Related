@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index sheeting" lValue="1" strDesc="Zone index sheeting" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Colour" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beamcode" strValue="" strDesc="Beamcode" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="New beam width" dValue="36" nUnitType="0" strDesc="New beam width" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="-2" strDesc="Sets the color of the beams at sheet joints-2 keeps the original color." nEnumIndex="-1" nLineNr="44" />
+    <PROPINT nVersion="1" nIndex="1" strName="Zone index sheeting" lValue="1" strDesc="The beams behind sheet joints of this zone are changed." nEnumIndex="0" nLineNr="32" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="New beam width" dValue="36" nUnitType="0" strDesc="Sets the width of the beams at a sheet joint" nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Beamcode" strValue="" strDesc="Sets the beamcode of the beams at sheet joints" nEnumIndex="-1" nLineNr="40" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>MasterToSatellite</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Colour" lValue="1" strDesc="Sets the color of the beams at sheet joints-2 keeps the original color." nEnumIndex="-1" nLineNr="44" strCategory="Beam Properties"/>
+<PROPINT nVersion="1" nIndex="1" strName="Zone index sheeting" lValue="1" strDesc="The beams behind sheet joints of this zone are changed." nEnumIndex="0" nLineNr="32" strCategory="Sheet joints"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="New beam width" dValue="36" nUnitType="0" strDesc="Sets the width of the beams at a sheet joint" nEnumIndex="-1" nLineNr="36" strCategory="Beam Properties"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Beamcode" strValue="" strDesc="Sets the beamcode of the beams at sheet joints" nEnumIndex="-1" nLineNr="40" strCategory="Beam Properties"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

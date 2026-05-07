@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="Project Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="City Ventures" strDesc="Client" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="" strDesc="Specify the type of Job this is." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="" strDesc="Lot No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="" strDesc="Multi-Family Building No." nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue=" " strDesc="Handing" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Plan &amp; Elevation" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="ProjectName List" strDesc="Project Name" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="Address Line 2" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="Project Engineer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="" strDesc="Hardware Manufacturer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="" strDesc="EWP Supplier" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="Entekra GA/Setting Out Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="Entekra GA/Setting Out Checker" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File Number" strValue="" strDesc="Wall CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Entekra Wall Designer" strValue="" strDesc="Entekra Wall Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="BottomPlate Treatment" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File Number" strValue="" strDesc="Floor CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Entekra Floor Designer" strValue="" strDesc="Entekra Floor Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File Number" strValue="" strDesc="Stairs CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Entekra Stairs Designer" strValue="" strDesc="Entekra Stairs Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof CAD File Number" strValue="" strDesc="Roof CAD File Number" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Entekra Roof Designer" strValue="" strDesc="Entekra Roof Designer" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Select Walls if detailing Spandrels" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="R0_Date" strValue="" strDesc="R0_Date" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="R0_Description" strValue="" strDesc="R0_Description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="R0_Designed by" strValue="" strDesc="R0_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="R0_Checked by" strValue="" strDesc="R0_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="RA_Date" strValue="" strDesc="RA_Date" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="RA_Description" strValue="" strDesc="RA_Description" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="RA_Designed by" strValue="" strDesc="RA_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="RA_Checked by" strValue="" strDesc="RA_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="RB_Date " strValue="" strDesc="RB_Date " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="RB_Description " strValue="" strDesc="RB_Description " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="RB_Designed by" strValue="" strDesc="RB_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="RB_Checked by" strValue="" strDesc="RB_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="RC_Date  " strValue="" strDesc="RC_Date  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="RC_Description  " strValue="" strDesc="RC_Description  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="RC_Designed by" strValue="" strDesc="RC_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="RC_Checked by" strValue="" strDesc="RC_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="RD_Date   " strValue="" strDesc="RD_Date   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="RD_Description   " strValue="" strDesc="RD_Description   " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="41" strName="RD_Designed by" strValue="" strDesc="RD_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="42" strName="RD_Checked by" strValue="" strDesc="RD_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="RE_Date    " strValue="" strDesc="RE_Date    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="RE_Description    " strValue="" strDesc="RE_Description    " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="RE_Designed by" strValue="" strDesc="RE_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="RE_Checked by" strValue="" strDesc="RE_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="RF_Date     " strValue="" strDesc="RF_Date     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="48" strName="RF_Description     " strValue="" strDesc="RF_Description     " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="49" strName="RF_Designed by" strValue="" strDesc="RF_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="RF_Checked by" strValue="" strDesc="RF_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="RG_Date      " strValue="" strDesc="RG_Date      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="RG_Description      " strValue="" strDesc="RG_Description      " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="RG_Designed by" strValue="" strDesc="RG_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="RG_Checked by" strValue="" strDesc="RG_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="55" strName="RH_Date       " strValue="" strDesc="RH_Date       " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="56" strName="RH_Description       " strValue="" strDesc="RH_Description       " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="RH_Designed by" strValue="" strDesc="RH_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="RH_Checked by" strValue="" strDesc="RH_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="59" strName="RI_Date        " strValue="" strDesc="RI_Date        " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="60" strName="RI_Description        " strValue="" strDesc="RI_Description        " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="61" strName="RI_Designed by" strValue="" strDesc="RI_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="62" strName="RI_Checked by" strValue="" strDesc="RI_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="63" strName="RJ_Date         " strValue="" strDesc="RJ_Date         " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="64" strName="RJ_Description         " strValue="" strDesc="RJ_Description         " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="65" strName="RJ_Designed by" strValue="" strDesc="RJ_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="66" strName="RJ_Checked by" strValue="" strDesc="RJ_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="67" strName="RK_Date          " strValue="" strDesc="RK_Date          " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="68" strName="RK_Description          " strValue="" strDesc="RK_Description          " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="69" strName="RK_Designed by" strValue="" strDesc="RK_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="70" strName="RK_Checked by" strValue="" strDesc="RK_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="71" strName="RL_Date           " strValue="" strDesc="RL_Date           " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="72" strName="RL_Description           " strValue="" strDesc="RL_Description           " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="73" strName="RL_Designed by" strValue="" strDesc="RL_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="74" strName="RL_Checked by" strValue="" strDesc="RL_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="75" strName="RM_Date            " strValue="" strDesc="RM_Date            " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="76" strName="RM_Description            " strValue="" strDesc="RM_Description            " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="77" strName="RM_Designed by" strValue="" strDesc="RM_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="78" strName="RM_Checked by" strValue="" strDesc="RM_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="79" strName="RN_Date             " strValue="" strDesc="RN_Date             " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="80" strName="RN_Description             " strValue="" strDesc="RN_Description             " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="81" strName="RN_Designed by" strValue="" strDesc="RN_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="82" strName="RN_Checked by" strValue="" strDesc="RN_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="83" strName="RP_Date               " strValue="" strDesc="RP_Date               " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="84" strName="RP_Description               " strValue="" strDesc="RP_Description               " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="85" strName="RP_Designed by" strValue="" strDesc="RP_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="86" strName="RP_Checked by" strValue="" strDesc="RP_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="87" strName="RQ_Date              " strValue="" strDesc="RQ_Date              " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="88" strName="RQ_Description              " strValue="" strDesc="RQ_Description              " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="89" strName="RQ_Designed by" strValue="" strDesc="RQ_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="90" strName="RQ_Checked by" strValue="" strDesc="RQ_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="91" strName="RR_Date                  " strValue="" strDesc="RR_Date                  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="92" strName="RR_Description                  " strValue="" strDesc="RR_Description                  " nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="93" strName="RR_Designed by" strValue="" strDesc="RR_Designed by" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="94" strName="RR_Checked by" strValue="" strDesc="RR_Checked by" nEnumIndex="0" nLineNr="0" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="Text Height" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text Height" dValue="254" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="316" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Project Number" strValue="" strDesc="Only enter the project number into this Field.                                                             DO NOT include any suffix to the project number." nEnumIndex="-1" nLineNr="321" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="Client" strValue="" strDesc="" nEnumIndex="0" nLineNr="325" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Lot No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="331" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="Handing" strValue=" " strDesc="" nEnumIndex="0" nLineNr="339" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="Plan &amp; Elevation" strValue="" strDesc="Ensure that you enter as follows: Plan X Elev X." nEnumIndex="-1" nLineNr="341" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Project Name" strValue="ProjectName List" strDesc="" nEnumIndex="0" nLineNr="345" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="Address Line 2" strValue="" strDesc="" nEnumIndex="-1" nLineNr="347" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="Project Engineer" strValue="" strDesc="" nEnumIndex="-1" nLineNr="351" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="Hardware Manufacturer" strValue="" strDesc="" nEnumIndex="0" nLineNr="355" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="EWP Supplier" strValue="" strDesc="" nEnumIndex="0" nLineNr="358" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="Entekra GA/Setting Out Designer" strValue="" strDesc="" nEnumIndex="0" nLineNr="362" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="Entekra GA/Setting Out Checker" strValue="" strDesc="" nEnumIndex="0" nLineNr="365" />
+    <PROPSTRING nVersion="1" nIndex="13" strName="Wall CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="369" />
+    <PROPSTRING nVersion="1" nIndex="14" strName="Entekra Wall Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="374" />
+    <PROPSTRING nVersion="1" nIndex="15" strName="BottomPlate Treatment" strValue="" strDesc="" nEnumIndex="0" nLineNr="378" />
+    <PROPSTRING nVersion="1" nIndex="16" strName="Floor CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="384" />
+    <PROPSTRING nVersion="1" nIndex="17" strName="Entekra Floor Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="388" />
+    <PROPSTRING nVersion="1" nIndex="18" strName="Stairs CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="397" />
+    <PROPSTRING nVersion="1" nIndex="19" strName="Entekra Stairs Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="401" />
+    <PROPSTRING nVersion="1" nIndex="20" strName="Roof CAD File Number" strValue="" strDesc="Only enter the suffix number as per the Drawing register. This number will be automatically added to the Project Number. For example: entering a Project number of 181010 and a CAD File Number of 13 will result in 181010_13 appearing in the table." nEnumIndex="-1" nLineNr="408" />
+    <PROPSTRING nVersion="1" nIndex="21" strName="Entekra Roof Designer" strValue="" strDesc="Only fill this out if this is the drawing that you are working in." nEnumIndex="0" nLineNr="412" />
+    <PROPSTRING nVersion="1" nIndex="22" strName="Select Walls if detailing Spandrels" strValue=" " strDesc="Only select this option if you are detailing Spandrels.." nEnumIndex="0" nLineNr="416" />
+    <PROPSTRING nVersion="1" nIndex="23" strName="R0_Date" strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="422" />
+    <PROPSTRING nVersion="1" nIndex="24" strName="R0_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="425" />
+    <PROPSTRING nVersion="1" nIndex="25" strName="R0_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="427" />
+    <PROPSTRING nVersion="1" nIndex="26" strName="R0_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="429" />
+    <PROPSTRING nVersion="1" nIndex="27" strName="RA_Date" strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="433" />
+    <PROPSTRING nVersion="1" nIndex="28" strName="RA_Description" strValue="" strDesc="" nEnumIndex="-1" nLineNr="436" />
+    <PROPSTRING nVersion="1" nIndex="29" strName="RA_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="438" />
+    <PROPSTRING nVersion="1" nIndex="30" strName="RA_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="440" />
+    <PROPSTRING nVersion="1" nIndex="31" strName="RB_Date " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="444" />
+    <PROPSTRING nVersion="1" nIndex="32" strName="RB_Description " strValue="" strDesc="" nEnumIndex="-1" nLineNr="447" />
+    <PROPSTRING nVersion="1" nIndex="33" strName="RB_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="449" />
+    <PROPSTRING nVersion="1" nIndex="34" strName="RB_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="451" />
+    <PROPSTRING nVersion="1" nIndex="35" strName="RC_Date  " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="455" />
+    <PROPSTRING nVersion="1" nIndex="36" strName="RC_Description  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="458" />
+    <PROPSTRING nVersion="1" nIndex="37" strName="RC_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="460" />
+    <PROPSTRING nVersion="1" nIndex="38" strName="RC_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="462" />
+    <PROPSTRING nVersion="1" nIndex="39" strName="RD_Date   " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="466" />
+    <PROPSTRING nVersion="1" nIndex="40" strName="RD_Description   " strValue="" strDesc="" nEnumIndex="-1" nLineNr="469" />
+    <PROPSTRING nVersion="1" nIndex="41" strName="RD_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="471" />
+    <PROPSTRING nVersion="1" nIndex="42" strName="RD_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="473" />
+    <PROPSTRING nVersion="1" nIndex="43" strName="RE_Date    " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="477" />
+    <PROPSTRING nVersion="1" nIndex="44" strName="RE_Description    " strValue="" strDesc="" nEnumIndex="-1" nLineNr="480" />
+    <PROPSTRING nVersion="1" nIndex="45" strName="RE_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="482" />
+    <PROPSTRING nVersion="1" nIndex="46" strName="RE_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="484" />
+    <PROPSTRING nVersion="1" nIndex="47" strName="RF_Date     " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="488" />
+    <PROPSTRING nVersion="1" nIndex="48" strName="RF_Description     " strValue="" strDesc="" nEnumIndex="-1" nLineNr="491" />
+    <PROPSTRING nVersion="1" nIndex="49" strName="RF_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="493" />
+    <PROPSTRING nVersion="1" nIndex="50" strName="RF_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="495" />
+    <PROPSTRING nVersion="1" nIndex="51" strName="RG_Date      " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="499" />
+    <PROPSTRING nVersion="1" nIndex="52" strName="RG_Description      " strValue="" strDesc="" nEnumIndex="-1" nLineNr="502" />
+    <PROPSTRING nVersion="1" nIndex="53" strName="RG_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="504" />
+    <PROPSTRING nVersion="1" nIndex="54" strName="RG_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="506" />
+    <PROPSTRING nVersion="1" nIndex="55" strName="RH_Date       " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="510" />
+    <PROPSTRING nVersion="1" nIndex="56" strName="RH_Description       " strValue="" strDesc="" nEnumIndex="-1" nLineNr="513" />
+    <PROPSTRING nVersion="1" nIndex="57" strName="RH_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="515" />
+    <PROPSTRING nVersion="1" nIndex="58" strName="RH_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="517" />
+    <PROPSTRING nVersion="1" nIndex="59" strName="RI_Date        " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="521" />
+    <PROPSTRING nVersion="1" nIndex="60" strName="RI_Description        " strValue="" strDesc="" nEnumIndex="-1" nLineNr="524" />
+    <PROPSTRING nVersion="1" nIndex="61" strName="RI_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="526" />
+    <PROPSTRING nVersion="1" nIndex="62" strName="RI_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="528" />
+    <PROPSTRING nVersion="1" nIndex="63" strName="RJ_Date         " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="532" />
+    <PROPSTRING nVersion="1" nIndex="64" strName="RJ_Description         " strValue="" strDesc="" nEnumIndex="-1" nLineNr="535" />
+    <PROPSTRING nVersion="1" nIndex="65" strName="RJ_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="537" />
+    <PROPSTRING nVersion="1" nIndex="66" strName="RJ_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="539" />
+    <PROPSTRING nVersion="1" nIndex="67" strName="RK_Date          " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="543" />
+    <PROPSTRING nVersion="1" nIndex="68" strName="RK_Description          " strValue="" strDesc="" nEnumIndex="-1" nLineNr="546" />
+    <PROPSTRING nVersion="1" nIndex="69" strName="RK_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="548" />
+    <PROPSTRING nVersion="1" nIndex="70" strName="RK_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="550" />
+    <PROPSTRING nVersion="1" nIndex="71" strName="RL_Date           " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="554" />
+    <PROPSTRING nVersion="1" nIndex="72" strName="RL_Description           " strValue="" strDesc="" nEnumIndex="-1" nLineNr="557" />
+    <PROPSTRING nVersion="1" nIndex="73" strName="RL_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="559" />
+    <PROPSTRING nVersion="1" nIndex="74" strName="RL_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="561" />
+    <PROPSTRING nVersion="1" nIndex="75" strName="RM_Date            " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="565" />
+    <PROPSTRING nVersion="1" nIndex="76" strName="RM_Description            " strValue="" strDesc="" nEnumIndex="-1" nLineNr="568" />
+    <PROPSTRING nVersion="1" nIndex="77" strName="RM_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="570" />
+    <PROPSTRING nVersion="1" nIndex="78" strName="RM_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="572" />
+    <PROPSTRING nVersion="1" nIndex="79" strName="RN_Date             " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="576" />
+    <PROPSTRING nVersion="1" nIndex="80" strName="RN_Description             " strValue="" strDesc="" nEnumIndex="-1" nLineNr="579" />
+    <PROPSTRING nVersion="1" nIndex="81" strName="RN_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="581" />
+    <PROPSTRING nVersion="1" nIndex="82" strName="RN_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="583" />
+    <PROPSTRING nVersion="1" nIndex="83" strName="RP_Date               " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="587" />
+    <PROPSTRING nVersion="1" nIndex="84" strName="RP_Description               " strValue="" strDesc="" nEnumIndex="-1" nLineNr="590" />
+    <PROPSTRING nVersion="1" nIndex="85" strName="RP_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="592" />
+    <PROPSTRING nVersion="1" nIndex="86" strName="RP_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="594" />
+    <PROPSTRING nVersion="1" nIndex="87" strName="RQ_Date              " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="598" />
+    <PROPSTRING nVersion="1" nIndex="88" strName="RQ_Description              " strValue="" strDesc="" nEnumIndex="-1" nLineNr="601" />
+    <PROPSTRING nVersion="1" nIndex="89" strName="RQ_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="603" />
+    <PROPSTRING nVersion="1" nIndex="90" strName="RQ_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="605" />
+    <PROPSTRING nVersion="1" nIndex="91" strName="RR_Date                  " strValue="" strDesc="Ensure that the date is entered as Day, Month, Year. For Example 08 May 2019. The Month must always be a text value." nEnumIndex="-1" nLineNr="609" />
+    <PROPSTRING nVersion="1" nIndex="92" strName="RR_Description                  " strValue="" strDesc="" nEnumIndex="-1" nLineNr="612" />
+    <PROPSTRING nVersion="1" nIndex="93" strName="RR_Designed by" strValue="" strDesc="" nEnumIndex="0" nLineNr="614" />
+    <PROPSTRING nVersion="1" nIndex="94" strName="RR_Checked by" strValue="" strDesc="" nEnumIndex="0" nLineNr="616" />
+    <PROPSTRING nVersion="1" nIndex="98" strName="Specify the type of Job this is." strValue="" strDesc="" nEnumIndex="0" nLineNr="328" />
+    <PROPSTRING nVersion="1" nIndex="99" strName="Multi-Family Building No." strValue="" strDesc="Only enter the Lot number into this field. Lot will be automatically added to this number.                                             If there is a need to add the description such as Building 4, then enter : 22 Building 4. This will then appear in the paperwork as Lot 22 Building 4." nEnumIndex="-1" nLineNr="335" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

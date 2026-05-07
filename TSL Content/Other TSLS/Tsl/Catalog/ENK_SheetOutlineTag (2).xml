@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="30" />
+    <PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" />
+    <PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="100" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="27" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.&#xA;Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="45" />
+  </HSB_ENTRY>
+<HSB_ENTRY>
+<HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+<PROPINT nVersion="1" nIndex="0" strName="Dimension color" lValue="1" strDesc="" nEnumIndex="-1" nLineNr="30" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="0" strName="Text height" dValue="50.8" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="33" strCategory="Style"/>
+<PROPDOUBLE nVersion="1" nIndex="1" strName="Offset" dValue="101.6" nUnitType="0" strDesc="" nEnumIndex="-1" nLineNr="36" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="0" strName="Dimension style" strValue="Entekra Design" strDesc="" nEnumIndex="3" nLineNr="27" strCategory="Style"/>
+<PROPSTRING nVersion="1" nIndex="1" strName="Filter definition beams" strValue="" strDesc="Filter definition for beams.
+Use HSB_G-FilterGenBeams to define the filters." nEnumIndex="0" nLineNr="45" strCategory="Filter"/>
+</HSB_ENTRY>
+</HSB_TSLCATALOG>

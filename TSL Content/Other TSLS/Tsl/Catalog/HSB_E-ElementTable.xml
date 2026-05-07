@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Color header" lValue="-1" strDesc="     Color header" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="-1" strDesc="     Color content" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Color Table" lValue="-1" strDesc="     Color Table" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="Selection" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Selection mode" strValue="Select entire project" strDesc="     Selection mode" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Beam codes to exclude" strValue="" strDesc="     Beam codes to exclude" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Materials to exclude" strValue="" strDesc="     Materials to exclude" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Labels to exclude" strValue="" strDesc="     Labels to exclude" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Floorgroup" strValue="" strDesc="     Floorgroup" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Table" strValue="" strDesc="Table" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Title" strValue="Project name/Project number" strDesc="     Title" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Subtitle" strValue="" strDesc="     Subtitle" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="Style" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Dimension style header" strValue="Entekra Design" strDesc="     Dimension style header" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style content" strValue="Entekra Design" strDesc="     Dimension style content" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Dimension style barcodes" strValue="Entekra Design" strDesc="     Dimension style barcodes" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="     Color header" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="138" />
+    <PROPINT nVersion="1" nIndex="1" strName="     Color content" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="139" />
+    <PROPINT nVersion="1" nIndex="2" strName="     Color Table" lValue="-1" strDesc="" nEnumIndex="-1" nLineNr="140" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Selection" strValue="" strDesc="" nEnumIndex="-1" nLineNr="32" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="     Selection mode" strValue="Select entire project" strDesc="" nEnumIndex="0" nLineNr="34" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="     Floorgroup" strValue="" strDesc="" nEnumIndex="0" nLineNr="67" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Table" strValue="" strDesc="" nEnumIndex="-1" nLineNr="79" />
+    <PROPSTRING nVersion="1" nIndex="4" strName="     Title" strValue="Project name/Project number" strDesc="" nEnumIndex="0" nLineNr="84" />
+    <PROPSTRING nVersion="1" nIndex="5" strName="     Subtitle" strValue="" strDesc="" nEnumIndex="-1" nLineNr="85" />
+    <PROPSTRING nVersion="1" nIndex="6" strName="Style" strValue="" strDesc="" nEnumIndex="-1" nLineNr="133" />
+    <PROPSTRING nVersion="1" nIndex="7" strName="     Dimension style header" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="135" />
+    <PROPSTRING nVersion="1" nIndex="8" strName="     Dimension style content" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="136" />
+    <PROPSTRING nVersion="1" nIndex="9" strName="     Dimension style barcodes" strValue="Standard" strDesc="" nEnumIndex="0" nLineNr="137" />
+    <PROPSTRING nVersion="1" nIndex="10" strName="     Beam codes to exclude" strValue="" strDesc="" nEnumIndex="-1" nLineNr="36" />
+    <PROPSTRING nVersion="1" nIndex="11" strName="     Materials to exclude" strValue="" strDesc="" nEnumIndex="-1" nLineNr="37" />
+    <PROPSTRING nVersion="1" nIndex="12" strName="     Labels to exclude" strValue="" strDesc="" nEnumIndex="-1" nLineNr="38" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>

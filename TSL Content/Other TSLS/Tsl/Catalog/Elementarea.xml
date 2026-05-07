@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HSB_TSLCATALOG>
+  <HSB_ENTRY>
+    <HSB_NAME>_LastInserted_mick.kelly</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="Zone" nEnumIndex="0" nLineNr="0" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="11" strDesc="Color" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Beams + Openings" strDesc="Type" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="create NoNail Area" strValue="No" strDesc="create NoNail Area" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="show areas" strValue="Yes" strDesc="show areas" nEnumIndex="0" nLineNr="0" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Display" strValue="Element" strDesc="Display" nEnumIndex="0" nLineNr="0" />
+  </HSB_ENTRY>
+  <HSB_ENTRY>
+    <HSB_NAME>_Default</HSB_NAME>
+    <PROPINT nVersion="1" nIndex="0" strName="Zone" lValue="1" strDesc="" nEnumIndex="0" nLineNr="15" />
+    <PROPINT nVersion="1" nIndex="1" strName="Color" lValue="11" strDesc="" nEnumIndex="-1" nLineNr="16" />
+    <PROPSTRING nVersion="1" nIndex="0" strName="Type" strValue="Beams + Openings" strDesc="" nEnumIndex="2" nLineNr="9" />
+    <PROPSTRING nVersion="1" nIndex="1" strName="create NoNail Area" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="10" />
+    <PROPSTRING nVersion="1" nIndex="2" strName="show areas" strValue="Yes" strDesc="" nEnumIndex="1" nLineNr="11" />
+    <PROPSTRING nVersion="1" nIndex="3" strName="Display" strValue="Screen" strDesc="" nEnumIndex="0" nLineNr="13" />
+  </HSB_ENTRY>
+</HSB_TSLCATALOG>
